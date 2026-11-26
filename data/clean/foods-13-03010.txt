@@ -1,0 +1,1422 @@
+foods
+Review
+Exploring Dietary Interventions in Autism Spectrum Disorder
+IngridDanielaPérez-Cabral1,AriadnaThalíaBernal-Mercado1 ,AlmaRosaIslas-Rubio2 ,
+GuadalupeMiroslavaSuárez-Jiménez1 ,MiguelÁngelRobles-García3 ,AndrésLeobardoPuebla-Duarte1and
+CarmenLizetteDel-Toro-Sánchez1,*
+1 DepartamentodeInvestigaciónyPosgradoenAlimentos,UniversidaddeSonora,
+Hermosillo83000,SO,Mexico;a222230199@unison.mx(I.D.P.-C.);thalia.bernal@unison.mx(A.T.B.-M.);
+miroslava.suarez@unison.mx(G.M.S.-J.);a215201577@unison.mx(A.L.P.-D.)
+2 CoordinacióndeTecnologíadeAlimentosdeOrigenVegetal,CentrodeInvestigaciónenAlimentacióny
+DesarrolloA.C.(CIAD,A.C.),Hermosillo83304,SO,Mexico;aislas@ciad.mx
+3 DepartmentofMedicalandLifeSciences,CienegaUniversityCenter(CUCIÉNEGA),Universityof
+Guadalajara,Av.Universidad1115,Lindavista,Ocotlán47820,JA,Mexico;
+miguel.robles@academicos.udg.mx
+* Correspondence:carmen.deltoro@unison.mx
+Abstract:Autismspectrumdisorder(ASD)involvessocialcommunicationdifficultiesandrepetitive
+behaviors,andithasagrowingprevalenceworldwide.Symptomsincludecognitiveimpairments,
+gastrointestinal(GI)issues,feedingdifficulties,andpsychologicalproblems.Asignificantconcern
+in ASD is food selectivity, leading to nutrient deficiencies. Common GI issues in ASD, such as
+constipation and irritable bowel syndrome, stem from abnormal gut flora and immune system
+dysregulation.Sensorysensitivitiesandbehavioralchallengesexacerbatetheseproblems,correlating
+withneurologicalsymptomseverity.ChildrenwithASDalsoexhibithigheroxidativestressdueto
+lowantioxidantlevelslikeglutathione. Therapeuticdiets,includingketogenic,high-antioxidant,
+gluten-freeandcasein-free,andprobiotic-richdiets,showpotentialinmanagingASDsymptomslike
+behavior,communication,GIissues,andoxidativestress,thoughtheevidenceislimited. Various
+studieshavefocusedondifferentpopulations,butthereisincreasingconcernabouttheimpactamong
+children. ThisreviewaimstohighlightthefoodpreferencesoftheASDpopulation,analyzethe
+Citation:Pérez-Cabral,I.D.;
+effectofthephysicochemicalandnutritionalpropertiesoffoodsontheselectivityinitsconsumption,
+Bernal-Mercado,A.T.;Islas-Rubio,
+A.R.;Suárez-Jiménez,G.M.; GIproblems,andantioxidantdeficienciesinindividualswithASD,andevaluatetheeffectiveness
+Robles-García,M.Á.;Puebla-Duarte, oftherapeuticdiets,includingdietsrichinantioxidants,gluten-freeandcasein-free,ketogenicand
+A.L.;Del-Toro-Sánchez,C.L. essentialfattyacids,andprobiotic-richdietsinmanagingthesechallenges.
+ExploringDietaryInterventionsin
+AutismSpectrumDisorder.Foods Keywords: autismspectrumdisorder;nutrition;vitamins;oxidativestress;diets;foodselectivity;
+2024,13,3010. https://doi.org/ gastrointestinaldisorders
+10.3390/foods13183010
+AcademicEditor:DingtaoWu
+Received:12August2024 1. Introduction
+Revised:19September2024
+Autism spectrum disorder (ASD), previously known as autism, is a complex deAccepted:20September2024
+velopmentaldisabilitycharacterizedbysocialcommunicationdifficultiesandrestrictive
+Published:23September2024
+repetitivebehaviors[1]. Itiscalleda“spectrum”becauseitincludesavarietyofmanifestationsanddegreesofseverity. ASDsymptomstypicallyappearinthefirstyearsoflife
+andpersistintoadulthood,includingcognitiveimpairment,seizures,sleepdisturbances,
+Copyright: © 2024 by the authors. gastrointestinal(GI)issues,feedingdifficulties,andmooddisorders[2]. Additionally,psyLicensee MDPI, Basel, Switzerland. chologicalproblemslikeanxiety,depression,andbehavioralchallengessuchasdifficulties
+Thisarticleisanopenaccessarticle incommunication,socialinteraction,resistancetochange,attentionandfocusissues,and
+distributed under the terms and sensorysensitivitiesarealsocommon[3].
+conditionsoftheCreativeCommons Inadditiontoautism,TheDiagnosticandStatisticalManualofMentalDisorders(DSM-V)
+Attribution(CCBY)license (https:// considersAspergersyndromeasapartofthespectrumofASD.Aspergersyndromeisa
+creativecommons.org/licenses/by/ conditionwhereintellectuallevelsareaverageoraboveaverageintermsofcommunication
+4.0/).
+Foods2024,13,3010.https://doi.org/10.3390/foods13183010 https://www.mdpi.com/journal/foods
+Foods2024,13,3010 2of26
+skills but with difficulties understanding social situations [4]. The DSM also considers
+as part of ASD a condition named childhood disintegrative disorder, which is a drastic loss of behavioral and developmental functioning after at least two years of normal
+development[5]. However,thereareseveralclassificationsandlevelsofASDseverity.
+TheprevalenceofASDhasincreasedsignificantlyworldwide,withtheWorldHealth
+Organization estimating that approximately 1 in 100 children globally have autism [6].
+IntheUnitedStates, theCentersforDiseaseControlandPrevention(CDC)reportthat
+about 1 in 36 children are diagnosed with ASD [7], and in Mexico, the prevalence is
+approximately 1 in every 115 children [8]. This increase can be attributed to greater
+awareness,improveddiagnosticmethods,andchangesindiagnosticcriteria. However,
+prevalencevariesconsiderablybetweenregionsandcountries. Despitethesevariations,the
+globalrisehighlightstheurgentneedforresourcesandpublichealthpoliciestosupport
+individualswithASDandtheirfamilies.
+OneofthemaincharacteristicsofASDisaneatingdisorderfrequentlymarkedby
+strong food selectivity and pronounced dietary preferences [9]. This pattern is often
+linked to sensory sensitivities, which can be heightened (hypersensitivity) or reduced
+(hyposensitivity),affectingsensesliketouch,sound,light,andsmell,dependingonthe
+individual[10]. Thesesensitivitiesfrequentlyresultinfoodneophobia(reluctancetotry
+newfoods)anddietaryrestrictions[11]. Neurodivergentindividuals,includingthosewith
+ASD,exhibithigherfoodselectivity,sensitivitytotextures,brand-specificpreferences,and
+feedingdifficultiesthantheirneurotypicalcounterparts[12,13]. Thisselectivitymaylead
+to nutrient deficiencies and an imbalanced body composition, with tendencies toward
+underweightandobesity[10]. IndividualswithASDareconsideredneurodivergent,as
+thistermreferstopeoplewhoseneurologicaldevelopmentdiffersfromwhatisconsidered
+neurotypical(apersonwhodoesnothaveaneurologicaldisorder)[14].
+ASDisusuallyaccompaniedbyGIissuesthatrangefrommildtoseveresymptoms,such
+asconstipation,abdominalpain,diarrhea,andirritablebowelsyndrome.Theexactetiology
+oftheseissuesisunknown;however,itisthoughttobeamixofvariablessuchasaberrantgut
+flora,immunesystemdysregulation,andincreasedintestinalpermeability[15].Furthermore,
+thesensorysensitivitiesandbehavioralchallengesassociatedwithASDcanincreasefeeding
+difficulties, worsening GI symptoms. GI problems correlate favorably with the severity
+of neurological symptoms in persons with ASD, highlighting the importance of focusing
+therapies on these patients’ GI health [16]. In addition, children with ASD often exhibit
+higheroxidativestresscausedbylowerlevelsofantioxidants,suchasglutathione(GSH),
+the main intracellular antioxidant crucial for combating oxidative stress and maintaining
+cellularhealth,aswellasbymitochondrialdysfunction,increasedlipideperoxidation,and
+othermarkers[17].Oxidativestresshasbeenlinkedtosomeneurologicaldisorders,including
+ASD[18]. AntioxidantdeficienciesinpeoplewithASDmayexacerbatesymptomssuchas
+behavioraldisorders,cognitiveimpairments,andGIproblems.
+Treatingthesedeficitswithdietarymodifications,supplements,andgeneralnutritional
+supportisbecomingamoresignificantcomponentofASDmanagement. Amongthearray
+oftreatmentoptionsavailable,therapeuticdietshavebeensomewhatunder-researched
+despitetheirwidespreadadoptionbyfamiliesdealingwithautism[19]. Severalsurvey
+studieshavehighlightedthepositiveoutcomesassociatedwiththerapeuticdiets,showing
+improvementsinspecificASDsymptomssuchasbehavior,communication,andoverall
+health. Additionally, benefits have been reported in managing GI problems, attention
+issues,communicationskills,andsocialinteraction[20,21]. Despitewidespreadinterestin
+dietaryinterventions,thereisnoagreementonaneffectivenutritionaltherapy.
+AprimarymotivationforimplementingtherapeuticdietsistheobservationthatchildrenwithASDfrequentlyhaverestricteddiets,oftenconsumingonlyalimitedvarietyof
+foods[22]. Thistendencyraisesconcernsaboutpotentialdeficienciesinbothmacronutrientsandmicronutrients,underscoringdietaryinterventions’importance[10]. Therefore,
+this review aims to highlight the food preferences of the ASD population, analyze the
+impactoffoodselectivity,GIproblems,andantioxidantdeficienciesinindividualswith
+Foods2024,13,3010 3of26
+ASD,andevaluatetheeffectivenessoftherapeuticdiets,includingdietsrichinantioxidants,
+gluten-freeandcasein-free,ketogenicandessentialfattyacids,andprobiotic-richdietsin
+managingthesechallenges.
+2. Methods
+Thisnarrativereviewevaluatedtheimpactoffoodselectivity,GIissues,antioxidant
+deficiencies,andtherapeuticdietsonindividualswithASD.Acomprehensivescientific
+literaturesearchwasconductedusingtheScopus,PubMed,WebofScience,andGoogle
+Scholardatabases. ThesearchincludedarticlesandreviewarticleswritteninEnglishand
+publishedbetween2000and2024toensuretheinclusionofrelevantandup-to-dateresearch.
+Thesearchtermsusedincluded“autismspectrumdisorder”,“foodselectivityinautism”,
+“gastrointestinalissuesinautism”,“antioxidantdeficiencyinautism”,“therapeuticdiets
+inautism”,“ketogenicdietinASD”,“gluten-freedietinASD”,“casein-freedietinASD”,
+“antioxidantsupplementationinautism”, “polyphenolsandASD”, “oxidativestressin
+ASD”, and“peptidesinASD”. ArticleswereselectedbasedontheirrelevancetoASD,
+focusingonpeer-reviewedstudies,clinicaltrials,meta-analyses,andsystematicreviews.
+Theinclusioncriteriacomprisedstudiesexaminingfoodselectivityinindividualswith
+ASD,thelinkbetweenGIissuesandneurologicalsymptoms,theroleofoxidativestress
+inASD,andtheeffectivenessofvariousdietaryinterventions. Articlesunrelatedtothe
+key topics or lacking empirical data were excluded. The findings were synthesized to
+provideacomprehensiveoverviewoftherelationshipbetweenASDsymptomsanddietary
+interventions,highlightingcurrentknowledgegapsandareasforfurtherresearch. The
+reviewincludedliteraturewithsignificantfindings.
+3. NutritionalChallengesinAutismSpectrumDisorder
+IndividualswithASDencountersignificantchallengesintheirnutrition,primarily
+stemming from their strict food preferences and difficulties in digesting and absorbing
+food[23]. Hence,severalfactorsneedtobetakenintoaccountbeforeimplementingany
+dietaryinterventionformanagingASDinindividuals,includingfoodselectivity,GIissues,
+andoxidativestress.
+3.1. EatingDifficulties
+FoodselectivityisadevelopinghealthproblemforchildrenwithASD.Foodselectivity
+canbedefined asfoodrejection, food restriction, ortheintake ofaparticularfood [24].
+Food selectivity, considered an eating disorder affecting 70–80% of children with ASD
+forovertwoyears,negativelyimpactshealth,nutrientintake,andfamilyrelationships,
+especiallyduringmeals[25]. Toacertaindegree,foodselectivityandfeedingdisorders
+areobservedinneurotypicalchildren,buttheytendtobemoresevereinindividualswith
+ASD[26,27].
+Sensory,behavioral,andbiologicalfactorsinfluencefoodselectivityinindividuals
+withASD.Sensorysensitivitiesplayacrucialrole,asmanychildrenwithASDarehypersensitiveorhyposensitivetospecificcharacteristicsoffoods,suchasthetextures,tastes,colors,
+smells,appearance,andtemperatureoffoods[28,29]. Sensorysensitivitiesinindividuals
+withASDvarywidely,thoughspecificpatternsareobserved. Commonly,textureslikesoft
+ormushyfoods,strongtastessuchasbitterorspicy,andstrongsmellsareoftenrejected. In
+termsofcolorsandappearances,individualsmayavoidfoodsorobjectsthatarevisually
+irregularorunfamiliar. Temperaturepreferencesalsoplayarole,withsomerejectingfoods
+thataretoohotorcold. However,thesepreferencesarehighlyindividualized,meaning
+thatsensoryresponsesdiffergreatlyfrompersontoperson,makingitcrucialtoconsider
+personalvariabilitywhenaddressingsensorychallengesinASD[30]. Thesesensitivities
+canmakecertainfoodsintolerable,severelylimitingthevarietyofacceptedfoods. Furthermore,behavioralfactors,suchasrestrictiveandrepetitiveinterestsandactions,contribute
+todietaryselectivity[26].
+Foods2024,13,3010 4of26
+Anotherfeedingdifficulty(notdisorder)commoninASDindividualsisfoodneophobia,manifestedasaconsistentrefusaloffoodswithparticularcharacteristicsorareluctance
+totrynewfoods,whichmayoccurwithvaryingfrequencyacrossindividuals[31].Refusing
+solid foods is common among individuals with ASD, and introducing foods with new
+textures,consistencies,andflavorsoftenproveschallenging[32]. Asaresult,theytend
+toconsumethesamefoodsrepetitively. ChildrenwithASDtypicallychooseprocessed,
+sugary,andhigh-fatdietsandrejectfruitsandvegetables[33,34]. Preferencesforunhealthy
+foodscanincreasetheriskofobesityanddeficienciesinvitaminsandminerals.
+Sensorysensitivity,particularlyoralsensitivity,canpartiallyexplainfoodselectivity
+and food neophobia in ASD [31,35]. Studies have shown that children with ASD often
+exhibit atypical sensory processing, including a heightened sensitivity to taste, touch,
+and other sensory inputs [36]. This can lead to food rejection based on their sensory
+characteristicsandcontributetopersistentfoodrefusalbehaviors. Neurologicalfactorsin
+ASDmayreinforcethesebehaviors,makingthemdifficulttochange. Earlyevaluationand
+interventionforthesesensory-relatedeatingissuesarecrucialtopreventmalnutritionand
+otherhealthproblemsrelatedtoinadequatenutrientintake[25,37,38].
+InthecaseofASD,thesebehaviorscansignificantlydisruptthechild’sdailyfunctioningandhindertheirintegrationwithinpeergroups[39]. Moreover,mealtimescanbe
+especiallychallengingforpeoplewithautismandtheirfamilies. Eachmealcanbecome
+a source of stress and frustration for the parents as they try to balance the nutritional
+needs of the individual with autism with their sensory and behavioral limitations [40].
+Thisstresscanaffectfamilydynamicsandmakemealsatenseandemotionallycharged
+time. Inadditiontotheunderstandingthatintroducingnewfoodsmayexacerbatefood
+selectivityinindividualswithASD,itisrecognizedthatinappropriatemealtimebehaviors
+cancontributetorestrictiveeatinghabitsandpoornutrition[41,42].
+FoodselectivitycauseschildrenwithASDoftentohavedietsdeficientinessential
+macronutrientsandmicronutrients,suchasprotein,vitamins,andminerals. Thislackof
+nutrientscanaffectphysicalgrowthanddevelopment,leadingtoproblemssuchaslow
+weight,obesity,anddeficienciesintheimmunesystem. Inthelongterm,thesedeficiencies
+canhaveserioushealthconsequences,includingtheriskofchronicdiseasesandimpaired
+cognitiveandemotionaldevelopment. Forexample,Molina-Lópezetal.[10]conducteda
+cross-sectionalcase–controlstudyin144children(n=55withASD;n=91withneurotypical
+children)between6and18yearsofagetoexaminebodycomposition,nutritionalintake,
+foodconsumptionfrequency,andmealtimebehavior. Thisstudyrevealedthatchildren
+withASDshowedalowerweight(18.4%ASDvs. 3.20%comparisongroup)andhigher
+obesity (16.3% ASD vs. 8.6% comparison group) than neurotypicals. In addition, ASD
+childrenhadagreaterintakeinadequacy(50%ASDvs. 22%comparisongroup),highfood
+selectivity (60.6% ASD vs. 37.9% comparison group), and more eating problems (food
+rejection,limitedvariety,disruptivebehavior)comparedtoneurotypicalchildren. Children
+withASDexhibitmorealteredmealtimebehaviors,leadingtohigherfoodselectivityand
+nutritionaldeficiencies(moderateeffect). ChildrenwithASDreportedagreaterriskof
+nutritionalinsufficiencywhenexhibitingfoodselectivity[31].AccordingtoSharpetal.[43],
+78.5%ofchildrenwithASDhadaninadequatedietintermsoffiveormorenutrients. Early
+diagnosis enables parents and caregivers to conduct nutritional interventions on time,
+withtheassistanceofspecialists. Somenutritionalinadequacieshavebeenrelatedtothe
+disorder’spathophysiology;thus,addressingtheseconcernsassoonaspossibleiscritical
+toimprovingthehealthandwell-beingofthoseaffected.
+Table1showsdifferentstudieswherevariousfoodswereevaluatedbyfrequencyof
+consumptionbychildrenwithASD.Thisinformationrevealsthatfoodacceptancelevels
+forchildrenwithASDvariedsignificantlyduetoattributessuchastexture,temperature,
+color, etc., and they predominantly accepted smooth and easy-to-chew foods [9,44,45].
+Additionally,thesechildrenpreferfoodswithhighsugarandavoidvegetables[46]. Italso
+indicatedthatneurodivergentchildren,particularlytoddlerswithASD,consumemore
+snacksthanneurotypicalchildren,whotendtohaveamorediversediet[47]. Asurvey
+Foods2024,13,3010 5of26
+showedthatchildrenwithASDwhowerepickyaboutfoodshadmoreGIdisordersthan
+childrenwithoutfoodselectivity[48]. FoodselectivitymaycontributetoGIproblemsin
+individualswithASD,asalimiteddietcandisruptthebalanceofgutmicrobiota,increasing
+theriskofissueslikeconstipationorirritablebowelsyndrome[49]. Additionally,many
+individualswithASDpreferprocessedfoods,whichcanimpairgutmotility.Sensitivitiesor
+intolerancestocertainfoodsmayfurthertriggerinflammation,leadingtosymptomssuch
+asabdominalpainordiarrhea[50]. Ithighlightstheimportanceandurgencyofparents
+findingnewsnackoptionsthataresensorilyappealingandofferanadequatenutritional
+profile[51].
+Table1.StudiesrelatedtofoodselectivityinchildrenwithASD.
+Population
+Food/CharacteristicStudied Methodology ImportantResults Reference
+Number(n)
+Neurotypicalchildrenatea
+An“Aut–Eatquestionnaire”
+significantlygreatervarietyoffood
+surveywasadministeredto
+groupsthanchildrenwithASD.
+Fruits,Vegetables,Dairy/milk, parentsof105childrenwithASD
+ToddlerswithASDatemoresnacks
+Flours,Fats,Legumes,Meats, 105 and95neurotypicalchildren [47]
+thanneurotypicaltoddlers;older
+Sweets,Snacks regarding137itemsorfoods
+childrenwithASDatesignificantly
+regularlyconsumedbytheir
+fewersnacksthanneurotypical
+children.
+childrenofthesameage.
+Theleveloffoodacceptancevaries
+Fruits,Fruitjuice,Vegetables, inresponsetodifferentfood
+Starchyvegetables,Unrefined Onlinesurveysofparentsand attributes,suchascolor,presentation,
+carbohydrates,Refined caregiversofchildren temperature,andtexture.Thefood
+325 [44]
+carbohydrates,Eggs,Rawmeats, (ages3to16)whowere attributespreferredarecrunchy,
+Processedmeats,Meat neurodivergent smooth,moist,andsoftfoods,with
+alternative,Dairy refinedcarbohydratesbeingthemost
+acceptedgroup.
+Comparedtothedietofneurotypical
+24hreminderwithparentsof children,thedietofchildrenwith
+Grains,Fruit,Vegetables,Dairy,
+39 39childrenaged2to17with ASDhasfewergrainsandvegetables [46]
+Fats,Sugars
+ASD andgreateramountsofsugarintheir
+diet.
+ChildrenwithASDprefereasyto
+chewfoods,suchasriceandbread.
+68surveysofparentsofchildren Theyalsopreferjunkfoodandsome
+Rice,Refinedcarbohydrates,
+68 withASDaged2to11yearsand fruitsandvegetables.Becausethey [45]
+Fruits,Vegetables
+older havesensoryproblems,theydonot
+likecrunchyfoodandshowan
+aversiontotryingnewfood.
+ChildrenwithASDlikefoodsthat
+arehighinsugarandfat.Children
+Grainsandstarches,Vegetables eatsnacksmorethanonceaday.
+Surveyof130parentswhomay
+andmarinefood,Fruits,Meats, Parentsofchildrenareinterestedin
+130 havemorethanone [51]
+Foodsrichinproteins,Dairy,Fat developingmorenutritioussnacks
+neurodivergentchild.
+andsweets,Snacks thatarehighinproteinandlowin
+calorieswithaminimumof
+additives.
+Questionnairetoparentsabout Theaveragegroupofchildrenwith
+theirchildwithASDto ASDpreferredfoodswithacertain
+Attributesoffoodsuchas
+determinetheconsumptionofa appearance,dislikedstickyfoods,
+texture,taste,color,and 173 [9]
+varietyoffoodsaccordingto preferredcrispyfoodsandsweet
+temperature
+differentattributes(color, foods,andrefusedfoodswithmixed
+texture,etc.)andpreferences ingredients.
+46childrenwithASDand16
+non-ASDchildrenwereincluded
+ChildrenwithASDshowedlower
+Animalproducts,Plantproducts, inthisstudytofindacorrelation
+valuesofdocosahexaenoicacid,
+Bakeryproducts,Fats,Milk, 62 betweenASDchildren’sdietand [48]
+docosapentanoicacid,iron,copper,
+Fruits,Vegetables,andOthers gutmicrobiota.Parents
+iodine,andvitaminsK,B6,andC.
+participatedinmealtime
+questionnaires.
+Foods2024,13,3010 6of26
+Allthesestudiesshouldbeconsideredcautiously,astheypresentsomelimitations.
+Forinstance,manyofthemdonotcorrelatetheseverityofASDwiththedegreeoffood
+selectivity. Additionally,numerousstudiescomparechildrenwithASDtoindependent
+neurotypicalchildren,whichmeansthatthefactorsinfluencingdifferencesinfoodselection
+couldalsobeduetoeconomic,familial,social,andotherfactors[52]. Therefore,studies
+involving neurotypical siblings could be particularly insightful, as the results of a few
+previousstudieshaveshown[53–55].
+3.2. GastrointestinalDisorders
+Apartfromtherangeofsymptomsobservedintheprimarydiagnosticcriteria,individualswithASDmayexhibitnon-neurologicalcomorbidities,suchasproblemsrelatedto
+theGItract[50,56]. Childrenwithautismhaveahighincidenceofexperiencinggeneral
+symptomsrelatedtotheirGIdisorders,and,consequently,thismightpotentiallyinfluence
+foodchoicesandcontributetoinstancesoffoodrefusal[57]. Espositoetal.[58]performed
+aquestionnaireinterviewinacase–controlstudyandfoundthatGIsymptoms,parenting
+style,andsensoryabnormalitieswerelinkedtochildren’sfoodavoidance. Inchildrenwith
+Foods 2024, 13, x FOR PEER REVIEW 8 of 27
+ASD,GIsymptomswererelatedtoaheightenedsensitivitytomovingvisualstimuliand
+smell. Inanotherstudy,ASDparticipantswithfeedingproblemshadahigherrateofGI
+symptomsandchallengingbehaviorandsensoryissues[59].
+metaTbhoelopmreev, aalnedn cneeoufroGloIgsyicmalp dtoismorsdienrsth. TehAeSsDe GpIo ipsusulaetsi ocnanc aanlsroa cnaguesfer oimmm2u0ntoe d80y%sre[g60-].
+Tuhlaetmioons, tacffoemctminogn bGeIhparvoiobrle amnsdi nbrinaidni vfiudnucatlisonw ivtiha atuhteis gmuta–rbercahinro anxicisc othnrsotiupgahti odni,redcita rarnhdea ,
+ainnddiarbecdto pmaitnhawlapyasin in[6v1o]l,vwinitgh tehlee vvaatgeduso ncceurrvree nacneds iomfgmaustnreo essyosptehmag echalarnegfleusx [,5b6l]o. oTdhyiss tcoaonl s,
+vroemsuiltti ning ,vgaarsioeuous senffeescst,sa, nsudcshig anss hoyfpGerIsienrfolatomnmematiiao,n w;ihnecrree ainsecdreiansteedst sineraoltpoenrimn eparboidliutyc,tfiooond
+ailnle trhgeie gs,uat lrteariseeds dbileotoadry sneruottroiennint ilnetvaekles,, awnhdicmh eitsa lbinolkicedd itsor urepptieotnitsivhea bveehaalvsoiobrse einn AlinSkDe.d
+tAodAdSiDtio[n50a,l5ly6,] .aIlntetrheed sgyustt emmiactriocbrieovtaie, wpacratricriueldarolyu tabny inHcerreraesrea -iMn eCjílaosetrtiadli.u[m16 s]p,tehceieysf, ocuannd
+tihnafltutehnecme oasntxpierteyv, ahleynpteGraIcstiyvmityp,t oamnds wotehreer cboenhsativpioatriso nth(r5o0u–g8h8 .t5h%e) ,gfulat–tubrleaninc eco(5n1n–e8c7t.i5o%n ),
+a[b5d6]o. minaldistension(33–87.5%)anddiarrhea(12.5–72.8%). Insomestudies,GIdisorders
+weremIno ar e20p1r0e vcaolnesnetnasnuds sreevpeorret ibnyA BSuDie peat taiel.n [t6s9t]h, a2n3 sintanteemureonttysp wicearlev porluonvitdeeerds .regarding
+childTrhene mwietchh AanSiDsm asndo fvsauricohuds iassoprdecetrss oafr edinaogtnofusilnlyg uanndde trrsetaotoindga GndI daipsporedaerrtso inh atvheis a
+mpoupltuiflaacttioonri.a Albmaosinsg, mtheeasnei nstgattehmeyencatsn, aitr iwseasfr soumggaecsotemdb tihnaatt iao ncoomfdbiinffaetrieonnt ofafc btoerhsa[v6i2o]r.aIln
+cthreiladtrmenenatn (dsuacdho aless icdeennttsifwyiinthg AanSdD c,oGmImpruonbilceamtisnagr peapinos aitnidve tleyacchorinregl actoepdinwgi tshtrtahteegsieevs efroirt y
+odfisnceoumrofolortg)i caanldm dainetiafersyt amtiaonnispu(Flaigtiuorne (1s)u[c5h5 ]a.s Fgolruteexna-mfrepel ea,ncdo mcapsaerined-frteoe cdhiieldtsr)e cnowulidth
+lheseslps erveedruecAe SmDe,atlhtiomsee wdiistchommoforret sienv esoremAe SiDndeivxpideuraielsn.c Tedhed iraerprohreta a1ls0o% emmoprheafsriezqedu etnhtel y.
+Cnheeildd rfeonr fwuritthheAr rSeDseaarrcehm oonr neultirkietiloyntahl ainntenrevuernottioynpsic, awlsithto ghuaidvaenGceI fsryomm pqtuoamlisfieadt lneua-st
+otcrictaiosinoinstasl layn[d63 p].eDdieastpriictieasnosm, wehdiilsec rneoptainngci eths,amt doisettsatruyd mieasnciopnufilramtioans sighnoiufilcda nntoct obrere ulasteidon
+baest wtheee pnrGimIaprryo tbrleeamtmseanntd foArS ADScDo.m paredtohealthy,age-matchedcontrols[62].
+Figure 1. Impact of gastrointestinal symptoms on autism spectrum disorder symptoms. Figure creFigure1. Impactofgastrointestinalsymptomsonautismspectrumdisordersymptoms. Figure
+ated by the authors. ↑ means increase; ↓ means decrease.
+createdbytheauthors.↑meansincrease;↓meansdecrease.
+3.3. Allergies
+For food allergies, it has been reported it is 1.8 times more likely for ASD individuals
+to have some degree of asthma or food allergy. When put into comparison to the general
+pediatric population, around 5% of neurotypical children have food allergies, whereas in
+autistic children, this percentage is up to 20 to 25%. The systematic review and meta-analysis of Wang et al. [70] found that the prevalence of food allergy was higher in participants
+with ASD than in controls, and participants with ASD were at risk of developing food
+allergy. Food refusal could often indicate selectiveness over food and reflect a food allergy
+that has not been well explored or diagnosed [71].
+The study of Alhuzimi and Alharbi [72] indicates that autistic children are allergic to
+proteins mainly. Indeed, serum levels of immunoglobulins IgA, IgG, and IgM specific for
+cow(cid:31)s milk-derived allergens and total IgE were increased in children with ASD compared
+with healthy controls [73]. Allergies can also occur due to other foods such as peanuts,
+nuts, shellfish, meats, fruits, vegetables, grains, and seeds. Serious neurological abnormalities and other problems have been detected because when children with ASD have contact with the food allergen, cytokine signals increase, derived from the degranulation of
+mast cells and basophils induced by inflammation. Genetic and environmental factors in
+the prenatal and postnatal phases play a role in the development of allergic immune
+Foods2024,13,3010 7of26
+ThepathophysiologyofASDmaybeinfluencedbythegutmicrobiotaanditsmetabolites. Studies have demonstrated that, compared to neurotypical children, individuals
+with ASD exhibit a less diverse gut microbiota, a scarcity of beneficial bacteria, and a
+higherdensityofharmfulbacteria[64]. DysbiosisiswidespreadinASDindividuals,and
+particular abnormalities in the gut microbiota have been identified in patients with GI
+disorders [60]. The normal intestinal microbiota comprises beneficial bacteria such as
+Bifidobacterium, Lactobacillus, Bacteroidetes, and Firmicutes, which play crucial roles in
+digestion,producingshort-chainfattyacidsandimmunesystemmodulation. Maintaining
+aproperbalancebetweenthesebacteria,particularlytheBacteroidetes/Firmicutesratio
+andahighmicrobialdiversity,isessentialforintestinalhealth. Animbalance,suchasan
+increaseinFirmicutesandadecreaseinBacteroidetes,hasbeenassociatedwithmetabolic
+disordersandinflammatoryboweldiseases,amongotherconditions.
+The study by Shaaban et al. [65] found that the Bifidobacterium concentrations in
+children with ASD were lower than those in children without ASD. Similarly, Tomova
+et al. [55] reported that patients with ASD had a lower Bacteroidetes/Firmicutes ratio
+and higher levels of lactobacilli species compared to neurotypical volunteers. In the
+samestudy,patientswithmoresevereGIsymptomshadlowerBacteroidetes/Firmicutes
+ratios and a greater abundance of the bacteria Clostridium and Desulfovibrio than those
+withmildormoderatesymptoms. Theseverityofthesymptomsiscorrelatedwiththe
+degree of GI microbial dysbiosis [61]. The systematic review by Nogay and NahikianNelms [66] found that, among the analyzed studies, high growth rates of Clostridium
+histolyticum, C. perfringens, and Sutterella, a high ratio of Escherichia/Shigella, and a low
+ratioofBacteroidetes/FirmicutesweregenerallyrelatedtoGIproblems. However,they
+concludedthatthepublishedstudiesontherelationshipbetweenGIandbehavioralissues
+andthegutmicrobiotainautismareminimalandcontradictory.
+Changesinthemicrobiotaaccentuateneurologicalanddigestiveproblemsbystimulatingresponsestolocalizedinflammatoryprocessesthatincreaseintestinalpermeability[16].
+ThereisincreasinginterestinthemorphologyoftheGIstructureinchildrenwithASD,
+whichcanpresentahighintestinalpermeability(nearly40%incomparisontotheneurotypicalpublic,presentingonly<5%),highlevelsofpro-inflammatorylymphocytes,oreven
+coloniclesionsduetoepithelialdamage[67,68]. GIproblemsinASDpatients,including
+increasedintestinalpermeability,alteredgutmicrobiota,anddysregulatedGImotilityand
+secretion,caninfluencethedevelopmentofotherautism-relatedtraits. Thesedisruptions
+canaffectserotoninproduction,leadingtotheassociationofhyperserotonemiawithASD.
+Theincreasedintestinalpermeabilityleadstotheentryofbacterialmetabolitesorpartially
+digestednutrientsintothebloodstream,accentuatingdigestive,metabolome,andneurologicaldisorders. TheseGIissuescanalsocauseimmunedysregulation,affectingbehavior
+andbrainfunctionviathegut–brainaxisthroughdirectandindirectpathwaysinvolving
+thevagusnerveandimmunesystemchanges[56]. Thiscanresultinvariouseffects,suchas
+hyperserotonemia,whereincreasedserotoninproductioninthegutraisesbloodserotonin
+levels,whichislinkedtorepetitivebehaviorsinASD.Additionally,alteredgutmicrobiota,
+particularlyanincreaseinClostridiumspecies, caninfluenceanxiety, hyperactivity, and
+otherbehaviorsthroughthegut–brainconnection[56].
+Ina2010consensusreportbyBuieetal.[69],23statementswereprovidedregarding
+children with ASD and various aspects of diagnosing and treating GI disorders in this
+population. Amongthesestatements,itwassuggestedthatacombinationofbehavioral
+treatment(suchasidentifyingandcommunicatingpainandteachingcopingstrategiesfor
+discomfort)anddietarymanipulation(suchasgluten-freeandcasein-freediets)couldhelp
+reducemealtimediscomfortinsomeindividuals. Thereportalsoemphasizedtheneedfor
+furtherresearchonnutritionalinterventions,withguidancefromqualifiednutritionistsand
+pediatricians,whilenotingthatdietarymanipulationshouldnotbeusedastheprimary
+treatmentforASD.
+Foods2024,13,3010 8of26
+Forfoodallergies,ithasbeenreporteditis1.8timesmorelikelyforASDindividualsto
+havesomedegreeofasthmaorfoodallergy. Whenputintocomparisontothegeneralpediatricpopulation,around5%ofneurotypicalchildrenhavefoodallergies,whereasinautistic
+children,thispercentageisupto20to25%. Thesystematicreviewandmeta-analysisof
+Wangetal.[70]foundthattheprevalenceoffoodallergywashigherinparticipantswith
+ASDthanincontrols,andparticipantswithASDwereatriskofdevelopingfoodallergy.
+Foodrefusalcouldoftenindicateselectivenessoverfoodandreflectafoodallergythathas
+notbeenwellexploredordiagnosed[71].
+ThestudyofAlhuzimiandAlharbi[72]indicatesthatautisticchildrenareallergicto
+proteinsmainly. Indeed,serumlevelsofimmunoglobulinsIgA,IgG,andIgMspecificfor
+cow’smilk-derivedallergensandtotalIgEwereincreasedinchildrenwithASDcompared
+withhealthycontrols[73]. Allergiescanalsooccurduetootherfoodssuchaspeanuts,nuts,
+shellfish,meats,fruits,vegetables,grains,andseeds. Seriousneurologicalabnormalities
+andotherproblemshavebeendetectedbecausewhenchildrenwithASDhavecontactwith
+thefoodallergen,cytokinesignalsincrease,derivedfromthedegranulationofmastcells
+andbasophilsinducedbyinflammation. Geneticandenvironmentalfactorsintheprenatal
+andpostnatalphasesplayaroleinthedevelopmentofallergicimmunereactionsinASD
+individuals[74]. Thisstillneedsmoreresearchsincemanyoftheeffectscoulddisappear
+overtime,mainlyinadolescence. Ontheotherhand,asmanysymptomsandillnessescan
+beconfusedwithfoodallergies,itisimportantforparentstoknowthedifferences.
+3.4. OxidativeStress
+Oxidativestressisaconditioncharacterizedbyanimbalancebetweentheproduction
+ofreactiveoxygen/nitrogenspecies(ROS/RNS)andtheantioxidantdefensesnaturally
+foundinorganisms[75]. ThisiscausedbyexcessiveROS/RNSordecreasedsynthesis
+offunctionalantioxidantprotectioncapacity[76]. Fundamentally,ROSandRNSinclude
+superoxide(O −),hydroxyl,peroxyl,alkoxy,hydrogenperoxide,andperoxynitritefree
+2
+radicals. Thesemoleculesinhighamountscancausesignificantcellmembranedamage,
+alterationsinmembranefluidityandpermeability,andinduceoxidativechangesinproteins,
+lipids,andDNA[77]. Ithasbeenreportedthatoxidativedamagecausedbyfreeradicals
+playsasubstantialroleinthedevelopment,occurrence,andseverityofmanypathogenic
+diseases,includingautism,Alzheimer’s,Parkinson’s,amyotrophiclateralsclerosis,diabetes
+mellitus,cardiovascularandinflammatorydiseases,andcancer,amongothers[17]. Several
+factorscontributingtotheincreaseinoxidativestressareassociatedwithcontemporary
+lifestylehabits,suchasanunhealthydiet,physicalinactivity,smoking,andexposureto
+alcohol,pesticides,andfoodadditives[78].
+Thecellularantioxidantdefensemechanismservestwoprimaryfunctions: inhibiting
+theproductionoffreeradicalsanddeactivatingthemiftheyaregenerated. Toachievethis,
+severalenzymaticandnon-enzymaticdefensemoleculeshaveevolvedtomitigateoxidative
+damagebytransferringexcesselectronsduringthedetoxificationprocess. Keyantioxidant
+enzymes,suchassuperoxidedismutase,catalase,andglutathioneperoxidase,arecrucial
+inneutralizingreactiveoxygenspecies(ROS)andprotectingcellularcomponentsfrom
+oxidative stress. Superoxide dismutase (SOD) catalyzes the conversion of superoxide
+radicalsintohydrogenperoxideandoxygen,therebypreventingtheharmfulreactionsthat
+thesuperoxidemightcause. Catalase(CAT)thenconvertshydrogenperoxideintowater
+andoxygen,mitigatingpotentialoxidativeharm. Glutathioneperoxidase(GPx)reduces
+hydrogen peroxide and organic hydroperoxides to water and corresponding alcohols,
+usingglutathione(GSH)asasubstrate,thusprotectingcellmembranesandlipidsfrom
+peroxidation[79].
+Non-enzymatic antioxidants are vital components of the cellular defense system
+againstoxidativestress.Thesemolecules,whichincludevitaminsCandE,GSH,flavonoids,
+andcarotenoids,directlyscavengeROSandRNStopreventcellulardamage. VitaminC,a
+water-solubleantioxidant,neutralizesfreeradicalsintheaqueouscompartmentsofcells
+Foods2024,13,3010 9of26
+andtissues, whilevitaminE,alipid-solubleantioxidant, protectscellmembranesfrom
+lipidperoxidation. GSH,atripeptide,iscriticalinmaintainingtheredoxbalancewithin
+cellsandregeneratingotherantioxidants. Flavonoidsandcarotenoidsinvariousfruits
+and vegetables also contribute to antioxidant defense by inhibiting oxidative reactions
+and stabilizing free radicals [17]. These non-enzymatic antioxidants complement enzymaticantioxidants,ensuringacomprehensiveprotectionagainstoxidativedamageand
+maintainingcellularhealth.
+IncreasedoxidativestressandspecificchemicalstressarecommonfeaturesinASD
+individuals[80,81]. Theformerhypothesis,suggestingthatROS/RNSplaysasignificant
+roleinASD,isnowwidelyacceptedasfactual[82]. TheroleofROS/RNSinASDisnotyet
+fullyunderstood;however,theredoximbalanceandoxidativestressareessentialcomponentsofASDpathogenesis. Severalstudieshavefoundelevatedlevelsofoxidativestress
+markersinindividualswithASD,indicatingthattheyexperiencemoresevereoxidative
+damagecomparedtoneurotypicalindividuals[83]. Autismisassociatedwithincreased
+lipidperoxidationmarkerssuchasbloodlipidperoxidesandthiobarbituricacidreactive
+compounds compared to neurotypical controls [84,85]. Some indirect markers, such as
+phospholipaseA2andthelossofmembranelipoproteinasymmetry,havepreviouslybeen
+documentedinASDindividuals,asmentionedinthereviewofBjørklundetal.[83]. Furthermore,theASDpatientshadelevatedlevelsofpro-oxidants,suchasperchlorethylene,
+hexane,andpentane,aswellasheavymetals,suchasmercury,lead,andarsenic. Autistic
+patients’bloodcirculationshowedelevatedamountsofcytokinesandxanthineoxidase,
+whichcanproducefreeradicals[83].
+IndividualswithASDpresentlowplasmaandcellularGHS(L-γ-glutamyl-L-cysteinylglycine)levelsandalowerGSHreservecapacity,increasingoxidativestress. AGSHredox
+imbalanceiscommoninASDchildren,asevidencedbylowerquantitiesofreducedGSH,
+higher oxidized glutathione (GSSG), and a lowered GSH/GSSG redox ratio [86]. Usui
+etal.[81]foundthataconsiderablereductionincysteineglutathionedisulfideinchildren
+withASDisassociatedwithimpairedcysteinemetabolismandincreasedoxidativestress.
+MajorantioxidantssuchasGSHandcysteineareessentialforfightingoxidativestressand
+sustainingcellhealth.GSHisvitalinprotectingcellsagainsttoxins,particularlyinthebrain.
+Antioxidantdeficits,suchaswithGSH,aggravatesymptomsinpeoplewithASD,including
+behavioralabnormalities,cognitiveimpairments,andGIproblems[83]. Moreover,ASD
+exhibitsreducedactivitiesofkeyantioxidantenzymes,specificallySODandCAT[17,87].
+ChildrenwithASDhaveloweramountsofantioxidantserumproteinssuchastransferrin,
+which lowers free ferrous ion concentrations, and ceruloplasmin, which prevents the
+peroxidationofmembranelipidscausedbymetalionslikeironandcopper[84].
+MitochondrialdysfunctionisoneoftheleadingcausesofASDpathology,sincethere
+are abnormalities in the mitochondrial electron transport system that occur in the brains
+of patients with ASD [23,88]. In addition, children with ASD present the inactivation of
+mitochondrialaconitase,anenzymethathelpscatalyzecitratetoisocitrate[86].Mitochondrial
+dysfunction can contribute to altered energy metabolism. Mitochondria are essential for
+producingadenosinetriphosphate(ATP),theenergycurrencyofthecell,andanyimpairment
+intheirfunctioncanleadtoreducedenergyavailabilityforcellularprocesses. Ithasbeen
+reported that reduced ATP synthesis in the brains of individuals with ASD by magnetic
+resonancespectroscopyandelevatedlactateandpyruvatelevelshaveindicatedadamaged
+energyandmitochondrialmetabolism[89].Inaddition,mitochondrialdysfunctioncanlead
+toanincreasedproductionofROS,furtherexacerbatingoxidativestress.
+OxidativestressisrecognizedasafactorassociatedwiththedevelopmentofASD,and
+impairmentsintheantioxidantsystemcanimpactthefunctionofthebrain[90]. Thebrain
+is particularly vulnerable to oxidative stress, especially during early development [91].
+Thisvulnerabilitycanleadtoneurodevelopmentaldisorders,includingASD.Thebrain’s
+high metabolic activity and oxygen consumption make it susceptible to damage from
+ROS.IndividualswithASDexhibitsignsofoxidativestressinthebrain[92]. Thisincludes
+findingsfromstudiesthathavereportedphysiologicalabnormalitiessuchasincreasedlipid
+Foods2024,13,3010 10of26
+peroxidationandreducedantioxidantdefensesinbraintissuederivedfrompatientswith
+Foods 2024, 13, x FOR PEER REVIEW ASD.ChildrenwithASDoftenhavereducedlevelsofkeyantioxidantsandantio1x1 idofa n27t
+enzymesinthebrain,suchasGSH,SOD,andCAT[93]. Thisreducedantioxidantcapacity
+canimpairthebrain’sabilitytocounteractoxidativestress,leadingtoincreasedoxidative
+damageandcontributingtothepathophysiologyofASD.Theoxidativestressobserved
+>6 years old, were significantly increased compared to their control group, which transinthebrainsofindividualswithASDisassociatedwithdysfunctioninthebrainregions
+lates into higher levels of oxidative stress and substantially higher adiponectin values in
+involvedincriticalfunctionssuchasspeech,auditoryprocessing,socialbehavior,memory,
+children with ASD of the same ages, as mentioned before. This study also suggests that
+and motor coordination [92]. This suggests that oxidative stress may play a role in the
+oxidative stress in ASD patients is not simply increased but shows a complicated imbalcognitiveandbehavioralsymptomsassociatedwithASD.
+ance, including multiple types of ROS, subsequent ROS chain reactions, and comprehenSomestudiesstatethatoxidativestressinchildrenwithASDmaysuggestanincrease
+sive modifications in the antioxidant system. These affected factors are summarized in
+in this activity and a more complicated pattern involving different types of ROS and
+Figure 2.
+antioxidants[94].ChildrenwithASDhaveshownadecreaseinhydroxylradicalscavenging
+Moreover, ASD impairs all players in the vitamin E/vitamin C/glutathione network,
+activityandanincreaseinsuperoxideandalkoxylradicalscavengingactivities. Astudy
+which controls oxidative stress. Both ASD rodent models and autistic people exhibit
+by Hirayama et al. [95] suggests that redox changes in children with ASD represent a
+changes in the expression of necessary antioxidant enzymes of the ROS scavenging system
+morecomplexantioxidativeshift. TheyalsorevealedthattheCoQ10oxidationandserum
+8
+- h
+yd
+x
+y
+in
+-2
+a′- n
+e o
+xy
+p
+ip
+si
+al
+( 8
+l
+O
+oo
+H
+[
+G
+96
+)
+]
+v
+.
+It
+l u
+t
+e i
+A
+S
+D
+m
+en
+ro
+te
+p ,
+co
+is
+t i
+f
+ch
+tr
+ld
+ti
+of vitamin E in the blood was lowered and was connected with autism-like behaviors in
+>6yearsold,weresignificantlyincreasedcomparedtotheircontrolgroup,whichtranslates
+ainuttoishtiicg hpeartileenvtesl s[9o7f]o. xViditaatmivien sCtr edsesfiacniednscuyb hstaasn btieaellny nhoigtehde rinad cihpioldnreecnti nwvitahlu AesSDin, cwhiitldh raenn
+iwncitrheaAseSdD porfetvhaelesnacmee oaf gsecsu,ravsym reepnotirotneded inb etfhoirse p.oTphuislasttiuodny [9a8ls]o. Tsuhigsg desetfisctihenatcyo xmidaayt ibvee
+astttrreisbsuinteAd StDo tphaet imenatlsaibssnoortpstiimonp loyf ivnictraemasiend Cb uatnsdh/oowr sa adcioemt lpolwic aitne dfriumitbsa alanndc ev,eignectluabdliensg.
+Amdudltiitpiolenatyllpye, sstoufdRiOesS h,asuvbe ssehqouwennt tRhOatS cchhiladinrerne awctitiohn As,SaDn dhacvoem lporweehre nlesviveelsm ofo dviifitacmatiino nCs
+iinn tthheeira nbtlioooxdid caonmtpsyasrteedm t.oT hheeaslethayf fceocntetdroflasc [t9o9r]s. aresummarizedinFigure2.
+FFiigguurree 22.. DDiiaaggrraamm ooff aaffffeecctetedda actcitvivitiiteisesin inin icnrceraesaesdedox oidxaidtiavteivset rsetsrseisns cinh icldhrieldnrwenit hwaituht iasumtisspme cstpruecmtdriusmor ddeisr.oFrdigeur.r eFicgruearete cdrebaytetdh ebayu tthheo arsu.thors.
+OMxoirdeaotviveer, sAtrSeDss icmanp aailrsso asltlimplualyaetres oiunrt ihmemviutanme irnesEp/ovnistea manind Cca/ugsleu atalltehrigoince renaecttwioonrsk,,
+swuhchic has cfoonodtr oallslerogxiiedsa, twivheicsht,r easss m. eBnotitohnAedS Daborovde,e anrte msoomdeetlismaensd praeusteinstti cinp AeSoDpl ceheilxdhriebnit.
+Tchhaunsg, ethsiisn stuhgegeexsptsr etshsaiot nthoef innencaetses aarnytiaonxtiidoaxnidt apnrtoetencztyiomne msoefchthaenRisOmS osfc pavaetinegnitnsg wsiytsht eamllienrgthice rberaacitnioannsd ist hleesps eerffipehcteirvael tbhlaono dth[a9t6 o].f Iat hhaesalbtheeyn inddoicvuidmueanl t[e1d00th].a ttheconcentration
+ofvitaminEinthebloodwasloweredandwasconnectedwithautism-likebehaviorsin
+Targeting oxidative stress in ASD comprises strategies to reduce ROS generation and
+autisticpatients[97]. VitaminCdeficiencyhasbeennotedinchildrenwithASD,withan
+improve antioxidant defenses. Dietary therapies with antioxidant-rich foods and suppleincreasedprevalenceofscurvyreportedinthispopulation[98]. Thisdeficiencymaybe
+menting with vitamins and minerals, including vitamins E, C, and selenium, have shown
+attributedtothemalabsorptionofvitaminCand/oradietlowinfruitsandvegetables.
+promise in reducing oxidative damage. Furthermore, lifestyle changes, such as minimizAdditionally,studieshaveshownthatchildrenwithASDhavelowerlevelsofvitaminCin
+ing exposure to environmental pollutants and regulating inflammation, are essential comtheirbloodcomparedtohealthycontrols[99].
+ponents of a complete strategy for managing oxidative stress in people with ASD. UnderOxidativestresscanalsostimulateourimmuneresponseandcauseallergicreactions,
+standing and managing oxidative stress is critical for improving the health and well-being
+suchasfoodallergies,which,asmentionedabove,aresometimespresentinASDchildren.
+of people with ASD. Current research is investigating viable therapies and therapy techniques to combat oxidative stress and its effects on autism.
+4. Dietary Intervention in ASD
+Dietary interventions such as probiotics, antioxidants, gluten-free and casein-free,
+and ketogenic diets have shown the potential to reduce GI discomfort, oxidative stress,
+Foods2024,13,3010 11of26
+Thus, this suggests that the innate antioxidant protection mechanism of patients with
+allergicreactionsislesseffectivethanthatofahealthyindividual[100].
+Targeting oxidative stress in ASD comprises strategies to reduce ROS generation
+and improve antioxidant defenses. Dietary therapies with antioxidant-rich foods and
+supplementingwithvitaminsandminerals,includingvitaminsE,C,andselenium,have
+shown promise in reducing oxidative damage. Furthermore, lifestyle changes, such as
+minimizing exposure to environmental pollutants and regulating inflammation, are essentialcomponentsofacompletestrategyformanagingoxidativestressinpeoplewith
+ASD.Understandingandmanagingoxidativestressiscriticalforimprovingthehealth
+andwell-beingofpeoplewithASD.Currentresearchisinvestigatingviabletherapiesand
+therapytechniquestocombatoxidativestressanditseffectsonautism.
+4. DietaryInterventioninASD
+Dietaryinterventionssuchasprobiotics,antioxidants,gluten-freeandcasein-free,and
+ketogenicdietshaveshownthepotentialtoreduceGIdiscomfort,oxidativestress,and
+relatedbehavioralissuesinindividualswithASD.GIissues,whichareprevalentinASD,
+oftenexacerbatefoodselectivity,sensorysensitivity,andfoodneophobia. ByaddressingGI
+discomfort,thesedietaryinterventionscanpositivelyimpactsensorysensitivity,unhealthy
+foodpreferences,andfoodneophobia. Improvedguthealthoftenreducessensory-related
+foodaversionsbyminimizingthephysicaldiscomfortassociatedwitheating,makingit
+easierfor individualswithASD toaccept awidervariety offoods. Furthermore, these
+interventionscanhelpregulatemoodandbehavior,whicharecloselylinkedtomealtime
+experiencesandfoodpreferences. Thesedietaryapproachescanbeintegratedwithgradual
+foodexposuretherapyandappliedbehavioranalysistofurtheralignwithbehavioralstrategies. Forinstance,asGIsymptomsarealleviated,caregiversandtherapistscansuccessfully
+introducenewfoodsusingpositivereinforcementtechniques,encouragingindividualsto
+trydifferentfoodtexturesandflavorsinasupportiveenvironment. Combiningdietary
+interventions with parental support and structured mealtime routines can help create
+consistentandpositivefoodexperiences,ultimatelyaddressingthecorechallengesoffood
+neophobiaandsensorysensitivityinASD.
+Moreover,manychildrenwithASDfacechallengesrelatedtobeingunderweightor
+overweight/obesityduetofoodselectivityanddietaryimbalances[10]. Someindividuals
+prefer a limited range of foods, resulting in insufficient nutrients of dietary fiber, vitamins,calcium,iron,andpotassium,whileothersfavorcalorie-densefoodsrichinprotein,
+carbohydrates, and fats, contributing to obesity [10]. Sensory sensitivities and feeding
+challengesfurtherinfluencetheseweightextremes,underscoringtheneedforpersonalized
+nutritionalcare. Also,theevidencesuggeststhatindividualswithASDaremoreproneto
+foodallergiesandintolerances,whichoftennecessitatetailoreddietaryinterventions[101].
+Giventhecombinedfactorsofoxidativestress,GIissues,allergies,andweightmanagementchallengesinASD,itisessentialtoimplementdietaryinterventionsthatregulatefood
+intakewhilemeetingtheminimumnutritionalrequirementsforthispopulation. These
+approachesaddressphysicalhealthandsupportbehavioralandsensoryimprovements,
+makingthemacriticalcomponentofASDmanagement.
+4.1. DietHighinAntioxidants
+Aspreviouslymentioned,inflammationandoxidativestressmaysignificantlycontributetothepathogenesisandseverityofASD.Consequently,dietsrichinantioxidants
+havebeenexploredaspotentialinterventionsformanagingsymptomsinindividualswith
+ASD,primarilyduetotheirabilitytomitigateoxidativestressbyprotectingagainstROS’
+harmfuleffectsandpreventingfreeradicals’formation[102]. Certainplantdietaryantioxidants,suchascarotenoids,phenolics,flavonoids,andvitamins,havebeenshowntopossess
+anti-inflammatory, antioxidant, and immune properties that could benefit neurological
+andGIhealth,therebysupportingbetterfoodtoleranceandpotentiallymitigatingsensory
+sensitivitiesandneophobia[86,103–105].
+Foods2024,13,3010 12of26
+Ingeneral,antioxidantshaveseveralbioactiveproperties;forexample,anthocyanins
+reducelipidperoxidationandhaveantimicrobialactivity,beta-carotenelowerscardiovascular risk, beta-cryptoxanthin prevents osteoarthritis progression, and flavonoids offer
+antioxidantandanti-inflammatorybenefits[106,107]. Lycopenesupportsmitochondrial
+homeostasisandintestinalhealth,whilevitaminsA,C,andEplaycriticalrolesinimmune
+regulation,antioxidation,andneuroprotection[96,108–110]. Thesepropertiessuggestthat
+antioxidants may positively influence the health and well-being of children with ASD.
+Foods 2024, 13, x FOR PEER REVIEWT hechemicalstructuresofcarotenoids,phenols,andsignificantantioxidantvitam1i3n sofa r2e7
+depictedinFigure3.
+Figure 3. Chemical structures of carotenoids, phenols, and main antioxidant vitamins. Figure creFigure3.Chemicalstructuresofcarotenoids,phenols,andmainantioxidantvitamins.Figurecreated
+ated by the authors.
+bytheauthors.
+Carotenoids are fat-soluble pigments that give carrots, tomatoes, and pumpkins red,
+Carotenoidsarefat-solublepigmentsthatgivecarrots,tomatoes,andpumpkinsred,
+orange, and yellow colors. Many carotenoids have antioxidant and anti-inflammatory
+properties that may help alleviate ASD symptoms. For example, a study has shown that
+propertiesthatmayhelpalleviateASDsymptoms. Forexample,astudyhasshownthat
+when beta-carotene derivatives are provided orally after birth to newborns from autismwhenbeta-carotenederivativesareprovidedorallyafterbirthtonewbornsfromautismprone mice families, they can prevent and/or improve autistic symptoms (reciprocal social
+pronemicefamilies,theycanpreventand/orimproveautisticsymptoms(reciprocalsocial
+interaction, repetitive grooming/bedding behavior), as well as the biochemical markers
+interaction,repetitivegrooming/beddingbehavior),aswellasthebiochemicalmarkers
+associated with ASD [111]. Recent findings show that carotenoids, such as lycopene, betaassociated with ASD [111]. Recent findings show that carotenoids, such as lycopene,
+carotene, lutein, astaxanthin, and fucoxanthin, have anti-apoptotic effects in neurodegenbeta-carotene, lutein, astaxanthin, and fucoxanthin, have anti-apoptotic effects in neueroradteivgee ndeisreaatisvees.d Tihseeairs easn.tiToxhiediranatn ptirooxpiedratnietsp arnodp reortleiess aas nsdignroalleinsga ms soilgencualliensg anmdo ilne cguelnees
+raengduilnatgioenn eherelpg ureladtuiocne hbrealpinr ceedlul cdeeabtrha,i nwcheilclhd meaatyh ,awlshoi icmhpmaacyt aaulstoismim [p1a1c2t].a Iunt itshme s[1a1m2e].
+cInonthteexst,a am setucdony tfeoxut,nad stthuadt ylyfcooupnedneth raetdluycceosp penroeprieodnuicc eascipdr o(PpPioAn)i-cinadcuidce(dP PmAe)m-inodryu cimedpmaeimrmoerynti manpda iromxiednattaivned doaxmidaagtiev ethdraomugaghe itths raonutgiohxiitdsaanntt iaonxidd aannttia-nindflaanmtim-inafltoarmy meffateocrtys
+[e1ff1e3c]t. sIt[ 1p1r3o]t.eIcttsp rsoetreucmts asnerdu bmraainnd tibssruaiens tfirsosmue PsPfrAo-mindPuPAce-din odxuidceadtivoex iddaamtivageed ianm raagtse biny
+urapt-srbegyuulapt-irnegg uthlaet Ninrgf2t/hHeON-r1f 2p/aHthOw-a1yp aanthdw daoywann-rdegduolwatnin-rge gILu-l1aαti,n IgL-I8L,- T1αN,FI-Lα-,8 a,nTdN NF-Fα-,
+κanBd leNveFl-sκ.B Lylecvoeplse.nLey mcoapye anlesom iamyparlosvoei mmpermovoerym, leemaronriyn,gle, aarnndin agp,oapntdosaips orpegtousliastiroengu, slahtoiown-,
+isnhgo wpointegnptioatle tnhteiaralptheeurtaicp ebuentiecfibtesn ienfi PtsPAin-iPnPdAu-ciendd uacuetdismau stipsemctsrupemc tdruismorddiesro [r1d1e3r].[ 113].
+Among carotenoids, astaxanthin, a lipid-soluble pigment in the terpene family,
+shows the most potent antioxidant potential [114]. Astaxanthin is naturally produced by
+the microalgae Haematococcus Pluvialis, and animals like salmon, shrimp, and crabs acquire astaxanthin by consuming these algae, leading to a red-orange pigmentation. Studies have shown astaxanthin(cid:31)s potent anti-inflammatory and neuroprotective effects. For
+example, in a prenatal valproic acid-induced mouse model of ASD, astaxanthin improved
+behavioral disorders and oxidative stress [115]. Similarly, another study investigated the
+role of the renin–angiotensin system (RAS) and Notch signaling in ASD using a valproic
+acid rat model, as well as the therapeutic potential of astaxanthin. The results suggested
+that behavioral, histological, and molecular analyses showed that astaxanthin improved
+neuronal integrity, reduced inflammation, and modulated RAS, particularly enhancing
+Foods2024,13,3010 13of26
+Amongcarotenoids,astaxanthin,alipid-solublepigmentintheterpenefamily,shows
+the most potent antioxidant potential [114]. Astaxanthin is naturally produced by the
+microalgaeHaematococcusPluvialis,andanimalslikesalmon,shrimp,andcrabsacquire
+astaxanthinbyconsumingthesealgae,leadingtoared-orangepigmentation. Studieshave
+shownastaxanthin’spotentanti-inflammatoryandneuroprotectiveeffects. Forexample,in
+aprenatalvalproicacid-inducedmousemodelofASD,astaxanthinimprovedbehavioral
+disordersandoxidativestress[115]. Similarly,anotherstudyinvestigatedtheroleofthe
+renin–angiotensinsystem(RAS)andNotchsignalinginASDusingavalproicacidratmodel,
+aswellasthetherapeuticpotentialofastaxanthin. Theresultssuggestedthatbehavioral,
+histological,andmolecularanalysesshowedthatastaxanthinimprovedneuronalintegrity,
+reducedinflammation,andmodulatedRAS,particularlyenhancingtheprotectiveRAS
+armandinhibitingharmfulpathways. Theseresultssuggestthatastaxanthincouldbea
+promisingtreatmentforASD[116].
+Polyphenols,includingflavonoids,phenolicacids,anthocyanins,andstilbenoids,are
+natural compounds abundant in plants, fruits, and vegetables, known for their potent
+antioxidantandanti-inflammatoryproperties[117]. Theirantioxidantpropertieshelpneutralizefreeradicals,reducingoxidativestress,oftenelevatedinindividualswithASD[96].
+Additionally,polyphenols’anti-inflammatoryeffectsmayhelpmitigateneuroinflammation,
+acontributingfactorinASDsymptoms,makingthemofinterestforASD-relateddietary
+interventions[118].
+Some flavonoids like quercetin and luteolin, found in many fruits and vegetables,
+exhibit potent antioxidant and anti-inflammatory properties, which may be beneficial
+in addressing neurodegenerative diseases and autism-related issues [119–121]. Tsilioni
+etal.[122]investigatedtheeffectsofapolyphenolicdietaryintervention(withluteolin,
+quercetin,andrutin)onchildrenwithASDwhoexhibitedelevatedserumlevelsofproinflammatorymarkers(IL-6andTNF-α). Theresultsshowedthatafter26weeksoftreatment,thephenolicformulationimprovedautisticbehavior,andtheirserumlevelsofTNF-α
+andIL-6significantlydecreasedcomparedtothestudy’sbeginningduetothephenolic
+compounds’anti-inflammatoryproperties. Ontheotherhand,anthocyaninsareanatural
+pigmentthatbelongtotheflavonoidfamilyandareresponsibleforthered,purple,and
+bluecolorsinmanyfruits,vegetables,andflowers,suchasblackberries,raspberries,grapes,
+cherries,andeggplants. Invitrostudieshavereportedthatanthocyaninscouldcrossthe
+blood–brainbarrierandprovideneuroprotectionbyinhibitingNF-kBtranslocationand
+reducingneuroinflammatorymarkerslikeTNF-α[123,124].
+In a similar context, resveratrol, a polyphenolic stilbenoid with significant antioxidativeandanti-inflammatoryproperties,wastestedinanimalmodelswithASD.For
+example,astudyinvestigatedthepotentialofresveratroltoreduceneuroinflammationina
+ratmodelofASD[125]. ASD-likesymptomswereinducedbyinfusingpropanoicacidinto
+therats’brains. Resveratrolwasadministeredinvaryingdoses(5–15mg/kg/day)forfour
+weeks,andtheratsweretestedforbehavioralchanges,suchassocialinteraction,anxiety,
+andmemory,aswellasbiochemicalmarkerslikeoxidativestress,mitochondrialfunction,
+TNF-α,andMMP-9levels.Theresultsshowedthatresveratroldose-dependentlyimproved
+therats’behavioral,neurological,andbiochemicaldeficits,suggestingthatitcouldbea
+promisingtherapeuticagentformanagingASDsymptomsbyreducingoxidativestress,
+mitochondrialdysfunction,andinflammation. Anotherstudyhasreportedthatresveratrol
+mayreduceinflammationandimmunedysfunctioninBTBRmice,amodelforautism,by
+decreasingtheexpressionofcytokines(IL-6,TNF-α,IFN-γ)andtheJAK1/STAT3signaling
+pathwayatboththemRNAandproteinlevels[126]. ThestudyofSantos-Terraetal.[127]
+suggestedthatresveratrolpreventedneuronlossinthehippocampusandalteredinterneuronpopulationsonavalproicacid-inducedautismmodelinrats. Thisprovidespromising
+therapeuticinsights,buttheroleofantioxidantsinmanagingASDrequiresfurtherclinical
+researchtoconfirmthesepositivefindingsandfullyunderstandtheirlong-termbenefits
+andpracticalapplicability.
+Foods2024,13,3010 14of26
+Aspreviouslymentioned,vitaminsalsoplayanimportantroleinantioxidantactivity.
+VitaminAplaysacrucialroleinregulatingthedevelopmentofthecentralnervoussystem
+throughitsactivemetabolite,retinoicacid[128]. Retinoicacidisinstrumentalinpromoting
+intestinalimmunityandpreservingtheintegrityofmucosalepithelialcells[129]. Research
+hasdemonstratedthatvitaminAcanincreaseoxytocinlevelsthroughtheCD38pathway
+inindividualswithautism. Oxytocin,inturn,canpotentiallyenhancebrainactivityand
+significantlyimprovethesocialabilitiesofchildrenwithautism[130].Studieshavereported
+thattherapywithvitaminAcanhelpalleviatesymptomsassociatedwithASD[131].
+VitaminC,orascorbicacid,isahydrosolubleantioxidantthatneutralizesandremoves
+oxidantagentsandrecyclesotherantioxidantswhileactingasapotentreducingagent[128].
+Additionally, vitamin C is a cofactor in the biosynthesis of neurotransmitters such as
+serotonin[132]andhasbeenfoundtohavemood-improvingproperties[133]. Children
+withASDarelikelytohavelowvitaminCvaluesduetotheirdietbeingpoorinfruitsand
+vegetablesduetolowcontactormalabsorption[99]. Clinicaltrialshaveaimedtorestore
+theantioxidantnetworkofvitaminCandglutathioneinindividualswithASD[134]. In
+adouble-blind,placebo-controlledstudy,thesafetyandefficacyofglutathionealoneor
+combinedwithvitaminCandN-acetylL-cysteinewereevaluatedinchildrenwithautism
+over eight weeks. Both treatments showed improvements in developmental skills and
+behaviorcomparedtotheplacebo,withapositivecorrelationbetweenbehaviorchanges
+andtheGSH/GSSGratio. Theevidencesuggeststhattargetingthisantioxidantnetwork
+mayimproveASDsymptoms[96]. VitaminE,orα-tocopherol,isaliposolubleantioxidant
+known for its ability to scavenge free radicals. Reduced levels of vitamin E have been
+observedinthebloodofindividualswithASD,anditssupplementationisassociatedwith
+attenuatingASD-likesymptoms[97].
+SeveralstudiessuggestsupplementingvitaminsandmineralscanhelpreduceASD
+symptoms[135,136]. Forexample,Meguidetal.[137]supplementedzincin30children
+withASD,ages3to8. TheresultsofthisstudyreducedChildhoodAutismRatingScale
+(CARS)scores,improvedcognitive–motorperformance,andloweredcopperlevels. Ina
+studywherevitaminAwassupplementedinchildrenwithASD,thesymptomsofthis
+disorderweresignificantlyenhanced,suggestingthatsupplementationcanalsobeaviable
+optionforthispopulation[130]. Similarly,Adamsetal.[135]comparedchildrenaged5–16
+(n=55)tononsibling,neurotypicalcontrols(n=44)ofasimilarage,gender,andregional
+distribution. The results showed that oral vitamin and mineral supplementation helps
+childrenwithautismimprovetheirnutritionalandmetabolicstate,includingmethylation,
+glutathione, oxidative stress, sulfation, ATP, NADH, and NADPH. This topic has been
+extensivelydiscussed,aspreviouslyreviewedbyÖnaletal.[138],withanexcellenttable
+displayingtherelevanceofseveralstudiesinwhichvitaminandmineralsupplementation
+wasgiventochildrenwithASD.
+Inadditiontoplant-derivedantioxidants,animal-derivedantioxidants,suchasspecific
+proteinsandpeptides,alsocouldplayasignificantroleindietaryinterventionsforindividualswithASD.However,fewerstudieshavebeenconductedinthiscontextthanwith
+plantantioxidants. Animal-derivedantioxidantslikecarnosine,taurine,andglutathione
+areknownfortheirabilitytoreduceoxidativestressandprotectagainstcellulardamage.
+Glutathione,acysteine-glutamate-glycinetripeptideabundantinanimaltissues,isoneof
+thebody’smostimportantantioxidants. Itsupportsimmunefunction,detoxification,and
+theregulationofoxidativestress,whichhasbeenlinkedtoASD-relatedbehavioraland
+neurologicalsymptoms[139]. Anopen-labelpilotstudybyRadwanetal.[140]reported
+improvedoxidativemarkers(e.g.,lipidperoxides)oforalsupplementationwithOpitacTM
+glutathioneinpatientswithASD.However,thisdidnotconsistentlycorrelatewithclinical
+improvementsinASDsymptoms. Glutathionesupplementationwasgenerallywelltolerated,withstomachupsetreportedinfouroutofsixsubjects. Thestudyhighlightstheneed
+forfurtherresearch.
+Taurine, an amino acid in animal products like meat and seafood, is an effective
+antioxidant. It is critical in modulating neurotransmission, calcium homeostasis, and
+Foods2024,13,3010 15of26
+inflammatoryresponses,keyfactorsinASDsymptommanagement[141]. Thereviewof
+Rubio-Casillasetal.[142]discussestheroleofmicrogliainASDandhowtheiractivationcan
+leadtoneuroinflammationandneurodevelopmentaldysfunction.Ithighlightsthepotential
+oftaurine,anaminoacidwithneuroprotectiveproperties,tocounteractneuroinflammation
+byshiftingmicrogliafromtheharmfulM1tothebeneficialM2phenotype.Taurinemayalso
+aidinpromotingneurogenesisandsynaptogenesisandrestoringautophagybyinhibiting
+the Akt/mTOR pathway, which is linked to excessive glutamate release and impaired
+synapticpruninginASD.Theresearchsuggeststhattaurinecouldreduceoxidativestress,
+inflammation,andbehavioralsymptomsinindividualswithASD.Additionally,taurine
+has been found to improve cognitive function and protect against neurotoxicity. The
+authorsproposetaurineasapotentialtreatmentforASD,suggestingfurtherclinicaltrials
+tovalidateitstherapeuticefficacy.
+Similarly,carnosine,adipeptidefoundinmeatandfish,hasdemonstratedneuroprotectiveandantioxidanteffects. ItcouldbenefitindividualswithASDbyreducingoxidative
+stressinthebrainandimprovingcognitivefunction[143]. Clinicaltrialshaveshownsome
+improvementsincommunicationskills,behavior,andsleepinchildrenwithASDfollowing
+carnosine supplementation. For example, carnosine supplementation (800 mg/day for
+eightweeks)showedanimprovementinreceptivespeechandsocialattention,adecrease
+inapraxia,andanoverallincreaseinbrainfunction[144],whilethesamedosefor10weeks
+achievedareductioninhyperactivityandnon-compliance[145]. Thesupplementation
+of500mg/dayfortwomonthsofcarnosinereducedtheincidenceofsleepdisturbance
+inchildrenwithASD[146]. However,theresultshavebeeninconsistent,withsometrials showing benefits and others not confirming these effects [147]. A meta-analysis of
+clinicaltrialsconcludedthatthecurrentevidenceisinsufficienttorecommendcarnosine
+supplementationasatreatmentforASD,indicatinganeedforfurtherresearch[148].
+4.2. Gluten-Free/Casein-FreeDiet
+IndividualswithASDfrequentlysufferfromcaseinandglutenallergies,whichhave
+a substantial influence on dietary management, resulting in the restriction of certain
+foods[101,149]. Casein,aproteinfoundinmilkanddairyproducts,andgluten,aprotein
+foundinwheat,barley,andrye,arefrequentallergensthatcancausesevereresponsesin
+susceptiblepeople. Agluten-freedieteliminatesfoodscontainingwheat,barley,rye,and
+anyproductsmadefromthesecereals,suchasflour,bread,pasta,andbakeryitems[150].
+Ontheotherhand,acasein-freedietentailsavoidingdairyproductssuchasmilk,yogurt,
+cheese,butter,cream,andicecream,amongothers[151].
+InchildrenwithASD,theimmunesystem’sresponsetotheseproteinscanaggravate
+bothGIandbehavioralsymptoms[152]. ManystudiesindicatethatpeoplewithASDhave
+ahighersensitivityorintolerancetocaseinandgluten[101,149]. Accordingtothetheories,
+theimmunologicalandGIsystemshavearoleinASDdevelopmentbymodulatingthe
+gut–blood–brainbarrierviabacterialbyproductssuchaslipopolysaccharidesandshortchainfattyacids,whichimpactcytokineproduction. Furthermore,bacterialbyproducts
+such as serotonin may influence neuropeptide production, whereas gluten and casein
+peptidesarethoughttopromoteopioidsystemactivation. Theseneuropeptidesmayaffect
+socialbehaviorandcommunication,contributingtotheASDetiology. Thissensitivitycan
+causevariousGIdisorders,includingbloating,constipation,diarrhea,andabdominalpain.
+Furthermore,thesedietaryproteinshavebeenlinkedtoinitiatinginflammatoryresponses,
+whicharethoughttocontributetotheoverallsymptomatologyofautism[152]. Children
+withASDhavegreaterlevelsofpro-inflammatorycytokinesfollowingexposuretodietary
+proteinsfromglutenandcaseincomparedtocontrols[153].
+By eliminating gluten and casein from the diet, individuals may experience fewer
+digestive issues, contributing to a more positive mealtime experience and reducing resistancetotryingnewfoods. Additionally,minimizingGIdiscomfortmayhelpreduce
+thesensoryoverloadassociatedwitheating,leadingtoanimprovedtoleranceofvarious
+foodtextures,smells,andflavors. Casereportshighlightthebenefitsoftherapeuticdiets
+Foods2024,13,3010 16of26
+forchildrenwithASD,demonstratingimprovementsineyecontactandcommunication
+skillsandthealleviationofsymptomslikeconstipationandvomiting,mainlythroughthe
+adoptionofaGFCF(gluten-free,casein-free)diet[154]. Thefactorsmentionedaboveand
+othertheoriessuggestthatchildrenwithASDmustpayparticularattentiontotheirdiet.
+VariousstudieshaveshownthatparentsoftenchooseaGFCFdietfortheirchildrenwith
+ASD,asthereappearstobearelationbetweenthemechanismsofactionoftheimmune
+system and the GI system [50,155,156]. Parents also report increased behavioral issues,
+suchashyperactivity,difficultyfocusingandsleepingproblems,andGIproblemswhen
+notfollowingaGFCFdiet[157].
+Therearemultipledouble-blindedstudieswhereaGFCFdietwasnotsignificantly
+beneficial. Most of these studies monitor very few sample sizes, some examples ranging from 12 to 74 children with ASD of different ages and follow-up periods from 1 to
+24 weeks [158–163]. In one study, participants were evaluated three times: before the
+intervention, after six months, and after 12 months of adhering to a GFCF. However,
+post-interventionassessmentsdidnotrevealsignificantchangesinbehaviorsrelatedto
+language, sociability, sensory speech communication, cognitive consciousness, autistic
+seclusion,orphysicalhealthdisability[162].
+Another study examined the impact of a gluten-free diet on a cohort of sixty-six
+children(aged36–69months)withASD.Theparticipantsweredividedintotwogroups:
+GroupIfollowedagluten-freediet,whileGroupIIconsumedatleastoneregularmeal
+containingglutendailyforsixmonths. Eachchildunderwentacomprehensivebehavioral
+andpsychometricassessmentatbaselineandaftertheintervention. Aftersixmonths,both
+groupsshowedimprovementsonthetests,butnosignificantdifferenceswereobserved
+betweenthetwogroups[164]. However,somedetailedstudieswithuptofouryearsof
+follow-upforagluten-free,casein-free(GFCF)diethavereportedsignificantbenefitsfor
+childrenwithGIissues,primarilydiarrheaandconstipation. Thesestudiesfoundthatthe
+dietimprovedGIconditionsandenhancedsocialbehaviorsandphysiologicalsymptoms
+comparedtochildrenwithASDwhodonothaveGIissues[165,166].
+Nevertheless, systematic reviews on GFCF suggest that the evidence is currently
+insufficienttoeithersupportorrefuteitseffectivenessinalleviatingASDsymptoms[167].
+Wecanconcludethatmorestudieswithanincreasedsamplesizeandprolongedfollow-up
+periodsareneededtoconcludewhetherchildrenwithASDbenefitfromthisspecificdiet.
+However,thisdietisthemostcommonlyusedinchildrenwithASD[2].
+4.3. KetogenicDietandEssentialFattyAcids
+Theketogenicdiet(KD),althoughlesscommonlyused,isapromisingtreatmentfor
+neurologicaldisorders;however,prospective(long-termobservation)controlledtrialswith
+highsamplesizesarerequiredtoestablishofficialrecommendations. KDconsumeshigh
+amounts of fatty foods, low carbohydrates, and adequate protein [168]. By consuming
+low amounts of carbohydrates, our organism is forced to use ketone bodies as a fuel
+source,providingenergytothebrain[169]. Theketogenicdietisbeneficialandimproves
+ASD symptoms related to socio-affective deterioration, as well as fear or nervousness,
+decreasingtheircharacteristicbehaviors[170]. Thisdietaryapproachcancreateamore
+conduciveenvironmentforreducingfoodselectivityandneophobiaovertimebystabilizing
+neurologicalandgastrointestinalfunction.
+Thisneuroprotectivedietisoftenrecommendedforneurologicaldisordersthatare
+neurodegenerative or that have a metabolic defect, for instance, Alzheimer’s disease,
+Parkinson’sdisease,migraines,etc.,tolessensymptoms,andithasshownoverallcognitive
+improvements[171].Forthisreason,italsohasbeenconsideredacomplementarytreatment
+to ASD due to its correlation with epilepsy [168]. Epilepsy is a common neurological
+comorbidityassociatedwithASDthataffectsthebrainbyexhibitingseizures. Itiscaused
+bydifferentfactorsorcategoriessuchasgenetics,structural,metabolic,infectious,immune,
+andotherswhoseetiologyremainsvague[172]. Epilepsyaffectsabout1outof10people
+withASD[173].
+Foods2024,13,3010 17of26
+In a pilot follow-up study, 30 children with ASD followed a ketogenic diet for six
+months. Sevensubjectscouldnottoleratethediet,andfiveothersadheredforonlyoneor
+twomonths. Theremainingsubjectsreportedsignificantimprovementsinoverallautistic
+behaviors,achievingagreatercapacityforconcentrationandlearning[174]. Inasimilar
+study, 45 children with ASD, aged 3 to 8 years, participated in a controlled treatment
+dividedintothreegroups: onegroupfollowedaketogenicdiet,anothergroupfolloweda
+GFCFdiet,andthecontrolgroupfollowedabalanceddiet. Theresultsshowedimproved
+CARS(ChildhoodAutismRatingScale)scoresfortheketogenicandGFCFdietscompared
+tothecontrolgroup. Theketogenicdietgroupalsoimprovedcognitionandsociability,
+specificallytheabilitytoperceiveandinterpretotherpeople’ssocialbehavior,compared
+totheGFCFandcontrolgroups,suggestingthepotentialbenefitsofthesediets;however,
+morestudiesareneededtodrawdefinitiveconclusions[175]. Additionally,theketogenic
+dietmayactasanantioxidant,asketonebodiesareknowntoinhibittheproductionof
+ROSatamitochondriallevelbyincreasingNADHoxidation[176].
+The pilot study of Mu et al. [169] investigated the relationship between behavioral
+parameters, bloodmetabolites, andtraceelementsin10typicallydevelopedcontrolsand
+17childrenwithASD,bothatbaselineandafterthreemonthsoftreatmentwithamodified
+KDregimen.Thekeyfindingsdemonstratedthat,atbaseline,childrenwithASDhadhigher
+quantitiesofgalactoseintermediates,gutmicrobe-derivedtrimethylamineN-oxide,andNacetylserotonin,butlowerlevelsof3-hydroxybutyrateandseleniumthanthecontrolgroup.
+AfterthreemonthsontheKDregimen,theASDgroup’scirculatingketoneandacetylcarnitine
+levelsincreased,whileseleniumlevelsreturnedtocontrolvalues.Thestudyalsodiscovereda
+newunfavorableassociationbetweenseleniumlevelsandbehavioralratings.Highresponders
+totheKDinterventionhadhigherconcentrationsof3-hydroxybutyrateandornithineand
+lowergalactoselevels,whichimprovedourunderstandingofthemetabolicalterationsin
+ASDandthepotentialbenefitsofKDintervention.
+Supplementationforfattyacids,specificallyomega3and6,isalsoapopulartreatment
+in children with ASD since these contribute to brain function, neurotransmission, and
+thecompositionofcellmembranesandhelpdecreaseinflammationandoxidativestress.
+Omega3andomega6aredietarypolyunsaturatedfattyacids. Omega3isderivedfrom
+alpha-linolenic acid that turns into a 20–22 chain of carbon atoms that can convert to
+eicosapentaenoicacid(EPA)anddocosahexaenoicacid(DHA)oncemetabolized. Omega6
+derivesfromlinoleicacidandturnsintoalongerchain;however,itconvertstoarachidonic
+acidinstead[177].
+Fattyacidshavebeenusedasatreatmentinmultipleneurologicaldisorders,such
+asschizophrenia[178],depression[179],andbipolardisorder,amongstotherdisorders
+likeASD[180]. InchildrenwithASD,DHAandEPAlevelshavebeenrecognizedtobe
+significantlylowerthaninthegeneralpopulation[181]. Therefore,supplementationfor
+thesefattyacidshasshownbenefitsindecreasingASD-likesymptomsandhelpingwith
+overallsocialbehaviorandrepetitivebehaviors[148,182]. Moreover,accordingtoastudy
+by Matthews and Adams [2], this diet usually improves GI problems, attention issues,
+language/communication,anddepression,amongothers.
+4.4. Probiotic-RichDiet
+ProbioticdietaryinterventionshavegainedincreasingattentionasapotentialtherapeuticapproachforindividualswithASD,giventhegrowingevidencelinkingguthealth
+toneurologicalfunctionthroughthegut–brainaxis[23]. Asmentionedabove,manyindividualswithASDexperienceGIissuessuchasconstipation,diarrhea,andabdominalpain,
+whichcanexacerbatebehavioralsymptomsandnegativelyimpactqualityoflife.Probiotics,
+which consist of live beneficial bacteria, can help restore balance in the gut microbiota,
+reduce inflammation, enhance gut integrity, and promote the production of beneficial
+metabolites,suchasshort-chainfattyacids,whichplayaroleinbrainhealthandbehavior,
+offeringapromisingavenuefordietaryinterventioninASD[18]. Theseimprovementsin
+guthealthcanalleviatediscomfort,potentiallymakingthesensoryexperienceofeating
+Foods2024,13,3010 18of26
+lessoverwhelming,therebyreducingfoodselectivityandencouragingtheacceptanceof
+abroaderrangeoffoods. Studiessuggestprobioticsmayprovideapotentialalternative
+torestrictivenutritionalinterventionsbecausetheycanhelpreconstructorstabilizethe
+intestinalbarrierviaincreasedmucinproductionandfortifiedtightjunctions,synthesize
+antioxidantstoprotectthegutfrompathogens,producedigestiveenzymes,andmodulate
+immuneresponsesandsuppressdysregulatedimmunefunctions[183].
+Some clinical studies have explored the effects of probiotics on individuals with
+ASD.AsurveybyShaabanetal.[65]foundthatamixtureofprobioticstrains(Bifidobacteriumlongum,Lactobacillusrhamnosus,Lactobacillusacidophilus;1×108 CFU/g;5g/day)
+supplementationoverthreemonthsledtoimprovementsinthefecalmicrobiotaofASD
+children (explicitly increasing the levels of Bifidobacteria and Lactobacilli compared to
+baseline),inGIsymptoms,andincertainbehavioralaspects,suchasreducedirritability
+and hyperactivity. In another study, 30 children with ASD were intervened upon with
+exclusiondiets(gluten-andcasein-free)andasix-weekprebioticdietusingBimuno®galactooligosaccharide(B-GOS®)toevaluateGIsymptoms,gutmicrobiota,andbehavior[184].
+TheB-GOS®prebioticintervention,combinedwithexclusiondiets,significantlyimproved
+behavioral traits in the children, mainly by reducing anti-sociability scores. While no
+significantchangesinGIsymptomswereobservedwiththeB-GOS®interventionalone,its
+combinationwithexclusiondietsledtoreducedabdominalpain,improvedbowelmovements,andchangesingutmicrobiotacomposition,includinglowerlevelsofBifidobacterium
+spp. and Veillonellaceae, and higher levels of Faecalibacterium prausnitzii and Bacteroides
+spp. Similarly, probiotic supplementation containing Lactobacillus (60%), two strains of
+Bifidumbacteria(25%),andonestrainofStreptococcus(15%)wasgivenorallythreetimes
+adayforfourmonthsto10autisticchildren(2–9years),theirninenon-autisticsiblings
+(5–17years),and10non-autisticchildren(2–11years),asacontrol. Theresultsshowed
+thatprobioticsnormalizedtheBacteroidetes/Firmicutesratio,Desulfovibriospp.,andthe
+amountofBifidobacteriumspp. inthefecesofautisticchildrenandreducedtheirintestinal
+inflammation[55].
+WhenconsideringdietaryinterventionsforindividualswithASD,itisequallyimportanttoidentifywhichdietsorfoodcomponentsshouldbeavoided. Oneofthemost
+recommended dietary restrictions, as was stated before, is the avoidance of gluten and
+casein,asmanyindividualswithASDarethoughttohavesensitivitiesorintolerancesto
+theseproteins. Highlyprocessedfoods,oftenrichinadditives,preservatives,andartificial
+colors,shouldalsobeminimized,asthesecanpotentiallytriggerhyperactivityorincrease
+sensory sensitivities in some individuals [185]. Additionally, diets high in sugars and
+unhealthyfatsmaycontributetoweightimbalancesandmetabolicissuesinthosewith
+ASD[34]. Therefore,theyshouldbelimitedtopromotingoverallhealthandwell-being.
+Avoiding these dietary elements can help reduce gastrointestinal discomfort, improve
+behavior,andsupportbetternutritionaloutcomesinindividualswithASD.
+5. ConclusionsandFutureDirections
+ASDisaconditionthatrequiresincreasedattentionduetoitsgrowingprevalence.
+Addressing ASD necessitates a multidisciplinary approach, considering the numerous
+factorsinvolved. ChildrenwithASDoftenexperiencemetabolicandGIsymptomsthat
+canbederivedfromtheconditionitself. Whilemanydetailsremaintobediscoveredand
+understood,parentshaveturnedtodietaryinterventionstoalleviatebehavioralandGI
+symptoms. Dietssuchasketogenic,high-antioxidant,andcasein/gluten-freedietshave
+garnered interest in managing ASD symptoms. The initial research suggests they may
+offer potential benefits. The exclusion of casein and gluten is based on the hypothesis
+thatthesecomponentsmighttriggerinflammatoryorneurochemicalresponsesinsome
+individualswithASD.Thesedietstypicallyfocusonreducingcarbohydrateconsumption
+andincreasingtheintakeofhealthyfatsandleanproteins,potentiallypositivelyimpacting
+brainfunctionandenergymetabolism. However,theevidencesupportingtheeffectiveness
+ofthesedietaryexclusionsinchildrenwithASDremainslimited,necessitatingfurtherreFoods2024,13,3010 19of26
+searchtovalidatetheirwidespreaduse.Ketogenicdietsmayincreasetheriskofdeficiencies
+inessentialvitaminssuchasA,D,andE.Therefore,childrenonsuchdietsmustreceiveappropriatemedicalsupervisionand,whennecessary,supplementstoensurehealthygrowth
+anddevelopment. Regardingthesupplementationofvitamins,minerals,andantioxidants,
+whilebeneficial,excessiveintakecanleadtopro-oxidanteffects,potentiallycausingharm.
+Therefore,anysupplementationshouldbediscussedwiththechild’sphysiciantoconsider
+allaspectsoftheircare.
+In conclusion, while specific diets may offer benefits for some children with ASD,
+parentsneedtoworkcloselywithmedicalandnutritionalprofessionalstoensurethese
+dietsaresafe,balanced,andappropriatefortheindividualneedsofeachchild. Dietary
+approachesinASDchildrenhaveshownimprovementsinattentionspan,cognition,and
+irritability,suggestingthatfollowingaspecificdietimprovesbehavioralaspects. However,
+givenindividualdifferences,notalldietswillelicitthesameresponseineverychild,emphasizingtheneedforpersonalizedassessmentbyanutritionistorspecialist. Furtherresearch
+isrequiredtounderstandthesetreatments’long-termeffectivenessandapplicabilityin
+managingASDinchildren.
+Thelimitationsofanarrativereviewincludethepotentialforselectionbias,where
+studieswithpositiveoutcomesmaybefavored,whilethosewithinconclusiveornegative
+resultsmightbeexcluded. Thisissueisoftenbetteraddressedinmeta-analyses,which
+usemoresystematicmethodstoavoidsuchabias. Theobservationalnatureofmanyof
+theincludedstudiescomplicatestheabilitytoestablishcausality, andthevariabilityin
+methodologies, such as small sample sizes or a lack of proper controls, may affect the
+validityofthefindings. Additionally,resultsfromspecificpopulationsmaynotbeeasily
+generalizedtothosewithdifferentculturalorsocioeconomicbackgrounds. Finally,dueto
+theheterogeneityofASD,itischallengingtogeneralizetheeffectivenessofspecificdietary
+interventionsacrosstheentireASDpopulation. Theselimitationsshouldbeconsideredto
+improvethequalityandrelevanceoffuturereviews.
+AuthorContributions:Conceptualization,C.L.D.-T.-S.andA.L.P.-D.;writing—originaldraftpreparation, I.D.P.-C.; writing—review and editing, A.T.B.-M. and C.L.D.-T.-S.; supervision, A.R.I.-R.,
+G.M.S.-J.andM.Á.R.-G.Allauthorshavereadandagreedtothepublishedversionofthemanuscript.
+Funding:Thisresearchreceivednoexternalfunding.
+ConflictsofInterest:Theauthorsdeclarenoconflictsofinterest.
+References
+1. Lord,C.;Elsabbagh,M.;Baird,G.;Veenstra-Vanderweele,J.Autismspectrumdisorder.Lancet2018,392,508–520.[CrossRef]
+2. Matthews,J.S.;Adams,J.B.Ratingsoftheeffectivenessof13therapeuticdietsforAutismSpectrumDisorder:Resultsofanational
+survey.J.Pers.Med.2023,13,1448.[CrossRef][PubMed]
+3. Masi,A.;DeMayo,M.M.;Glozier,N.;Guastella,A.J.AnoverviewofAutismSpectrumDisorder,heterogeneityandtreatment
+options.Neurosci.Bull.2017,33,183–193.[CrossRef][PubMed]
+4. AmericanPsychiatricAssociation(APA).DSM-5: ManualDiagnósticoyEstadísticodelosTrastornosMentales,5thed.;Editorial
+MédicaPanamericana:Madrid,Spain,2014.
+5. Mehra,C.;Sil,A.;Hedderly,T.;Kyriakopoulos,M.;Lim,M.;Turnbull,J.;Happe,F.;Baird,G.;Absoud,M.Childhooddisintegrative
+disorderandautismspectrumdisorder:Asystematicreview.Dev.Med.ChildNeurol.2019,61,523–534.
+6. WHOAutismo. Availableonline: https://www.who.int/es/news-room/fact-sheets/detail/autism-spectrum-disorders(accessedon23November2023).
+7. CDCDataandStatisticsonAutismSpectrumDisorder.Availableonline:https://www.cdc.gov/autism/data-research/index.
+html(accessedon15March2024).
+8. Guizar, D. En México, uno de Cada 115 Niños Padece Autismo. Available online: https://www.dgcs.unam.mx/boletin/
+bdboletin/2020_291.html(accessedon7June2024).
+9. Byrska,A.;Błaz ̇ejczyk,I.;Faruga,A.;Potaczek,M.;Wilczyn ́ski,K.M.;Janas-Kozik,M.Patternsoffoodselectivityamongchildren
+withAutismSpectrumDisorder.J.Clin.Med.2023,12,5469.[CrossRef][PubMed]
+10. Molina-López,J.;Leiva-García,B.;Planells,E.;Planells,P.Foodselectivity,nutritionalinadequacies,andmealtimebehavioral
+problemsinchildrenwithautismspectrumdisordercomparedtoneurotypicalchildren.Int.J.Eat.Disord.2021,54,2155–2166.
+[PubMed]
+Foods2024,13,3010 20of26
+11. Baraskewich,J.;vonRanson,K.M.;McCrimmon,A.;McMorris,C.A.Feedingandeatingproblemsinchildrenandadolescents
+withautism:Ascopingreview.AutismInt.J.Res.Pract.2021,25,1505–1519.[CrossRef]
+12. Robea, M.-A.; Luca, A.-C.; Ciobica, A.RelationshipbetweenVitaminDeficienciesandCo-OccurringSymptomsinAutism
+SpectrumDisorder.Medicina2020,56,245.[CrossRef]
+13. Monteiro, M.A.; Santos, A.A.A.D.; Gomes, L.M.M.; Rito, R.V.V.F. Autism Spectrum Disorder: A systematic review about
+nutritionalinterventions.Rev.Paul.Pediatr.OrgaoOf.Soc.Pediatr.SaoPaulo2020,38,e2018262.[CrossRef]
+14. Chapman,R.;Botha,M.Neurodivergence-informedtherapy.Dev.Med.ChildNeurol.2023,65,310–317.[CrossRef]
+15. Tye,C.;Runicles,A.K.;Whitehouse,A.J.;Alvares,G.A.Characterizingtheinterplaybetweenautismspectrumdisorderand
+comorbidmedicalconditions:Anintegrativereview.Front.Psychiatry2019,9,751.[CrossRef][PubMed]
+16. Herrera-Mejía, J.; Ramos-Jiménez, A.; Jiménez-Vega, F.; Campos-Vega, R.; González-Córdova, A.F.; Wall-Medrano, A. Alimentación funcional para corregir desórdenes gastrointestinales asociados a trastornos del espectro autista: Una revisión
+sistemática.Nutr.Hosp.2022,39,663–677.[PubMed]
+17. Manivasagam,T.;Arunadevi,S.;Essa,M.M.;SaravanaBabu,C.;Borah,A.;Thenmozhi,A.J.;Qoronfleh,M.W.Roleofoxidative
+stressandantioxidantsinautism.Pers.FoodInterv.Ther.AutismSpectr.Disord.Manag.2020,24,193–206.[CrossRef]
+18. Karhu,E.;Zukerman,R.;Eshraghi,R.S.;Mittal,J.;Deth,R.C.;Castejon,A.M.;Trivedi,M.;Mittal,R.;Eshraghi,A.A.Nutritional
+interventionsforautismspectrumdisorder.Nutr.Rev.2020,78,515–531.[PubMed]
+19. Hopf,K.P.;Madren,E.;Santianni,K.A.Useandperceivedeffectivenessofcomplementaryandalternativemedicinetotreatand
+managethesymptomsofautisminchildren:Asurveyofparentsinacommunitypopulation.J.Altern.Complement.Med.2016,
+22,25–32.
+20. Winburn,E.;Charlton,J.;McConachie,H.;McColl,E.;Parr,J.;O’Hare,A.;Baird,G.;Gringras,P.;Wilson,D.C.;Adamson,A.;etal.
+Parents’andchildhealthprofessionals’attitudestowardsdietaryinterventionsforchildrenwithAutismSpectrumDisorders.
+J.AutismDev.Disord.2013,44,747–757.
+21. S ̧enel,H.G.Parents’viewsandexperiencesaboutcomplementaryandalternativemedicinetreatmentsfortheirchildrenwith
+AutisticSpectrumDisorder.J.AutismDev.Disord.2009,40,494–503.[CrossRef]
+22. Esposito,M.;Mirizzi,P.;Fadda,R.;Pirollo,C.;Ricciardi,O.;Mazza,M.;Valenti,M.Foodselectivityinchildrenwithautism:
+Guidelinesforassessmentandclinicalinterventions.Int.J.Environ.Res.PublicHealth2023,20,5092.[CrossRef]
+23. Sivamaruthi,B.S.;Suganthy,N.;Kesika,P.;Chaiyasut,C.Theroleofmicrobiome,dietarysupplements,andprobioticsinAutism
+SpectrumDisorder.Int.J.Environ.Res.PublicHealth2020,17,2647.[CrossRef]
+24. Zulkifli,M.N.;Kadar,M.;Fenech,M.;Hamzaid,N.H.Interrelationoffoodselectivity,oralsensorysensitivity,andnutrientintake
+inchildrenwithautismspectrumdisorder:Ascopingreview.Res.AutismSpectr.Disord.2022,93,101928.
+25. Rodrigues,J.V.S.;Poli,M.C.F.;Petrilli,P.H.;Dornelles,R.C.M.;Turcio,K.H.;Theodoro,L.H.Foodselectivityandneophobiain
+childrenwithautismspectrumdisorderandneurotypicaldevelopment: Asystematicreview. Nutr. Rev. 2023,81,1034–1050.
+26. Marí-Bauset,S.;Zazpe,I.;Mari-Sanchis,A.;Llopis-González,A.;Morales-Suárez-Varela,M.Foodselectivityinautismspectrum
+disorders.J.ChildNeurol.2014,29,1554–1561.[PubMed]
+27. Page,S.D.;Souders,M.C.;Kral,T.V.E.;Chao,A.M.;Pinto-Martin,J.CorrelatesoffeedingdifficultiesamongchildrenwithAutism
+SpectrumDisorder:Asystematicreview.J.AutismDev.Disord.2022,52,255–274.[CrossRef]
+28. Gerhant,A.;Olajossy,M.;Olajossy-Hilkesberger,L.Neuroanatomical,geneticandneurochemicalaspectsofinfantileautism.
+Psychiatr.Pol.2013,47,1101–1111.
+29. Masgutova,S.;Masgutov,D.Reflexintegrationdisorderasanewtreatmentparadigmforchildrenwithautism.SvetlanaMasgutova
+Educ. Inst. Neuro-Sens. Mot. ReflexIntegr. SMEI2015,171–180. Availableonline: https://api.semanticscholar.org/CorpusID:
+43963133(accessedon11August2024).
+30. Vasilakis,M.;Polychronis,K.;Panagouli,E.;Tzila,E.;Papageorgiou,A.;Thomaidou,L.;Psaltopoulou,T.;Tsolia,M.;Sergentanis,
+T.N.;Tsitsika,A.K.FooddifficultiesininfancyandASD:Aliteraturereview.Children2022,10,84.[CrossRef]
+31. Bandini,L.G.;Curtin,C.;Phillips,S.;Anderson,S.E.;Maslin,M.;Must,A.Changesinfoodselectivityinchildrenwithautism
+spectrumdisorder.J.AutismDev.Disord.2017,47,439–446.[PubMed]
+32. Hubbard,K.L.;Anderson,S.E.;Curtin,C.;Must,A.;Bandini,L.G.Acomparisonoffoodrefusalrelatedtocharacteristicsoffood
+inchildrenwithautismspectrumdisorderandtypicallydevelopingchildren.J.Acad.Nutr.Diet.2014,114,1981–1987.[PubMed]
+33. Kozioł-Kozakowska,A.;Piórecka,B.;Schlegel-Zawadzka,M.Prevalenceoffoodneophobiainpre-schoolchildrenfromsouthern
+Polandanditsassociationwitheatinghabits,dietaryintakeandanthropometricparameters: Across-sectionalstudy. Public
+HealthNutr.2018,21,1106–1114.[CrossRef]
+34. Canals-Sans,J.;Esteban-Figuerola,P.;Morales-Hidalgo,P.;Arija,V.Dochildrenwithautismspectrumdisorderseatdifferently
+andlessadequatelythanthosewithsubclinicalASDandtypicaldevelopment?EPINEDepidemiologicalstudy.J.AutismDev.
+Disord.2022,52,361–375.
+35. Cermak,S.A.;Curtin,C.;Bandini,L.G.Foodselectivityandsensorysensitivityinchildrenwithautismspectrumdisorders.J.Am.
+Diet.Assoc.2010,110,238–246.[CrossRef][PubMed]
+36. Kral,T.V.;Souders,M.C.;Tompkins,V.H.;Remiker,A.M.;Eriksen,W.T.;Pinto-Martin,J.A.Childeatingbehaviorsandcaregiver
+feedingpracticesinchildrenwithautismspectrumdisorders.PublicHealthNurs.2015,32,488–497.[PubMed]
+Foods2024,13,3010 21of26
+37. Malhi,P.;Saini,S.;Bharti,B.;Attri,S.;Sankhyan,N.Sensoryprocessingdysfunctionandmealtimebehaviorproblemsinchildren
+withautism.IndianPediatr.2021,58,842–845.
+38. Riccio,M.P.;Franco,C.;Negri,R.;Ferrentino,R.I.;Maresca,R.;D’alterio,E.;Greco,L.;Bravaccio,C.Isfoodrefusalinautistic
+childrenrelatedtoTAS2R38genotype?AutismRes.2018,11,531–538.[PubMed]
+39. Nadon,G.;Feldman,D.E.;Dunn,W.;Gisel,E.Associationofsensoryprocessingandeatingproblemsinchildrenwithautism
+spectrumdisorders.AutismRes.Treat.2011,2011,541926.
+40. Curtiss,S.L.;Ebata,A.T.Thenatureoffamilymeals:Anewvisionoffamiliesofchildrenwithautism.J.AutismDev.Disord.2019,
+49,441–452.
+41. Lafraire,J.;Rioux,C.;Giboreau,A.;Picard,D.Foodrejectionsinchildren:Cognitiveandsocial/environmentalfactorsinvolved
+infoodneophobiaandpicky/fussyeatingbehavior.Appetite2016,96,347–357.
+42. Torres,T.d.O.;Gomes,D.R.;Mattos,M.P.Factorsassociatedwithfoodneophobiainchildren:Systematicreview.Rev.Paul.Pediatr.
+OrgaoOf.Soc.Pediatr.SaoPaulo2021,39,e2020089.
+43. Sharp,W.G.;Postorino,V.;McCracken,C.E.;Berry,R.C.;Criado,K.K.;Burrell,T.L.;Scahill,L.Dietaryintake,nutrientstatus,and
+growthparametersinchildrenwithautismspectrumdisorderandseverefoodselectivity:Anelectronicmedicalrecordreview.
+J.Acad.Nutr.Diet.2018,118,1943–1950.
+44. Huxham,L.;Marais,M.;vanNiekerk,E.IdiosyncraticfoodpreferencesofchildrenwithautismspectrumdisorderinEngland.
+S.Afr.J.Clin.Nutr.2021,34,90–96.
+45. Rashid,A.;Iftikhar,N.;Badar,S.A.;Masood,F.;Rehman,I.Factorsinfluencingfoodselectivityandfoodpreferencesofchildren
+withautismspectrumdisorder.J.Pharm.Res.Int.2021,33,152–159.
+46. Webber,A.;Robinson,C.;Gray,H.L.DietqualityinchildrenwithAutismSpectrumDisorder. J.Nutr. Educ. Behav. 2018,50,
+S125–S126.
+47. Vissoker,R.;Latzer,Y.;Stolar,O.;Rabenbach,A.;Gal,E.Eatingproblemsandpatternsamongtoddlersandyoungboyswithand
+withoutautismspectrumdisorders.Res.AutismSpectr.Disord.2019,59,1–9.
+48. Tomova,A.;Soltys,K.;Kemenyova,P.;Karhanek,M.;Babinska,K.Theinfluenceoffoodintakespecificityinchildrenwithautism
+ongutmicrobiota.Int.J.Mol.Sci.2020,21,2797.[CrossRef][PubMed]
+49. Gorrindo,P.;Williams,K.C.;Lee,E.B.;Walker,L.S.;McGrew,S.G.;Levitt,P.Gastrointestinaldysfunctioninautism: Parental
+report,clinicalevaluation,andassociatedfactors.AutismRes.Off.J.Int.Soc.AutismRes.2012,5,101–108.[CrossRef]
+50. Leader, G.; Abberton, C.; Cunningham, S.; Gilmartin, K.; Grudzien, M.; Higgins, E.; Joshi, L.; Whelan, S.; Mannion, A.
+GastrointestinalsymptomsinAutismSpectrumDisorder:Asystematicreview.Nutrients2022,14,1471.[CrossRef][PubMed]
+51. Park,H.J.;Choi,S.J.;Kim,Y.;Park,J.;Kim,Y.-R.;Lee,S.-H.;Jung,S.J.;Cho,M.S.;Oh,J.E.Dietarybehaviorandfoodpreferences
+accordingtoageandtheparents’nutritioneducationneedsofchildrenwithautismspectrumdisorder.J.KoreanSoc.FoodCult.
+2020,35,241–255.
+52. Wilson,M.;Hamilton,D.;Whelan,T.;Pilkington,P.Asystematicreviewoffactorsrelatedtoparents’treatmentdecisionsfortheir
+childrenwithautismspectrumdisorders.Res.AutismSpectr.Disord.2018,48,17–35.
+53. Badalyan, V.; Schwartz, R.H. Mealtime feeding behaviors and gastrointestinal dysfunction in children with classic autism
+comparedwithnormalsiblingcontrols.OpenJ.Pediatr.2012,2,19868.
+54. Khalil,M.;Azouz,H.G.;Ahmed,S.A.;Gad,H.A.;Omar,O.M.Sensoryprocessingandgastrointestinalmanifestationsinautism
+spectrumdisorders:NorelationtoClostridiumdifficile.J.Mol.Neurosci.2021,71,153–161.
+55. Tomova,A.;Husarova,V.;Lakatosova,S.;Bakos,J.;Vlkova,B.;Babinska,K.;Ostatnikova,D.Gastrointestinalmicrobiotain
+childrenwithautisminSlovakia.Physiol.Behav.2015,138,179–187.[PubMed]
+56. Hsiao,E.Y.Gastrointestinalissuesinautismspectrumdisorder.Harv.Rev.Psychiatry2014,22,104–111.[PubMed]
+57. Prosperi,M.;Santocchi,E.;Balboni,G.;Narzisi,A.;Bozza,M.;Fulceri,F.;Apicella,F.;Igliozzi,R.;Cosenza,A.;Tancredi,R.;etal.
+BehavioralphenotypeofASDpreschoolerswithgastrointestinalsymptomsorfoodselectivity.J.AutismDev.Disord.2017,47,
+3574–3588.[PubMed]
+58. Esposito, M.; Sloan, J.; Nappo, R.; Fadda, R.; Fotia, F.; Napoli, E.; Mazzone, L.; Valeri, G.; Vicari, S. Sensory processing,
+gastrointestinalsymptomsandparentalfeedingpracticesintheexplanationoffoodselectivity:Clusteringchildrenwithand
+withoutautism.Int.J.AutismRelat.Disabil.2019,2019,1–12.
+59. Leader,G.; O’Reilly,M.; Gilroy,S.P.; Chen,J.L.; Ferrari,C.; Mannion,A.Comorbidfeedingandgastrointestinalsymptoms,
+challengingbehavior,sensoryissues,adaptivefunctioningandqualityoflifeinchildrenandadolescentswithautismspectrum
+disorder.Dev.Neurorehabilit.2021,24,35–44.
+60. Settanni, C.R.; Bibbò, S.; Ianiro, G.; Rinninella, E.; Cintoni, M.; Mele, M.C.; Cammarota, G.; Gasbarrini, A.Gastrointestinal
+involvementofautismspectrumdisorder:Focusongutmicrobiota.ExpertRev.Gastroenterol.Hepatol.2021,15,599–622.[PubMed]
+61. Sanctuary,M.R.;Kain,J.N.;Chen,S.Y.;Kalanetra,K.;Lemay,D.G.;Rose,D.R.;Yang,H.T.;Tancredi,D.J.;German,J.B.;Slupsky,
+C.M.Pilotstudyofprobiotic/colostrumsupplementationongutfunctioninchildrenwithautismandgastrointestinalsymptoms.
+PLoSONE2019,14,e0210064.
+62. Bjørklund,G.;Pivina,L.;Dadar,M.;Meguid,N.A.;Semenova,Y.;Anwar,M.;Chirumbolo,S.Gastrointestinalalterationsin
+autismspectrumdisorder:Whatdoweknow?Neurosci.Biobehav.Rev.2020,118,111–120.[PubMed]
+63. Chaidez,V.;Hansen,R.L.;Hertz-Picciotto,I.Gastrointestinalproblemsinchildrenwithautism,developmentaldelaysortypical
+development.J.AutismDev.Disord.2014,44,1117–1127.
+Foods2024,13,3010 22of26
+64. Liu,J.;Wan,G.-B.;Huang,M.-S.;Agyapong,G.;Zou,T.-L.;Zhang,X.-Y.;Liu,Y.-W.;Song,Y.-Q.;Tsai,Y.-C.;Kong,X.-J.Probiotic
+therapyfortreatingbehavioralandgastrointestinalsymptomsinautismspectrumdisorder:Asystematicreviewofclinicaltrials.
+Curr.Med.Sci.2019,39,173–184.
+65. Shaaban,S.Y.;ElGendy,Y.G.;Mehanna,N.S.;El-Senousy,W.M.;El-Feki,H.S.;Saad,K.;El-Asheer,O.M.Theroleofprobioticsin
+childrenwithautismspectrumdisorder:Aprospective,open-labelstudy.Nutr.Neurosci.2018,21,676–681.[CrossRef][PubMed]
+66. Nogay,N.H.;Nahikian-Nelms,M.Canwereduceautism-relatedgastrointestinalandbehaviorproblemsbygutmicrobiotabased
+dietarymodulation?Areview.Nutr.Neurosci.2021,24,327–338.[CrossRef][PubMed]
+67. deMagistris,L.;Picardi,A.;Siniscalco,D.;Riccio,M.P.;Sapone,A.;Cariello,R.;Abbadessa,S.;Medici,N.;Lammers,K.M.;
+Schiraldi,C.;etal. Antibodiesagainstfoodantigensinpatientswithautisticspectrumdisorders. BioMedRes. Int. 2013,2013,
+729349.[CrossRef][PubMed]
+68. DeMagistris,L.;Familiari,V.;Pascotto,A.;Sapone,A.;Frolli,A.;Iardino,P.;Carteni,M.;DeRosa,M.;Francavilla,R.;Riegler,
+G.Alterationsoftheintestinalbarrierinpatientswithautismspectrumdisordersandintheirfirst-degreerelatives.J.Pediatr.
+Gastroenterol.Nutr.2010,51,418–424.[CrossRef]
+69. Buie,T.;Campbell,D.B.;FuchsIII,G.J.;Furuta,G.T.;Levy,J.;VandeWater,J.;Whitaker,A.H.;Atkins,D.;Bauman,M.L.;Beaudet,
+A.L.Evaluation,diagnosis,andtreatmentofgastrointestinaldisordersinindividualswithASDs:Aconsensusreport.Pediatrics
+2010,125,S1–S18.[CrossRef][PubMed]
+70. Wang,L.;Shen,W.;Yao,H.;Zheng,R.;Chen,W.;Zhang,W.AssociationbetweenAutismSpectrumDisorderandFoodAllergy:A
+SystematicReviewandMeta-analysis.AutismRes.2021,14,220–230.[CrossRef]
+71. Al-Beltagi,M.Autismmedicalcomorbidities.WorldJ.Clin.Pediatr.2021,10,15.[CrossRef]
+72. Alhuzimi,T.E.;Alharbi,M.H.Perceptionsofparentsonmanagementoffoodallergyinchildrenwithautismspectrumdisorder
+(asd)inSaudiArabia.Children2022,10,48.[CrossRef]
+73. Lucarelli,S.;Frediani,T.;Zingoni,A.;Ferruzzi,F.;Giardini,O.;Quintieri,F.;Barbato,M.;D’eufemia,P.;Cardi,E.Foodallergyand
+infantileautism.PanminervaMedica1995,37,137–141.[PubMed]
+74. De Theije, C.G.; Bavelaar, B.M.; Lopes da Silva, S.; Korte, S.M.; Olivier, B.; Garssen, J.; Kraneveld, A.D. Food allergy and
+food-basedtherapiesinneurodevelopmentaldisorders.Pediatr.AllergyImmunol.2014,25,218–226.[CrossRef]
+75. Liu,X.;Lin,J.;Zhang,H.;Khan,N.U.;Zhang,J.;Tang,X.;Cao,X.;Shen,L.Oxidativestressinautismspectrumdisorder—Current
+progressofmechanismsandbiomarkers.Front.Psychiatry2022,13,813304.[CrossRef][PubMed]
+76. Membrino,V.;DiPaolo,A.;Alia,S.;Papiri,G.;Vignini,A.TheRoleofOxidativeStressinAutismSpectrumDisorder:ANarrative
+LiteratureReview.Oxygen2023,3,34–44.[CrossRef]
+77. Banerjee,J.;Das,A.;Sinha,M.;Saha,S.Biologicalefficacyofmedicinalplantextractsinpreventingoxidativedamage.Oxidative
+Med.Cell.Longev.2018,2018,7904349.[CrossRef]
+78. Tsatsakis,A.;Docea,A.O.;Calina,D.;Tsarouhas,K.;Zamfira,L.-M.;Mitrut,R.;Sharifi-Rad,J.;Kovatsi,L.;Siokas,V.;Dardiotis,E.
+Amechanisticandpathophysiologicalapproachforstrokeassociatedwithdrugsofabuse.J.Clin.Med.2019,8,1295.[CrossRef]
+79. Pangrazzi,L.;Balasco,L.;Bozzi,Y.Oxidativestressandimmunesystemdysfunctioninautismspectrumdisorders.Int.J.Mol.
+Sci.2020,21,3293.[CrossRef]
+80. Morimoto,M.;Hashimoto,T.;Tsuda,Y.;Nakatsu,T.;Kitaoka,T.;Kyotani,S.Assessmentofoxidativestressinautismspectrum
+disorderusingreactiveoxygenmetabolitesandbiologicalantioxidantpotential.PLoSONE2020,15,e0233550.[CrossRef]
+81. Usui,N.; Iwata,K.; Miyachi,T.; Takagai,S.; Wakusawa,K.; Nara,T.; Tsuchiya,K.J.; Matsumoto,K.; Kurita,D.; Kameno,Y.
+VLDL-specificincreasesoffattyacidsinautismspectrumdisordercorrelatewithsocialinteraction.EBioMedicine2020,58,102917.
+82. Burke,S.L.;Cobb,J.;Agarwal,R.;Maddux,M.;Cooke,M.S.Howrobustistheevidenceforaroleofoxidativestressinautism
+spectrumdisordersandintellectualdisabilities?J.AutismDev.Disord.2021,51,1428–1445.[CrossRef][PubMed]
+83. Bjørklund,G.;Meguid,N.A.;El-Bana,M.A.;Tinkov,A.A.;Saad,K.;Dadar,M.;Hemimi,M.;Skalny,A.V.;Hosnedlová,B.;Kizek,
+R.Oxidativestressinautismspectrumdisorder.Mol.Neurobiol.2020,57,2314–2332.
+84. Chauhan,A.;Chauhan,V.;Brown,W.T.;Cohen,I.Oxidativestressinautism:Increasedlipidperoxidationandreducedserum
+levelsofceruloplasminandtransferrin-theantioxidantproteins.LifeSci.2004,75,2539–2549.
+85. Zoroglu,S.S.;Armutcu,F.;Ozen,S.;Gurel,A.;Sivasli,E.;Yetkin,O.;Meram,I.Increasedoxidativestressandalteredactivitiesof
+erythrocytefreeradicalscavengingenzymesinautism.Eur.Arch.PsychiatryClin.Neurosci.2004,254,143–147.[PubMed]
+86. Rose,S.;Melnyk,S.;Pavliv,O.;Bai,S.;Nick,T.;Frye,R.;James,S.Evidenceofoxidativedamageandinflammationassociated
+withlowglutathioneredoxstatusintheautismbrain.Transl.Psychiatry2012,2,e134.[PubMed]
+87. Sög ̆üt,S.;Zorog ̆lu,S.S.;Özyurt,H.;Yılmaz,H.R.;Özug ̆urlu,F.;Sivaslı,E.;Yetkin,Ö.;Yanık,M.;Tutkun,H.;Savas ̧,H.A.Changes
+innitricoxidelevelsandantioxidantenzymeactivitiesmayhavearoleinthepathophysiologicalmechanismsinvolvedinautism.
+Clin.Chim.Acta2003,331,111–117.[PubMed]
+88. Chauhan,A.;Gu,F.;Essa,M.M.;Wegiel,J.;Kaur,K.;Brown,W.T.;Chauhan,V.Brainregion-specificdeficitinmitochondrial
+electrontransportchaincomplexesinchildrenwithautism.J.Neurochem.2011,117,209–220.[PubMed]
+89. Al-Mosalem,O.;El-Ansary,A.;Attas,O.;Al-Ayadhi,L.MetabolicbiomarkersrelatedtoenergymetabolisminSaudiautistic
+children.Clin.Biochem.2009,42,949–957.
+90. Aranburu,E.;Matias,S.;Simón,E.;Larretxi,I.;Martínez,O.;Bustamante,M.Á.;Fernández-Gil,M.D.P.;Miranda,J.Glutenand
+FODMAPsrelationshipwithmentaldisorders:Systematicreview.Nutrients2021,13,1894.[CrossRef]
+Foods2024,13,3010 23of26
+91. Wang,X.;Michaelis,E.K.Selectiveneuronalvulnerabilitytooxidativestressinthebrain.Front.AgingNeurosci.2010,2,1224.
+92. Rossignol, D.A.; Frye, R.E.Evidencelinkingoxidativestress, mitochondrialdysfunction, andinflammationinthebrainof
+individualswithautism.Front.Physiol.2014,5,150.
+93. Morakotsriwan,N.;Wattanathorn,J.;Kirisattayakul,W.;Chaisiwamongkol,K.Autistic-likebehaviors,oxidativestressstatus,
+andhistopathologicalchangesincerebellumofvalproicacidratmodelofautismareimprovedbythecombinedextractofpurple
+riceandsilkwormpupae.OxidativeMed.Cell.Longev.2016,2016,3206561.[CrossRef]
+94. Hirai,T.;Usui,N.;Iwata,K.;Miyachi,T.;Tsuchiya,K.J.;Xie,M.-J.;Nakamura,K.;Tsujii,M.;Sugiyama,T.;Matsuzaki,H.Increased
+plasmalipoproteinlipaseactivityinmaleswithautismspectrumdisorder.Res.AutismSpectr.Disord.2020,77,101630.[CrossRef]
+95. Hirayama,A.;Wakusawa,K.;Fujioka,T.;Iwata,K.;Usui,N.;Kurita,D.;Kameno,Y.;Wakuda,T.;Takagai,S.;Hirai,T.;etal.
+Simultaneousevaluationofantioxidativeserumprofilesfacilitatesthediagnosticscreeningofautismspectrumdisorderin
+under-6-year-oldchildren.Sci.Rep.2020,10,20602.
+96. Pangrazzi,L.;Balasco,L.;Bozzi,Y.Naturalantioxidants:Anoveltherapeuticapproachtoautismspectrumdisorders?Antioxidants
+2020,9,1186.[CrossRef][PubMed]
+97. Krajcovicova-Kudlackova,M.;Valachovicova,M.;Mislanova,C.;Hudecova,Z.;Sustrova,M.;Ostatnikova,D.Plasmaconcentrationsofselectedantioxidantsinautisticchildrenandadolescents.Bratisl.Lek.Listy2009,110,247–250.[PubMed]
+98. Kothari,P.;Tate,A.;Adewumi,A.;Kinlin,L.M.;Ritwik,P.Theriskforscurvyinchildrenwithneurodevelopmentaldisorders.
+Spec.CareDent.2020,40,251–259.
+99. Meguid,N.A.;Anwar,M.;Bjørklund,G.;Hashish,A.;Chirumbolo,S.;Hemimi,M.;Sultan,E.DietaryadequacyofEgyptian
+childrenwithautismspectrumdisordercomparedtohealthydevelopingchildren.Metab.BrainDis.2017,32,607–615.[CrossRef]
+100. Sackesen,C.;Ercan,H.;Dizdar,E.;Soyer,O.;Gumus,P.;Tosun,B.N.;Büyüktuncer,Z.;Karabulut,E.;Besler,T.;Kalayci,O.A
+comprehensiveevaluationoftheenzymaticandnonenzymaticantioxidantsystemsinchildhoodasthma.J.AllergyClin.Immunol.
+2008,122,78–85.
+101. Xu,G.;Snetselaar,L.G.;Jing,J.;Liu,B.;Strathearn,L.;Bao,W.Associationoffoodallergyandotherallergicconditionswith
+autismspectrumdisorderinchildren.JAMANetw.Open2018,1,e180279.[CrossRef]
+102. CuriesesAndrés,C.M.;PérezdelaLastra,J.M.;Juan,C.A.;Plou,F.J.;Pérez-Lebeña,E.Antioxidantmetabolismpathwaysin
+vitamins,polyphenols,andselenium:Parallelsanddivergences.Int.J.Mol.Sci.2024,25,2600.[CrossRef]
+103. Puebla-Duarte,A.L.;Santos-Sauceda,I.;Rodríguez-Félix,F.;Iturralde-García,R.D.;Fernández-Quiroz,D.;Pérez-Cabral,I.D.;
+Del-Toro-Sánchez,C.L.ActiveandIntelligentPackaging:AReviewofthePossibleApplicationofCyclodextrinsinFoodStorage
+andSafetyIndicators.Polymers2023,15,4317.[CrossRef]
+104. Burri, B.J.; LaFrano, M.R.; Zhu, C.Absorption, metabolism, andfunctionsofβ-cryptoxanthin. Nutr. Rev. 2016, 74, 69–82.
+105. Luo,Y.;Jian,Y.;Liu,Y.;Jiang,S.;Muhammad,D.;Wang,W.Flavanolsfromnature:Aphytochemistryandbiologicalactivity
+review.Mol.2022,27,719.[CrossRef][PubMed]
+106. Serra,D.;Henriques,J.F.;Sousa,F.J.;Laranjo,M.;Resende,R.;Ferreira-Marques,M.;deFreitas,V.;Silva,G.;Peça,J.;Dinis,T.C.
+Attenuationofautism-likebehaviorsbyananthocyanin-richextractfromportugueseblueberriesviamicrobiota–gut–brainaxis
+modulationinavalproicacidmousemodel.Int.J.Mol.Sci.2022,23,9259.[CrossRef][PubMed]
+107. Wang,H.;Hu,L.;Peng,L.;Du,J.;Lan,M.;Cheng,Y.;Ma,L.;Zhang,Y.Dualencapsulationofβ-carotenebyβ-cyclodextrinand
+chitosanfor3Dprintingapplication.FoodChem.2022,378,132088.[CrossRef][PubMed]
+108. Cai,Z.;Chen,F.;Wang,Y.;Wang,X.;Yang,X.;Zhang,C.Lycopenemaintainsmitochondrialhomeostasistocounteractthe
+enterotoxicityofdeoxynivalenol.Antioxidants2023,12,1958.[CrossRef]
+109. BastosMaia,S.;CostaCaminha,M.d.F.;LinsdaSilva,S.;RollandSouza,A.S.;CarvalhoDosSantos,C.;BatistaFilho,M.The
+prevalenceofvitaminAdeficiencyandassociatedfactorsinpregnantwomenreceivingprenatalcareatareferencematernity
+hospitalinnortheasternBrazil.Nutrients2018,10,1271.[CrossRef]
+110. Figueroa-Méndez,R.;Rivas-Arancibia,S.VitaminCinhealthanddisease:Itsroleinthemetabolismofcellsandredoxstatein
+thebrain.Front.Physiol.2015,6,397.[CrossRef]
+111. Avraham,Y.;Mankuta,D.;Lipsker,L.;Vorobiev,L.;Patael,S.;Hassid,G.;Berry,E.M.;Albeck,A.Beta-Carotenederivativesas
+noveltherapyforthepreventionandtreatmentofautisticsymptoms.BioorganicChem.2021,115,105224.[CrossRef]
+112. Park,H.-A.;Hayden,M.M.;Bannerman,S.;Jansen,J.;Crowe-White,K.M.Anti-apoptoticeffectsofcarotenoidsinneurodegeneration.Molecules2020,25,3453.[CrossRef]
+113. Erten,F.Lycopeneamelioratespropionicacid-inducedautismspectrumdisordersbyinhibitinginflammationandoxidative
+stressinrats.J.FoodBiochem.2021,45,e13922.[CrossRef]
+114. González-Vega,R.I.;Cárdenas-López,J.L.;López-Elías,J.A.;Ruiz-Cruz,S.;Reyes-Díaz,A.;Perez-Perez,L.M.;Cinco-Moroyoqui,
+F.J.;Robles-Zepeda,R.E.;Borboa-Flores,J.;Del-Toro-Sánchez,C.L.Optimizationofgrowingconditionsforpigmentsproduction
+frommicroalgaNaviculaincertausingresponsesurfacemethodologyanditsantioxidantcapacity. SaudiJ.Biol. Sci. 2021,28,
+1401–1416.[CrossRef]
+115. Al-Amin,M.M.;Rahman,M.M.;Khan,F.R.;Zaman,F.;Reza,H.M.Astaxanthinimprovesbehavioraldisorderandoxidative
+stressinprenatalvalproicacid-inducedmicemodelofautism.Behav.BrainRes.2015,286,112–121.[CrossRef][PubMed]
+Foods2024,13,3010 24of26
+116. Samra,A.I.;Kamel,A.S.;Abdallah,D.M.;ElFattah,M.A.A.;Ahmed,K.A.;El-Abhar,H.S.PreclinicalEvidencefortheroleofthe
+yin/yangangiotensinsystemcomponentsinautismspectrumdisorder:Atherapeutictargetofastaxanthin.Biomedicines2023,
+11,3156.[CrossRef][PubMed]
+117. Nani,A.;Murtaza,B.;SayedKhan,A.;Khan,N.A.;Hichami,A.Antioxidantandanti-inflammatorypotentialofpolyphenols
+containedinmediterraneandietinobesity:Molecularmechanisms.Molecules2021,26,985.[CrossRef][PubMed]
+118. Serra,D.;Almeida,L.M.;Dinis,T.C.PolyphenolsasfoodbioactivecompoundsinthecontextofAutismSpectrumDisorders:A
+criticalmini-review.Neurosci.Biobehav.Rev.2019,102,290–298.[CrossRef][PubMed]
+119. Kaviarasan,K.;Pugalendi,K.V.Influenceofflavonoid-richfractionfromSpermacocehispidaseedonPPAR-alphageneexpression,
+antioxidantredoxstatus,proteinmetabolismandmarkerenzymesinhigh-fat-dietfedSTZdiabeticrats.J.BasicClin.Physiol.
+Pharmacol.2009,20,141–158.[CrossRef]
+120. Jayawickreme,D.K.;Ekwosi,C.;Anand,A.;Andres-Mach,M.;Wlaz ́,P.;Socała,K.Luteolinforneurodegenerativediseases:A
+review.Pharmacol.Rep.2024,76,644–664.[CrossRef]
+121. Nabavi,S.F.;Braidy,N.;Gortzi,O.;Sobarzo-Sanchez,E.;Daglia,M.;Skalicka-Woz ́niak,K.;Nabavi,S.M.Luteolinasanantiinflammatoryandneuroprotectiveagent:Abriefreview.BrainRes.Bull.2015,119,1–11.[CrossRef]
+122. Tsilioni,I.;Taliou,A.;Francis,K.;Theoharides,T.Childrenwithautismspectrumdisorders,whoimprovedwithaluteolincontainingdietaryformulation,showreducedserumlevelsofTNFandIL-6.Transl.Psychiatry2015,5,e647.[CrossRef]
+123. Figueira,I.;Tavares,L.;Jardim,C.;Costa,I.;Terrasso,A.P.;Almeida,A.F.;Govers,C.;Mes,J.J.;Gardner,R.;Becker,J.D.Blood–
+brainbarriertransportandneuroprotectivepotentialofblackberry-digestedpolyphenols:Aninvitrostudy.Eur.J.Nutr.2019,58,
+113–130.[CrossRef]
+124. Garcia,G.;Nanni,S.;Figueira,I.;Ivanov,I.;McDougall,G.J.;Stewart,D.;Ferreira,R.B.;Pinto,P.;Silva,R.F.;Brites,D.Bioaccessible
+(poly)phenolmetabolitesfromraspberryprotectneuralcellsfromoxidativestressandattenuatemicrogliaactivation.FoodChem.
+2017,215,274–283.[CrossRef]
+125. Bhandari,R.;Kuhad,A.Resveratrolsuppressesneuroinflammationintheexperimentalparadigmofautismspectrumdisorders.
+Neurochem.Int.2017,103,8–23.[CrossRef]
+126. Ahmad,S.F.;Ansari,M.A.;Nadeem,A.;Bakheet,S.A.;Alzahrani,M.Z.;Alshammari,M.A.;Alanazi,W.A.;Alasmari,A.F.;Attia,
+S.M.Resveratrolattenuatespro-inflammatorycytokinesandactivationofJAK1-STAT3inBTBRT+Itpr3tf/Jautisticmice.Eur.J.
+Pharmacol.2018,829,70–78.[CrossRef]
+127. Santos-Terra,J.; Deckmann,I.; Schwingel,G.B.; Paz,A.V.C.; Gama,C.S.; Bambini-Junior,V.; Fontes-Dutra,M.; Gottfried,C.
+Resveratrolpreventslong-termstructuralhippocampalalterationsandmodulatesinterneuronorganizationinananimalmodel
+ofASD.BrainRes.2021,1768,147593.[CrossRef]
+128. Indika,N.-L.R.;Frye,R.E.;Rossignol,D.A.;Owens,S.C.;Senarathne,U.D.;Grabrucker,A.M.;Perera,R.;Engelen,M.P.K.J.;Deutz,
+N.E.P.Therationaleforvitamin,mineral,andcofactortreatmentintheprecisionmedicalcareofAutismSpectrumDisorder.
+J.Pers.Med.2023,13,252.[CrossRef]
+129. Liu, J.; Liu, X.; Xiong, X.-Q.; Yang, T.; Cui, T.; Hou, N.-L.; Lai, X.; Liu, S.; Guo, M.; Liang, X.-H.; etal. EffectofvitaminA
+supplementationongutmicrobiotainchildrenwithautismspectrumdisorders—Apilotstudy.BMCMicrobiol.2017,17,204.
+130. Guo,M.;Zhu,J.;Yang,T.;Lai,X.;Lei,Y.;Chen,J.;Li,T.VitaminAandvitaminDdeficienciesexacerbatesymptomsinchildren
+withautismspectrumdisorders.Nutr.Neurosci.2018,22,637–647.[CrossRef]
+131. Liu,X.;Liu,J.;Xiong,X.;Yang,T.;Hou,N.;Liang,X.;Chen,J.;Cheng,Q.;Li,T.Correlationbetweennutritionandsymptoms:
+NutritionalsurveyofchildrenwithAutismSpectrumDisorderinChongqing,China.Nutrients2016,8,294.[CrossRef]
+132. Berger,M.M.;Shenkin,A.;Schweinlin,A.;Amrein,K.;Augsburger,M.;Biesalski,H.-K.;Bischoff,S.C.;Casaer,M.P.;Gundogan,
+K.;Lepp,H.-L.ESPENmicronutrientguideline.Clin.Nutr.2022,41,1357–1424.[CrossRef]
+133. Wang,Y.;Liu,X.J.;Robitaille,L.;Eintracht,S.;MacNamara,E.;Hoffer,L.J.EffectsofvitaminCandvitaminDadministrationon
+moodanddistressinacutelyhospitalizedpatients.Am.J.Clin.Nutr.2013,98,705–711.[CrossRef]
+134. ClinicalTrials.gov Study of Glutathione, Vitamin C and Cysteine in Children with Autism and Severe Behavior Problems.
+Availableonline:https://clinicaltrials.gov/ct2/show/NCT00889538(accessedon11September2023).
+135. Adams,J.B.;Audhya,T.;McDonough-Means,S.;Rubin,R.A.;Quig,D.;Geis,E.;Gehn,E.;Loresto,M.;Mitchell,J.;Atwood,S.
+Effectofavitamin/mineralsupplementonchildrenandadultswithautism.BMCPediatr.2011,11,111.[CrossRef]
+136. Bjørklund,G.; Waly,M.I.; Al-Farsi,Y.; Saad,K.; Dadar,M.; Rahman,M.M.; Elhoufey,A.; Chirumbolo,S.; Józ ́wik-Pruska,J.;
+Kałuz ̇na-Czaplin ́ska,J.Theroleofvitaminsinautismspectrumdisorder:Whatdoweknow?J.Mol.Neurosci.2019,67,373–387.
+137. Meguid, N.A.; Bjørklund, G.; Gebril, O.H.; Dos ̧a, M.D.; Anwar, M.; Elsaeid, A.; Gaber, A.; Chirumbolo, S.Theroleofzinc
+supplementationonthemetallothioneinsysteminchildrenwithautismspectrumdisorder.ActaNeurol.Belg.2019,119,577–583.
+138. Önal,S.;Sachadyn-Król,M.;Kostecka,M.Areviewofthenutritionalapproachandtheroleofdietarycomponentsinchildren
+withautismspectrumdisordersinlightofthelatestscientificresearch.Nutrients2023,15,4852.[CrossRef]
+139. Main, P.A.; Angley, M.T.; O’Doherty, C.E.; Thomas, P.; Fenech, M. The potential role of the antioxidant and detoxification
+properties of glutathione in autism spectrum disorders: A systematic review and meta-analysis. Nutr. Metab. 2012, 9, 35.
+Foods2024,13,3010 25of26
+140. Radwan,K.;Wu,G.;Banks-Word,K.;Rosenberger,R.Anopen-labelcaseseriesofglutathioneuseforsymptomaticmanagement
+inchildrenwithautismspectrumdisorder.Med.Sci.2023,11,73.[CrossRef]
+141. Bhandari,R.;Varma,M.;Rana,P.;Dhingra,N.;Kuhad,A.Taurineasapotentialtherapeuticagentinteractingwithmultiple
+signalingpathwaysimplicatedinautismspectrumdisorder(ASD):Anin-silicoanalysis.IBRONeurosci.Rep.2023,15,170–177.
+142. Rubio-Casillas, A.; Redwan, E.M.; Uversky, V.N.Onthepotentialtherapeuticrolesoftaurineinautismspectrumdisorder.
+Neuroglia2022,4,1–14.[CrossRef]
+143. Abraham,D.A.;Undela,K.;Narasimhan,U.;Rajanandh,M.EffectofL-Carnosineinchildrenwithautismspectrumdisorders:A
+systematicreviewandmeta-analysisofrandomisedcontrolledtrials.AminoAcids2021,53,575–585.[CrossRef]
+144. Chez,M.G.;Buchanan,C.P.;Aimonovitch,M.C.;Becker,M.;Schaefer,K.;Black,C.;Komen,J.Double-blind,placebo-controlled
+studyofL-carnosinesupplementationinchildrenwithautisticspectrumdisorders.J.ChildNeurol.2002,17,833–837.[CrossRef]
+145. Hajizadeh-Zaker,R.;Ghajar,A.;Mesgarpour,B.;Afarideh,M.;Mohammadi,M.-R.;Akhondzadeh,S.L-Carnosineasanadjunctive
+therapytorisperidoneinchildrenwithautisticdisorder:Arandomized,double-blind,placebo-controlledtrial.J.ChildAdolesc.
+Psychopharmacol.2018,28,74–81.[CrossRef]
+146. Mehrazad-Saber,Z.;Kheirouri,S.;Noorazar,S.G.EffectsofL-carnosinesupplementationonsleepdisordersanddiseaseseverity
+inautisticchildren: Arandomized,controlledclinicaltrial. BasicClin. Pharmacol. Toxicol. Appl. Pharmacol. 2018,123,72–77.
+147. Cesak,O.;Vostalova,J.;Vidlar,A.;Bastlova,P.;StudentJr,V.Carnosineandbeta-alaninesupplementationinhumanmedicine:
+Narrativereviewandcriticalassessment.Nutrients2023,15,1770.[CrossRef]
+148. Siafis, S.; Çıray, O.; Wu, H.; Schneider-Thoma, J.; Bighelli, I.; Krause, M.; Rodolico, A.; Ceraso, A.; Deste, G.; Huhn, M.;
+etal. Pharmacologicalanddietary-supplementtreatmentsforautismspectrumdisorder: Asystematicreviewandnetwork
+meta-analysis.Mol.Autism2022,13,10.[CrossRef]
+149. Reissmann,A.Gluten-freeandcasein-freedietsinthemanagementofautismspectrumdisorder:Asystematicliteraturereview.
+Mov.Nutr.HealthDis.2020,4.[CrossRef]
+150. González-Domenech,P.J.;Diaz-Atienza,F.;Gutiérrez-Rojas,L.;Fernández-Soto,M.L.;González-Domenech,C.M.Anarrative
+reviewaboutautismspectrumdisordersandexclusionofglutenandcaseinfromthediet.Nutrients2022,14,1797.[CrossRef]
+151. Quan,L.;Xu,X.;Cui,Y.;Han,H.;Hendren,R.L.;Zhao,L.;You,X.Asystematicreviewandmeta-analysisofthebenefitsofa
+gluten-freedietand/orcasein-freedietforchildrenwithautismspectrumdisorder.Nutr.Rev.2022,80,1237–1246.[CrossRef]
+152. Fattorusso,A.;DiGenova,L.;Dell’Isola,G.B.;Mencaroni,E.;Esposito,S.Autismspectrumdisordersandthegutmicrobiota.
+Nutrients2019,11,521.[CrossRef]
+153. Jyonouchi,H.;Sun,S.;Itokazu,N.Innateimmunityassociatedwithinflammatoryresponsesandcytokineproductionagainst
+commondietaryproteinsinpatientswithAutismSpectrumDisorder.Neuropsychobiology2002,46,76–84.[CrossRef]
+154. Herbert,M.R.;Buckley,J.A.AutismandDietaryTherapy.J.ChildNeurol.2013,28,975–982.[CrossRef]
+155. Keller,A.;Rimestad,M.L.;FriisRohde,J.;HolmPetersen,B.;BruunKorfitsen,C.;Tarp,S.;BricietLauritsen,M.;Händel,M.N.
+Theeffectofacombinedgluten-andcasein-freedietonchildrenandadolescentswithautismspectrumdisorders:Asystematic
+reviewandmeta-analysis.Nutrients2021,13,470.[CrossRef]
+156. Saravia,L.;González-Zapata,L.I.;Rendo-Urteaga,T.;Ramos,J.;Collese,T.S.;Bove,I.;Delgado,C.;Tello,F.;Iglesia,I.;Gonçalves
+Sousa,E.D.;etal. Developmentofafoodfrequencyquestionnaireforassessingdietaryintakeinchildrenandadolescentsin
+SouthAmerica.Obesity2018,26,S31–S40.[CrossRef][PubMed]
+157. Whiteley,P.;Haracopos,D.;Knivsberg,A.-M.;Reichelt,K.L.;Parlar,S.;Jacobsen,J.;Seim,A.;Pedersen,L.;Schondel,M.;Shattock,
+P.TheScanBritrandomised,controlled,single-blindstudyofagluten-andcasein-freedietaryinterventionforchildrenwith
+autismspectrumdisorders.Nutr.Neurosci.2010,13,87–100.[CrossRef][PubMed]
+158. Elder,J.H.;Shankar,M.;Shuster,J.;Theriaque,D.;Burns,S.;Sherrill,L.Thegluten-free,casein-freedietinautism:Resultsofa
+preliminarydoubleblindclinicaltrial.J.AutismDev.Disord.2006,36,413–420.[CrossRef]
+159. Johnson,C.R.;Handen,B.L.;Zimmer,M.;Sacco,K.;Turner,K.Effectsofglutenfree/caseinfreedietinyoungchildrenwith
+autism:Apilotstudy.J.Dev.Phys.Disabil.2010,23,213–225.[CrossRef]
+160. Navarro,F.;Pearson,D.A.;Fatheree,N.;Mansour,R.;Hashmi,S.S.;Rhoads,J.M.Are‘leakygut’andbehaviorassociatedwith
+glutenanddairycontainingdietinchildrenwithautismspectrumdisorders?Nutr.Neurosci.2015,18,177–185.[CrossRef]
+161. Pusponegoro,H.D.;Ismael,S.;Firmansyah,A.;Sastroasmoro,S.;Vandenplas,Y.Glutenandcaseinsupplementationdoesnot
+increasesymptomsinchildrenwithautismspectrumdisorder.ActaPaediatr.2015,104.[CrossRef][PubMed]
+162. González-Domenech,P.J.;DíazAtienza,F.;GarcíaPablos,C.;FernándezSoto,M.L.;Martínez-Ortega,J.M.;Gutiérrez-Rojas,L.
+Influenceofacombinedgluten-freeandcasein-freedietonbehaviordisordersinchildrenandadolescentsdiagnosedwithautism
+spectrumdisorder:A12-monthfollow-upclinicaltrial.J.AutismDev.Disord.2020,50,935–948.[CrossRef]
+163. Hyman,S.L.;Stewart,P.A.;Foley,J.;Cain,U.;Peck,R.;Morris,D.D.;Wang,H.;Smith,T.Thegluten-free/casein-freediet: A
+double-blindchallengetrialinchildrenwithautism.J.AutismDev.Disord.2016,46,205–220.[CrossRef]
+164. Piwowarczyk,A.;Horvath,A.;Pisula,E.;Kawa,R.;Szajewska,H.Gluten-freedietinchildrenwithAutismSpectrumDisorders:
+Arandomized,controlled,single-blindedtrial.J.AutismDev.Disord.2019,50,482–490.[CrossRef]
+165. Whiteley, P.; Rodgers, J.; Savery, D.; Shattock, P. AGluten-freediet as anintervention for autismand associated spectrum
+disorders:Preliminaryfindings.Autism1999,3,45–65.[CrossRef]
+Foods2024,13,3010 26of26
+166. Pennesi,C.M.;Klein,L.C.Effectivenessofthegluten-free,casein-freedietforchildrendiagnosedwithautismspectrumdisorder:
+Basedonparentalreport.Nutr.Neurosci.2012,15,85–91.[CrossRef][PubMed]
+167. Alamri,E.S.Efficacyofgluten-andcasein-freedietsonautismspectrumdisordersinchildren.SaudiMed.J.2020,41,1041–1046.
+168. Ruan, Y.; Chen, L.; She, D.; Chung, Y.; Ge, L.; Han, L.Ketogenicdietforepilepsy: Anoverviewofsystematicreviewand
+meta-analysis.Eur.J.Clin.Nutr.2022,76,1234–1244.[CrossRef][PubMed]
+169. Mu,C.;Corley,M.J.;Lee,R.W.Y.;Wong,M.;Pang,A.;Arakaki,G.;Miyamoto,R.;Rho,J.M.;Mickiewicz,B.;Dowlatabadi,R.;etal.
+MetabolicframeworkfortheimprovementofAutismSpectrumDisordersbyamodifiedketogenicdiet:Apilotstudy.J.Proteome
+Res.2020,19,382–390.[CrossRef]
+170. Lee,R.W.Y.;Corley,M.J.;Pang,A.;Arakaki,G.;Abbott,L.;Nishimoto,M.;Miyamoto,R.;Lee,E.;Yamamoto,S.;Maunakea,A.K.;
+etal.Amodifiedketogenicgluten-freedietwithMCTimprovesbehaviorinchildrenwithautismspectrumdisorder.Physiol.
+Behav.2018,188,205–211.[CrossRef]
+171. Castro,K.;Faccioli,L.S.;Baronio,D.;Gottfried,C.;Perry,I.S.;dosSantosRiesgo,R.Effectofaketogenicdietonautismspectrum
+disorder:Asystematicreview.Res.AutismSpectr.Disord.2015,20,31–38.[CrossRef]
+172. Vera-González, A. Pathophysiological Mechanisms Underlying the Etiologies of Seizures and Epilepsy. In Epilepsy; Exon
+Publications:Brisbane,Australia,2022.
+173. Liu,X.;Sun,X.;Sun,C.;Zou,M.;Chen,Y.;Huang,J.;Wu,L.;Chen,W.-X.Prevalenceofepilepsyinautismspectrumdisorders:A
+systematicreviewandmeta-analysis.Autism2021,26,33–50.[CrossRef]
+174. Evangeliou,A.;Vlachonikolis,I.;Mihailidou,H.;Spilioti,M.;Skarpalezou,A.;Makaronas,N.;Prokopiou,A.;Christodoulou,P.;
+Liapi-Adamidou,G.;Helidonis,E.;etal.ApplicationofaKetogenicDietinChildrenwithAutisticBehavior:PilotStudy.J.Child
+Neurol.2003,18,113–118.[CrossRef]
+175. El-Rashidy,O.;El-Baz,F.;El-Gendy,Y.;Khalaf,R.;Reda,D.;Saad,K.Ketogenicdietversusglutenfreecaseinfreedietinautistic
+children:Acase-controlstudy.Metab.BrainDis.2017,32,1935–1941.[CrossRef]
+176. Maalouf,M.;Sullivan,P.G.;Davis,L.;Kim,D.Y.;Rho,J.M.Ketonesinhibitmitochondrialproductionofreactiveoxygenspecies
+productionfollowingglutamateexcitotoxicitybyincreasingNADHoxidation.Neuroscience2007,145,256–264.[CrossRef]
+177. Mori,T.A.MarineOMEGA-3fattyacidsinthepreventionofcardiovasculardisease. Fitoterapia2017,123,51–58. [CrossRef]
+178. Edemann-Callesen, H.; Bernhardt, N.; Hlusicka, E.B.; Hintz, F.; Habelt, B.; Winter, R.; Neubert, I.; Pelz, M.; Filla, A.; SotoMontenegro,M.L.;etal.SupplementtreatmentwithNACandomega-3polyunsaturatedfattyacidsduringpregnancypartially
+preventsschizophrenia-relatedoutcomesinthepolyi:cratmodel.Antioxid.2023,12,1068.[CrossRef][PubMed]
+179. Mehdi,S.;Manohar,K.;Shariff,A.;Kinattingal,N.;Wani,S.U.D.;Alshehri,S.;Imam,M.T.;Shakeel,F.;Krishna,K.L.Omega-3
+fattyacidssupplementationinthetreatmentofdepression:Anobservationalstudy.J.Pers.Med.2023,13,224.[CrossRef]
+180. DiNicolantonio,J.J.;O’Keefe,J.H.Theimportanceofmarineomega-3sforbraindevelopmentandthepreventionandtreatment
+ofbehavior,mood,andotherbraindisorders.Nutrients2020,12,2333.[CrossRef]
+181. Amminger, G.P.; Berger, G.E.; Schäfer, M.R.; Klier, C.; Friedrich, M.H.; Feucht, M.Omega-3fattyacidssupplementationin
+childrenwithautism:Adouble-blindrandomized,placebo-controlledpilotstudy.Biol.Psychiatry2007,61,551–553.[CrossRef]
+182. Mazahery,H.;Stonehouse,W.;Delshad,M.;Kruger,M.C.;Conlon,C.A.;Beck,K.L.;vonHurst,P.R.RelationshipbetweenLong
+Chainn-3PolyunsaturatedFattyAcidsandAutismSpectrumDisorder:SystematicReviewandMeta-AnalysisofCase-Control
+andRandomisedControlledTrials.Nutrients2017,9,155.[CrossRef]
+183. Doenyas,C.Dietaryinterventionsforautismspectrumdisorder:Newperspectivesfromthegut-brainaxis.Physiol.Behav.2018,
+194,577–582.[CrossRef][PubMed]
+184. Grimaldi,R.;Gibson,G.R.;Vulevic,J.;Giallourou,N.;Castro-Mejía,J.L.;Hansen,L.H.;LeighGibson,E.;Nielsen,D.S.;Costabile,
+A.Aprebioticinterventionstudyinchildrenwithautismspectrumdisorders(ASDs).Microbiome2018,6,133.[CrossRef]
+185. Bakthavachalu,P.;Kannan,S.M.;Qoronfleh,M.W.Foodcolorandautism:Ameta-analysis.InPersonalizedFoodInterventionand
+TherapyforAutismSpectrumDisorderManagement;Springer:Berlin/Heidelberg,Germany,2020;pp.481–504.
+Disclaimer/Publisher’sNote: Thestatements, opinionsanddatacontainedinallpublicationsaresolelythoseoftheindividual
+author(s)andcontributor(s)andnotofMDPIand/ortheeditor(s).MDPIand/ortheeditor(s)disclaimresponsibilityforanyinjuryto
+peopleorpropertyresultingfromanyideas,methods,instructionsorproductsreferredtointhecontent.

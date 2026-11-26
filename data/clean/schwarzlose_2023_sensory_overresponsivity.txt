@@ -1,0 +1,779 @@
+Version of Record: https://www.sciencedirect.com/science/article/pii/S0006322322015608
+Manuscript_4083c2059ab39b1032fe055b25303b33
+Title:
+Sensory Over-Responsivity: A Feature of Childhood Psychiatric Illness Associated with Altered
+Functional Connectivity of Sensory Networks
+Authors and Affiliations:
+Rebecca F. Schwarzlose, PhD1
+Rebecca Tillman, MS1
+Caroline P. Hoyniak, PhD1
+Joan L. Luby, MD1
+Deanna M. Barch, PhD1,2
+1. Department of Psychiatry, Washington University School of Medicine, St Louis, MO
+2. Department of Psychological and Brain Sciences, Washington University in St Louis, St
+Louis, MO
+Corresponding author: schwarzlose@wustl.edu
+Running title: Sensory Over-Responsivity in Childhood
+Keywords: sensory over-responsivity, autism spectrum disorder, anxiety, obsessive-compulsive
+disorder, attention-deficit/hyperactivity disorder, depression
+© 2022 published by Elsevier. This manuscript is made available under the Elsevier user license
+https://www.elsevier.com/open-access/userlicense/1.0/
+Abstract
+Background. Sensory over-responsivity (SOR) is recognized as a common feature of autism
+spectrum disorder. Yet SOR is also common among typically developing children, where it is
+associated with elevated psychiatric symptoms. The clinical significance and neurocognitive
+bases of SOR in these children remains poorly understood and actively debated.
+Methods. The current study used linear mixed-effects models to identify psychiatric symptoms
+and network-level functional connectivity (FC) differences associated with parent-reported SOR
+in the ABCD study®, a large community sample (ages 9 to 12 years; N=11,210).
+Results. Children with SOR constituted 18% of the overall sample but comprised more than half
+of children with internalizing or externalizing scores in the clinical range. Controlling for autistic
+traits, both mild and severe SOR were associated with greater concurrent symptoms of
+depression, anxiety, obsessive-compulsive disorder, and attention-deficit/hyperactivity disorder
+(ADHD). Controlling for psychiatric symptoms and autistic traits, SOR predicted increased
+anxiety, ADHD, and prodromal psychosis symptoms one year later and was associated with FC
+differences of brain networks supporting sensory and salience processing in datasets collected
+two years apart. Differences included reduced FC within and between sensorimotor networks,
+enhanced sensorimotor-salience FC, and altered FC between sensory networks and bilateral
+hippocampi.
+Conclusions. SOR is a common, clinically relevant feature of childhood psychiatric illness that
+provides unique predictive information about risk. It is associated with differences in brain
+networks that subserve tactile processing, implicating a neural basis for sensory differences in
+affected children.
+Introduction
+Sensory over-responsivity (SOR) is a pattern of atypical negative reactions to seemingly
+innocuous sensory stimuli such as clothing textures or appliance sounds. SOR is known to cause
+distress and functional impairment in childhood and is associated with poor sleep and nutrition,
+anxiety, negative affect, and impaired family functioning (1–6). SOR is common among children
+with neurodevelopmental disorders and was recently added to the Diagnostic and Statistical
+Manual of Mental Disorders 5th Edition (DSM-5) diagnostic criteria for autism spectrum disorder
+(ASD) (7–12). Yet SOR is also found in an estimated 15–20% of typically developing children
+(1–4, 6), where it is positively associated with common childhood psychiatric symptoms and
+diagnoses (1, 3, 4, 6, 13–20). The etiology and significance of SOR in typically developing
+children is a topic of considerable ongoing debate, resulting in clinical uncertainty about
+diagnoses and interventions (21, 22).
+Scientists and clinicians have put forth conflicting explanations for why SOR may be
+associated with psychiatric symptoms in children. One account proposes that SOR is a
+manifestation of emotion dysregulation, which is an established transdiagnostic correlate of
+virtually all psychiatric disorders (23–27). By this account, SOR does not reflect differences in
+sensory processing nor provide independent information about psychiatric risk over and above
+existing psychiatric symptoms. Another account draws on evidence that autistic traits are
+continuously distributed in the population and positively associated with atypical sensory
+responses including SOR among non-autistic adults (28–30). Given high rates of psychiatric
+illness in autistic children and elevated autistic traits in children with psychiatric diagnoses (31–
+35), this account proposes that links between SOR and psychiatric symptoms in non-autistic
+children are caused by subthreshold autistic traits. According to this account, SOR would not
+3
+provide predictive information about psychiatric risk over and above other autistic traits. A third
+account builds upon evidence that SOR in early childhood predicts worsening anxiety symptoms
+in both autistic and typically developing children (6, 36). It posits that SOR reflects
+neurobiological differences in sensory processing that can lead to enhanced anxiety and
+associated psychopathology (22, 37–39). By this account, SOR should provide unique predictive
+information beyond both psychiatric symptoms and autistic traits. These three accounts entail
+fundamentally different conceptualizations of SOR as a behavioral outcome of psychiatric illness
+(“dysregulation account”), a feature of subthreshold autistic traits (“autism account”), or a
+specific neurobiological risk factor (“sensory-specific account”), respectively. Resolution of this
+debate and progress in our understanding of SOR in childhood critically hinges upon how SOR
+is related to common psychiatric disorders of childhood when controlling for autistic traits,
+whether SOR provides predictive information about psychiatric illness, and whether SOR is
+associated with neural differences related to sensory processing (21).
+These questions have gone unanswered because most studies investigating SOR focus on
+autistic populations. Community studies of SOR to date do not control for autistic traits and lack
+neural measures that could elucidate the neural bases of SOR in these children (1, 3, 40–42).
+Functional MRI studies with autistic children have found that SOR is associated with differences
+in stimulus-evoked activity in sensory cortex (43–45) and in the functional connectivity (FC) of
+sensorimotor cortex and amygdala (46, 47). These results from autism, paired with success using
+FC to predict cognitive traits in the general population (48–50), suggest that FC is a promising
+imaging modality to study in relation to SOR.
+Existing community studies of SOR also include sample sizes ranging from 50 to
+approximately 1,000 (1, 3, 40–42). Due to sampling variability, smaller datasets tend to produce
+4
+imprecise risk estimates relative to true population parameters and provide insufficient statistical
+power to discern effects with multivariate models including multiple covariates (51, 52). The
+current study leverages existing data from the Adolescent Brain Cognitive DevelopmentSM
+(ABCD) Study to overcome these challenges and provide the first investigation of clinical and
+neural correlates of SOR in a large (N=11,210) longitudinal community sample (53, 54). We use
+multilevel modeling with clinical covariates to specify relationships between SOR and
+psychiatric symptoms, determine whether SOR signals psychiatric risk, and identify neural
+differences associated with SOR, thereby testing predictions of conflicting accounts of SOR and
+clarifying its relevance to childhood psychopathology.
+Methods and Materials
+Participants
+Data were obtained from the ABCD Study, a multi-site, longitudinal study that collects
+behavioral, clinical, and neuroimaging data from children in the United States beginning at 9 and
+10 years of age. Participants were recruited primarily through schools using a selection process
+designed to maximize sample representativeness and minimize selection biases (55). Children
+who met diagnostic criteria for ASD were excluded if they required special-needs schooling.
+Data included the baseline (Y0), year 1 (Y1), and year 2 (Y2) timepoints. All present analyses
+were limited to the 11,210 children with available SOR measures. Specific sample sizes vary by
+analysis depending on data availability (see Demographic and Clinical Analysis, Table 1).
+Assessments
+Behavioral and clinical measures were drawn from parent- and self-report instruments
+included among the ABCD assessment battery (53).
+Short-Social Responsiveness Scale (S-SRS). The S-SRS is an 11-item abbreviated
+parent-report instrument derived from the Social Responsiveness Scale 2nd edition (SRS-2) to
+measure ASD symptoms (56). It was administered at Y1 when participants were 10 to 11 years
+old. The following item was used to identify SOR: Seems overly sensitive to sounds, textures, or
+smells. Parents responded with Not true (“1”), Sometimes True (“2”), Often True (“3”), or
+Almost Always True (“4”). Three SOR groups were derived to reflect the relative frequency of
+SOR behaviors according to parent report: no SOR (“1”; not overly sensitive), mild SOR (“2”;
+occasionally overly sensitive), and severe SOR (“3” or “4”; frequently overly sensitive). The
+remaining items were separated into six social communication impairment (SCI) items and four
+restricted, repetitive behavior (RRB) items, as identified by prior factor analysis of SRS-2 items
+(57). Total SCI and RRB scores were computed as the sum of ratings for SCI and RRB items,
+respectively.
+Child Behavior Checklist (CBCL). The CBCL/6-18 is a parent-report measure comprised
+of items scored on a 3-point Likert scale that assesses frequency of behaviors indicative of
+psychopathology and atypical development in children ages 6 to 18 years (58). Internalizing and
+externalizing problem raw scores were used as dimensional measures of internalizing and
+externalizing symptoms. The depressive problems, anxiety problems, attention
+deficit/hyperactivity problems, oppositional defiant problems, conduct problems, and obsessivecompulsive problems raw scores were analyzed as dimensional measures of disorder-specific
+symptoms. Raw scores were used for all statistical analyses, allowing us to model change in
+these metrics over time. T-scores were only used to summarize and illustrate symptoms by SOR
+group relative to approximate cutoffs for scores in the borderline clinical (65£ t<70) or clinical
+(t‡ 70) range.
+Prodromal Questionnaire-Brief Child Version (PQ-BC). PQ-BC is a 21-item self-report
+6
+questionnaire assessing psychotic-like experiences administered annually to participants in the
+ABCD study (59). The prodromal psychosis score (sum of endorsed items) was used as a
+dimensional measure of prodromal psychosis symptoms at Y1 and Y2.
+Demographic and Clinical Analysis
+We used a multilevel modeling (MLM) approach to examine how SOR group is
+associated with variables of interest. Linear mixed-effects models were fitted to assess
+relationships between the multinomial predictor SOR group (modeled as a multinomial with
+groups no, mild, and severe SOR) and dichotomous or continuous demographic or clinical
+outcome variables. All models included random effects for family nested within data collection
+site and included sex, economic disadvantage, and Y1 age in months as either fixed-effects
+covariates or outcome variables. MLMs were fitted using PROC GLIMMIX with a logit link
+function for dichotomous outcomes and PROC MIXED for continuous outcomes in SAS version
+9.4 statistical software (SAS Institute Inc.). FDR-corrected p-values were computed using the
+Benjamini-Hochberg method (60) to preserve an overall Type I error rate of a =.05 across sets of
+related models (see Supplemental Information). Associations between SOR group and
+demographic variables were tested using models with sex, economic disadvantage, and age in
+months as outcome variables (N=11,199). Associations between SOR group and autistic traits
+were assessed using models with SCI and RRB scores as outcome variables (N=11,199).
+Associations between SOR group and concurrent psychiatric symptoms were evaluated
+for symptoms of depression, anxiety disorders, obsessive-compulsive disorder (OCD), attentiondeficit/hyperactivity disorder (ADHD), oppositional defiant disorder (ODD) and conduct
+disorder (CD) (from Y1 CBCL; N=11,194) and prodromal psychosis (from Y1 PQ-BC;
+N=11,199) using independent models. To assess the specificity of associations between mild or
+7
+severe SOR and concurrent psychiatric symptoms, we additionally fitted two models with SOR
+group as a dichotomous outcome variable: no versus mild SOR (N=10,538: n=9,150 no
+SOR/1,388 mild SOR) and no versus severe SOR (N=9,806: n=9,150 no SOR/656 severe SOR);
+Y1 measures of depression, anxiety disorders, OCD, ADHD, ODD, CD, and prodromal
+psychosis symptoms were simultaneously entered as predictors. To test whether SOR predicts
+subsequent changes in psychiatric symptoms one year later, models were fitted with Y2
+depression, anxiety disorders, OCD, ADHD, ODD, CD, and prodromal psychosis symptoms
+(N=7,894) as outcome variables and the corresponding Y1 symptom measure, along with other
+Y1 internalizing and externalizing symptoms, as covariates (See Table S1).
+Inclusion of Autistic Trait Covariates
+Selection of appropriate covariates is necessarily guided by researchers’ understanding of
+the constructs in question. Given existing debate regarding whether SOR should be conceived as
+a behavioral outcome of psychopathology, a feature of subthreshold autism, or a risk factor for
+psychiatric illness, we adopted an incremental approach to the inclusion of ASD covariates. To
+assess the specificity of associations between SOR and psychopathology over and above other
+autistic traits, we incrementally tested survival of significant effects with inclusion of
+increasingly related covariate measures, applying FDR correction at each interim step. Prior
+studies of autistic traits grouped SOR with RRB (57, 61, 62), therefore we covaried for SCI
+before RRB in this incremental approach. Models were initially fitted as described above. Where
+significant effects were found after FDR correction, models were refitted to include SCI; where
+significant effects persisted after FDR correction, models were refitted to additionally include
+RRB. This approach provides added transparency and information about individual associations.
+Imaging Acquisition and Preprocessing
+8
+Resting-state functional MRI (rs-fMRI) data were collected with 3T scanners across
+multiple ABCD sites at Y0 and Y2. Detailed descriptions of the protocol have been published
+elsewhere (see (54)). Briefly, three to four 5-minute runs of rs-fMRI were collected during each
+scan session, with slices acquired in the axial plane. We used ABCD study recommendations for
+data quality control (See Supplemental Information). To maximize SOR group differences in
+service of identifying neural correlates, FC analyses were limited to children in the no and severe
+SOR groups. Following exclusion, we retained 7,779 children (n=7,313 no SOR/464 severe
+SOR) for Y0 exploratory analysis and 5,117 children (n=4,819 no SOR/298 severe SOR) for Y2
+a priori analysis. Cortical parcels were derived and assigned to one of 13 functional networks
+according to the Gordon parcellation scheme (63), whereas subcortical regions-of-interest were
+identified with atlas-based segmentation (64). Mean pairwise blood-oxygenation level dependent
+(BOLD) signal correlations between pairs of cortical parcels or between cortical parcels and
+subcortical regions were computed, Fisher transformed, and averaged by cortical network.
+Analysis of Functional Connectivity
+Linear mixed-effects models were used to determine how SOR group is associated with
+FC between brain network/structure pairs while accounting for variance introduced by scanners
+at different ABCD sites. We analyzed Y0 data in an exploratory fashion to identify FC pairs of
+interest that were then subjected to a priori testing in the separate, Y2 dataset. We fitted two
+MLM models separately for each FC pair: one with and one without Y0 CBCL internalizing and
+externalizing raw scores included as covariates (See Supplemental Information). To ensure both
+the face validity and specificity of FC-SOR association results, FC pairs were only selected for a
+priori testing if FC-SOR associations were statistically significant in both models. The resulting
+FC pairs of interest and analytic plan for a priori testing in the Y2 dataset were preregistered
+9
+(https://osf.io/bzpa4) prior to data analysis. A priori testing similarly entailed two MLM models
+per FC pair, one with and one without Y2 internalizing and externalizing covariates, and required
+statistical significance in both models. Exploratory Y0 analyses and preregistered analyses were
+carried out using the nlme package (65) available for R (66). Y2 FC pairs significantly associated
+with SOR in the preregistered analyses were subjected to more stringent post hoc testing with
+models including family, sex, age, economic disadvantage, and autistic traits (see Supplemental
+Information). Post hoc MLMs were fitted using PROC GLIMMIX with a logit link function for
+dichotomous outcomes in SAS version 9.4 statistical software (SAS Institute Inc.).
+Results
+SOR results
+Most participants (82%; n=9,163) fell within the no SOR group. An additional 12%
+(n=1,390) made up the mild SOR group and 6% (n=657) comprised the severe SOR group.
+Although children with severe or mild SOR together comprised only 18% of the Y1 sample, they
+constituted 65% and 52% of children with Y1 CBCL t-scores in the clinical range (t‡ 70) for
+internalizing and externalizing behaviors, respectively (See Table 2). Symptom measures by
+group are summarized in Figure 1, Table 3, and Table S2.
+Children with either severe or mild SOR were more likely than those without SOR to be
+male (ps<.0001; OR=1.81 95% CI[1.50–2.20] and OR=1.38 95% CI[1.21–1.58], respectively)
+and children with severe SOR were more likely to be male than those with mild SOR (p=.04;
+OR=1.31 95% CI[1.05–1.64]. Relative to no SOR, severe SOR was also positively associated
+with economic disadvantage (p=.04, OR=2.61 95% CI[1.23–5.52]). Age at time of SOR measure
+was not significantly associated with SOR (ps‡ .14).
+Concurrent clinical results
+SOR was associated with higher autism trait scores (SCI and RRB) in all pairwise group
+comparisons (ps<.0001), indicating a stepwise function across the three groups
+(none<mild<severe). Hereafter, results are reported from models that include both SCI and RRB
+scores as covariates (see Supplemental Information for comprehensive results). Analysis of
+CBCL disorder-specific scores revealed similar stepwise associations between increasing SOR
+severity and concurrent symptoms of depression (ps£ .0005), anxiety disorders (ps£ .003), and
+OCD (ps£ .0006) (See Table S3). Mild and severe SOR were significantly associated with greater
+ADHD symptoms relative to the no SOR group (ps£ .001) but did not significantly differ from
+one another (p=.35). Interestingly, mild SOR was associated with greater ODD symptoms
+relative to both no and severe SOR (ps£ .02), which did not significantly differ from one another
+(p=.65). Moreover, severe SOR was negatively associated with CD symptoms relative to no
+SOR (p<.0001). No associations between SOR and psychosis symptoms survived inclusion of
+autism trait covariates.
+In models testing the specificity of associations between SOR and psychiatric symptoms,
+both mild and severe SOR were positively associated with symptoms of anxiety disorders
+(ps<.0001) and depression (ps<.05) and negatively associated with symptoms of CD (ps<.0001)
+(See Table S4). Mild SOR was also positively associated with ODD symptoms (p=.02).
+Longitudinal clinical results
+Relative to no SOR, both mild (p<.0001) and severe (p=.04) SOR positively predicted
+symptoms of anxiety disorders one year later, controlling for concurrent psychiatric symptoms
+and autistic traits (See Table S5). Mild SOR predicted subsequent symptoms of ADHD (p=.01)
+relative to no SOR, whereas severe SOR predicted increases in psychosis symptoms relative to
+both no SOR (p=.049) and mild SOR (p=.03). No significant associations between SOR and
+11
+subsequent depression, OCD, ODD, and CD symptoms survived inclusion of autism trait
+covariates.
+Functional Connectivity Results
+We used an exploratory approach to identify FC pairs associated with severe SOR in the
+Y0 rs-fMRI dataset. Of the 161 FC pairs tested, 21 met selection criteria (see Table S6) and were
+preregistered for independent testing in the Y2 dataset, of which 17 met preregistered validation
+criteria. Of these, 15 survived more stringent post hoc analyses that included sex, economic
+disadvantage, age, internalizing and externalizing symptoms, and autistic traits as covariates (see
+Figure 2; Table S7).
+Among cortico-cortical FC pairs, severe SOR was associated with reduced FC within the
+sensorimotor hand network and between sensorimotor hand and mouth networks. It was also
+associated with stronger sensorimotor hand-salience FC and within ventral attention network FC.
+Among identified cortico-subcortical FC pairs, nearly all exhibited a positive relationship with
+SOR, reflecting greater FC in children with severe SOR. This included increased FC between the
+cingulo-opercular network and the right and left amygdalae, between the sensorimotor hand
+network and several subcortical structures (i.e., right hippocampus, left cerebellum, right
+caudate), and between the right and/or left hippocampus and the cingulo-opercular, sensorimotor
+mouth, and visual networks. A notable exception is that children with severe SOR exhibited
+reduced FC between sensorimotor hand network and left hippocampus in both datasets.
+Discussion
+This work, which used a sample roughly ten times larger than existing community studies
+of childhood SOR, provides new insights into the prevalence, clinical relevance, and neural bases
+of SOR in late childhood. Results indicate that SOR affects 18% of children overall, yet these
+12
+individuals make up 57% of children with psychiatric symptoms in the clinical range. Both mild
+and severe SOR were significantly associated with greater psychiatric symptom burden and
+predicted subsequent increases in symptoms of anxiety disorders and other specific psychiatric
+conditions (i.e., ADHD and prodromal psychosis for mild and severe SOR, respectively) when
+controlling for concurrent symptoms. Analyses of network-level FC identified reliable FC
+differences associated with severe SOR across scans collected two years apart. Of these
+identified differences, more than half constitute altered FC of sensorimotor networks that support
+processing of tactile information.
+In this community sample that excluded children with ASD requiring special schooling,
+18% of children were identified as exhibiting SOR. This rate is similar to those from several
+smaller community samples conducted with younger children, which ranged from 14.5% to
+21.2% (1, 3, 4, 6). Although most existing studies with smaller community samples found no
+significant effect of sex on SOR in children or adults (1, 4, 6, 29, 30, 67), the current study
+revealed a small but significant effect of sex, such that sex ratios of children with SOR were
+disproportionately male-skewed. Prior studies have also found that SOR is positively associated
+with other known early-life risk factors such as exposure to poverty and premature birth (1, 2,
+68). Here, we found that severe SOR disproportionately affects children from families facing
+economic hardship, implicating a role for environmental factors.
+The current results can inform the debate over SOR as a construct and its relation to
+psychiatric conditions. Notably, findings are not consistent with either the dysregulation account
+or the autism account. Whereas emotion dysregulation is associated with virtually all forms of
+psychopathology (24), the current study demonstrated differential associations between SOR and
+psychiatric symptoms, including positive associations with symptoms of certain disorders (i.e.,
+13
+anxiety disorders) and negative associations with others (i.e., conduct disorder). Although we
+found large differences in autistic traits between SOR groups, SOR remained significantly
+associated with psychiatric symptoms after controlling for autistic traits. In addition, SOR
+predicted increases in anxiety symptoms when controlling for both psychiatric symptoms and
+autistic traits. Taken together, these results provide strong support for a sensory-specific account.
+Although many studies have sought to characterize FC differences in autistic children or
+children with psychiatric conditions relative to typically developing controls, few have
+investigated FC differences related specifically to SOR. Analyses in the current study identified
+15 network-level FC differences that were reliably associated with severe SOR across datasets
+collected two years apart and survived inclusion of covariates for autistic traits and psychiatric
+symptoms. Notably, these included reduced FC within and between sensorimotor networks in
+children with SOR, which may reflect reduced coordination among brain areas that support
+tactile processing. Analyses also highlighted increased FC between the sensorimotor hand and
+salience networks and within the ventral attention network in children with SOR. The salience
+network is believed to support direction of attention toward behaviorally relevant stimuli (69),
+whereas the ventral attention network is thought to promote automatic, stimulus-driven orienting
+of attention (70). Both enhanced salience-sensorimotor FC and enhanced FC within the ventral
+attention network might promote the atypical allocation of attention toward innocuous or
+irrelevant sensory stimuli that characterizes SOR.
+Analysis of FC between cortical networks and subcortical structures identified 11 FC
+differences associated with SOR, of which nearly all exhibited enhanced FC in children with
+severe SOR. Eight of these included either the sensorimotor hand network, which supports tactile
+processing, or the cingulo-opercular network, which is believed to support conflict or error
+14
+detection and task set maintenance (71, 72). In particular, associations between SOR and
+increased FC of the cingulo-opercular network and bilateral amygdalae might promote atypical
+error signaling and “not just-right” sensory experiences (73). In addition, five of the identified
+FC pairs associated with SOR were between right or left hippocampi and sensory networks. In
+light of evidence that the hippocampus supports sensory prediction and modulation of activity in
+sensory cortex based on past experience (74, 75), atypical hippocampal-sensory FC might impair
+adaptive learning and modulation of sensory processing. This possibility converges with an
+existing proposal that atypical sensory prediction causes SOR in autism (76).
+Overall, the results of the FC analyses implicate neural differences relevant for sensory
+processing, sensory prediction, salience attribution, and sensory alerting. Although we cannot
+draw conclusions about cognitive processes based on neural activation (77), the preponderance
+of identified FC differences related to sensory processing is consistent with a sensory-specific
+account of SOR. The many identified FC differences associated with SOR may tend to co-occur
+within individuals or may represent independent factors that predispose children to experience
+SOR. If the latter is true, there may be subtypes of SOR associated with specific neural and
+cognitive substrates. Among sensory networks, the results specifically highlighted the
+sensorimotor hand network. This may reflect the wording of our SOR measure (i.e, sounds,
+textures, and smells), the fact that SOR is most common in the tactile sensory domain (13), or the
+possibility that scanner noise limited participation or scan tolerance in children with auditory
+SOR (see below).
+Although the current study offers new insights, they must be interpreted in the context of
+its limitations. While there is no gold-standard measure of SOR, the measure used in the current
+study derives from a single Likert-scale item assessing parents’ judgments about the frequency
+of SOR behaviors based on observations of their child over time, with greater reported frequency
+interpreted as greater severity for designating SOR groups. This measure has not been compared
+to existing multi-item measures, making its relation to these measures and their severity
+designations unknown. Likewise, autistic traits were assessed using an abbreviated scale
+comprised of items from a validated instrument but has not been empirically compared with
+established full-length ASD assessments or independently analyzed to derive SCI and RRB
+subscores. Additional work is needed to advance the development and validation of specific SOR
+measures, to determine how this single-item measure relates to multi-item measures under
+development such as the Sensory Processing 3-Dimensions SOR checklist (78) and whether the
+current results replicate in studies using multi-item instruments. Moreover, future studies using
+validated full-length ASD assessments with established SCI and RRB subscales are needed to
+confirm and extend the current results. Another limitation arises from our conservative approach
+to identifying FC differences associated with SOR across two timepoints. Although this
+approach should improve the replicability of our findings, it prevents us from characterizing
+changes in FC-SOR associations over time. Finally, the ABCD study is not specifically designed
+to recruit, test, and scan children with SOR. Children with auditory SOR might have declined to
+participate or dropped out prematurely because of discomfort from repetitive scanner noise and
+therefore may be underrepresented in this sample.
+Despite its limitations, the current study demonstrates that SOR is common in late
+childhood, is found in most children with elevated psychiatric symptoms, provides unique
+information about psychiatric risk, and is associated with differences in brain networks that
+subserve tactile processing. These results support a sensory-specific account and implicate a
+neural basis for sensory differences in affected children, highlighting candidate neurocognitive
+16
+targets for therapeutic intervention. Taken together, the findings suggest that SOR is a clinically
+relevant marker for childhood psychiatric illness warranting greater attention from researchers
+and clinicians alike.
+Acknowledgments
+Data used in the preparation of this article were obtained from the Adolescent Brain Cognitive
+DevelopmentSM (ABCD) Study (https://abcdstudy.org), held in the NIMH Data Archive (NDA).
+This is a multisite, longitudinal study designed to recruit more than 10,000 children age 9-10 and
+follow them over 10 years into early adulthood. The ABCD Study® is supported by the National
+Institutes of Health and additional federal partners under award numbers U01DA041048,
+U01DA050989, U01DA051016, U01DA041022, U01DA051018, U01DA051037,
+U01DA050987, U01DA041174, U01DA041106, U01DA041117, U01DA041028,
+U01DA041134, U01DA050988, U01DA051039, U01DA041156, U01DA041025,
+U01DA041120, U01DA051038, U01DA041148, U01DA041093, U01DA041089,
+U24DA041123, U24DA041147. A full list of supporters is available
+at https://abcdstudy.org/federal-partners.html. A listing of participating sites and a complete
+listing of the study investigators can be found at https://abcdstudy.org/consortium_members/.
+ABCD consortium investigators designed and implemented the study and/or provided data but
+did not necessarily participate in the analysis or writing of this report. This manuscript reflects
+the views of the authors and may not reflect the opinions or views of the NIH or ABCD
+consortium investigators.
+17
+The ABCD data repository grows and changes over time. The ABCD data used in this report
+came from https://dx.doi.org/10.15154/1520591 and https://dx.doi.org/10.15154/1523041. DOIs
+can be found at https://nda.nih.gov/abcd/study-information.
+Disclosures
+All authors report no biomedical financial interests or potential conflicts of interest.
+Funding
+This work was supported by the National Institute of Mental Health (T32 training grant number
+MH014677-40 to R.F.S., PI: Rice; T32 training grant number MH100019-05 to C.P.H., PIs: Luby
+and Barch; K23 MH127305-01 PI: C.P.H.)
+18
+References
+1. A. Ben-Sasson, A. S. Carter, M. J. Briggs-Gowan, Sensory Over-Responsivity in
+Elementary School: Prevalence and Social-Emotional Correlates. J Abnorm Child Psychol.
+37, 705–716 (2009).
+2. A. Ben-Sasson, A. S. Carter, M. J. Briggs-Gowan, The Development of Sensory Overresponsivity From Infancy to Elementary School. J Abnorm Child Psychol. 38, 1193–1202
+(2010).
+3. A. S. Carter, A. Ben-Sasson, M. J. Briggs-Gowan, Sensory Over-Responsivity,
+Psychopathology, and Family Impairment in School-Aged Children. Journal of the
+American Academy of Child & Adolescent Psychiatry. 50, 1210–1219 (2011).
+4. C. Van Hulle, K. Lemery-Chalfant, H. H. Goldsmith, Trajectories of Sensory OverResponsivity from Early to Middle Childhood: Birth and Temperament Risk Factors. PLoS
+ONE. 10, e0129968 (2015).
+5. S. Rajaei, M. Kalantari, Z. P. Azari, S. M. Tabatabaee, W. Dunn, Sensory Processing
+Patterns and Sleep Quality in Primary School Children. Iran J Child Neurol. 14, 12 (2020).
+6. K. L. H. Carpenter, G. T. Baranek, W. E. Copeland, S. Compton, N. Zucker, G. Dawson, H.
+L. Egger, Sensory Over-Responsivity: An Early Risk Factor for Anxiety and Behavioral
+Challenges in Young Children. J Abnorm Child Psychol. 47, 1075–1088 (2019).
+7. American Psychiatric Association, Diagnostic and Statistical Manual of Mental Disorders,
+5th Edition (American Psychiatric Association, Washington, DC, 2013).
+8. A. Ben-Sasson, L. Hen, R. Fluss, S. A. Cermak, B. Engel-Yeger, E. Gal, A Meta-Analysis
+of Sensory Modulation Symptoms in Individuals with Autism Spectrum Disorders. J
+Autism Dev Disord. 39, 1–11 (2009).
+9. A. Ben-Sasson, E. Gal, R. Fluss, N. Katz-Zetler, S. A. Cermak, Update of a Meta-analysis
+of Sensory Symptoms in ASD: A New Decade of Research. J Autism Dev Disord. 49,
+4974–4996 (2019).
+10. T. B. Carson, M. J. Valente, B. J. Wilkes, L. Richard, Brief Report: Prevalence and Severity
+of Auditory Sensory Over-Responsivity in Autism as Reported by Parents and Caregivers. J
+Autism Dev Disord (2021), doi:10.1007/s10803-021-04991-0.
+11. G. T. Baranek, B. A. Boyd, M. D. Poe, F. J. David, L. R. Watson, Hyperresponsive Sensory
+Patterns in Young Children With Autism, Developmental Delay, and Typical Development.
+Am J Ment Retard. 112, 233–245 (2007).
+12. M. Heald, D. Adams, C. Oliver, Profiles of atypical sensory processing in Angelman,
+Cornelia de Lange and Fragile X syndromes. Journal of Intellectual Disability Research.
+64, 117–130 (2020).
+19
+13. C. A. Conelea, A. C. Carter, J. B. Freeman, Sensory Over-Responsivity in a Sample of
+Children Seeking Treatment for Anxiety. Journal of Developmental & Behavioral
+Pediatrics. 35, 510–521 (2014).
+14. A. B. Lewin, M. S. Wu, T. K. Murphy, E. A. Storch, Sensory Over-Responsivity in
+Pediatric Obsessive Compulsive Disorder. J Psychopathol Behav Assess. 37, 134–143
+(2015).
+15. C. A. Van Hulle, K. Esbensen, H. H. Goldsmith, Co-occurrence of Sensory
+Overresponsivity with Obsessive-Compulsive Symptoms in Childhood and Early
+Adolescence. J Dev Behav Pediatr. 40, 377–382 (2019).
+16. T. Y. Podoly, A. Ben-Sasson, Sensory Habituation as a Shared Mechanism for Sensory
+Over-Responsivity and Obsessive–Compulsive Symptoms. Front. Integr. Neurosci. 14, 17
+(2020).
+17. R. Dar, D. T. Kahn, R. Carmeli, The relationship between sensory processing, childhood
+rituals and obsessive–compulsive symptoms. Journal of Behavior Therapy and
+Experimental Psychiatry. 43, 679–684 (2012).
+18. A. Ben-Sasson, T. Y. Podoly, Sensory over responsivity and obsessive compulsive
+symptoms: A cluster analysis. Comprehensive Psychiatry. 73, 151–159 (2017).
+19. A. Ben-Sasson, T. W. Soto, A. E. Heberle, A. S. Carter, M. J. Briggs-Gowan, Early and
+Concurrent Features of ADHD and Sensory Over-Responsivity Symptom Clusters. J Atten
+Disord. 21, 835–845 (2017).
+20. D. Isaacs, A. P. Key, C. J. Cascio, A. C. Conley, H. C. Walker, M. T. Wallace, D. O.
+Claassen, Sensory Hypersensitivity Severity and Association with Obsessive-Compulsive
+Symptoms in Adults with Tic Disorder. NDT. Volume 16, 2591–2601 (2020).
+21. Section on Complementary and Integrative Medicine, Council on Children with
+Disabilities, Sensory Integration Therapies for Children With Developmental and
+Behavioral Disorders. Pediatrics. 129, 1186–1189 (2012).
+22. L. J. Miller, M. E. Anzalone, S. J. Lane, S. A. Cermak, E. T. Osten, Concept Evolution in
+Sensory Integration: A Proposed Nosology for Diagnosis. The American Journal of
+Occupational Therapy. 61, 135–140 (2007).
+23. K. A. McLaughlin, M. L. Hatzenbuehler, D. S. Mennin, S. Nolen-Hoeksema, Emotion
+dysregulation and adolescent psychopathology: A prospective study. Behaviour Research
+and Therapy. 49, 544–554 (2011).
+24. T. P. Beauchaine, Future Directions in Emotion Dysregulation and Youth Psychopathology.
+Journal of Clinical Child & Adolescent Psychology. 44, 875–896 (2015).
+25. T. P. Beauchaine, D. Cicchetti, Emotion dysregulation and emerging psychopathology: A
+transdiagnostic, transdisciplinary perspective. Dev Psychopathol. 31, 799–804 (2019).
+26. K. Brindle, R. Moulding, K. Bakker, M. Nedeljkovic, Is the relationship between sensory‐
+processing sensitivity and negative affect mediated by emotional regulation? Australian
+Journal of Psychology. 67, 214–221 (2015).
+27. A. C. Samson, J. M. Phillips, K. J. Parker, S. Shah, J. J. Gross, A. Y. Hardan, Emotion
+Dysregulation and the Core Features of Autism Spectrum Disorder. J Autism Dev Disord.
+44, 1766–1772 (2014).
+28. J. N. Constantino, R. D. Todd, Autistic Traits in the General Population: A Twin Study.
+Arch Gen Psychiatry. 60, 524 (2003).
+29. A. E. Robertson, D. R. Simmons, The Relationship between Sensory Sensitivity and
+Autistic Traits in the General Population. J Autism Dev Disord. 43, 775–784 (2013).
+30. J. Horder, C. E. Wilson, M. A. Mendez, D. G. Murphy, Autistic Traits and Abnormal
+Sensory Experiences in Adults. J Autism Dev Disord. 44, 1461–1469 (2014).
+31. O. T. Leyfer, S. E. Folstein, S. Bacalman, N. O. Davis, E. Dinh, J. Morgan, H. TagerFlusberg, J. E. Lainhart, Comorbid Psychiatric Disorders in Children with Autism:
+Interview Development and Rates of Disorders. J Autism Dev Disord. 36, 849–861 (2006).
+32. D. S. Pine, A. E. Guyer, M. Goldwin, K. A. Towbin, E. Leibenluft, Autism Spectrum
+Disorder Scale Scores in Pediatric Mood and Anxiety Disorders. Journal of the American
+Academy of Child & Adolescent Psychiatry. 47, 652–661 (2008).
+33. V. Postorino, C. M. Kerns, G. Vivanti, J. Bradshaw, M. Siracusano, L. Mazzone, Anxiety
+Disorders and Obsessive-Compulsive Disorder in Individuals with Autism Spectrum
+Disorder. Curr Psychiatry Rep. 19, 92 (2017).
+34. E. Stewart, M. K. Cancilliere, J. Freeman, B. Wellen, A. Garcia, J. Sapyta, M. Franklin,
+Elevated Autism Spectrum Disorder Traits in Young Children with OCD. Child Psychiatry
+Hum Dev. 47, 993–1001 (2016).
+35. T. W. Arildskov, D. R. M. A. Højgaard, G. Skarphedinsson, P. H. Thomsen, T. Ivarsson, B.
+Weidle, K. H. Melin, K. A. Hybel, Subclinical autism spectrum symptoms in pediatric
+obsessive–compulsive disorder. Eur Child Adolesc Psychiatry. 25, 711–723 (2016).
+36. S. A. Green, A. Ben-Sasson, T. W. Soto, A. S. Carter, Anxiety and Sensory OverResponsivity in Toddlers with Autism Spectrum Disorders: Bidirectional Effects Across
+Time. J Autism Dev Disord. 42, 1112–1119 (2012).
+37. P. L. Davies, W. J. Gavin, Validating the Diagnosis of Sensory Processing Disorders Using
+EEG Technology. American Journal of Occupational Therapy. 61, 176–189 (2007).
+38. S. A. Green, A. Ben-Sasson, Anxiety Disorders and Sensory Over-Responsivity in Children
+with Autism Spectrum Disorders: Is There a Causal Relationship? J Autism Dev Disord. 40,
+1495–1504 (2010).
+21
+39. T. Bar-Shalita, S. A. Cermak, Atypical Sensory Modulation and Psychological Distress in
+the General Population. Am J Occup Ther. 70, 7004250010p1 (2016).
+40. E. E. Dean, L. Little, S. Tomchek, W. Dunn, Sensory Processing in the General Population:
+Adaptability, Resiliency, and Challenging Behavior. Am J Occup Ther. 72, 7201195060p1
+(2017).
+41. L. M. Little, E. Dean, S. D. Tomchek, W. Dunn, Classifying sensory profiles of children in
+the general population: Classifying sensory profiles of children. Child: Care, Health and
+Development. 43, 81–88 (2017).
+42. H. H. Goldsmith, C. A. Van Hulle, C. L. Arneson, J. E. Schreiber, M. A. Gernsbacher, A
+Population-Based Twin Study of Parentally Reported Tactile and Auditory Defensiveness
+in Young Children. J Abnorm Child Psychol. 34, 378–392 (2006).
+43. S. A. Green, L. Hernandez, N. Tottenham, K. Krasileva, S. Y. Bookheimer, M. Dapretto,
+Neurobiology of Sensory Overresponsivity in Youth With Autism Spectrum Disorders.
+JAMA Psychiatry. 72, 778 (2015).
+44. S. A. Green, L. Hernandez, K. E. Lawrence, J. Liu, T. Tsang, J. Yeargin, K. Cummings, E.
+Laugeson, M. Dapretto, S. Y. Bookheimer, Distinct Patterns of Neural Habituation and
+Generalization in Children and Adolescents With Autism With Low and High Sensory
+Overresponsivity. AJP. 176, 1010–1020 (2019).
+45. S. A. Green, J. D. Rudie, N. L. Colich, J. J. Wood, D. Shirinyan, L. Hernandez, N.
+Tottenham, M. Dapretto, S. Y. Bookheimer, Overreactive Brain Responses to Sensory
+Stimuli in Youth With Autism Spectrum Disorders. Journal of the American Academy of
+Child & Adolescent Psychiatry. 52, 1158–1172 (2013).
+46. S. A. Green, L. Hernandez, S. Y. Bookheimer, M. Dapretto, Salience Network Connectivity
+in Autism Is Related to Brain and Behavioral Markers of Sensory Overresponsivity.
+Journal of the American Academy of Child & Adolescent Psychiatry. 55, 618-626.e1
+(2016).
+47. K. K. Cummings, K. E. Lawrence, L. M. Hernandez, E. T. Wood, S. Y. Bookheimer, M.
+Dapretto, S. A. Green, Sex Differences in Salience Network Connectivity and its
+Relationship to Sensory Over‐Responsivity in Youth with Autism Spectrum Disorder.
+Autism Research. 13, 1489–1500 (2020).
+48. M. D. Rosenberg, E. S. Finn, D. Scheinost, X. Papademetris, X. Shen, R. T. Constable, M.
+M. Chun, A neuromarker of sustained attention from whole-brain functional connectivity.
+Nat Neurosci. 19, 165–171 (2016).
+49. W.-T. Hsu, M. D. Rosenberg, D. Scheinost, R. T. Constable, M. M. Chun, Resting-state
+functional connectivity predicts neuroticism and extraversion in novel individuals. Social
+Cognitive and Affective Neuroscience. 13, 224–232 (2018).
+22
+50. A. Baldassarre, C. M. Lewis, G. Committeri, A. Z. Snyder, G. L. Romani, M. Corbetta,
+Individual variability in functional connectivity predicts performance of a perceptual task.
+Proceedings of the National Academy of Sciences. 109, 3516–3521 (2012).
+51. S. Lemeshow, D. W. Hosmer, J. Klar, Sample size requirements for studies estimating odds
+ratios or relative risks. Statist. Med. 7, 759–764 (1988).
+52. K. S. Button, J. P. A. Ioannidis, C. Mokrysz, B. A. Nosek, J. Flint, E. S. J. Robinson, M. R.
+Munafò, Power failure: why small sample size undermines the reliability of neuroscience.
+Nat Rev Neurosci. 14, 365–376 (2013).
+53. D. M. Barch, M. D. Albaugh, S. Avenevoli, L. Chang, D. B. Clark, M. D. Glantz, J. J.
+Hudziak, T. L. Jernigan, S. F. Tapert, D. Yurgelun-Todd, N. Alia-Klein, A. S. Potter, M. P.
+Paulus, D. Prouty, R. A. Zucker, K. J. Sher, Demographic, physical, and mental health
+assessments in the adolescent brain and cognitive development study: Rationale and
+description. Developmental Cognitive Neuroscience. 32, 55–66 (2018).
+54. B. J. Casey, The Adolescent Brain Cognitive Development (ABCD) study: Imaging
+acquisition across 21 sites. Developmental Cognitive Neuroscience, 12 (2018).
+55. H. Garavan, H. Bartsch, K. Conway, A. Decastro, R. Z. Goldstein, S. Heeringa, T. Jernigan,
+A. Potter, W. Thompson, D. Zahs, Recruiting the ABCD sample: Design considerations and
+procedures. Developmental Cognitive Neuroscience. 32, 16–22 (2018).
+56. J. N. Constantino, C. P. Gruber, Social Responsiveness Scale-Second Edition (SRS-2)
+(Western Psychological Services, Torrance, CA, 2012).
+57. T. W. Frazier, K. R. Ratliff, C. Gruber, Y. Zhang, P. A. Law, J. N. Constantino,
+Confirmatory factor analytic structure and measurement invariance of quantitative autistic
+traits measured by the Social Responsiveness Scale-2. Autism. 18, 31–44 (2014).
+58. T. M. Achenbach, The Achenbach System of Empirically Based Assessment (ASEBA):
+Development, Findings, Theory and Applications. (University of Vermont Research Center
+for Children, Youth, and Families, Burlington, VT, 2009).
+59. N. R. Karcher, D. M. Barch, S. Avenevoli, M. Savill, R. S. Huber, T. J. Simon, I. N.
+Leckliter, K. J. Sher, R. L. Loewy, Assessment of the Prodromal Questionnaire–Brief Child
+Version for Measurement of Self-reported Psychoticlike Experiences in Childhood. JAMA
+Psychiatry. 75, 853 (2018).
+60. Y. Benjamini, Y. Hochberg, Controlling the False Discovery Rate: A Practical and
+Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society: Series B
+(Methodological). 57, 289–300 (1995).
+61. S. E. Schulz, R. A. Stevenson, Sensory hypersensitivity predicts repetitive behaviours in
+autistic and typically-developing children. Autism. 23, 1028–1041 (2019).
+23
+62. J. Shuster, A. Perry, J. Bebko, M. E. Toplak, Review of Factor Analytic Studies Examining
+Symptoms of Autism Spectrum Disorders. J Autism Dev Disord. 44, 90–110 (2014).
+63. E. M. Gordon, T. O. Laumann, B. Adeyemo, J. F. Huckins, W. M. Kelley, S. E. Petersen,
+Generation and Evaluation of a Cortical Area Parcellation from Resting-State Correlations.
+Cereb. Cortex. 26, 288–303 (2016).
+64. B. Fischl, D. H. Salat, E. Busa, M. Albert, M. Dieterich, C. Haselgrove, A. van der Kouwe,
+R. Killiany, D. Kennedy, S. Klaveness, A. Montillo, N. Makris, B. Rosen, A. M. Dale,
+Whole Brain Segmentation. Neuron. 33, 341–355 (2002).
+65. J. Pinheiro, D. Bates, S. DebRoy, D. Sarker, R Core Team, nlme; Linear and Nonlinear
+Mixed Effects Models (2021; https://CRAN.R-project.org/package=nlme.).
+66. R Core Team, R: A language and environment for statistical computing. (R Foundation for
+Statistical Computing, Vienna, Austria, 2021; https://www.R-project.org/).
+67. C. A. Van Hulle, N. L. Schmidt, H. H. Goldsmith, Is sensory over-responsivity
+distinguishable from childhood behavior problems? A phenotypic and genetic analysis:
+Sensory over-responsivity and child psychopathology. Journal of Child Psychology and
+Psychiatry. 53, 64–72 (2012).
+68. M. M. Keuler, N. L. Schmidt, C. A. Van Hulle, K. Lemery-Chalfant, H. H. Goldsmith,
+Sensory Overresponsivity: Prenatal Risk Factors and Temperamental Contributions.
+Journal of Developmental & Behavioral Pediatrics. 32, 533–541 (2011).
+69. L. Q. Uddin, Salience processing and insular cortical function and dysfunction. Nat Rev
+Neurosci. 16, 55–61 (2015).
+70. M. Corbetta, G. Patel, G. L. Shulman, The Reorienting System of the Human Brain: From
+Environment to Theory of Mind. Neuron. 58, 306–324 (2008).
+71. M. M. Botvinick, C. S. Carter, T. S. Braver, D. M. Barch, J. D. Cohen, Conflict Monitoring
+and Cognitive Control. Psychological Science. 108, 624–652 (2001).
+72. J. D. Power, S. E. Petersen, Control-related systems in the human brain. Current Opinion in
+Neurobiology. 23, 223–228 (2013).
+73. Y. A. Ferrão, R. G. Shavitt, H. Prado, L. F. Fontenelle, D. M. Malavazzi, M. A. de Mathis,
+A. G. Hounie, E. C. Miguel, M. C. do Rosário, Sensory phenomena associated with
+repetitive behaviors in obsessive-compulsive disorder: An exploratory study of 1001
+patients. Psychiatry Research. 197, 253–258 (2012).
+74. N. C. Hindy, E. W. Avery, N. B. Turk-Browne, Hippocampal-neocortical interactions
+sharpen over time for predictive actions. Nat Commun. 10, 3989 (2019).
+24
+75. P. S. B. Finnie, R. W. Komorowski, M. F. Bear, The spatiotemporal organization of
+experience dictates hippocampal involvement in primary visual cortical plasticity. Current
+Biology. 31, 3996-4008.e6 (2021).
+76. P. Sinha, M. M. Kjelgaard, T. K. Gandhi, K. Tsourides, A. L. Cardinaux, D. Pantazis, S. P.
+Diamond, R. M. Held, Autism as a disorder of prediction. Proc Natl Acad Sci USA. 111,
+15220–15225 (2014).
+77. R. Poldrack, Can cognitive processes be inferred from neuroimaging data? Trends in
+Cognitive Sciences. 10, 59–63 (2006).
+78. S. Mulligan, S. Schoen, L. Miller, A. Valdez, A. Wiggins, B. Hartford, A. Rixon, Initial
+Studies of Validity of the Sensory Processing 3-Dimensions Scale. Physical &
+Occupational Therapy In Pediatrics. 39, 94–106 (2019).
+25
+Table 1. Demographic information about the full sample. For each variable, N depends on the
+number of participants with measures for both SOR and the variable of interest. Sex categories
+reflect participant sex identified at birth.
+Demographic Variables
+Age N Mean (SD)
+Age in months at Y1 11,210 131.1 (7.7)
+Age in months at Y2 10,175 144.0 (8.0)
+Sex at birth N n (%)
+Male 11,210 5,864 (52.3%)
+Female 11,210 5,346 (47.7%)
+Socioeconomic status N n (%)
+Economic disadvantage 11,199 2,289 (20.4%)
+Pubertal stage N Mean (SD)
+Pubertal Stage at Y1 (average parent, youth report) 11,138 2.19 (.86)
+Families n
+Number of families participating 9,276
+Number of families with > 1 child participating 1,871
+Parental schooling (highest obtained) N n (%)
+Did not complete high school 11,181 523 (4.7%)
+Obtained high school degree or equivalent 11,181 998 (8.9%)
+Completed some college or obtained associate degree 11,181 2,838 (25.4%)
+Obtained bachelor’s degree 11,181 2,891 (25.9%)
+Obtained master’s degree 11,181 2,721 (24.3%)
+Obtained professional or doctoral degree 11,181 1,210 (10.8%)
+Race/ethnicity (multiple responses permitted) N n (%)
+Asian/Pacific Islander 11,193 772 (6.9%)
+Black/African American 11,193 2,269 (20.2%)
+Native American/Alaskan Native 11,193 385 (3.4%)
+White 11,193 8,437 (75.4%)
+26
+Hispanic/Latinx 11,056 2,215 (20.0%)
+27
+Table 2. The majority of sample participants with clinically significant psychiatric
+symptoms exhibit SOR. The total Y1 sample and the subsets of sample participants with Y1
+internalizing or externalizing scores in the clinical range are shown broken down by SOR group.
+Y1 CBCL T-scores for internalizing problems and externalizing problems were to identify
+symptoms in the clinical range based on the criterion T ‡ 70.
+Total Sample Children in Children in Children in
+Clinical Clinical Range Clinical Range
+Range (Externalizing) (Internalizing or
+(Internalizing) Externalizing)
+Number of Children n 11,205 384 272 556
+% (n) in No SOR Group 81.7% (9159) 34.6% (133) 48.2% (131) 43.0% (239)
+% (n) in Mild SOR Group 12.4% (1389) 33.6% (129) 26.1% (71) 29.3% (163)
+% (n) in Severe SOR Group 5.9% (657) 31.8% (122) 25.7% (70) 27.7% (154)
+% (n) in Mild or Severe SOR Group 18.3% (2046) 65.4% (251) 51.8% (141) 57.0% (317)
+28
+Table 3. Children with SOR score higher on dimensional measures of concurrent
+psychiatric symptoms and autistic traits.
+For each measure, means and standard deviations are provided by SOR group and effect sizes
+(Glass’s D ) are provided for the mild and severe SOR groups, each relative to the no SOR group.
+All measures reflect raw scores.
+Mild Glass’s D Severe Glass’s D
+Symptom/Trait Scores at Y1 No SOR
+SOR No vs Mild SOR No vs Severe
+Summary Scores Mean (SD)
+Autistic Traits 12.3 (2.7) 15.4 (4.4) 1.1 19.4 (6.4) 2.6
+Internalizing Symptoms 4.1 (4.5) 8.4 (6.6) 1.0 11.8 (8.1) 1.7
+Externalizing Symptoms 3.5 (4.9) 6.4 (6.8) 0.6 9.1 (8.4) 1.1
+Prodromal Psychosis Symptoms 1.8 (3.1) 2.3 (3.5) 0.2 2.5 (3.8) 0.2
+Specific Scores Mean (SD)
+Restricted, Repetitive Behavior 4.7 (1.2) 6.1 (2.0) 1.2 8.1 (2.9) 2.8
+Social Communication Impairment 7.7 (1.9) 9.3 (2.8) 0.8 11.3 (4.0) 1.9
+Depressive Problems 1.1 (1.7) 2.5 (2.8) 0.8 3.9 (3.5) 1.7
+Anxiety Problems 1.7 (2.1) 3.5 (2.8) 0.9 4.9 (3.5) 1.6
+Obsessive-Compulsive Problems 1.1 (1.5) 2.3 (2.2) 0.8 3.5 (2.9) 1.6
+ADHD Problems 2.0 (2.6) 3.8 (3.2) 0.7 5.4 (3.6) 1.3
+Oppositional Defiant Problems 1.5 (1.8) 2.5 (2.2) 0.6 3.3 (2.7) 1.0
+Conduct Problems 1.0 (2.0) 1.8 (2.8) 0.4 2.5 (3.4) 0.8
+29
+Figure Legends
+Figure 1. Symptom distributions reveal elevated psychopathology in children with sensory
+over-responsivity. Distribution of dimensional psychopathology scores by sensory overresponsivity (SOR) group at Y1 (ages 10 to 11). Violinplots depict distributions of dimensional
+psychopathology t-scores from the Child Behavior Checklist (CBCL) for the no SOR, mild SOR,
+and severe SOR groups. The 25th, 50th, and 75th percentiles of each group are depicted in
+horizontal black lines. Children with mild or severe SOR tend to score higher than children with
+no SOR on both A) internalizing symptoms and B) externalizing symptoms. Scores between the
+gray dotted and dashed lines are considered in the borderline clinical range, whereas scores
+above the dashed gray line are considered in the clinical range. Children with mild or severe
+SOR also tend to score higher on measures of autistic traits, specifically C) social
+communication impairment (SCI), and D) restricted, repetitive behavior (RRB).
+Figure 2. Functional connectivity pairs specifically associated with severe sensory overresponsivity. Matrices depict A) cortical network–cortical network and B) cortical network–
+subcortical structure pairs between which functional connectivity is significantly associated with
+sensory over-responsivity (SOR) status in analyses controlling for autistic traits, psychiatric
+symptoms, sex, age, economic disadvantage, family, and scanner. Positive associations with
+SOR are indicated in green. Negative associations with SOR are indicated in red with a dotted
+texture.
+30
+0 60
+1Y_erocstLCBClanretnI
+No SOR
+0 Mild SOR
+Severe SOR 2
+No SOR Mild SOR Severe SOR No SOR Mild SOR Severe SOR
+T
+elacS
+emordnyS
+gnizilanretnI
+gnizilanretxE
+80 80
+60 60
+40 40
+Mild SOR
+Severe SOR
+tnemriapmI
+noitacinummoC
+laicoS
+roivaheB
+evititepeR
+detcirtseR
+15 10
+1Y_ICS_SRSS
+1Y_BRR_SRSS
+A B
+C D
+Sensorimotor Hand
+Sensorimotor Mouth
+Auditory
+Visual
+Cingulo-Opercular
+Ventral Attention
+Salience
+Dorsal Attention
+Fronto-Parietal
+Default Mode
+Retrosplenial-Temporal
+Cingulo-Parietal
+None
+dnaH
+htuoM
+yrotiduA lausiV ralucrepO-olugniC noitnettA
+lartneV
+ecneilaS noitnettA
+lasroD
+lateiraP-otnorF edoM
+tluafeD
+laropmeT
+lainelpsorteR
+lateiraP-olugniC enoN
+Left Thalamus
+Right Thalamus
+Left Caudate
+Right Caudate
+Left Amygdala
+Right Amygdala
+Left Hippocampus
+Right Hippocampus
+Left Cerebellum
+Right Cerebellum
+ecneilaS
+A
+B

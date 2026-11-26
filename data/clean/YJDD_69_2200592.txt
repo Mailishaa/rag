@@ -1,0 +1,666 @@
+Sensory profiles, behavioral problems, and
+auditory findings in children with autism
+spectrum disorder
+Ummugulsum Gundogdu1 , Ahmet Aksoy2 and Mehtap Eroglu3
+1Department of Child and Adolescent Psychiatry, Faculty of Medicine, Marmara University, Istanbul, Turkey;
+2Department of Otorhinolaryngology, Faculty of Medicine, Nigde Omer Halisdemir University, Nigde, Turkey;
+3Department of Child and Adolescent Psychiatry, Hatay Training and Research Hospital, Hatay, Turkey
+Objective: This study examined the relationship between sensory processing (SP) differences and behavioral
+problems in children with autism spectrum disorder (ASD). We also investigated whether audiological test
+results could objectively detect auditory processing differences.
+Method: Forty-six children with ASD, ages 3–9years, were enrolled in the study. Problematic behaviors and
+sensory processing of children were assessed using scales. The otolaryngologist performed a detailed head
+and neck examination and a formal audiological examination was performed by an audiologist.
+Results: Stereotypy, hyperactivity, and irritability were related to sensation seeking. Stereotypy was also
+associated with visual processing. Touch processing differences was related to irritability and inappropriate
+speech. Lethargy was associated with auditory processing. There were no differences in SP and behavior
+problems in the children whose audiological profiles could be measured between those who passed or failed
+the test.
+Conclusion: There was an association between SP differences and behavioral problems in children with
+ASD, supporting previous studies. Audiological test results did not reveal the SP differences documented in
+the parent forms.
+Keywords:autismspectrumdisorder;sensoryprofiles;behavioralproblems;auditoryprofiles;children
+Introduction bright lights or smells (Hazen et al. 2014, Thye et al.
+Autism spectrum disorder (ASD) is characterized by 2018).
+impairments in social interaction, communication skills, The effect of SP on children’s behavior with ASD
+and repetitive and stereotyped behaviors (American has attracted increasing attention recently (Chistol et al.
+Psychiatric Association 2013). In addition to these 2018, Hazen et al. 2014, van den Boogert et al. 2021).
+symptoms, some children with ASD may also have sen- Poor SP can affect children’s social, cognitive, and sensory processing (SP) differences (Wiggins et al. 2009). sorimotor development, and supporting SP abilities can
+Atypical responses to sensory stimuli are common in affect children’s functioning (Galiana-Simal et al.
+children with ASD. They may react inappropriately or 2020). Sensory differences in children with ASD may
+excessively to sensory stimuli and respond paradoxic- negatively impact their daily lives, such as their diet,
+sleep routines, bathroom habits, and social activities,
+ally to environmental stimuli (e.g. sounds, touch,
+and impair their functionality (Thye et al. 2018).
+smells, tastes, and visual stimuli) (Jamal et al. 2021,
+Sensory processing in children with ASD is important
+Leekam et al. 2007). These atypical responses can
+in identifying the sensory and motor characteristics that
+affect arousal levels and contribute to problems with
+determine the development of personal autonomy.
+inattention, anxiety, and anger control. Examples of
+Children with ASD may have communication difficulatypical responses observed in children with ASD
+ties in social settings due to sensory challenges and
+include looking at objects out of the corner of the eye,
+adjustment difficulties due to their adherence to their
+interest in rotating objects, and preoccupation with
+routines (Jamal et al. 2021, Thye et al. 2018). In addCorrespondenceto:UmmugulsumGundogdu,DepartmentofChildand ition, their sensory sensitivities may negatively impact
+Adolescent Psychiatry, Faculty of Medicine, Marmara University,
+Istanbul,Turkey.Email:glsmgndgd2@yahoo.com their physical health and quality of life by affecting
+#TheBritishSocietyofDevelopmentalDisabilities2023
+DOI10.1080/20473869.2023.2200592 InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3 442
+Gundogduetal. Sensoryprofiles,behavioralproblems,andauditoryfindingsinchildrenwithautismspectrumdisorder
+their participation in social and physical activities 2004). Symptoms such as hypersensitivity to certain
+(Chenetal. 2009,Thye etal.2018). frequencies or types of sounds and insensitivity to
+SP involves acquiring, organizing, and responding to nearby sounds or sounds that may startle other children
+sensory information. The two essential processes of are particularly noteworthy (Chen et al. 2009). Khalfa
+sensory regulation are habituation and sensitization. et al. (2004) reported in their study that people with
+Habituation refers to a decrease in the response to a autism show symptoms of discomfort against lower
+stimulus after repeated presentations. It can also be tones of voice compared to children with typical develexplained as getting used to a situation or a stimulus opment. The children in this study had no hearing prob(Jamal et al. 2021). Habituation response is essential lems (Khalfa et al. 2004). Likewise, a large-scale study
+for individuals to adapt to their life and focus. found that 18% of children with ASD showed loud
+Sensitization is defined as a process in which repeated noise disturbance to click stimuli at intensity levels less
+intermittent exposure to a particular stimulus results in than 80 dBHL, compared to 0% of child controls
+an enhanced response to subsequent exposures (Jamal (Rosenhall et al. 1999). Terms such as hypersensitivity
+et al. 2021). In the central nervous system, systems to voices, auditory hypersensitivity, voice sensitivity,
+vary in their patterns of habituation and sensitivity phonophobia, hyperacusis, and decreased sound toler(Thye et al. 2018). These changes allow children to ance are used interchangeably in similar contexts
+modulate sensory knowledge (Jamal et al. 2021). When (Baguley 2018, Ida-Eto et al. 2017). The pathogenesis
+young children have poor modulation capacity between of auditory processing differences remains unknown
+habituation and sensitivity, they may display maladap- (Baguley2018,Ida-Eto etal. 2017).
+tive behaviors, such as overstimulation, hyperactivity, Some studies have suggested that children with autor being overly hypoactive and inattentive (Zachor and ism exhibit more aggressive behavior than their peers
+Ben-Itzchak 2014). Young children with high sensory with typical development and other developmental disthresholds (the lowest point at which a particular stimu- abilities (Hill et al. 2014, Kaat and Lecavalier 2013).
+lus causes a response in an organism) respond less or Reese showed that children with ASD may act aggrestake longer to respond to stimuli. Conversely, when sively when performing rituals or engaging in repetitive
+young children’s thresholds are low, neurons are more behaviors (Reese et al. 2005). Thus, social relationships
+easily triggered and react more frequently to environ- may deteriorate. They may face more restrictions at
+mental stimuli (Galiana-Simal et al. 2020, Thye et al. home and school. Thus, they are more likely to become
+2018).Previousstudiesstatedthatrepetitivemovements victims (Ochi et al. 2020). The stress on caregivers can
+were frequently observed in children in residential care increase, and financial and family relationships can
+and mentally disabled individuals without autism become more problematic (Fitzpatrick et al. 2016,
+(Schulz and Stevenson 2020). Stereotypical movements McStay et al. 2014). In addition to these adverse consecan be observed in individuals who are overstimulated quences, children with autism who exhibit aggressive
+and do not have the opportunity to react (Gabriels et al. behavior are more likely to be exposed to physical
+2008). Stereotypical behaviors may balance the child’s interventions (Fitzpatrick et al. 2016). Therefore, corarousal level in monotonous, annoying, or over-stimu- recting aggression in children with autism is critical for
+lating situations and may comfort the child (Schulz and both the children and caregivers (Fitzpatrick et al.
+Stevenson2020). 2016).
+In studies on auditory processing in individuals with SP differences may increase inappropriate behaviors
+ASD,findingshavebeenobtainedregardingthepercep- such as aggressive behaviors, stereotypies, and hypertionofpitch, theperceptionof ahighervoice,thedeter- activity in children (Joosten and Bundy 2010, van den
+mination of the direction of the voice, the perception of Boogert et al. 2021). In a study by Mazurek et al. on
+prosody,andthe perceptionofspeech soundwhen there children and adolescents with ASD, they found a posiis background noise (O’Connor 2012). Dawson et al. tive relationship between sensory processing differences
+(2004) examined orientation to social and nonsocial and aggressive behavior (Mazurek et al. 2013). In
+stimuli in 3–4-year-old children with ASD (Dawson another study, Gonthier et al. reported a slight positive
+et al. 2004). Social stimuli are sounds produced by the correlation between excitement-seeking behavior and
+human voice (e.g. calling the child’s name) or body aggression toward others in a sample of adults with
+(finger snapping, humming). In contrast, nonsocial ASD and severe intellectual disability (Gonthier et al.
+stimuli are mechanical sounds produced by objects, 2016). Hilton et al. (2007) reported that social impairsuch as the ringing of a telephone. Stimuli were pre- ment was positively associated with SP differences in
+sented to participants behind, in front of, or beside children with high-functioning autism (Hilton et al.
+them during play. Compared to controls, children with 2007). Baker et al. (2008) found consistent, moderate
+ASD were significantly less inclined to be attracted to to strong correlations between SP differences and the
+sounds, and the most significant differences between presence of maladaptive behaviors (Baker et al. 2008).
+groups were observed for social stimuli (Dawson et al. In particular, significant associations were found
+InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3 443
+between SP differences and parent-reported child anx- other related medical conditions. All participants whose
+iety, social interaction, communication disorders, self- age under 6 underwent Denver-II Developmental
+focus, and antisocial behaviors (Baker et al. 2008). A Screening Test. Wechsler Intelligence Scales were tried
+study by Liss et al. (2006) reported a relationship to be applied to 18 children aged 6–9years. The test
+between sensory hypersensitivity, perseveration, and could be completed with 3 children. The availability of
+hyperfocus in ASD (Liss et al. 2006). Similarly, standard intelligence measurement methods in children
+Ashburner et al. (2008) found that touch and movement with ASD is limited (Ameis et al. 2022). In children
+sensitivitiesand auditoryfiltering difficultieswere asso- with ASD, behavioral adaptation levels gain importance
+ciated with inattention, hyperactivity, oppositional in functionality instead of standard intelligence scores.
+behavior, and academic failure in children with ASD The adaptive behaviors of children with ASD can be
+(Ashburner et al. 2008). Conversely, Rogers and
+defined as the evaluation of the skills in the conceptual,
+Ozonoff (2005) found little laboratory-based evidence
+social, and practical fields that the individual can show
+for the role of SP differences in motor stereotypes often
+daily with the information received from their families
+attributed to sensory-based arousal deficits (Rogers and
+and teachers. Children with significant behavioral
+Ozonoff 2005). Sensory problems, including sensory
+adjustment problems such as self-harm were not
+over-responsivity, sensory under-responsivity, and senincluded in the study, considering they may have severe
+sory seeking are also common co-occurring problems in
+mental disabilities. Written informed consent were
+children with ASD, and may also be related to the
+obtained from parents or guardians of children with
+occurrence of aggression (Baranek et al. 2013, Leekam
+ASDpatients.
+etal. 2007,Tomchekand Dunn 2007).
+Socio-demographic characteristics of the participants
+Based on the literature, we aimed to investigate the
+were assessed by a detailed form and face-to-face interrelationship between SP differences and behavioral
+view, which included information about gender, age of
+problems, such as stereotypy, aggression, and hyperthe child, and the age, educational level, and socioecoactivity, in children with autism. In addition to childnomic statusof the children’s parents.
+ren’s SP differences being assessed using parent
+questionnaires, we also investigated whether audioOtologic evaluation
+logical test results could objectively detect SP differenDetailed head and neck examination and otoscopic
+ces. In this study, we hypothesized that the presence of
+examination of both ears of the children were included
+auditory SP differences can be detected by audiological
+in the study were performed by the otolaryngologist. In
+tests. We also hypothesized that these observed changes
+addition, a formal audiologic assessment was performed
+would help us objectively reveal auditory SP differenby an audiologist in a soundproof environment and proces in children with ASD, and we could consider SP
+vided detailed information about hearing ability.
+differenceswhen dealing withinappropriate behaviors.
+Children were examined by an otolaryngologist. In the
+interview with the parents of the children, it was asked
+Methods
+whether there was a family history of hearing loss,
+Participants and procedures
+whether there was trauma, accident, illness, drug use
+The patient group consisted of 46 children aged
+3–9years diagnosed with ASD who applied to the child thatcould cause hearing loss.
+and adolescent psychiatry outpatient clinic of the hosTesting in cooperative children
+pital in the province where the study was conducted
+Pure tone audiometry
+between February 2019 and April 2021. Since the hosPuretoneaudiometrydeterminestheminimumloudness
+pital is the only hospital within the provincial borders,
+that both ears can hear at different frequencies. In a
+children and adolescents with problems such as speech
+delay and behavioral problems apply to this polyclinic. soundproof cabin, the sounds were listened to the
+Therefore,astudywasconductedonchildrendiagnosed patient by means of special headphones. With the help
+with ASD according to expert clinician opinion among of the button, it is possible to know whether the patient
+them. The study started with 51 children diagnosed hearsthesesounds.Sensorineural sensitivity,or sensoriwith ASD between February 2019 and April 2021 who neural hearing loss, can be defined as difficulty underdid not use any psychiatric medication, did not show standing speech, even when the speaker’s volume is
+self-harming behavior, and whose parents agreed to the loudenough.
+study. In addition, five children who could not comply
+withdetailedheadand neckexaminationsandotoscopic Tests for young and uncooperative children
+examinations wereexcluded from thestudy. Young children and some children with developmental
+Exclusion criteria were the presence of comorbidities disabilities may not be able to cooperate with pure tone
+for neurological (cerebral palsy, epilepsy, migraine), or speech audiometry testing as described above. Their
+psychiatric (anxiety, depression, and psychosis) and hearing is assessed using behavioral methods in
+444 InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3
+conjunction with other tests, such as acoustic imped- study of ABC, Cronbach’s Alpha internal consistency
+ancetesting,OAEs. coefficients were between 0.89 and 0.96, excluding
+inappropriate speech (0.68). For the total score,
+Tympanometry Cronbach Alpha was 0.96 (Karabekiroglu and Aman
+In the tympanometry test, which measures the pressure 2009). This scale was completed by the parents of the
+of the middle ear, air pressure is applied to the outer participants.
+ear canal to measure the mobility of the middle ear and
+eardrum. By measuring the mobility in the middle ear Childhood Autism Rating Scale (CARS)
+and eardrum, information about the function of these CARS is a scale generally used to determine the severstructures can be obtained. During the tympanometry ity of autism. There are 15 items on the scale.
+test, the eardrum should not be perforated (Demopoulos Relationship with people, imitation skills, reactions to
+and Lewine 2016, Helenius et al. 2012, Shanks and change, visual and auditory reactions, perception level,
+Shohet 2009). Five types of tympanogram can be seen verbal and non-verbal communication skills, fears and
+Type A – Normal middle ear pressure, Type B – Little anxieties, activity level, general impression, and intelor no mobility, suggestive of fluid behind the tympanic
+lectual relations are questioned. A score between 1 and
+membrane or perforation, Type C – Negative pressure
+4 is given for each item. 1 indicates age-appropriate
+in the middle ear, suggestive of a retracted tympanic
+behavior. In contrast, 4 indicates severe deviation from
+membrane, Type As – A very stiff middle ear system
+normal behavior for the age level. The scores of all
+that can be caused by myringosclerosis or otosclerosis,
+itemsareaddedtogether,andthetotalscoreisobtained.
+Type Ad – The highly compliant tympanic membrane
+The severity of the disease is calculated according to
+seenin ossicularchain discontinuity
+the score. Between 15-and 29.5 are classified as not
+autistic, 30–36.5 as mild-moderate, and 37–60 as
+Stapedial reflex
+severe. CARS provides an objective and measurable
+The response of the stapedius muscle in the middle ear
+assessment due to direct observation of behavior rather
+to acoustic stimuli is called the acoustic reflex. It gives _
+than clinical judgment (Garfin et al. 1988). Incekas
+information about the auditory pathways up to the brain
+et al conducted validity and reliability analysis of
+stem level. The acoustic stapedius reflex test assesses
+Turkish version of Childhood Autism Rating Scale. The
+the presence or absence of ipsilateral and contralateral
+Cronbach’s alpha value of total score of the CARS was
+stapedial contraction with sound stimulation to each
+determined as 0.95. Test-retest reliability (r1⁄40.98,
+ear. Usually, sound stimulation on one side produces a
+p<0.01) (Incekas Gassaloglu et al. 2016). CARS was
+stapedial contraction on both the ipsilateral and contraadministered by a child and adolescent mental health
+lateral sides (Demopoulos and Lewine 2016, Lukose
+professional.
+etal. 2013).
+Dunn Sensory Profile, the Turkish version
+Otoacoustic emissions
+Dunn and colleagues developed the Sensory Profile
+The low-intensity acoustic signals produced in the
+(SP) to assess the sensory responses during various
+cochlea’s outer hair cells (snail) in the human inner ear,
+daily sensory experiences in children with and without
+independent of the phase sounds, are called otoacoustic
+disabilities. It consists of a total of 125 questions.
+emission. These signals, which occur spontaneously in
+Parents are asked about their children’s responses.
+the cochlea, can be measured with the help of a sensiThese questions and responses are divided into eight
+tive microphone placed in the external ear canal. The
+categories: Auditory, Visual, Activity Level,
+presence of OAE suggests normal cochlear function.
+Taste/Smell, Body Position, Movement, Touch, and
+Sedation is not necessary for OAE testing. OAE tests
+Emotional/Social. The scale covers six areas of sensory
+are commonly used in newborn hearing screening
+processing. There are six areas of sensory processing:
+programs.
+auditory processing, visual processing, movement procAberrant Behavior Checklist (ABC) essing, touch processing, oral sensory processing, and
+The Aberrant Behavior Checklist (ABC) is a 58-item body position (Ermer and Dunn 1998). In addition to
+questionnaire that evaluates behavioral problems in five the sensory processing domains, parents in the study
+subgroups. These five domains include irritability, were also asked questions about sensation seeking and
+hyperactivity, lethargy, stereotypy, and inappropriate activity (Ermer and Dunn 1998). Kayihan et al conspeech. Items are scored between 0 and 3. 0 indicates ducted validity and reliability analysis of Turkish verno problem, and three indicates the degree of the prob- sion of Dunn Sensory Profile. The Cronbach’s as
+lem is severe (Aman et al. 1985). Karabekiroglu et al. ranged from 0.63 to 0.97 for all subsections. Test-retest
+conducted validity and reliability analysis of Turkish reliability over a one-week period was excellent (ICC
+version of ABC. In the Turkish validity and reliability > 0.90)(Kayihanet al.2015).
+InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3 445
+Statistical methods the correlation results with the total Childhood Autism
+Data were analyzed using the Statistics Program for the RatingScale scorearepresented.
+Social Sciences (IBM SPSS 21.0). Descriptive statistics As shown in Table 3, linear regression analysis was
+(frequency, percentage, mean, standard deviation) were performed for the variables that were found to be sigused to analyze the research data. Scale scores were nificant. The SP problem associated with each behavcompared between groups using the Student’s t-test for ioral problem was identified. ABC irritability showed a
+normal distribution and Mann-Whitney U for non-nor- significant relationship with sensation-seeking and SPmal distribution. Correlation analysis between five touch processing (p<0.05) (Table 3). The ABC lethdomains include irritability, hyperactivity, lethargy, argy was associated with SP auditory processing
+(p<0.05) (Table 3). ABC hyperactivity was associated
+stereotypy, and inappropriate speech of the ABC scale
+with sensation seeking. A significant correlation was
+and Dunn sensory profile subscales were performed.
+found between ABC stereotypy and SP visual processVariables found to be statistically significant were evaling and sensation seeking (p<0.05) (Table 3). ABC
+uated with the forward method in linear regression anainappropriate speech was positively correlated with SP
+lysis. The model with the highest number of variables
+touch processing(p<0.05)(Table3).
+from the model obtained is given as an independent
+On physical examination performed by an otolarynvariable in the tables. In the regression model, the mulgologist, none of the children had problems with the
+ticollinearity problem was checked in two ways. All
+tympanic membrane, such as middle ear fluid, tympanic
+predictor variables were checked for correlation to conmembrane perforation, tympanic membrane scarring,
+trol using correlation coefficients, and only one of the
+cholesteatoma, or other middle ear masses. No evidence
+two variables with coefficients of magnitudes of r is 0.8
+of spontaneous nystagmus was found in any of the chilor higher was used in the analysis. In addition, VIF valdren. The parents of the children included in this study
+ues were checked. Those below 5.00 were included in
+had no history of otosclerosis or hearing loss. Signs of
+the assessment. For all analyses, the significance level
+tonsillitis were noted in 3 children. Fourteen children
+was accepted as p<0.05 and the corresponding 95%
+exhibited signs of nasal congestion. Examination findconfidence intervals.
+ings of the ears, nose, and throat of 29 children were
+normal. When children with nasal congestion and tonResults
+sillitis symptoms in one group and children without
+Children aged 3–9years with autism were included in
+symptoms in another group were examined, no differthe study. Of these children, 8 (17.4%) were girls and
+ence was found in behavioral problems and sensory
+38 (82.6%) were boys. The mean age of the children
+sensitivities. Pure-tone audiograms could be performed
+participating in the study was 5.28±2.17years. The
+in only 3 of 46 children. Statistical analysis could not
+age, education level, and socioeconomic status of the
+be performed because 3 children were in children with
+children’s parents are shown in Table 1. Children with
+ASD who were performed pure-tone audiograms and
+autisminthe researchgroup consistedof the samerace.
+43children were intheother group.
+Table 2 shows the relationship between scores for
+The Otoacoustic Emission (OAE) test could not be
+irritability, lethargy, hyperactivity, stereotypy, and
+applied to 26 of the 46 children with ASD. Twenty
+inappropriate language problems, subscales of the
+children were able to adapt to the study. Of20 children,
+Autistic Behavior Checklist (ABC) scale, and the SP 14 had both ears pass. Four children failed the unilatsubscales of Dunn’s Sensory Profile scale. In addition, eral test, and 2 patients failed the bilateral test. The
+ABC irritabilitysubscales of thechildren whofailed the
+Table1. Sociodemographicpropertiesofchildren.
+OAE test (6) scored higher on the irritability scale
+n % (effect size: 0.47) scale than the children who passed
+Gender.n(%) Female 8 17.4 the test (14) (p<0.05) (Table 4). The SP subscale
+Male 38 82.6
+scores of the children who failed the OAE test were
+Socioeconomicstatus.n(%) Low 14 30.4
+Medium 20 43.5 similar to those of children who passed the test
+High 12 26.1 (p>0.05)(Table4).
+Maternaleducation Low(0–8years) 22 47.8
+Medium(9–12years) 17 37.0 The stapedial reflex test could be applied to 25 of
+High(University) 5 10.9 the 46 children with ASD. Bilateral ipsilateral or
+Master’sdegree 2 4.3
+Paternaleducation Low(0–8years) 16 34.8 contralateralreflexeswereobtainedin19ofthe25chilMedium(9–12years) 14 30.4 dren whose stapedial reflexes were examined. No reflex
+High(University) 12 26.1
+was observed in 6 children. There was no difference in
+Master’sdegree 4 8.7
+the scores obtained on the scales between the children
+Min/max M SD
+who could adapt to the stapedial reflex examination test
+Age(years) 3 9 5.28 2.17
+Maternalage(years) 21.00 48.00 34.02 6.64 and those who passed and failed the test (p>0.05)
+Paternalage(years) 26.00 58.00 38.36 7.16
+(Table 4).
+446 InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3
+Table2. CorrelationanalysisofABCsubgroupsandDunnSensoryProfilesubgroupsandCARS.
+Oral
+Touch sensory Movement Sensation Auditory Visual CARS
+processing processing processing seeking processing Activity processing total
+(cid:2)(cid:2) (cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)
+Irritability 0.523 0.310 0.180 0.660 0.504 0.429 0.444 0.375
+(cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2)
+Lethargy 0.470 0.252 0.122 0.509 0.542 0.449 0.468 0.480
+(cid:2)(cid:2) (cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2)
+Stereotypy 0.473 0.257 0.351 0.678 0.629 0.452 0.522 0.439
+(cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2)(cid:2) (cid:2) (cid:2)(cid:2) (cid:2)(cid:2)
+Hyperactivity 0.476 0.434 0.122 0.841 0.730 0.333 0.455 0.470
+Inappropriate 0.631 (cid:2)(cid:2) (cid:3)0.019 0.236 0.328 (cid:2) 0.362 (cid:2) 0.497 (cid:2)(cid:2) 0.355 (cid:2) (cid:3)0.040
+speech
+(cid:2) .p<0.05. (cid:2)(cid:2)p<0.01.
+CARS,ChildhoodAutismRatingScale.
+TheAberrantBehaviorChecklist(ABC).
+Table3. LinearRegressionAnalysisbetweenABCsubgroupsandDunnSensoryProfilesubgroups.
+Standardized
+UnstandardizedCoefficients
+Coefficients
+Dependentvariable Independent B Std.Error B t p
+Irritability SensationSeeking 0.857 0.171 0.554 5.006 <0.001 (cid:2)(cid:2)
+(cid:2)
+Touchprocessing 0.665 0.266 0.277 2.499 0.017
+Lethargy Auditoryprocessing 0.841 0.220 0.513 3.828 0.000
+Stereotypy Sensationseeking 0.485 0.104 0.557 4.658 <0.001 (cid:2)(cid:2)
+Visualprocessing 0.388 0.161 0.288 2.412 0.021
+Hyperactivity Sensationseeking 1.078 0.202 0.563 5.340 <0.001 (cid:2)(cid:2)
+Inappropriatespeech Touchprocessing 0.402 0.076 0.667 5.280 <0.001 (cid:2)(cid:2)
+Table4. AnalysisofScalesofChildrenaccordingtoAuditoryProfileResults.
+Otoacousticemissions(20) StapesReflex(25)
+Abnormal(6) Passed Abnormal Bilateral/unilateral
+Unilateralornone (14) (6) (19)
+M SD M SD p M SD M SD p
+(cid:2)(cid:2)
+AberrantBehavior Irritability 15.00 9.85 2.33 1.97 0.003 14.00 10.35 11.84 10.81 0.655
+Checklist Lethargy 11.50 5.43 9.54 4.52 0.354 14.50 9.42 8.42 5.81 0.079
+Stereotypy 4.33 3.39 6.62 5.03 0.453 5.83 4.83 6.21 5.42 0.822
+Hyperactivity 12.83 8.98 20.62 13.46 0.203 17.00 12.57 16.00 13.67 0.799
+Inappropriatespeech 2.83 4.17 3.00 2.52 0.563 2.17 3.49 2.63 2.06 0.362
+DunnSensory Touchprocessing 6.17 5.78 5.77 3.56 0.895 7.83 5.95 5.00 3.03 0.403
+Profile Oralsensoryprocessing 1.33 0.82 3.38 4.15 0.653 4.33 4.84 4.28 5.23 0.760
+Movementprocessing 1.17 1.33 1.38 2.33 0.839 1.33 2.42 1.72 2.35 0.655
+Sensationseeking 8.17 6.40 13.08 7.77 0.159 10.17 7.28 11.11 7.61 0.789
+Auditoryprocessing 10.33 5.28 10.46 6.42 0.930 11.83 5.00 8.78 6.29 0.269
+Activity 4.17 4.26 3.38 4.07 0.655 4.33 4.50 3.17 4.31 0.332
+Visualprocessing 2.33 2.94 2.62 2.10 0.563 5.50 4.46 2.83 3.09 0.106
+ChildhoodAutismRatingScale 30.33 3.92 29.29 2.89 0.301 32.92 7.21 31.50 6.59 0.611
+P-valuescalculatedbyMann–WhitneyUtest.
+(cid:2) .p<0.05. (cid:2)(cid:2) .p<0.01.
+Effectsizeofirritability0.47.
+A tympanogram was obtained in 32 of the 46 chil- Discussion
+dren with ASD. Twenty-four of the 32 children In this study, we assumed that we could detect
+whose tympanograms were examined had a bilateral problems in audiological test results in the presence of
+type A wave curve. Unilateral A wave curves were auditory sensory processing differences. We also
+found in 5 children (Table 5). Type B and C wave hypothesized that these observed changes would help
+curves were observed in 3 patients. Type B and C us objectively reveal auditory sensory processing differtympanograms were obtained in 3 children because of encesinchildrenwithASD,andwecouldconsidersenan existing middle ear infection (serous otitis media). sory processing differences when dealing with
+Therefore, the tympanogram, OAE, and stapedial inappropriatebehaviors.
+reflex results of these 3 children were excluded from When evaluating children’s reactions to stimuli, their
+the study. There were no differences in the scores SP abilities and environmental stimuli threshold should
+obtained from the scales between children with ASD be evaluated together. For instance, a child with a high
+with bilateral or unilateral A wave curves (p>0.05) threshold may try to apply excessive energy-seeking
+(Table 5). stimuli to meet high thresholds, or a child with a low
+InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3 447
+threshold may expend energy to avoid triggering low production occurs because of the movement of the
+thresholds (Ghanizadeh 2011). Impulsivity, hyperactiv- tongue muscles in the oral cavity. Receptors in the oral
+ity, and inattention can be observed in children with cavity provide feedback on touch, temperature, texture,
+hyposensitivity (Baranek et al. 2013). A high need for or sensation. The tactile sensitivity of the tongue and
+emotion seeking may be associated with impulsive jawstructures can makeit difficultto extractthe correct
+behavior and poor motor modulation (Ghanizadeh letter. The relationship between inappropriate speech
+2011). Herein, sensory seeking was associated with symptoms and tactile processing differences may be
+motor hyperactivity, stereotypical behaviors, and irrit- related to the mouth and its surrounding structures
+ability in children with ASD. Irritability was also asso- (Kernetal. 2007).
+ciated with processing the sense of touch. As an Auditory processing is defined by how the brain
+example of the relationship between irritability and identifies and understands sound information. For sucsense of touch, a child whose sense of touch is over- cessful auditory processing, children need skills, such
+stimulated may not want to wear a piece of clothing as perceiving or discriminating sounds and adapting to
+(Galiana-Simal et al. 2020, McCann et al. 1996). a particular sound or tone (Geffner and Ross-Swain
+He/she may become angry when clothing touches 2018). Difficulty processing and understanding auditory
+his/herbody. stimuli makes it difficult for children to perceive
+Previous studies have reported that stereotypical speech. Differences in auditory stimuli may result in
+movements are frequently observed in children in resi- difficulty in understanding speech in noisy environdential care and in mentally disabled individuals with- ments, problems finding the source of the acoustic
+out autism (Moss et al. 2009, Schulz and Stevenson stimulation, inability to respond to verbal information
+2020). Stereotypical behaviors can be observed in indi- correctly, frequent repetition of information, and less
+viduals who are overstimulated and do not have the attention to auditory input (Iliadou and Kiese-Himmel
+opportunity to react, and they may balance the child’s 2018, Linke et al. 2018). In our study, lethargy was
+arousal level in monotonous, annoying, or overstimulat- associatedwiththechangesinprocessingauditorystiming situations and may comfort the child (Joosten and uli and may be related to a decreased response to stimBundy 2010, Schulz and Stevenson 2020). The visual uli,resultingina hypoactive appearance.
+processing section of the sensory profile scale asks, for The SP scores were similar in children with ASD
+example, whether children are disturbed by light, who had no problems with the otologic examination or
+whether they close their eyes to protect themselves nasal congestion. No increase in behavioral problems
+from light, and whether they look at objects/people was found herein. However, if an increase in behavioral
+intently or attentively (Ermer and Dunn 1998). Visually problems is noted in children with ASD, medical proboverstimulated children may exhibit stereotypical lems, including mild upper respiratory disorders such as
+behaviors to balance their senses and relax (Joosten and nasal congestion, should not be ignored (McGonigle
+Bundy 2010). In the present study, the relationship et al. 2014, Restrepo et al. 2020, van den Boogert et al.
+between stereotypical behaviors and visual hypersensi- 2021).
+tivitywas significant. OAE is an easily administered, objective test that can
+Speech patterns may be unusual in children with be performed quickly. OAEs are basically according to
+ASD due to a fluency disorder called speech dysregula- the stimulus type; They are divided into stimulated and
+tion, which includes excessive talking, repetitive spontaneous. Evoked OAEs are of three types: stimulus
+speech, loud landing on oneself, and repeating the same frequency otoacoustic emissions (SFOAE), transient
+word repeatedly (Aman et al. 1985). Clear speech evoked otoacoustic emissions (TEOAE), and distortion
+Table5. ComparisonofthescaleswiththeAswaveobtainedinthetympanogramandtheotherwaves.
+BilateralTypeAs(24) UnilateralTypeAs(5)
+M SD M SD p
+AberrantBehaviorChecklist Irritability 13.04 10.43 11.40 10.95 0.643
+Lethargy 11.21 6.34 10.00 12.31 0.354
+Stereotypy 6.63 5.39 7.00 5.61 0.862
+Hyperactivity 18.67 12.47 15.40 15.66 0.452
+Inappropriatespeech 2.50 2.17 2.20 3.49 0.463
+Dunnsensoryprofile Touchprocessing 5.17 3.74 7.25 6.85 0.717
+Oralsensoryprocessing 4.21 5.23 7.00 4.24 0.183
+Movementprocessing 1.54 2.23 2.25 2.63 0.362
+Sensationseeking 11.29 6.87 10.25 9.54 0.532
+Auditoryprocessing 9.63 5.65 13.75 5.44 0.210
+Activity 2.79 3.89 5.75 5.06 0.200
+Visualprocessing 2.50 2.87 5.25 5.97 0.269
+ChildhoodAutismRatingScale 31.81 5.32 31.30 9.65 0.665
+(cid:2) .p<0.05. (cid:2)(cid:2) .p<0.01.p-calculatedbyMann-WhitneyU.
+448 InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3
+product otoacoustic emissions (DPOAE) (Kemp 2002, stapedial reflex in patients with type A waves on tymLonsbury-Martin and Martin 2003). In a study conducted panograms, absence of otosclerosis, history of hearing
+in Turkey, 40 ears, including the right and left ears of 20 loss in all children, and the resulting type A curve in
+healthy volunteers aged 6–17 with normal hearing, and children with autism suggest a different middle ear
+40 ears of right and left ears of 20 individuals diagnosed developmental situation. Evidence has shown that a
+with ASD between the ages of 6–17 with normal hearing gene responsible for cell migration may be problematic
+were evaluated using DPOAE (Y€uksel 2021). In this
+insomecasesof thecoexistence ofautism andotosclerstudy, signal-to-noise ratios (SNR) and amplitude values
+osis (Mowat et al. 2018). Detailed prospective studies
+(k) at 1kHz.–1.5kHz.–2kHz.–3kHz–4kHz and 6kHz
+on the general function of the middle ear ossicles in
+were evaluated. DPOAE values of individuals with autchildren with ASD might provide different information
+ism are at SNR values (3-4-6) kHz compared to the confrom thatinthe literature.
+trol group and amplitude values (4–6) kHz. It was
+obtained as high. The authors stated that due to the study
+findings, children with autism might have hyperacusis Limitations
+originating from the inner ear (Y€uksel 2021). In other A limitation of this study is its cross-sectional nature. If
+studies, it has been suggested that central auditory path- audiological findings in children with ASD could
+ways and medial olivocochlear system incompatibilities change over time and if repeated measures could be
+may also cause hyperacusis (Zanchetta and Furtado used to evaluate whether this is related to sensory and
+2020). In our study, when comparing those who adapted behavioral changes in the process, we might have a
+toandpassedtheOAEtestwiththosewhofailedtheunichance to obtain more meaningful information. The
+lateralandbilateraltests,irritabilitywasmorecommonin
+limited number of participants and absence of adolesindividuals who failed the OAE test than in those who
+cents and control groups were also limitations, but the
+passedit.The presenceofOAEsuggests normal cochlear
+comparison of children with ASD with similar abilities
+function (Kemp 2002, Shera 2004). Owing to irritability,
+may have increased the power of the study.
+some children could not adapt to the test and may have
+Electrophysiological tests, such as the auditory brainremainedunilateralorbilateralduringthetest.
+stem response test, which were included in the study
+Lukose et al. (2013) performed a detailed quantitaand planned, were not performed in children with auttive study of the acoustic stapedial reflex (ASR) in chilism who could not comply with the tests as per the ethdren with ASD and typically developing children. Their
+ics committee’s decision. However, audiological tests
+study found significantly lower hearing thresholds, sigcan be performed on conscious, cooperative, and orinificantly longer hearing delay, and right-left ear asymented individuals.
+metry in children with autism. They suggested that
+hearing-related problems in individuals with ASD could
+be identified with ASR responses (Lukose et al. 2013).
+Conclusions
+In this study, there were no differences in behavioral
+In conclusion, this study found an association between
+problems and SP between those who passed or failed
+behavioral problems and SP abilities in children with
+the test among the children with ASD whose stapedial
+ASD, supporting the findings of previous studies. In
+reflex and tympanometry could be measured. However,
+this study, no differences in behavior and SP were
+we obtained an interesting finding in this study. When
+found between children whose audiological profiles
+tympanograms were examined, 24 of 32 children were
+could be measured and those who passed or failed the
+found to have a bilateral type A wave curve. Unilateral
+test. The SP differences documents in the parent forms
+A wave curves were found in 5 children. The presence
+could not be confirmed by audiological testing.
+of A waves in tympanometry is a finding that favors
+Although the small sample size limits the generalizabilotosclerosis in adults (Shanks and Shohet 2009).
+ity of the results, differences in SP cannot be objectOtosclerosis is characterized by ossification of the
+ivelydemonstrated throughaudiologicaltesting.
+ossicular structure in the middle ear and its insufficient
+movement (Shanks and Shohet 2009). The parents of
+Conflict of interest
+the children included in this study had no history of
+The authors have no interests (financial or otherwise)
+otosclerosis or hearing loss. No signs of otosclerosis
+to declare. This research did not involve non-human
+were found in children with A waves. The stapedial
+reflex was observed in 22 of the 24 children with bilat- participants. British Psychological Society (2014) prineral A waves on the tympanogram. Considering that the ciples were observed throughout the design and execuseventh and eighth nerve structures were preserved with tion of this research; participants’ responses were
+the stapedial reflex, it was thought that the problem anonymous, participants were informed of their right to
+might have arisen from the ossicular structures in the withdraw from the study at any time without reason
+middle ear (Lukose et al. 2013). The presence of the yet without penalty, etc.
+InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3 449
+Data sharing and declaration children with autism spectrum disorder. Journal of Autism and
+DevelopmentalDisorders,48,583–591.
+The data that support the findings of this study are
+Dawson, G., Toth, K., Abbott, R., Osterling, J., Munson, J., Estes,
+available from the corresponding author upon reason- A. and Liaw, J. 2004. Early social attention impairments in autism: Social orienting, joint attention, and attention to distress.
+able request.
+DevelopmentalPsychology,40,271–283.
+Demopoulos,C.andLewine,J.D.2016.AudiometricprofilesinautEthical approval ism spectrum disorders: Does subclinical hearing loss impact
+communication?AutismResearch,9,107–120.
+Research procedures complied with universal ethical Ermer, J. and Dunn, W. 1998. The Sensory Profile: A discriminant
+standards and the tenets of the Helsinki Declaration of analysis of children with and without disabilities. The American
+JournalofOccupationalTherapy,52,283–290.
+1975, as revised in 2000. The Nigde Omer Halisdemir
+Fitzpatrick, S. E. Srivorakiat, L. Wink, L. K. Pedapati, E. V. and
+University Research Ethics Committee approved the Erickson, C. A. 2016. Aggression in autism spectrum disorder:
+presentationandtreatmentoptions.
+study by the protocol number 2019/01-12.
+Gabriels, R. L., Agnew, J. A., Miller, L. J., Gralla, J., Pan, Z.,
+Goldson, E., Ledbetter, J. C., Dinkins, J. P. and Hooks, E. 2008.
+Informed consent Is there a relationship between restricted, repetitive, stereotyped
+behaviorsandinterestsandabnormalsensoryresponseinchildren
+A number of measures were taken in order to ensure with autism spectrum disorders? Research in Autism Spectrum
+compliance with ethical standards. Children’s legal Disorders,2,660–670.
+Galiana-Simal, A., Vela-Romero, M., Romero-Vela, V. M., Oliverguardians were informed at institution about the Tercero, N., Garc(cid:2)ıa-Olmo, V., Benito-Castellanos, P. J., Mu~nozresearch and gave written consent. Children’s legal Martinez, V. and Beato-Fernandez, L. 2020. Sensory processing
+disorder: Keypoints ofa frequentalterationin neurodevelopmenguardians could withdraw children from participation
+taldisorders.CogentMedicine,7,1736829.
+at any time. Garfin, D. G., McCallon, D. and Cox, R. 1988. Validity and reliability
+of the Childhood Autism Rating Scale with autistic adolescents.
+JournalofAutismandDevelopmentalDisorders,18,367–378.
+Funding Geffner,D.andRoss-Swain,D.2018.Auditoryprocessingdisorders:
+The study was not supported by funding. Assessment,management,andtreatment.
+Ghanizadeh, A. 2011. Sensory processing problems in children with
+ADHD,asystematicreview.PsychiatryI _ nvestigation,8,89–94.
+ORCID Gonthier,C.,Longu(cid:2)ep(cid:2)ee,L.andBouvard,M.2016.Sensoryprocessing in low-functioning adults with autism spectrum disorder:
+Ummugulsum Gundogdu http://orcid.org/0000Distinct sensory profiles and their relationships with behavioral
+0001-6327-4808 dysfunction. Journalof Autism and DevelopmentalDisorders,46,
+3078–3089.
+Hazen, E. P., Stornelli, J. L., O'Rourke, J. A., Koesterer, K. and
+References McDougle,C.J.2014.Sensorysymptomsinautismspectrumdisorders.HarvardReviewofPsychiatry,22,112–124.
+Aman, M. G., Singh, N. N., Stewart, A. W. and Field, C. J. 1985. Helenius, K. K., Laine, M. K., T€ahtinen, P. A., Lahti, E. and
+The aberrant behavior checklist: A behavior rating scale for the
+Ruohola, A. 2012. Tympanometry in discrimination of otoscopic
+assessment of treatment effects. American Journal of Mental _
+diagnoses in young ambulatory children. The Pediatric Infectious
+Deficiency,89,485–491.
+DiseaseJournal,31,1003–1006.
+Ameis, S. H., Haltigan, J. D., Lyon, R. E., Sawyer, A., Mirenda, P.,
+Hill, A. P., Zuckerman, K. E., Hagen, A. D., Kriz, D. J., Duvall,
+Kerns,C.M.,Smith,I.M.,Vaillancourt,T.,Volden,J.,Waddell,
+S. W.,VanSanten,J.,Nigg,J., Fair,D.andFombonne, E.2014.
+C., Zwaigenbaum, L., Bennett, T., Duku, E., Elsabbagh, M.,
+Aggressive behavior problems in children with autism spectrum
+Georgiades, S., Ungar, W. J., Zaidman-Zait, A., Lai, M.-C. and
+disorders: Prevalence and correlates in a large clinical sample.
+Szatmari, P. 2022. Middle-childhood executive functioning medi- ResearchinAutismSpectrumDisorders,8,1121–1133.
+ates associations between early-childhood autism symptoms and
+Hilton, C., Graver, K. and LaVesser, P. 2007. Relationship between
+adolescent mental health, academic and functional outcomes in
+social competence and sensory processing in children with high
+autistic children. Journal of Child Psychology and Psychiatry, functioning autism spectrum disorders. Research in Autism
+andAlliedDisciplines,63,553–562. SpectrumDisorders,1,164–173.
+American Psychiatric Association. 2013. Diagnostic and statistical Ida-Eto, M., Hara, N., Ohkawara, T. and Narita, M. 2017.
+manual of mental disorders: DSM-5, 5. Washington, DC: Mechanism of auditory hypersensitivity in human autism using
+AmericanPsychiatricAssociation. autismmodelrats.PediatricsI _ nternational,59,404–407.
+Ashburner, J., Ziviani, J. and Rodger, S. 2008. Sensory processing Iliadou, V. and Kiese-Himmel, C. 2018. Common misconceptions
+andclassroomemotional,behavioral,andeducationaloutcomesin regarding pediatric auditory processing disorder. Frontiers in
+children with autism spectrum disorder. The American Journal of Neurology,8,732.
+OccupationalTherapy,62,564–573.
+IncekasGassaloglu,S.,Baykara,B.,Avcil,S.andDemiral,Y.2016.
+Baguley, D. M. 2018. Reflections on the association between hyper- Validity and reliability analysis of Turkish version of Childhood
+acusis and tinnitus. In: M. B., D. M. Fagelson, ed. Hyperacusis AutismRatingScale.TurkishJournalofPsychiatry,27,1–10.
+and disorders of sound intolerance. Clinical and research per- Jamal, W., Cardinaux, A., Haskins, A. J., Kjelgaard, M. and Sinha,
+spectives.,1sted.SanDiego:CA:PluralPublishing,350. P.2021.Reducedsensoryhabituationinautismanditscorrelation
+Baker, A. E., Lane, A., Angley, M. T. and Young, R. L. 2008. The with behavioral measures. Journal of Autism and Developmental
+relationship between sensory processing patterns and behavioural Disorders,51,3153–3164.
+responsiveness in autistic disorder: A pilot study. Journal of Joosten, A. V. and Bundy, A. C. 2010. Sensory processing and
+AutismandDevelopmentalDisorders,38,867–875. stereotypical and repetitive behaviour in children with autism and
+Baranek,G.T.,Watson,L.R.,Boyd,B.A.,Poe,M.D.,David,F.J. intellectual disability. Australian Occupational Therapy Journal,
+and McGuire, L. 2013. Hyporesponsiveness to social and nonso- 57,366–372.
+cial sensory stimuli in children with autism, children with devel- Kaat,A.J.andLecavalier,L.2013.Disruptivebehaviordisordersin
+opmental delays, and typically developing children. Development children and adolescents with autism spectrum disorders: A
+andPsychopathology,25,307–320. reviewoftheprevalence,presentation,andtreatment.Researchin
+Chen, Y.-H., Rodgers, J. and McConachie, H. 2009. Restricted and AutismSpectrumDisorders,7,1579–1594.
+repetitive behaviours, sensory processing and cognitive style in Karabekiroglu, K. and Aman, M. G. 2009. Validity of the aberrant
+children with autism spectrum disorders. Journal of Autism and behavior checklist in a clinical sample of toddlers. Child
+DevelopmentalDisorders,39,635–642. PsychiatryandHumanDevelopment,40,99–110.
+Chistol, L. T., Bandini, L. G., Must, A., Phillips, S., Cermak, S. A. Kayihan,H.,Akel,B.S.,Salar,S.,Huri,M.,Karahan,S.,Turker,D.
+and Curtin, C. 2018. Sensory sensitivity and food selectivity in and Korkem, D. 2015. Development of a Turkish version of the
+450 InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3
+sensoryprofile:Translation,cross-culturaladaptation,andpsycho- Ochi,M.,Kawabe,K.,Ochi,S.,Miyama,T.,Horiuchi,F.andUeno,
+metricvalidation.PerceptualandMotorSkills,120,971–986. S.-i. 2020. School refusal and bullying in children with autism
+Kemp, D. T. 2002. Otoacoustic emissions, their origin in cochlear spectrum disorder. Child and Adolescent Psychiatry and Mental
+function,anduse.BritishMedicalBulletin,63,223–241. Health,14,1–7.
+Kern, J. K., Trivedi, M. H., Grannemann, B. D., Garver, C. R., Reese, R. M., Richman, D. M., Belmont, J. M. and Morse, P. 2005.
+Johnson, D. G., Andrews, A. A., Savla, J. S., Mehta, J. A. and Functional characteristics of disruptive behavior in developmenSchroeder,J.L.2007.Sensorycorrelationsinautism.Autism:The tallydisabledchildrenwithandwithoutautism.JournalofAutism
+I _ nternationalJournalofResearchandPractice,11,123–134. andDevelopmentalDisorders,35,419–428.
+Khalfa, S., Bruneau, N., Rog(cid:2)e, B., Georgieff, N., Veuillet, E., Restrepo,B.,Angkustsiri,K.,Taylor,S.L.,Rogers,S.J.,Cabral,J.,
+Adrien, J.-L., Barth(cid:2)el(cid:2)emy, C. and Collet, L. 2004. Increased per- Heath, B., Hechtman, A., Solomon, M., Ashwood, P., Amaral,
+ceptionofloudnessinautism.HearingResearch,198,87–92. D. G. and Nordahl, C. W. 2020. Developmental–behavioral proLeekam, S. R., Nieto, C., Libby, S. J., Wing, L. and Gould, J. 2007. files in children with autism spectrum disorder and co-occurring
+Describingthesensoryabnormalitiesofchildrenandadultswithautgastrointestinalsymptoms.AutismResearch,13,1778–1789.
+ism.JournalofAutismandDevelopmentalDisorders,37,894–910. Rogers, S. J. and Ozonoff, S. 2005. Annotation: What do we know
+Linke, A. C., Keehn, R. J. J., Pueschel, E. B., Fishman, I. and about sensory dysfunction in autism? A critical review of the
+M€uller,R.-A.2018.ChildrenwithASDshowlinksbetweenaber- empirical evidence. Journal of Child Psychology and Psychiatry,
+rant sound processing, social symptoms, and atypical auditory
+andAlliedDisciplines,46,1255–1268.
+interhemispheric and thalamocortical functional connectivity. Rosenhall, U., Nordin, V., Sandstro€m, M., Ahlsen, G. and Gillberg,
+DevelopmentalCognitiveNeuroscience,29,117–126. C. 1999. Autism and hearing loss. Journal of Autism and
+DevelopmentalDisorders,29,349–357.
+Liss, M., Saulnier, C., Fein, D. and Kinsbourne, M. 2006. Sensory
+Schulz, S. E. and Stevenson, R. A. 2020. Differentiating between
+andattentionabnormalitiesinautisticspectrumdisorders.Autism:
+TheI _ nternationalJournalofResearchandPractice,10,155–172. sensory sensitivity and sensory reactivity in relation _ to restricted
+interests and repetitive behaviours. Autism: The International
+Lonsbury-Martin, B. L. and Martin, G. K. 2003. Otoacoustic emisJournalofResearchandPractice,24,121–134.
+sions. Current Opinion in Otolaryngology & Head and Neck
+Surgery,11,361–366. Shanks, J. and Shohet, J. 2009. Tympanometry in clinical practice.
+HandbookofClinicalAudiology,6,159.
+Lukose, R., Brown, K., Barber, C. M. and Kulesza, R. J. Jr, 2013.
+Shera, C. A. 2004. Mechanisms of mammalian otoacoustic emission
+Quantificationof thestapedialreflex revealsdelayed responsesin
+autism. Autism Research, 6, 344–353. https://doi.org/10.1002/aur. a si n o d ns t . he E i a r r im an p d lic H a e ti a o r n in s g f , o 2 r 5 t , h 8 e 6 c – l 9 in 7 i . cal utility of otoacoustic emis1297
+Thye, M. D., Bednarz, H. M., Herringshaw, A. J., Sartin, E. B. and
+Mazurek, M. O., Kanne, S. M. and Wodka, E. L. 2013. Physical
+Kana, R. K. 2018. The impact of atypical sensory processing on
+aggression in children and adolescents with autism spectrum dissocial impairments in autism spectrum disorder. Developmental
+orders.ResearchinAutismSpectrumDisorders,7,455–465.
+CognitiveNeuroscience,29,151–167.
+McCann,J.B.,James,A.,Wilson,S.andDunn,G.1996.Prevalence
+Tomchek, S. D. and Dunn, W. 2007. Sensory processing in children
+of psychiatric disorders in young people in the care system. BMJ
+with and without autism: A comparative study using the short
+(ClinicalResearchEd.),313,1529–1530.
+sensory profile. The American Journal of Occupational Therapy,
+McGonigle, J. J., Venkat, A., Beresford, C., Campbell, T. P. and 61,190–200.
+Gabriels,R.L.2014.Managementofagitationinindividualswith
+van den Boogert, F., Sizoo, B., Spaan, P., Tolstra, S., Bouman,
+autism spectrum disorders in the emergency department. Child Y. H., Hoogendijk, W. J. and Roza, S. J. 2021. Sensory processandAdolescentPsychiatricClinicsofNorthAmerica,23,83–95.
+ing and aggressive behavior in adults with Autism Spectrum
+McStay, R. L., Dissanayake, C., Scheeren, A., Koot, H. M. and Disorder.BrainSciences,11,95.
+Begeer,S.2014.Parentingstressandautism:Theroleofage,aut- Wiggins, L. D., Robins, D. L., Bakeman, R. and Adamson, L. B.
+ism severity, quality of life and problem behaviour of children 2009. Breif report: Sensory abnormalities as distinguishing symp_
+andadolescentswithautism.Autism:TheInternationalJournalof toms of autism spectrum disorders in young children. Journal of
+ResearchandPractice,18,502–510. AutismandDevelopmentalDisorders,39,1087–1091.
+Moss,J.,Oliver,C.,Arron,K.,Burbidge,C.andBerg,K.2009.The Y€uksel, E. 2021. Otizm spektrum bozuklu(cid:3)gu tanısı alan c ̧ocuklarda
+prevalence and phenomenology of repetitive behavior in genetic dpoae test bataryası ile is ̧itmenin de(cid:3)gerlendirilmesi. Master's thesyndromes. Journal of Autism and Developmental Disorders, 39, sis.I _ stanbulGelis ̧imU € niversitesiLisans€ust€uE(cid:3)gitimEnstitu€su€.
+572–588. Zachor, D. A. and Ben-Itzchak, E. 2014. The relationship between
+Mowat, A. J., Crompton, M., Ziff, J. L., Aldren, C. P., Lavy, J. A., clinicalpresentation andunusual sensoryinterestsinautismspecSaeed, S. R. and Dawson, S. J. 2018. Evidence of distinct RELN trum disorders: A preliminary investigation. Journal of Autism
+and TGFB1 genetic associations in familial and non-familial oto- andDevelopmentalDisorders,44,229–235.
+sclerosisinaBritishpopulation.HumanGenetics,137,357–363. Zanchetta,S.andFurtado,E.F.2020.Auditoryhyper-responsiveness
+O’Connor,K.2012.Auditoryprocessinginautismspectrumdisorder:A in autism spectrum disorder, terminologies and physiological
+review.Neuroscience&BiobehavioralReviews,36,836–854. mechanismsinvolved:systematicreview.
+InternationalJournalofDevelopmentalDisabilities 2023 VOL.69 NO.3 451

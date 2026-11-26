@@ -1,0 +1,638 @@
+Research Article
+Occupational Therapy Using Ayres
+® A Randomized
+Sensory Integration :
+Controlled Trial in Brazil
+Claudia Omairi, Zoe Mailloux, Sérgio AntonioAntoniuk, Roseann Schaaf
+Importance:ResearchconductedintheUnitedStateshasfoundthatoccupationaltherapyusingAyresSensory
+Integration®isaneffectiveevidence-basedinterventionforchildrenwithautismspectrumdisorder(ASD).
+Replicationofthisresearchinotherculturesisneeded.
+Objective:ToevaluatetheoutcomesofoccupationaltherapyusingAyresSensoryIntegrationinasampleof
+BrazilianchildrenwithASD.
+Design:Prospectiverandomizedcontrolledtrial.
+Setting:Occupationaltherapyclinic.
+Participants:SeventeenchildrenwithASDages5–8yr(n59intheinterventiongroup,n58intheusual-care
+controlgroup)recruitedfromalocalhospitalviaflyersandword-of-mouth.Completedpretreatmentcharacterization
+andbaselinemeasurement.
+Interventions:TheinterventiongroupreceivedoccupationaltherapyusingAyresSensoryIntegration,andthe
+controlgroupreceivedusualtherapeuticandeducationalservicesonly.
+OutcomesandMeasures:Weconductedapre–postassessmentofself-careandsocializationusingthePediatric
+EvaluationofDisabilityInventoryandindividualizedgoalratings.
+Results:Participantsintheinterventiongroupscoredsignificantlyhigheronoutcomemeasuresofself-care
+(p5.046,r 5.57),socialfunction(p5.036,r 5.61),andparent-identifiedgoalattainment(p<.001,r 5.94)
+b b b
+comparedwiththecontrolgroup.
+ConclusionsandRelevance:OccupationaltherapyusingAyresSensoryIntegrationwaseffectiveinenhancing
+self-care,socialization,andgoalattainmentforchildrenwithASDinaBraziliancohort.
+WhatThisArticleAdds:ThisstudycontributesfurthersupportfromoutsidetheUnitedStatesthatoccupational
+therapyusingAyresSensoryIntegrationisaneffectiveevidence-basedinterventiontoimproveself-care,
+socialization,andparent-identifiedgoalattainmentinchildrenwithASD.
+Omairi,C.,Mailloux,Z.,Antoniuk,S.A.,&Schaaf,R.(2022).OccupationaltherapyusingAyresSensoryIntegration®:Arandomizedcontrolled
+trialinBrazil.AmericanJournalofOccupationalTherapy,76,7604205160.https://doi.org/10.5014/ajot.2022.048249
+Autismspectrumdisorder(ASD)isthemostpreva- dressing,bathing,sleeping,andtransitioning(Bal
+lentneurodevelopmentaldisorderofchildhood. etal.,2015;Smithetal.,2012).Thesechallengesaffect
+Globalstatisticsonincidencevary,buttheWorld thechild’sfunctionandindependenceandtheir
+HealthOrganization(2022)hasreportedtheglobalin- family’sabilitytoparticipateinwork,leisure,and
+cidenceofASDtobeabout1.0%.Brazilrankseighth communityactivities(Schaafetal.,2011;Williams
+highestintheworld,reporting27casesper10,000 etal.,2018).Lackofindependenceindailylivingskills
+children(Wee,2017),or1.5to2.0millionpeoplein oftenresultsinpoorlong-termoutcomes,including
+Brazil,about1.0%ofthepopulation(UnitedNations inabilitytoliveindependentlyinadulthood(Smith
+Brazil,2015). etal.,2012).Thus,manyfamiliesseekoccupational
+ManychildrenwithASDhavechallengeswith therapyservicestopromotedailylivingskillsandinindependentdailylivingskillsincludingfeeding, dependenceinchildrenwithASD.
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 1
+Mountingevidenceindicatesthatmanychildren (toprovideadequatedataforinterventionplanning);
+withASDalsohavesensoryintegrationdifficultiesthat and(5)IQinthe50thpercentileorhigheronthe
+compromisetheiroccupationalperformanceindaily PortugueseversionofRaven’sColoredProgressive
+livingskills(Laneetal.,2010;Lloydetal.,2013;Schaaf Matrices(CPM;Ravenetal.,2009).Childrenwere
+etal.,2011;Williamsetal.,2018).Thus,occupational excludediftheyhadbeenbornprematurely(≤36wk
+therapyusingAyresSensoryIntegration ® (ASI)isa gestation)orwithlowbirthweight(≤2.5kg),received
+frequentlyusedandsought-afterintervention(Green medicationforchronicseizures,orhadaneurological
+etal.,2006;Mandelletal.,2013).TheASIframeof orgeneticdisordersuchascerebralpalsyorDown
+referencepositsthatsensorimotorabilitiesprovidea syndrome.Parentsagreedtorefrainfrominitiating
+foundationforhigher-levelskillsandbehaviors,in- anynewtreatmentsduringthestudyperiodandtoaccludingdailylivingskills,socialization,andlearning. companytheirchildtotreatmentifrandomizedtothe
+ASIinterventionisdesignedtoaddresssensorimotor interventiongroup.
+factorstoimprovefunctionandparticipationindaily
+lifeactivities(Parham&Mailloux,2020;Schaaf&
+Instruments
+Mailloux,2015).ASIisnowincludedasanevidenceFourevaluatorsblindedtogroupassignmentadminisbasedinterventionforchildrenwithASDintheNateredallteststothechildreninPortuguese.Thetests
+tionalClearinghouseonAutismEvidenceandPractice
+thatwerestandardizedinBrazilortranslatedto
+(Schoenetal.,2019;Steinbrenneretal.,2020).
+Portugueseareindicatedinthedescription.
+AlthoughoccupationaltherapyusingASIisconsidASIpositsthatunderlyingsensorimotorfunctions
+eredanevidence-basedinterventionintheUnited
+supportparticipation(Schaaf&Mailloux,2015).Thus,
+States,replicationstudiesareneededtoprovideaneviakeyprincipleofoccupationaltherapyusingASIis
+dencebaseinothercountriesandcultures.Thus,we
+thatimprovingunderlyingsensorimotorfunctionwill
+examinedtheeffectivenessofoccupationaltherapyusresultinmoresuccessfuloccupationalperformance.
+ingASIinacohortofchildrenwithASDinBrazil.
+Toevaluatetheeffectivenessofourintervention,we
+Weaddressedthefollowingresearchquestion:DoBraexaminedchangeinproximaloutcomes,whichare
+zilianchildrenrandomizedtooccupationaltherapy
+sensorimotorfactors,anddistaloutcomes,whichare
+usingASIhavebetteroutcomesinself-care,socializarelatedtooccupationalperformance(Schaaf&Mailtion,andparent-identifiedgoalattainmentthan
+loux,2015).Distaloutcomeswereourprimaryfocus;
+childrenreceivingusualcare?
+however,wealsomeasuredchangeinproximaloutcomesinexploratoryanalysestoseewhetherchanges
+Method insensorimotorfactorsimprovedoccupationalperforInthisprospectiverandomizedcontrolledtrial,we mance,asAyres(2005)suggested.
+comparedthepre-andpostinterventionscoresoftwo
+matchedgroupsofchildrenwithASD:anintervention
+EligibilityScreeningAssessments
+groupwhoreceivedoccupationaltherapyusingASI Afterdeterminingpotentialparticipants’eligibilityto
+andausual-carecontrolgroup.Wereceivedethicsapparticipateonthebasisofdiagnosis,age,andbirthhisprovalfromtheFederalUniversityofParaná(UFPR;
+tory,theevaluatorsadministeredtheSP,SIPT,and
+CAAE11487413.5.0000.0102)andregisteredthestudy
+CPMtoverifytheremaininginclusioncriteria.
+asaclinicaltrialwiththeuniversity’sresearchethics
+WeusedthePortugueseversionoftheSP(Mattos
+committee.
+etal.,2015).TheSPisacaregiver-reportquestionnaire
+thatmeasurescaregivers’perceptionsoftheirchild’s
+Participant Recruitment sensory responses to a variety of daily life events
+WerecruitedstudyparticipantsattheNeuropediatrics and experiences; the SP is validated for children
+CenteroftheUFPRClinicHospital,arehabilitation ages3–10yr(Dunn, 1999). TheSP comprises
+hospitalinCuritiba,Brazil,servingchildrenwithde- 125 itemsin14subscales(6onsensory processing,
+velopmentalconcerns.Theinclusioncriteriawereas 5onsensorymodulation, and3onemotional and
+follows:(1)diagnosisofASD,basedonthediagnostic behavioral responses). Parentsscorethefrequency
+criteriaoftheDiagnosticandStatisticalManualof ofbehaviorsona5-point Likertscale(15always
+MentalDisorders(5thed.;AmericanPsychiatricAsso- to55never). Finalscores are usedto classifythe
+ciation,2013),byaneurodevelopmentalpediatricianat child’sperformanceastypical,probabledifference,
+theNeuropediatricsCenter;(2)age5yr,0moto8yr, ordefinitedifference. Internalreliability(Cron11moatthetimeofenrollment(theSensoryIntegra- bach’sa)forthesubscalesrangesfrom .47to .91,
+tionandPraxisTests[SIPT;Ayres,1989],oneofthe and constructvalidityisreportedto bemoderate
+outcomemeasures,isvalidatedforthisagerange);(3) (Dunn,1999). Scoresinthedefinitedifference
+evidenceofsensoryintegrationdifficulties,definedas rangeonthreeormoresubscaleswererequiredto
+threeormoresubscalescoresinthe“definitediffer- be eligible forthisstudy.
+ence”rangeontheSensoryProfile(SP;Dunn,1999); TheSIPTisasetof17performance-based,norm(4)abilitytocompleteatleast9ofthe17SIPTtests referencedteststhatmeasuresensoryperception,
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 2
+praxis,balance,andbilateralcoordination(Ayres, oftheparent’sexpectedgoalattainmentlevelforthe
+1989).Thesetestsrequireminimalverbalinstructions; threegoalsandthesumofthechild’sperformance
+whenparticipantsneededinstructions,theevaluator levelsatpostinterventionforthosegoals.
+gavetheminPortuguese.Interraterreliabilityforthe
+17testsrangesfrom.94to.99andtest–retestreliability
+ProximalOutcomeMeasures
+from.33to.94(Ayres,1989).Standardscoresbelow
+Weusedtwomeasures,theSIPTandtheSensory
+–1.0onanyoftheSIPTtestsindicateperformancebeProcessingMeasure(SPM;Parham,Ecker,etal.,
+lowexpectationscomparedwiththenormativegroup
+2007),toexplorechangesinsensorimotorfactors
+forthechild’sage.Standardscoresgreaterthan11.0
+postintervention.
+generallyindicateperformancethatisbetterthanexAlthoughtheSIPT(Ayres,1989)hasbeenusedas
+pectedcomparedwithagenorms.Eligibleparticipants
+acharacterizationmeasureinstudiesofoccupational
+completedatleast9ofthe17SIPTtests,theminimum
+therapyusingASI(Pfeifferetal.,2011;Schaafetal.,
+neededtoplanappropriateintervention.
+Raven’sColoredProgressiveMatrices(Ravenetal., 2014),itsuseasanoutcomemeasurehasnotbeen
+reported.WeusedspecificSIPTtestsasexploratory
+2009)isamultiple-choiceintelligencetestofabstract
+outcomemeasurestoprovidedataaboutchangesin
+reasoningthathasbeenvalidatedinBrazil(Floressensoryintegration.WechosetheSIPTtestswith
+Mendozaetal.,2014).Thetestincludes36itemsditest–retestreliability>.80(Ayres,1989):Standingand
+videdintothreeseriesof12itemsorganizedtoassess
+WalkingBalance(r5.86),DesignCopying(r5.93),
+themaincognitiveprocessesinchildrenuptothestage
+PosturalPraxis(r5.86),BilateralMotorCoordinaofconcreteoperations.Internalconsistencyranges
+tion(r5.82),MotorAccuracy(r5.84),OralPraxis
+from.65to.91,withameanhigherthan.80(Cotton
+etal.,2005).Resultsarepresentedaspercentiles(1–99),
+(r5.90),andSequencingPraxis(r5.84).
+TheSPMisacaregiver-reportinstrumentthat
+withtheaverageatthe50thpercentile.Eligibleparticiassessessensoryreactivity,praxis,andsocialparticipapantsscoredinthe50thpercentileorhigher.
+tioninchildrenages5–12yrusinga4-pointLikert
+scale(Parham,Ecker,etal.,2007).WecomparedpreDistalOutcomeMeasures andpostinterventionSPMscoresasanexploratory
+ThePediatricEvaluationofDisabilityInventory(PEDI; outcomemeasureofsensoryfunctions.Thismeasure
+Haleyetal.,1992)isameasureofchildren’sfunctional
+providesatotalsensoryscorethatcombinesthereskillsadministeredininterviewswithcaregivers.We sponsesonfivesensoryscales(tactile,auditory,visual,
+usedtwoPEDIscales,theFunctionalSkillsscaleand
+proprioception,andvestibular)withresponsesto
+theCaregiverAssistancescale,bothofwhicharecomquestionsongustatory(taste)andolfactory(smell)
+posedofthreesubscales:Self-Care(73items),Mobility
+functions,whicharenotincludedintheSP.Interrater
+(59items),andSocialFunction(65items).ThePEDI
+reliabilityfortheSPMisstrong(.99forthetotal
+changescorehasbeenusedasanoutcomemeasurein
+score),andindividualiteminterraterreliabilityranges
+otherinterventionstudiesforchildrenwithASD
+from.94to.99(Parham,Ecker,etal.,2007).Toobtain
+(Schaafetal.,2014,2018).Inthisstudy,weusedaBradatafromthehomeandschool,weusedboththe
+zilianculturaladaptationofthePEDI,forwhichthesix
+Homeversion(75items)andtheSchoolversion
+subscaleshavebeenshowntohaveexcellentinternal
+(62items)inthisstudyandobtainedpermissionfrom
+consistencyrangingfrom.95to.99(Mancini,2005). thepublisherforforward–backtranslationtoPortuBeforerandomization,theevaluatorsinterviewed
+gueseandreviewbyoneofthetestauthors.
+parentstoidentifythreeoccupation-basedgoalsfor
+theirchildusinggoalattainmentscaling(GAS;Kiresuk
+&Sherman,1968;Rubleetal.,2012)andtheinterview FidelitytoIntervention
+processdescribedbyMaillouxetal.(2007).Theevalu- Fidelityassessmenthasbecomeanessentialelement
+atorandparentdeterminedthechild’scurrentlevelof ofinterventionresearchandevidence-basedpractice
+functiononeachgoalusinga5-pointscalefrom–2 (Bond&Drake,2020).Measurementoffidelityisa
+to12.Theparentthenindicatedtheirexpectationfor waytoensurethattheinterventionisdeliveredin
+eachgoal—thatis,thelevelofperformancetheyfelt keepingwiththeprinciplesandpracticesoftheinterwouldrepresentmeaningfulprogresstowardthe ventionbeingstudied.
+goal—usingthesamescale;theexpectedoutcomewas WeusedtheAyresSensoryIntegrationFidelity
+scored0.Parents’concernsfocusedonareasofdaily Measure(ASIFM)todeterminewhethertheintervenlifesuchasplay,dressing,bathing,feeding,school tionprovidedtotheinterventiongroupmetthe
+participation,organizationalskillsforparticipationin fidelitycriteriaforASI(Parham,Cohn,etal.,2007;
+school,andsportsparticipation. Parhametal.,2011).TheASIFMhasstrongvalidity;
+Asanexploratorydistaloutcomemeasure,wecom- ratersareabletodistinguishASIinterventionfrom
+paredparents’preinterventionexpectationsforgoal otherapproacheswithanaccuracyof92%.The
+attainmenttotheirpostinterventionratingsoftheir ASIFMconsistsofastructuralelementssection,which
+child’sperformance.Foreachgoal,wecalculatedadif- detailstheessentialelementsofASIsuchasavailable
+ferencescore—thatis,thedifferencebetweenthesum equipmentandinterventionisttraining,andaprocess
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 3
+elementssection,whichdetailsthecontentofthein- child’sabilitytoparticipateindailygroomingroutines
+terventiontoensureitfollowstheessentialprinciples. (parentgoal),sotheinterventionistusedindividually
+AccordingtotheASIFMauthors,ascoreof≥85of tailoredsensorimotoractivitiessuchasactiveplaythat
+110pointsonthestructuralelementsand≥80of100 providedtotalbody,deeptouch,andproprioceptive
+pointsontheprocesselementsisneededtoensure sensationstodecreasethechild’stactileoverreactivity
+fidelitytoASI(May-Bensonetal.,2014;Parham, andpromotetoleranceandintegrationoflighttouch
+Cohn,etal.,2007;Parhametal.,2011). sensation.Theinterventionistalsointegratedpretend
+playusingactualgroomingactivitiesintotreatment—
+forexample,helpingthechildcombadoll’shairor
+Procedures
+playpretendhairdresser—tointegratesensorimotor
+Thestudyteamfirstscreenedpotentialparticipantsto
+experienceswithfunctionalgoalsforgrooming.
+determineeligibilityandascertainwillingnessandabilInterventionactivitiestookplaceinalargetherapy
+itytoparticipate.Theevaluatorsthenconducted
+roomequippedwithmats,avarietyofswings,aclimbbaselineSIPT,SP,andSPMassessments,toensure
+ingwall,carpetedbarrels,largeinnertubes,largeballs,
+thatallparticipantsdemonstratedclearproblemsin
+andfoamblocks.Thistypeofenvironmentallowsfor
+sensoryintegration,andtheGASinterview.Screening,
+activesensorimotorplaythatthechildcandirectwith
+baselinetesting,parentinterviews,andoutcomemeafacilitationbythetherapisttopromotesuccessfuland
+surementalltookplaceattheNeuropediatricsCenter
+adaptiveparticipationinsensorimotorexperiences.
+oftheUFPRClinicHospitalorattheprivatetherapy
+Participantsreceivedtheinterventionin60-minsesclinicwheretheinterventiontookplace.
+sions3timesperwkfor10wk,foratotalof30hr.
+ParticipantswerethenrandomlyassignedtotheinterventionorcontrolconditionusingtheGraphPad
+Method5(GraphPadSoftware,SanDiego,CA).A InterventionandControlGroups:UsualCare
+statisticianwhowasnotdirectlyinvolvedinthestudy
+Wedefinedusualcareaseachchild’susualorcustomconductedtherandomizationandanalyses. aryeducationalandtherapeuticservices.Bothgroups
+Weverifiedthestructuralelementsoffidelitytoin- continuedwiththeirusualcare.Wecollecteddataon
+tervention(e.g.,interventionistexperience,equipment thetypeandamountofusualcareduringthestudy
+safetyandvariety,appropriatenessofdocumentation) period;wefoundthatthegroupsreceivedsimilar
+usingachecklistbeforethestudybegantoensurethat amountsandtypesofservices.Ofthe9participantsin
+allrequiredelementswereinplace.Allintervention theinterventiongroup,allcontinuedtheirregularedusessionswerevideotaped. cationprogram,andnonereceivedspecialeducation
+services.Fivereceivednoadditionalservices;oftheremainder,4receivedspeechtherapyfor60–120minper
+Interventions
+wk,3receivedpsychologicalcounselingfor40–60min
+InterventionGroup:OccupationalTherapyUsing
+perwk,and1receivedmusictherapyfor60minper
+ASI
+wk.Ofthe8participantsinthecontrolgroup,allconTheinterventiongroupreceivedamanualizedASItinuedtheirregulareducationprogram,andnone
+basedoccupationaltherapyintervention(Schaaf&
+receivedspecialeducationservices.FourreceivednoadMailloux,2015)deliveredbyasingleoccupational ditionalservices;4receivedspeechtherapyfor60–120
+therapist,thefirstauthor(ClaudiaOmairi),whohad minperwkandpsychologicalcounselingfor30–60
+morethan20yrofexperienceandadvancedtraining
+minperwk.Thus,usualcarewassimilarfortheinterinASI.Theinterventiontookplaceinanoccupational
+ventionandcontrolgroups,andwedidnotconsider
+therapyclinicequippedwithmats,swings,bolsters,
+anydifferencestobeamajorthreattointernalvalidity.
+andotherequipmentneededfortheASIapproach
+anddescribedintheASIFidelitymeasure.TheinterventionisbasedontheprinciplesofASIidentifiedby Data Analysis
+Ayres(2005)andlaterdetailedbyothers(Mailloux& Forquantitativevariables,wecalculatedmeans,meSmithRoley,2018;Parham,Cohn,etal.,2007;Parham dians,minimumvalues,maximumvalues,andstandard
+&Mailloux,2020;Parhametal.,2011;Schaafetal., deviations.Forcategoricalvariables,wecalculatedfre2014).TheactiveingredientsofASIareindividually quenciesandpercentagesandusedFisher’sexacttest
+tailoredsensorimotoractivitiesthatarecontextualized forcomparisons.Weappliedtwo-samplettestsforininplayatthejust-rightchallengetofacilitateadaptive dependentsamplestocomparethegroups’mean
+behaviorsforparticipationintasksandactivities changefrompre-topostintervention;two-samplettests
+(Schaaf&Mailloux,2015). arecommonlyappliedtotheanalysisofcontinuous
+Weusedthedata-drivendecision-making(DDDM) outcomesinarandomizedtrial.Fordatathatwerenot
+processforASI(Schaaf&Mailloux,2015)toensure normallydistributed,weusednonparametricvariables
+thattheindividualizedactivitiestargetedthesensori- andmadecomparisonsusingtheMann–WhitneyU
+motorfactorsthatwehypothesizedwouldinfluence test.WeusednonparametricWilcoxonteststocompare
+thechild’sgoalattainment.Forexample,wehypothe- pre-andpostinterventionoutcomemeasures.Effectsize
+sizedthattactileoverreactivitywouldinterferewitha ispresentedasarankbiserialcorrelation(r )for
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 4
+quantitativevariablesoranoddsratio(OR)forcategor- Results
+icalvariables(Lietal.,2017). Wescreened75potentialparticipants,ofwhom69
+ForthePEDI,wecomparedchangescoresforeach wereeligibletoparticipateonthebasisoftheirSP
+subscaleoftheFunctionalSkillsandCaregiverAssis- score.Fourteenchildrendidnotmeettheinclusion
+tancescales.Fortheparent-identifiedgoals,we criterionforageorIQ,andtheparentsof30declined
+calculatedachangescoreforeachgoal.Forexample, toparticipate(n516)ordidnotparticipateforother
+ifaparticipanthadapreinterventionlevelof–2anda reasons(n514).Ofthe25childrenwhoprogressed
+postinterventionlevelof11onagoal,thechange
+tobaselineassessment,theparentsof5decidednotto
+scorewouldbe3—thenumberofincrementsfrom
+continuewiththestudyforpersonalreasons.There–2to11.Wesummedthetotalchangescoresonall
+fore,20participantswererandomlyassignedtothe
+goalsforeachgrouptoobtainameanchangescore interventionandcontrolgroups(10pergroup);1inforeachgroup.Wealsocalculatedadifferencescore terventionparticipantand2controlparticipantslater
+representingthedifferencebetweenparents’preinter- droppedoutforpersonalorunknownreasons.An
+ventionexpectedgoalattainmentlevelsandthe overviewoftheflowofparticipantsthroughthestudy
+children’sperformancelevelsatpostintervention. isprovidedinFigure1.
+Figure1.Flowofparticipantsthroughthestudy.
+Excluded (n = 44)
+(cid:2) Did not meet inclusion criterion for
+age or IQ (n = 14)
+(cid:2) Declined to participate (n = 16)
+(cid:2) Did not participate for other reasons
+(n = 14)
+Allocated and received Allocated and received usual care
+intervention (n = 10) (n = 10)
+Discontinued (n = 1) Discontinued (n = 2)
+(cid:2) Broke an arm in a horseback (cid:2) Unknown reasons (n = 1)
+riding fall
+(cid:2) Moved to another city (n = 1)
+Analyzed (n = 9) Analyzed (n = 8 )
+no(cid:2)acollA
+pu-wolloF
+sisylanA
+Randomized (n = 20)
+tnemtiurceR
+N = 75 recruited children
+with ASD ages 2–14 yr
+N = 69 children in the SP
+definite difference range
+n = 25 progressed to
+baseline assessment
+n = 5 discontinued
+participation for parents'
+personal reasons
+Note.FlowdiagramformatadaptedfromtheConsolidatedStandardsofReportingTrials(Rennie,2001).ASD=autismspectrumdisorder;
+SP=SensoryProfile.
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 5
+Thefinalsamplethusincluded17participants,9in Table1.Theinterventionandcontrolgroupswere
+theinterventiongroupand8inthecontrolgroup. similaratbaselineonage,gender,birthhistory,and
+Participants’demographiccharacteristicsareshownin parentcharacteristics.
+Table 1. BaselineParticipantCharacteristics
+Characteristic InterventionGroup (n 59) ControlGroup (n 58) pa Ub Effect Sizec
+Age,yr .815 33.0 .08
+M (SD) 6.5(0.9) 6.6(0.6)
+Mdn (range) 6.7 (5.0–7.8) 6.7 (5.8–7.3)
+Gender,n(%) 1.00 .50
+Male 7(77.8) 7(87.5)
+Female 2(22.2) 1(12.5)
+Gradelevelatschool,n(%) 1.00 .67
+Kindergarten 6(66.7) 6(75.0)
+1 or2 3(33.3) 2(25.0)
+SensoryProfilescores .888 34.0 .06
+M (SD) 6.9(2.9) 7.6(4.2)
+Mdn (range) 6.2 (3–12) 7.5 (3–14)
+IQ,percentile .743 32.5 .10
+M (SD) 79.2(15.6) 75.5(18.2)
+Mdn (range) 80 (50–99) 75 (50–99)
+Therapiespartofusualcare,n (%) 1.00
+0 5(55.6) 4(50.0)
+≥1 4(44.4) 4(50.0)
+Birthweight,g .888 34.5 .04
+M (SD) 3,051(353) 3,184(661)
+Mdn (range) 2,980 (2,550–3,600) 2,925 (2,570–4,075)
+Gestationalage, wk .815 33.0 .08
+M (SD) 38.6(1.9) 38.9(1.9)
+Mdn (range) 38 (37–43) 38 (37–42)
+Mother’sage,yr .236 23.0 .36
+M (SD) 30.7(4.6) 33.9(5.2)
+Mdn (range) 32.3 (23–38) 34.5 (27–44)
+Father’s age,yr .681 27.5 .13
+M (SD) 32.9(5.5) 33.4(3.0)
+Mdn (range) 32 (26–44) 33 (30–37)
+Mother’seducation,n(%) .294 .21
+Lessthanhigh schoolgraduate 1(11.1) 3(37.5)
+Highschool graduateorabove 8(88.9) 5(62.5)
+Father’s education,n(%)d .550 .31
+Lessthanhigh schoolgraduate 1(11.1) 2(28.6)
+Highschool graduateorabove 8(88.9) 5(71.4)
+Maritalstatusofparents, n(%) .620 .42
+Married orstableunion 5(55.6) 6(75.0)
+Singleor separated 4(44.4) 2(25.0)
+aFisher’sexacttest.bNonparametricMann–WhitneyUtest.cRankbiserialcorrelationforquantitativevariablesoroddsratioforcategorical
+variables.dAdatapointwasmissingforonefatherinthecontrolgroup.
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 6
+Fidelity to Intervention (U52.0, p< .001, r 5.94), showingthatthe inb
+Twoindependentoccupationaltherapistsnotassociated terventiongroup’s goalattainment wascloserto
+withthestudywhohadreceivedASIFMtraining their parents’expectations thanthe controlgroup’s
+viewedandrated25treatmentsessionvideosselectedat goalattainment.
+random(about10%oftotalinterventionsessions).For
+the25treatmentsessions,onefidelityratergaveamean
+Proximal Outcomes
+totalscoreof97.5(SD54.3)andtheotherameantoWeexaminedmeanchangescoresforspecificSIPT
+talscoreof93.9(SD56.3).Theraters’combined
+testsasanexploratoryproximaloutcomeusingnonaveragescoreforthesegmentswas95.7,andtheyrated
+parametricWilcoxontests.Theinterventiongroup
+100%ofthevideosegmentsasmeetingthecriterion
+showedsignificantlygreatermeanchangeonthefolscoreof80neededtoverifythattheintervention lowingSIPTtestsandsubtests:PosturalPraxis(T5
+showedfidelitytothemanualizedASIintervention. 4.2,p5.028,r 5.82),MotorAccuracy–SolidBlack
+Line(T52.5,p5.028,r 5.86),MotorAccuracy–
+Distal Outcomes
+MediumBrokenLine(T50.0,p5.028,r
+51.00),
+DesignCopying–Accuracy(T52.5,p5.018,r 5.89),
+Wecomparedchangescoresfortheinterventionand b
+andDesignCopying–Approach(T53.5,p5.024,
+controlgroupsforthetwodistaloutcomemeasures,
+r 5.84).Therewerenosignificantdifferencesbetween
+thePEDIandGAS. b
+groupsinmeanchangescoresfortheotherSIPTtests.
+Theinterventiongroupshowedsignificantlygreater
+ToexplorechangesinSPMscores,wecompared
+improvementcomparedwiththecontrolgrouponthe
+PEDIFunctionalSkillsSelf-Caresubscale(U515.5,
+thegroups’meanchangeintotalsensoryscoreonthe
+p5.046,r 5.57)andCaregiverAssistanceSocial HomeandSchoolversions.Weselectedthetotalscore
+Functionsubscale(U514.0,p5.036,r 5.61).In becausesomeindividualsensoryscalesincludeasmall
+b numberofitems.AdecreaseinTscoresindicatesimaddition,theinterventiongroupshowedgreaterimprovement(i.e.,reductioninsensory-relatedproblems).
+provementontheFunctionalSkillsMobilitysubscale
+TheinterventiongroupshowedadecreaseinSPMtotal
+(U530.0,p5.606,r 5.17)andSocialFunction
+b sensoryscaleTscoresonboththeHomeandSchool
+subscale(U527.0,p5.423,r 5.25),butthesedifb versions.OntheHomeform,theinterventiongroup’s
+ferenceswerenotstatisticallysignificant.PEDIresults
+meanchangescorewas–5.4,whereasthecontrol
+aredisplayedinTable2. group’smeanchangescorewas10.05(U51.0,p<
+Meanchangescoresforthescaledgoalsweresig- .001,r 5.90),indicatingaslightincreaseinproblems.
+nificantlygreaterfortheinterventiongroupcompared b
+OntheSchoolform,theinterventiongroupshoweda
+withthecontrolgroup(U51.5,p<.001,r
+5.94;
+significantlybettermeanchangescoreof–6.1,whereas
+seeTable2).Inadditiontoevaluatingthemean
+thecontrolgroupshowedanonsignificantmean
+changescores,asanexploratoryanalysiswecompared changescoreof–0.1(U50,p5.001,r 51.00).
+thegroups’ meandifference scoresbetweenthepa- b
+rent’sexpected performance levelandthe child’s
+postinterventionperformancelevelforthe three Discussion
+goals.Mediandifferencescoreswere–1.0forthein- Inthisstudy, childrenwith ASDwho received octerventiongroupand –5.0forthe controlgroup cupationaltherapyusingASI showedgreatergains
+Table 2. ComparisonofChangeScoresforthePediatricEvaluationofDisabilityInventoryandGoalAttainmentScaling
+InterventionGroup (n 59) Control Group(n 5 8)
+Variable M (SD) Mdn (Range) M(SD) Mdn(Range) pa Ub r b c
+Pediatric Evaluationof Disability Inventory
+FunctionalSkills
+Self-Care 6.3(2.3) 7 (3 to9) 3.5(2.7) 3(0 to7) .046 15.5 .57
+Mobility 2.4(2.9) 2 ((cid:3)2 to8) 1.5(2.4) 1((cid:3)2 to5) .606 30.0 .17
+SocialFunction 10.9(4.3) 12.0 (5 to18) 6.3(9.0) 4.5((cid:3)3 to18) .423 27.0 .25
+CaregiverAssistance
+Self-Care 7.1(4.5) 8 (0 to12) 3.6(3.9) 3(0 to11) .093 18.5 .49
+Mobility 2.8(3.0) 2 (0 to8) 1.5(1.3) 2(0 to3) .541 29.0 .19
+SocialFunction 3.2(4.7) 1.0 ((cid:3)4 to12) (cid:3)2.9(4.7) (cid:3)1.5((cid:3)10 to1) .036 14.0 .61
+GoalAttainment Scaling
+Differencescorec 7 (3 to9) 1(1 to4) <.001 1.5 .94
+aFisher’sexacttest.bNonparametricMann–WhitneyUtest.cRankbiserialcorrelation.
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 7
+in self-care,socialization, and parent-identifiedgoal proximalfactors,gleanedfromassessmentdata,are
+attainmentcomparedwithchildrenintheusual-care linkedtotheproposeddistaloutcomesviahypothesis
+group.ThesefindingsextendtoaBraziliansample generation.Althoughitnotpossibletoevaluate
+theevidencesupportingoccupationaltherapyusing whetherimprovementsinself-care,socialization,and
+ASIforchildrenwithASD. goalattainmentareadirectresultofchangesinthe
+OurstudyhasrelevanceforchildrenwithASDand proximalfactors,ourexploratoryanalysessuggestthat
+theirfamiliesinseveralways.First,itprovidesevi- thismaybethecase.Thus,thisstudysupportsASI
+dencesupportinganinterventionthataddresses tenetsandlinkschangeinproximalsensorimotorfacchallengeswithsensoryintegration,animportantas- torstoimprovementindistaloccupation-based
+pectofASD.Asnoted,sensoryintegrationchallenges outcomes.
+affectchildren’sparticipationindailylivingskillsand Individualizationofgoalstogetherwithobjective,
+otheractivitiesandtasks.Children’sdifficultiesin quantitativemeasurementofgoalattainmentprovidea
+theseareasalsoinfluencetheirparents’abilitytopar- usefulstrategyformeasuringoutcomesinchildren
+ticipateinworkandleisureactivities(Schaafetal., withASD,giventheheterogeneityoftheirsymptoms
+2011;Williamsetal.,2018).Thus,improvementsin andoutcomes(Rubleetal.,2012).Theintervention
+sensoryintegrationcannotonlyhelpchildrenpartici- participantsshowedgreaterchangeingoalattainment
+pateinactivitiesandtasksmoresuccessfullybutalso thanthecontrolparticipants,withamoderateeffect
+assistfamiliesincompletingtasksandparticipatingin size.Theseresultsareconsistentwiththoseofother
+chosenactivities. studieswithchildrenwithASD(AbdelKarim&MoSecond,ourresultsshowthatoccupationaltherapy hammed,2015;Pfeifferetal.,2011;Schaafetal.,2011)
+usingASIledtoimprovementsindailylivingskills, andsupporttheuseofGASasanoutcomemeasure
+forinterventionswithchildrenwithASD.
+includingself-careskillsasmeasuredbythePEDI.
+Inadditiontoimprovementingoalattainment,the
+Dailylivingskillsareimportantpredictorsoflater
+interventiongroupshowedgreaterattainmentofgoals
+successinindependentliving(Green&Carter,2014;
+inrelationtoparentalexpectationsthanthecontrol
+Kilincaslanetal.,2019).WefollowedtheASIprotocol
+group.Thisexploratoryanalysiscapturedparentsatisin(1)creatinghypothesesbasedonbaselineassessmentdataabouthowthechild’ssensoryintegration factionwithgoalattainment,animportantaspectof
+interventioneffectiveness(Molletal.,2018).Inaddichallengeswouldaffecttheirdailylivingskillsand
+tion,bythe3rdor4thwkofintervention,parentsof
+then(2)targetinginterventionactivitiestoaddress
+interventiongroupparticipantsbeganprovidingunsotheseskills,withDDDMguidingthisprocess.Thus,
+licitedreportsofimprovementsintheirchild’sability
+thisstudyprovidespreliminaryevidencethatASItocompletedailyroutinesorparticipateintasksmore
+basedoccupationaltherapycanimproveindependence
+independently.Forexample,oneparentreportedthat
+inself-care,potentiallyextendingtolaterlife;this
+theirchildhadbeenunabletoenterabusybakery
+premisewillneedtobestudiedlongitudinally.
+shopbecauseof“overstimulation”andthatafterthe
+Ourfindingsalsoshowthatchildrenintheinterintervention,theywereabletoentertheshop.Another
+ventiongroupmadegainsinsocialization,consistent
+parentmentionedthattheirchildwasabletowear
+withfindingsbySchaafetal.(2014).Giventhatsocialclothingsuchasjeansthatthechildpreviouslyconsidizationisaprimaryareaofconcerninchildrenwith
+eredirritating.Theseanecdotalfindingsproviderich
+ASD,interventionstoimprovethisareaoffunctioning
+informationabouttheeffectsofoccupationaltherapy
+areneeded.Althoughourinterventiondidnotinvolve
+usingASIoneverydayfamilylife.
+directpracticeofsocialskills,thechildrennevertheless
+showedimprovementintheseskills.Onepossible
+explanationisthatbodysensoryawareness(proprio- Limitations and Future Directions
+ception)isfoundationaltosuccessfulinteractionswith Thisstudyhasseverallimitations.Althoughtheevalothers,asAyres(2005)suggested.Notably,thisisthe uatorswereblindedtogroupassignment,theparents
+thirdrandomizedcontrolledtrialtoshowsignificant werenot.Thus,itispossiblethatsomebiasmayhave
+improvementsinsocializationafteroccupational influencedparent-reportedoutcomemeasures.InadtherapyusingASI (Pfeifferetal., 2011; Schaaf etal., dition,thesamplesizesweresmallforeachgroup,but
+2014). thereasonablylargeeffectsizesspeaktothestrength
+Onefeatureofthisstudyisthatitshowsthatoccu- oftheresults.Ideally,futurestudieswillincludelarger
+pationaltherapyusingASI,whichisdesignedtotarget samplesandperformance-basedoutcomemeasuresto
+proximalorsensorimotorfactors,canalsoimprove complementparent-reportedoutcomes.
+distaloroccupation-basedoutcomes.Again,thisfind- Theeligibilitycriteriaforthestudyincludedonly
+ingsupportsAyres’s(2005)originalthinking.Ayres
+thesensorysymptomsassessedbytheSP.TheSPdoes
+theorizedthatsensoryintegrativefunctionsprovidean notmeasuresensoryintegrationdirectlybutrather
+importantfoundationforsuccessfuloccupationalper- measuresoneaspectofsensoryintegration—sensory
+formance.SchaafandMailloux(2015)explicatedthis reactivity(i.e.,hypo-andhyperreactivity)—anditsimpremisebyprovidingamethodofmeasuringproximal pactonbehaviorbasedoncaregivers’impressions.All
+anddistaloutcomes;intheDDDMprocess,the childreninbothgroupsdemonstratedsignsofsensory
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 8
+integrationproblemsontheSIPT,aperformance- References
+basedmeasureofsensoryintegration,butSIPTscores
+AbdelKarim,A.E.,&Mohammed,A.H.(2015).Effectivenessofsensory
+werenotusedasaninclusioncriterion.Futurestudies
+integrationprograminmotorskillsinchildrenwithautism.Egyptian
+shouldconsiderusingcomprehensiveperformance- JournalofMedicalHumanGenetics,16,375–380.https://doi.org/
+basedmeasuresofsensoryintegration,suchasthe 10.1016/j.ejmhg.2014.12.008
+SIPT,asspecificinclusioncriteriatoprovideperfor- AmericanPsychiatricAssociation.(2013).Diagnosticandstatistical
+mance-baseddataonsensoryintegrationabilities. manualofmentaldisorders(5thed.).AmericanPsychiatricPublishing.
+Notallthemeasuresusedinthisstudywerestan- Ayres,A.J.(1989).SensoryIntegrationandPraxisTests.Western
+dardizedinBrazil,soitispossiblethatthedataare PsychologicalServices.
+Ayres,A.J.(2005).Sensoryintegrationandthechild(25thanniversaryed.).
+skewedbasedoncultureandlanguagedifferences.
+WesternPsychologicalServices.
+StudiesareunderwaytostandardizemeasuresofsenBal,V.H.,Kim,S.H.,Cheong,D.,&Lord,C.(2015).Dailylivingskills
+soryintegrationinthePortugueselanguageandin
+inindividualswithautismspectrumdisorderfrom2to21yearsof
+Brazil(Mailloux&SmithRoley,2018).Itwillbeimage.Autism,19,774–784.https://doi.org/10.1177/1362361315575840
+portanttoreplicatethisstudywhentheseversions Bond,G.R.,&Drake,R.E.(2020).Assessingthefidelityofevidencebecomeavailable.
+basedpractices:Historyandcurrentstatusofastandardized
+Finally,ourexploratoryanalysesincludedmeasures measurementmethodology.AdministrationandPolicyinMental
+thathavenotbeenextensivelyusedasoutcomemeas- HealthandMentalHealthServicesResearch,47,874–884.https://doi.
+ures.Thus,definitiveconclusionscannotbedrawn org/10.1007/s10488-019-00991-6
+aboutthedifferencesfoundintheseanalyses. Cotton,S.M.,Kiely,P.M.,Crewther,D.P.,Thomson,B.,Laycock,R.,&
+Crewther,S.G.(2005).Anormativeandreliabilitystudyforthe
+Raven’sColoredProgressiveMatricesforprimaryschoolaged
+Implications for Occupational
+childrenfromVictoria,Australia.PersonalityandIndividual
+Therapy Practice Differences,39,647–659.https://doi.org/10.1016/j.paid.2005.02.015
+Dunn,W.(1999).TheSensoryProfile:User’smanual.Psychological
+ThisstudyhasthefollowingimplicationsforoccupaCorporation.
+tionaltherapypractice: Flores-Mendoza,C.,Widaman,K.F.,Bacelar,T.D.,&Lelé,A (cid:2) .J.(2014).
+(cid:1) OccupationaltherapyusingASIcanbeprovided PropriedadespsicométricasdoRavenGeralnocontextodeMinas
+withfidelityinacountry(Brazil)outsidethe
+Gerais[PsychometricpropertiesoftheRaven’sStandardProgressive
+UnitedStates. MatricesinMinasGerais].ArquivosBrasileirosdePsicologia,66(2),
+(cid:1) Thechild’sattainmentofparent-identifiedgoals 1–16.http://pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=
+canbeausefuloutcomemeasureforoccupa- S1809-52672014000200002
+tionaltherapyusingASI. Green,S.A.,&Carter,A.S.(2014).Predictorsandcourseofdailyliving
+(cid:1) Giventhatoccupationaltherapyisahighlyrated skillsdevelopmentintoddlerswithautismspectrumdisorders.
+andsought-afterinterventionbyparentsofchilJournalofAutismandDevelopmentalDisorders,44,256–263.https://
+drenwithASD,thisstudyaddstotheevidence doi.org/10.1007/s10803-011-1275-0
+Green,V.A.,Pituch,K.A.,Itchon,J.,Choi,A.,O’Reilly,M.,&Sigafoos,
+forASIasausefulintervention.
+J.(2006).Internetsurveyoftreatmentsusedbyparentsofchildren
+(cid:1) Occupationaltherapyinterventionstargetingsenwithautism.ResearchinDevelopmentalDisabilities,27,70–84.
+sorimotorfactorscanhelpsupportparticipation
+https://doi.org/10.1016/j.ridd.2004.12.002
+indailytasksandactivitiesbychildrenwithASD.
+Haley,S.M.,Coster,W.J.,Ludlow,L.H.,Haltiwanger,J.T.,&
+Andrellos,P.J.(1992).PediatricEvaluationofDisabilityInventory:
+Conclusion Development,standardizationandadministrationmanual.New
+EnglandMedicalCenterHospitalandPEDIResearchGroup.
+ThisstudyprovidesadditionalsupportforoccupaKilincaslan,A.,Kocas,S.,Bozkurt,S.,Kaya,I.,Derin,S.,&Aydin,R.
+tionaltherapyusingASIasanevidence-based
+(2019).Dailylivingskillsinchildrenwithautismspectrumdisorder
+interventiontoimproveself-careskills,socialization, andintellectualdisability:AcomparativestudyfromTurkey.
+andgoalattainmentinchildrenwithASD.Further ResearchinDevelopmentalDisabilities,85,187–196.https://doi.org/
+replicationstudiesareneededtovalidatethisinterven- 10.1016/j.ridd.2018.12.005
+tioninavarietyofculturesandlanguages. Kiresuk,T.J.,&Sherman,R.E.(1968).Goalattainmentscaling:A
+generalmethodforevaluatingcomprehensivecommunitymental
+healthprograms.CommunityMentalHealthJournal,4,443–453.
+Acknowledgments
+https://doi.org/10.1007/BF01530764
+We acknowledge the following people who assisted in Lane,A.E.,Young,R.L.,Baker,A.E.,&Angley,M.T.(2010).Sensory
+the implementation of the study, the statistical analy- processingsubtypesinautism:Associationwithadaptivebehavior.
+ses, the first author’s doctoral committee, or the JournalofAutismandDevelopmentalDisorders,40,112–122.https://
+doi.org/10.1007/s10803-009-0840-2
+preparation and review of this article: Isabelle Beaudry, Marília Bernal, Alzira E. Z. Viana Cornel, Nydia Li,G.,Taljaard,M.,VandenHeuvel,E.R.,Levine,M.A.,Cook,D.J.,
+Wells,G.A.,...Thabane,L.(2017).Anintroductiontomultiplicity
+Cunha, Heloíza Goodrich, Danielli Bernett Gurski,
+issuesinclinicaltrials:Thewhat,why,whenandhow.International
+Paula Kopruszinski, Miriam Lopes, Lívia Magalh~aes, JournalofEpidemiology,46,746–755.https://doi.org/10.1093/ije/dyw320
+Milton Carlos Mariotti, Rodrigo Massoqueto, Márcia
+Lloyd,M.,MacDonald,M.,&Lord,C.(2013).Motorskillsoftoddlers
+Olandoski, Ana Elizabeth Prado, Susanne Smith withautismspectrumdisorders.Autism,17,133–146.https://doi.org/
+Roley, and Mariane Wehmuth. 10.1177/1362361311402230
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 9
+Mailloux,Z.,May-Benson,T.A.,Summers,C.A.,Miller,L.J.,Brett- Schaaf,R.C.,Dumont,R.L.,Arbesman,M.,&May-Benson,T.A.
+Green,B.,Burke,J.P.,...Schoen,S.A.(2007).Goalattainment (2018).EfficacyofoccupationaltherapyusingAyresSensory
+scalingasameasureofmeaningfuloutcomesforchildrenwith Integration®:Asystematicreview.AmericanJournalofOccupational
+sensoryintegrationdisorders.AmericanJournalofOccupational Therapy,72,7201190010.https://doi.org/10.5014/ajot.2018.028431
+Therapy,61,254–259.https://doi.org/10.5014/ajot.61.2.254
+Schaaf,R.C.,&Mailloux,Z.(2015).Promotingparticipationforchildren
+Mailloux,Z.,&SmithRoley,S.(2018).AyresSensoryIntegration® withautism:Aclinician’sguideforimplementingAyresSensory
+interventionforchildrenwithASD.InR.Watling&S.Spitzer(Eds.), Integration.AOTAPress.
+Autismacrossthelifespan:Acomprehensiveoccupationaltherapy Schaaf,R.C.,Toth-Cohen,S.,Johnson,S.L.,Outten,G.,&Benevides,
+approach(4thed.,pp.479–495).AOTAPress.
+T.W.(2011).Theeverydayroutinesoffamiliesofchildrenwith
+Mancini,M.C.(2005).PediatricEvaluationofDisabilityInventory autism:Examiningtheimpactofsensoryprocessingdifficultieson
+(PEDI):ManualoftheBrazilianadaptedversion.EditoraUFMG. thefamily.Autism,15,373–389.https://doi.org/10.1177/
+Mandell,D.S.,Stahmer,A.C.,Shin,S.,Xie,M.,Reisinger,E.,&Marcus,
+1362361310386505
+S.C.(2013).Theroleoftreatmentfidelityonoutcomesduringa
+Schoen,S.A.,Lane,S.J.,Mailloux,Z.,May-Benson,T.,Parham,L.D.,
+randomizedfieldtrialofanautismintervention.Autism,17,
+SmithRoley,S.,&Schaaf,R.C.(2019).AsystematicreviewofAyres
+281–295.https://doi.org/10.1177/1362361312473666
+SensoryIntegrationinterventionforchildrenwithautism.Autism
+Mattos,J.C.,D’Antino,M.E.,&Cysneiros,R.M.(2015).Traduc ̧~aopara
+Research,12,6–19.https://doi.org/10.1002/aur.2046
+oportugu^esdoBrasileadaptac ̧~aoculturaldoSensoryProfile
+Smith,L.E.,Maenner,M.J.,&Seltzer,M.M.(2012).Developmental
+[TranslationintoBrazilianPortugueseandculturaladaptationofthe
+trajectoriesinadolescentsandadultswithautism:Thecaseofdaily
+SensoryProfile].Psicologia:TeoriaePrática,17(3),104–120.http://
+livingskills.JournaloftheAmericanAcademyofChildand
+pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=S1516AdolescentPsychiatry,51,622–631.https://doi.org/10.1016/j.
+36872015000300009
+jaac.2012.03.001
+May-Benson,T.A.,Roley,S.S.,Mailloux,Z.,Parham,L.D.,Koomar,J.,
+Steinbrenner,J.R.,Hume,K.,Odom,S.L.,Morin,K.L.,Nowell,S.W.,
+Schaaf,R.C.,...Cohn,E.(2014).Interraterreliabilityand
+Tomaszewski,B.,...Savage,M.N.(2020).Evidence-basedpractices
+discriminativevalidityofthestructuralelementsoftheAyresSensory
+forchildren,youth,andyoungadultswithautism.Universityof
+IntegrationFidelityMeasure.AmericanJournalofOccupational
+Therapy,68,506–513.https://doi.org/10.5014/ajot.2014.010652 NorthCarolinaatChapelHill,FrankPorterGrahamChild
+DevelopmentInstitute,NationalClearinghouseonAutismEvidence
+Moll,C.M.,Billick,M.N.,&Valdes,K.(2018).Parentsatisfactionof
+andPracticeReviewTeam.
+occupationaltherapyinterventionsforpediatrics.Pediatricsand
+Therapeutics,8(1),1–8.https://doi.org/10.4172/2161-0665.100 UnitedNationsBrazil.(2015).EspecialistasdaONUemdireitoshumanos
+pedemfimdadiscrimina ̧c~aocontrapessoascomautism[UNhuman
+Parham,L.D.,Cohn,E.S.,Spitzer,S.,Koomar,J.A.,Miller,L.J.,Burke,
+J.P.,...Summers,C.A.(2007).Fidelityinsensoryintegration rightsspecialistscallforanendtodiscriminationagainstpersons
+interventionresearch.AmericanJournalofOccupationalTherapy,61, withautism].https://unicrio.org.br/especialistas-em-direitos216–227.https://doi.org/10.5014/ajot.61.2.216 humanos-da-onu-pedem-fim-da-discriminacao-contra-pessoas-comParham,L.D.,Ecker,C.,MillerKuhaneck,H.,Henry,D.A.,&Glennon, autismo/
+T.J.(2007).SensoryProcessingMeasure.WesternPsychologicalServices. Wee,R.Y.(2017).Countrieswiththehighestratesofautism.World
+Parham,L.D.,&Mailloux,Z.(2020).Sensoryintegration.InH.M. Atlas.https://www.worldatlas.com/articles/countries-with-theKuhaneck&J.O’Brien(Eds.),Case-Smith’soccupationaltherapyfor highest-rates-of-autism.html
+children(8thed.,pp.515–549).MosbyElsevier. Williams,K.L.,Kirby,A.V.,Watson,L.R.,Sideris,J.,Bulluck,J.,&
+Parham,L.D.,Roley,S.S.,May-Benson,T.A.,Koomar,J.,Brett-Green, Baranek,G.T.(2018).Sensoryfeaturesaspredictorsofadaptive
+B.,Burke,J.P.,...Schaaf,R.C.(2011).Developmentofafidelity behaviors:Acomparativelongitudinalstudyofchildrenwithautism
+measureforresearchontheeffectivenessoftheAyresSensory spectrumdisorderandotherdevelopmentaldisabilities.Researchin
+Integrationintervention.AmericanJournalofOccupationalTherapy, DevelopmentalDisabilities,81,103–112.https://doi.org/10.1016/j.
+65,133–142.https://doi.org/10.5014/ajot.2011.000745 ridd.2018.07.002
+Pfeiffer,B.A.,Koenig,K.,Kinnealey,M.,Sheppard,M.,&Henderson,L. WorldHealthOrganization.(2022).Autism.https://www.who.int/
+(2011).Effectivenessofsensoryintegrationinterventionsinchildren news-room/fact-sheets/detail/autism-spectrum-disorders#:(cid:4):text=
+withautismspectrumdisorders:Apilotstudy.AmericanJournalof Epidemiology,prevalence%20varies%20substantially%20across%
+OccupationalTherapy,65,76–85.https://doi.org/10.5014/ajot.2011.09205
+20studies
+Raven,J.,Raven,J.C.,&Court,H.(2009).ManualCPM-P:Matrizes
+ProgressivasColoridas(FormaParalela)[CPM-Pmanual:Colored
+ProgressiveMatrices(ParallelForm)].CEGOC-TEA.
+Rennie,D.(2001).CONSORTrevised—Improvingthereportingof
+randomizedtrials.JAMA,285,2006–2007.https://doi.org/10.1001/ ClaudiaOmairi,PhD,OTReginBrazil,isAdjunctProfessor,Department
+jama.285.15.2006 ofOccupationalTherapy,FederalUniversityofParaná,Curitiba,Brazil.
+Ruble,L.,McGrew,J.H.,&Toland,M.D.(2012).Goalattainment
+scalingasanoutcomemeasureinrandomizedcontrolledtrialsof ZoeMailloux,OTD,OTR/L,FAOTA,isAdjunctAssociateProfessor,
+DepartmentofOccupationalTherapy,ThomasJeffersonUniversity,
+psychosocialinterventionsinautism.JournalofAutismand
+DevelopmentalDisorders,42,1974–1983.https://doi.org/10.1007/ Philadelphia,PA.
+s10803-012-1446-7
+Se ́rgioAntonioAntoniuk,PhD,isAssociateProfessor,Pediatrics
+Schaaf,R.C.,Benevides,T.,Mailloux,Z.,Faller,P.,Hunt,J.,van Department,FederalUniversityofParaná,Curitiba,Brazil.
+Hooydonk,E.,...Kelly,D.(2014).Aninterventionforsensory
+difficultiesinchildrenwithautism:Arandomizedtrial.Journalof RoseannSchaaf,PhD,OTR/L,FAOTA,isProfessor,Departmentof
+AutismandDevelopmentalDisorders,44,1493–1506.https://doi.org/ OccupationalTherapy,ThomasJeffersonUniversity,Philadelphia,PA;
+10.1007/s10803-013-1983-8 roseann.schaaf@jefferson.edu
+THEAMERICANJOURNALOFOCCUPATIONALTHERAPY(cid:1)JULY/AUGUST2022,VOLUME76,NUMBER4 10

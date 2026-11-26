@@ -1,0 +1,1052 @@
+Received:8January2022 | Revised:10March2022 | Accepted:25March2022
+DOI:10.1002/pits.22704
+RESEARCH ARTICLE
+Integration of physical health and sensory
+processing assessment for children with
+autism spectrum disorder in schools
+Sierra M. Trudel1 | Emily L. Winter1 | Brenna Fitzmaurice1 |
+Gina Norman1 | Clark R. Bray2
+1DepartmentofSchoolPsychology,
+UniversityofConnecticut,Storrs, Abstract
+Connecticut,USA
+Individuals with autism spectrum disorder (ASD) often
+2DepartmentofMechanicalEngineering,
+undergo various assessments and evaluations as part of
+UniversityofConnecticut,Storrs,
+Connecticut,USA the diagnostic process, identification and classification for
+special education eligibility, and continued progress monCorrespondence
+SierraM.Trudel,DepartmentofSchool itoring for skill growth. Such evaluations may include
+Psychology,UniversityofConnecticut,Storrs,
+cognitive, social and emotional, behavioral, and speech
+CT,USA.
+Email:sierra.trudel@uconn.edu evaluations, amongother skill and abilityassessments.One
+other area for assessment that clinicians may consider
+examiningwhenworkingonevaluationsforindividualswith
+ASD includes the integration of assessments capturing
+physical and sensory needs. Physical health identifiers that
+maybeincludedinsuchevaluationscoverphysicalexercise,
+sleep, diet and food sensitivities, and elimination. Additionally, sensory evaluations may consider auditory, olfactory,
+taste,tactile,vestibular,andproprioceptivesensoryabilities
+andneeds.Thispractitioner‐focusedchapterincludesabrief
+reviewofeachoftheaforementionedphysicalandsensory
+abilities and their connection to ASD. Further, implications
+for practitioners in their assessment of ASD are explored
+withpracticaltipsandrecommendationsforproviderstouse
+fortheirfutureassessmentsforASD.
+KEYWORDS
+assessment,autismspectrumdisorder,physicalhealth,sensory
+processing
+|
+PsychologyintheSchools.2022;1–23. wileyonlinelibrary.com/journal/pits ©2022WileyPeriodicalsLLC. 1
+2 | TRUDELETAL.
+1 | INTRODUCTION
+Autismspectrumdisorder(ASD)isaneurodevelopmentaldisorderthatincludesdevelopmentaldifferencesrelated
+to social communication and interactions, repetitive and stereotyped behavior patterns, and restrictive interests
+(American Psychiatric Association [APA], 2013). Much of ASD research has focused on cognitive abilities and
+behaviors(Salaetal.,2020),yetkeepinginmindtheheterogeneousnatureofASD,considerationsforsupporting
+individualsshouldnotbelimitedtothesedomains.Withapproximately2.5%ofchildren(ages3–17)intheUnited
+StateshavingaclinicaldiagnosisofASD(Xuetal.,2018),comorbidconditionsrelatingtootherfactors,suchas
+physicalhealthandsensoryprocessing,shouldbeconsidered.
+Healthconditions,suchasobesity(McCoyetal.,2016),gastrointestinal(GI)issues(Chaidezetal.,2014),
+sleep disturbance (Tse et al., 2019), and elimination (von Gontard et al., 2015), combined with sensory
+processingdifferences(Tomchek&Dunn,2007)canimpactachild'sdailyfunctioningandoverallqualityof
+life (Kuhlthau et al., 2018). These comorbid physical health and sensory processing conditions can lead to
+behavioralsymptomsforchildrenwithASD(Leaderetal.,2020;Salaetal.,2020).Thesebehavioralchallenges
+canundoubtedlyfilterintotheclassroomandrequireschool‐basedintegrativecare.Withoutunderstanding
+the root cause of these behaviors, children may not receive accurate or adequate services to support their
+complex needs. Delahooke (2019, p. 202) states, "It's essential to understand how a child's sensory
+responsivityandotherindividualdifferencesinfluencesobservablebehaviorsandtousethisunderstandingin
+determining how to support each child." Understanding the intersection of a child's individual differences
+regardingphysicalhealthandsensoryprocessingisparamount,andthebehaviorsassociatedshouldbelooked
+upasaformofcommunication.
+Individuals with ASD often undergo various assessments and evaluations as part of the diagnostic process,
+identificationandclassificationforspecialeducationeligibility,andcontinuedprogressmonitoringforskillgrowth.
+Suchevaluationsmayincludecognitive,socialandemotional,behavioral,andspeechevaluations,amongstother
+skillandabilityassessments.Oneotherareaforassessmentthatcliniciansmayconsiderexaminingwhenworking
+on evaluations for individuals with ASD includes the integration of assessments capturing physical and sensory
+needs.
+Professionals who work in a school setting, especially school‐based mental health providers, are very
+familiarwithsupportingstudentswithavarietyofneeds,social–emotional,physical,cognitive,tonameafew.
+Yet,traininginthefieldsofschool‐basedmentalhealth,suchasschoolpsychology,maybelesslikelytofocus
+onassessmentandinterventionsrelatedtophysicalhealthandsensoryprocessing.Schoolpsychologytraining
+programs tend to focus on a prescribed scope of assessments such as tests of cognitive abilities, academic
+achievement,curriculum‐basedmeasurement,ratingscales,andbehavioralobservations(Lockwoodetal.,2022)
+thatcanmissperipheralcomponentsofastudent'sexperiencethatimpactlearning.Though“TheProfessional
+Standards of the National Association of School Psychologists” (National Association of School Psychologists,2020)and“AmericanPsychologicalAssociationEthicalPrinciplesofPsychologistsandCodeofConduct”
+(American Psychological Association, 2017) enforce comprehensive assessment practices and utilize
+assessment instruments that best fit the purpose of an assessment, school psychologists are consistently
+using the same tools learned in training (Lockwood et al., 2022), meaning key aspects impacting a student's
+educational experience can be missed. Specifically relating to ASD, the top instruments used to assess
+characteristicsofASDwereratingscales(Bensonetal.,2019)thatmissphysicalhealthcompletelyandprovide
+alimitedscopeofinformationpertainingtosensoryprocessing.
+Thisuniquearticleprovidesanoverviewofphysicalhealth,includingphysicalexerciseandmotormovement,
+sleep, diet and food sensitivities, and elimination, and sensory processing differences, including auditory, visual,
+olfactory,taste,tactile,vestibular,proprioceptive,andinteroceptiveprocessing,amongchildrenwithASD.Further,
+implicationsforpractitionersintheirassessmentofASDareexploredwithpracticaltipsandrecommendationsfor
+providerstousefortheirfutureassessments.
+TRUDELETAL. | 3
+2 | PHYSICAL HEALTH
+Assessingchildren'sphysicalhealthwithASDisimperativetoprovideaholisticviewoffunctioningandwell‐being
+(Cashinetal.,2018)toprovideimpactfulandmeaningfulinterventionsandprogramming.Thissectionprovidesan
+overviewofphysicalhealthcomponentsrelevanttochildrenwithASDandsuggestionsforassessment.Physical
+health components include physical exercise and motor movement, sleep, diet and food sensitivities, and
+elimination.
+2.1 | Physical exercise and motor movement
+ChildrenacrosstheUnitedStatesarefailingtomeettherecommendedphysicalactivityguidelinesasoutlinedby
+the Centers for Disease Control and Prevention (CDC; The Child & Adolescent Health Measurement Initiative
+[CAHMI],2016),withlessthanone‐quarterofchildrenages6–17engaginginphysicalactivityeachday.Physical
+inactivity can lead to significant health risks, including cardiovascular disease, obesity, high blood pressure,
+increasedriskofdevelopingtype2diabetesandcancers(CentersforDiseaseControlandPrevention,2020),as
+wellaspsychosocialimpairments(Hinkleyetal.,2014).
+Individuals with ASD are vulnerable to comorbid disorders relating to physical and psychological health
+(Rydzewska et al., 2021). Obesity and cardiovascular disease are noted as leading physical health risks for
+individualswithASD(McCoyetal.,2016).TheserisksmaybeelevatedduetocharacteristicsofASD,suchasmotor
+challenges, socialimpairment, stereotyped and repetitivebehaviors, andrestrictive interests(Joneset al., 2017).
+Sedentary behaviors can then increase due to restricted social engagements, challenges with peers, limited
+prosocial behaviors (Healy & Garcia, 2019), delays and deficits in gross motor skills (Staples & Reid, 2010), and
+preferenceforindependentindooractivities,specificallyscreen‐based(Dahlgrenetal.,2021;Healyetal.,2017).
+Children with ASD often participate in physical activities less than their peers (Bandini et al., 2013; Gehricke
+etal.,2020;Jonesetal.,2017).Specifically,Gehrickeandcolleagues(2020)found,18%ofmales(ages6–11)with
+ASDengagedinnophysicalactivityatall,ascomparedto4%ofmales(ages6–11)inthegeneralpopulation.Similar
+effectswerefoundforfemales,thoughnotstatisticallysignificant.Additionally,adolescents(ages12–17)withASD
+engaged in physical activity less than children (ages 6–11) with ASD (Gehricke et al., 2020). Indicating that as
+childrengetolder,sedentarybehaviorsincrease.
+Physical activity can also be limited due to barriers faced by the child and families (Must et al., 2015;
+Obrusnikova&Cavalier,2011;Srinivasanetal.,2014).FamilieswithachildwithASDreporttheirchildrequires
+extensive supervision, and parent skills to modify and include their child in physical activities are lacking.
+Additionally, peer relationships and the number of friends impacted participation in physical activities.
+Unsurprisingly, as physical activity decreased, screen time increased (Must et al., 2015). Several factors relating
+toASDactasbarrierstophysicalactivity.Srinivasanetal.(2014)notedthatautism‐specificchallenges,suchas
+motor functioning, social skills, behavioral impairments, cognitive abilities, affective awareness, and sensory
+hypersensitivities,directlyaffectphysicalhealthchoices,includingactivitylevelsandnutrition.Thiscanleadtoan
+imbalanceofenergyexpenditureandenergyintake(i.e.,food),leadingtoobesity.Ofinterest,accordingtoresults
+fromShortSensoryProfile(SSP)(McIntoshetal.,1999),sensoryunder‐responsivenesswassignificantforfemales
+(p=.001),andweaknesswassignificantformales(p=.007;Gehrickeetal.,2020),emphasizingtheimportanceof
+examiningtheintersectionofphysicalabilitiesandsensoryprocessing.
+Physical activity interventions used with children with ASD have shown promising effects on physical and
+mentalhealth(Healyetal.,2018;Sowa&Meulenbroek,2012).Forexample,physicalexercisehasbeenshownto
+decreasethe frequencyof stereotyped behaviors(Ferreira et al.,2019),improve sleepquality (Tseet al., 2019),
+cognitiveandexecutivefunctioning(Ludygaetal.,2021;Tseetal.,2019),andsocialfunctioning(Healyetal.,2018;
+Reinders et al., 2019). Additionally, supporting children through targeted interventions, skill areas related to
+4 | TRUDELETAL.
+manipulation,locomotor,andskill‐relatedfitnessimproved,aswellasincreasedmusclestrengthandendurance.
+Social functioning may also be improved through cultivating positively engaging experiences and relationship
+buildingthroughphysicalactivitiessuchashorsebackriding,groupplay,runningprograms,andtechnology‐driven
+physicalactivityinterventions(Healyetal.,2018).
+Itisalsoessentialtoidentifyachild'sphysicalactivityinterests(Stanishetal.,2015)andfacilitatorsofphysical
+activity (Obrusnikova &Cavalier, 2011) to identify areas ofphysical activity interest that canbe used toinform
+programdevelopment.Obrusnikovaand Cavalier(2011)noted severalintrapersonal, interpersonal,physical,and
+community factors that improve physical activity engagement. These include facilitators include playing in, and
+individual, dual, or team sports, involving interest areas, and feeling rewarded; friends, parents, and siblings are
+supportiveofphysicalactivityorarephysicallyactivethemselves,andpetsarephysicallyactive;accesstoexercise
+equipmentandsupportiveexerciseequipment(e.g.,sneakers),goodweather,playgroundequipmentathome,anda
+suitableenvironmentforwalkingorrunning;andaccesstophysicalactivityprograms,parksandplaygrounds,and
+after‐schoolphysicalactivityprogramsinthecommunity,respectively.
+Physicalactivityassessmentintheschoolsettingisvitalinprovidingaholisticandcomprehensiveviewofthe
+child.TheTestofGrossMotorDevelopment‐ThirdEdition(Webster&Ulrich,2017)hasbeenvalidatedanduses
+directobservationtoexaminelocomotorandballskills.Inaddition,theSSP(McIntoshetal.,1999)hasbeenusedin
+severalstudiestoexaminetheintersectionofsensoryprocessingandphysicalactivity(Gehrickeetal.,2020).The
+SSPisshortformderivedfromthesensoryprofile(SP;Dunn,1999).Caregiverscompletethismeasureinseven
+sensoryprocessingareas:tactilesensitivity,taste/smellsensitivity,movementsensitivity,under‐responsive/seeks
+sensation, auditory filtering, low energy/weak, visual/auditory sensitivity. Additionally, asking families a single
+frequency question, such as “During the past week, on how many days did your child exercise, play a sport, or
+participateinphysicalactivityforatleast60min?”(Gehrickeetal.,2020,p.4),isapositivelystatedquestionthat
+canalsobeusedforsettinggoalsandinterventionplanning,asitstatesthebehaviorsdesiredtoincrease.
+To examine barriers to physical activity, Must et al. (2015) developed a parent report to assess barriers to
+physicalactivityspecifictochildrenwithASD.Themeasuredelineatesbarriersintothreecategories:child/family
+barriers, social barriers, and community barriers. Sensory, cognitive, behavioral, physical, child preferences, and
+communityopportunitiesareincluded.Atoolsuchasthiscanbeusefulinsupportingfamiliesandschoolstaffin
+planning and implementing physical activity interventions. These assessment tools could be used together to
+providepractitionerswiththeinformationnecessarytoevaluateastudent'scurrentphysicalactivity,andsensory
+processing to best support the child holistically. This is especially important since there is a dearth of research
+examining the overall health and well‐being of individuals with ASD instead of deficits and limitations
+(Cashinetal.,2018).
+2.2 | Sleep
+Adequate sleep is essential for learning (Fattinger et al., 2017), emotional regulation (Palmer et al., 2018), and
+behavioralhealth(Johnsonetal.,2018).ChildrenwithASDarecommonlyobservedtodevelopsleepdisturbance
+(Cortesi et al., 2010). Approximately 60%–80% of children with ASD are impacted by sleep problems, the most
+commonbeinginsomnia(Cortesietal.,2010).Otherprominentsleepimpairmentsincludeparasomniasandreduced
+sleepdurationdisorder(Herrmann,2016).Overall,thesedisorderstypicallyincludedifficultyfallingasleep,staying
+asleep,alongwithwakinguptooearly(Kodak&Piazza,2008).Additionally,childrenwithASDareknowntohave
+reduceddepthofsleep,suchasashorterREMphase(Devnani&Hegde,2015).Krakowiaketal.(2008)foundthat
+53%ofchildrenbetweentheagesof2and5withASDhadatleastoneofthesepersistentsleepproblems;thisis
+similarlyevidentupthroughearlyadulthoodinindividualsonthespectrum.
+Theseincreasedratesofproblematicsleepingbehaviorhavecascadingeffectsinthehomeandschoolsetting
+(Cohenetal.,2014;Maketal.,2012).Inparticular,studentswithASDaremorepronetolackofsleep‐induced
+TRUDELETAL. | 5
+irritability, general lethargy, and excessive daytime napping. All of which pose potential hindrances to their
+academicandsocialfunctioning,suchaslossofschooltimeobservedinlowattendance.Further,theirirregular
+sleeppatternsareassociatedwithpooracademicachievement(Maketal.,2012).
+CommonmethodstoassessthesleepofchildrenwithASDincludetheobjectivephysiologicallybasedmethodsof
+polysomnography,actigraphy,videosomnographyalongwithself‐reportmethodsincludingsleepdiaries,single‐item
+onlyresponses,andquestionnairessuchasChildren'sSleepsHabitsQuestionnaire(CSHQ;Hodgeetal.,2012;Owens
+et al., 2000). Typically, individuals withASD are best assessed using a sleep study, polysomnography, where brain
+wavesarerecordedinadditiontooxygenlevels,heartrate,respiration,eye,andlegmovements(Mooreetal.,2017).
+SincemanywithASDalsohavecomorbid anxiety,sleepstudiesperformedatnighttimeregularbedtimehoursare
+easierforyouthwithASDtopartakein,resultinginrelativelymoreaccurateresultsthanothermethodsofassessing
+sleepeffects(Mooreetal.,2017).Intheschoolsetting,self‐reportmeasuresarelikelythemostfeasibleandmeaningful
+toolstoexaminesleepqualitytosupportthestudentandfamilywithrecommendations.
+2.3 | Elimination
+ChildrenwithASDmayregularlysufferfromvariousGIandelimination‐relatedsymptoms,suchasconstipationand
+incontinence. GI symptoms are sporadically observed in 46%–84% of children with ASD as well as chronic
+symptomsin8.8%–36%ofchildrenwithASD(Pang&Croaker,2011).Concerningincontinence,vonGontardand
+colleagues(2015)reportedthat25%ofchildrenwithASDhavedaytimeurinaryincontinencecomparedto4.7%of
+childrenwithoutASD.
+Further,inanotherstudyof242participants(ages4–12)experiencingfunctionalconstipationornonretentive
+fecalincontinence,29%ofchildrenhadASDsymptoms(vonGontardetal.,2015).Additionalresearchhighlights
+thatoneinfivechildrenexperiencedconstipationuponfirstevaluationforASD(Sparksetal.,2018).Inacademicor
+educational settings, GI elimination concerns may have many effects impacting a child's ability to learn and
+participatefullyintheireducation.Forinstance,thegeneraldiscomfortassociatedwithconstipationcancontribute
+to concentration and targeted focus concerns and increase the frequency of trips to the bathroom, resulting in
+reduced time in the classroom. Further, incontinence may harm a child's developing self‐esteem and social
+well‐being,whichinreturncanhaveadverseeffectsontheiracademicperformanceastheynavigatepotentially
+embarrassingsymptoms(Filce&LaVergne,2015).
+ForcliniciansworkingwithchildrenwithASD,aninformalandcommonwayofassessingsymptomsisprimarily
+via parent interviews, questionnaires, and child self‐reports. Self‐report and interview are the most common
+methodswhenassessingyouthwithASDbeforeinvolvingmoreinvasivemedicaltesting(vonGontardetal.,2015).
+Alongwiththisnote,iffurtherevaluationisrequired,medicalprovidersmayassesssymptomsthroughtheuseof
+proceduressuchasanalmanometry,ballooninsertion,defecography,andcolonictransitstudies(Arceetal.,2002).
+Alongtheselines,incontinencecanbeevaluatedviabladderdiaries,stresstests,urineanalysis,anduroflowmetry
+(Rizvi&Ather,2017).
+2.4 | Diet/food sensitivities
+ManyparentsofchildrenwithASDreportconcernsobservingtheirchildhavingfoodconcerns,rangingfromtheir
+childbeinga"pickyeater,"toingestingnonfooditemstohavingmedicalGIpainandsymptoms.Overwhelmingly,
+researchhaspositedalinkbetweenASD,eating,anddigestion,withsomestatisticscitingthatover85%ofchildren
+with ASD have problematic eating behaviors (Cermak et al., 2010; Geraghty et al., 2010; Nadon et al., 2011).
+Thisrelationespousesrealimplicationsformedicalandmental/behavioralhealthproviders,notingtheimportance
+ofschool‐basedintegrativecareandfocusingoninterventionstargetingmind–bodyhealthintegration.
+6 | TRUDELETAL.
+2.4.1 | GI concerns
+Scholarshavereferredtothegutasthesecondbrain(deTheijeetal.,2011)inthebody,highlightingthesimilarities
+between neurological systems in the gut and the brain (Chaidez et al., 2014). Thus, when considering the
+neurologicalcomponentpresentinASDandtheheterogeneousnatureofthedisorder,itisnotsurprisingtolearn
+thatmanyindividualswithASDalsohaveco‐occurringGIconcerns.Sadly,thisrelationbetweenthegutandthe
+brainisnewlydeveloping,sooften,GIconcernsareoverlookedbyproviders(Chaidezetal.,2014).Itisthoughtthat
+treatment of GI concerns may also improve behavioral functioning for children with ASD, emphasizing the
+importance of collaborative teaming between medical providers, school‐based practitioners, and outside/
+community‐basedmentalandbehavioralhealthclinicians.
+Prior research suggests that children with ASD exhibiting behaviors including irritability, withdrawal,
+stereotypy, and hyperactivity often had worse GI concerns, including stomach pain, gaseousness, diarrhea,
+constipation,andpainwhilehavingabowelmovement(Chaidezetal.,2014).Inanationallyrepresentativesample,
+when compared to healthy controls, young children with ASD and developmental disabilities reported more GI
+concerns.Additionally,childrenwithexternalizingbehavioralpresentationsoftenalsohadmoreparent‐reportedGI
+symptoms.Additionally,parentsofchildrenwithASDalsofrequentlycitedairyasanallergenfortheirchild.Prior
+researchsuggeststhatforchildrenwithASD,thenonallergicfoodsensitivitymaybepartlyduetocowmilkprotein
+(CMP;Jyonouchietal.,2005).Self‐reportedallergiesalsoincludedglutenintoleranceandnutsandsoy.However,it
+isessentialtonotethattheseareself‐reportdata,andtheymayrepresentpreferentialdietaryconstraintsrather
+than actual allergen or sensitivity. This overlap highlights the need for comprehensive mind‐body health wrap‐
+aroundtreatmentforstudentswithASD,astheyarelikelytohavesomeGIconcerns.Treatingboththebodyand
+themindisthemosteffectiveandcomprehensivemannertoimprovestudentoutcomes.
+Overall,GIconcernsarewidelyreportedforchildrenwithASD,suggestingsimilaritiesinconcernsbehaviorally
+and physiologically. Therefore, understanding the complex connection between medical and mental/behavioral
+health is imperative for school‐based clinicians to grasp to offer comprehensive wrap‐around services, teaming
+betweenproviders,andinterventionsthatfocusontheintersectionsbetweenthemindandbody.
+2.4.2 | Eating disorders
+ASDmaybeaccompaniedbyrestrictive,rigid,oroddeatingbehaviorsandpatterns.Knowingthisdifficultywith
+foodthatoftenemergesforindividualswithASD,cliniciansandresearchersoftenconsiderdifferentialdiagnosis
+and comorbidity between ASD and various eating disorders (American Psychiatric Association, 2013). A 2013
+literaturereviewofASDwithintheeatingdisorderpopulationrevealedincreasedratesofASDineatingdisorder
+patients compared to healthy controls (Huke et al., 2013). This finding notes psychopathological similarities
+betweenthetwodisordersandtheirrelatedmanifestations(Dell'Ossoetal.,2018).
+Further,researchsuggestsoverlappingfeaturesofASDandeatingdisorders,mainlythreecognitiveprocessing
+deficits including impairment in the three following areas: (1) theory of mind (i.e., the ability to understand the
+mentalstateofanotherperson),(2)centralcoherence(i.e.,focusingonthegranderpicture,oversmalldetails),and
+(3) set‐shifting (i.e., changing easily and fluently between different tasks) (Huke et al., 2013). In this, research
+paintsaclearpictureofthediagnosticsimilaritiesandthecognitivecongruencebetweenthetwodiagnoses.For
+adults, there is a suggested overrepresentation of eating disorders for adults with a neuropsychiatric disorder
+(suchasASD)ascomparedtoratesinthegeneralpopulation(Karjalainenetal.,2016).
+ItiswelldocumentedthatthereisaformaloverlapbetweeneatingdisordersandASD.Forexample,consider
+theoverlapbetweenAvoidantRestrictiveFoodIntakeDisorder(ARFID)andASD.ARFIDisclassifiedasaneating
+andfeedingdisorderaspertheDiagnosticandStatisticalManualofMentalDisorders,FifthEdition(DSM‐5)where
+apersonexperiencesalackofdesiretoeatduetoavarietyoffactors,includinglackofdesire,sensoryconcerns,or
+TRUDELETAL. | 7
+avoidingaversivesideeffectsofeating,suchasvomiting(AmericanPsychiatricAssociation,2013).Priorresearch
+suggeststhat13%ofchildrenwithARFIDalsometthediagnosticcriteriaforASD(Koomaretal.,2021).However,
+recentresearchexamininggenomicprofilesestimatesthatupto17%ofparentsofchildrenwithanASDdiagnosis
+are at increased risk of ASD, suggesting a significant heritability risk (h2=0.45). This groundbreaking research
+establishesageneticbasisfortheoverlapbetweenARFIDandASD,whichimpactsawareness,leadingtoamore
+appropriatediagnosisandreferraltotreatment.
+Overlap alsohas beendocumentedin research betweenanorexia nervosa andASD. Anorexianervosais an
+eatingandfeedingdisordermarkedbyrestrictionofenergyintakeandfearofgainingweight(AmericanPsychiatric
+Association,2013).Qualitativeresearchusingsemistructuredinterviewshasfoundoverlappingthemesbetween
+the two diagnoses, including concerns with sensory sensitivity, interpersonal effectiveness, sense of self and
+personal identity, emotion regulation, thinking styles, desire for control, perfection, and predictability (Brede
+etal.,2020).Knowingthis,whenindividualsdisplayeatingdisorderconcernsaroundtherestrictionoffoods,itmay
+bewisetoconsiderbothanorexianervosaand autism,astheremaybe"autism‐specificmechanismsunderlying
+restrictingeatingdifficulties"(Bredeetal.,2020,p.4280).
+Additionally,researchhassuggestedthatindividualswithASDmayalsohaveacurrentorpriordiagnosisof
+bingeeatingdisorder(Karjalainenetal.,2016),whichischaracterizedbyeatinglargequantitiesoffoodoverashort
+periodoftimewithlimitedcontrol(AmericanPsychiatricAssociation,2013).However,thisrelationshipappearsnot
+tobeextensivelystudiedintheliteratureatthispoint.
+Pica,aneatingandfeedingdisorderclassifiedbyeatingnonfoodsubstances,isalsocommoninpeoplewith
+ASD (Fields et al., 2021). Specifically, this concern increases when an individual with ASD also experiences an
+intellectualdisability.Picaisaconcerningdiagnosisbecauseofthepotentiallyfataloutcomeofeatingunhealthy
+andtoxicnonfoodsubstances,whichiswhypicaisoftenconsideredaself‐injuriousbehavior(Ferrerietal.,2006).
+Literature has sought to explore the relation between “subthreshold” ASD and disordered eating. Findings
+suggestthatpeoplewithrestrictiveeatingbehaviors,suchasinanorexianervosa,oftenscoredhigherontheAdult
+Autism Subthreshold Spectrum (AdAS Spectrum; Dell'Osso et al., 2017), a scale assessing ASD characteristics.
+Additionally,individualswithanorexianervosarestrictivetypeoftenscoredhigheronthesubscalesofinflexibility
+and adherence to routine and restricted interest/rumination of the AdAS Spectrum measure. A variety of
+correlations emerged between subscales on an eating disorder measure (eating disorders inventory, EDI‐2;
+Garner,1991)andonthemeasureofASDsymptoms(AdASSpectrum),includinginterpersonaldistrust,nonverbal
+communication,restrictedinterest/rumination,socialinsecurity,andinflexibilityandadherencetoroutine,which
+suggestsacorrelationofsymptomsforsubthresholdASDandeatingdisordersymptomatology.
+Reflectingonimplicationsforschool‐basedproviders,understandingthat"pickyeating"maybeasymptomof
+the disorder, or be connected to a comorbid eating disorder, allows for complaints and concerns around food
+ingestion to be considered authentically and in whole. Targeting treatment and referral to services can improve
+outcomes for individuals with ASD and eating disorders, again emphasizing the importance of a collaborative
+approach between medical, mental, and behavioral health providers. Interventions specifically rooted in
+evidence‐basedpracticeforASDmaybettertargeteatingbehaviorsforimprovementandfocusontheseverity
+oftheeatingdisorder.
+3 | SENSORY PROCESSING
+SensoryprocessingdifferencesmayberelatedtomanycommondifficultiesforchildrenwithASD,suchassleep
+disorders,foodsensitivities,andpoorposturalcontrol(Bandinietal.,2010;Kosakaetal.,2021;Laneetal.,2010;
+Perinetal.,2020).Whilethereisahighprevalenceofsensoryprocessingdisorders,itisimportanttonotethatno
+single child with autism has the same SP (Cheung & Siu, 2009; DeBoth & Reynolds, 2017). Evaluators, family
+members, and children with ASD may note hyper‐responsivity when reacting to certain stimuli and
+8 | TRUDELETAL.
+hyporesponsivity when exposed to other stimuli (DeBoth & Reynolds, 2017). Hyporesponsiveness is an
+unexpectedly small behavioral response, and hyper‐responsivity is an unexpectedly large behavior response to
+sensory stimuli (Baranek et al., 2013, p. 1). These differences may play a role in determining the areas of daily
+lifethat affectthechildcomparedtotheir neurotypical peers(Cheung&Siu,2009;DeBoth&Reynolds, 2017).
+This section provides an overview of olfactory, taste, auditory, visual, tactile, vestibular, proprioceptive, and
+interoceptivesensoryprocessingofchildrenwithASD.
+3.1 | Olfactory
+Olfactory,the sensationofsmell,isoftenreportedtobeheightenedinsensitivitybyindividualswith ASD.This
+relationhaslongbeenreportedinanecdotalliterature,suggestingthatindividualsmaynotenjoywalkingonfreshly
+cutgrassduetothesmalloverload(Grandin,1995).Interestingly,historicallyresearchhaslessfrequentlyexamined
+thesensesoftasteandsmellinrelationtoASDhypersensitivity.However,tasteandsmellareimportantsensesas
+theyconnectwitheating,whichcanbeaconcernassociatedwithASD(Ashwinetal.,2014).Researchhasshown
+that decreased olfactory function may be connected with neurodegenerative disorders such as Alzheimer's and
+Parkinson's(Hawkes,2003)andpsychiatricdisorderssuchasschizophrenia(Mobergetal.,2014).
+Prior research examining the detection of smell by distance suggested that individuals with ASD had
+significantlylongermeandistances,withdetectiondistanceascorrelatedwithtraitsofautism(Ashwinetal.,2014).
+ThissuggeststhatoftenindividualswithASDmayhaveastrongerabilitytodetectsmellsbasedondistancefrom
+theodor.Further,additionalresearchsuggeststhatalmost50%ofchildrenwithASDwerereportedtoavoidcertain
+smells and tastes, significantly more than when compared to healthy controls (5.2%) (Hubbard et al., 2014).
+For male children with "high‐functioning" ASD have been found in research to have a lower ability to identify
+smells, which suggests a deficit in higher‐level cortical processing, specifically of sensory stimuli. These findings
+hypothesizethattheremaybehigher‐orderprocessingconcernsthatareassociatedwitholfactorydeficits,suchas
+verballearningandsemanticmemory(Hedneretal.,2010).
+Overall,thesefindingssuggestthatthedysfunctioninsmelliscomplexandnotwellresearchedatthistime
+(Boudjarane et al., 2017). Neurobiology suggests that children with ASD are often overly sensitive to incoming
+stimuliandunder‐sensitivetoperipheralstimuli.Thus,thecombinationofsensoryoverloadandimpairmentinthe
+cortical pathway reducing the effective identification of odors contributes to the increased intensity of smell.
+Interestingly,thesedifferencesinsmellseemtoincreasewithage,notingthatadolescentsandadultsmayhave
+more concerns with olfactory identification and sensitivity(Bennetto et al., 2007; Suzuki et al., 2003);however,
+someofthesefindingsrelatedtoagedifferintheliterature(Breweretal.,2008;Dudovaetal.,2011).Itisalso
+importanttonotethatmuchoftheresearchonsmellhasbeenconductedwithmales;thus,implicationsrelatedto
+femalesshouldbeconsideredwithcaution.
+3.2 | Taste
+As mentioned previously, the senses of smell and taste are often under‐researched in the field of ASD sensory
+sensitivity.Asmentioned inthe previoussectiononeatingdisorders,oftenindividualswithASDare describedas
+"pickyeaters,"duetocomorbiddiagnosisorsensoryconcerns.PriorresearchsuggeststhatchildrenwithASD,kids
+withASDwhowerepickyeaterswerelikelytoexperiencehighlevelsofparentalreportedsensitivitytotasteand
+smell,highlightingtheinteractionbetweentaste,smell,andfoodconsumption.Researchershavesuggestedastrong
+positivecorrelationbetweenrefusingfood and oralsensitivityforchildrenwithautism (Bandini etal., 2010;Lane
+etal.,2010).Further,researchhassuggestedthatadolescentswithASDalsohavedeficitsintheirabilitytotasteand
+discriminatesmells(Bennettoetal.,2007)anddifferentiatebetweencertaintastes,suchassourandbitter.
+TRUDELETAL. | 9
+Formaltitlesforthespecificsensitivitytowardsfoodmaybeknownassensoryfoodaversions(Chatoor,2009),food
+aversion,andfoodneophobia(Angell,2010).Althoughchildrenwithsensoryfoodaversionsmayeatenoughtosustain
+appropriateweight,theirdietsareoftenlimited;theymayonlyeatcertaintexturedfoodsorhaverigidroutinesaround
+eating.Inthis,mealtimesofteninducefeelingsofdistress,anxiety,fearforthechild,andfrustrationforthecaregiver
+(Franklin&Rodger,2003).Thisimpactsnotonlyhomeeatingbutalsomealtimeatschoolbreakfastsandlunches.
+Concerns around sensorysensitivities and food canhavegraveimplications onchildren with ASD and their
+caregiversandfamilies,asthechildisatelevatedriskfornutritionalconcernsandinadequacies.Forthefamilyand
+caregivers,increasedsensitivitymaymakemealplanningandeatingachallengeforthefamily.Therefore,sensory‐
+basedstrategiesarerecommendedforchildrenandadolescentswithASDtodecreaseanxietyandstressforthe
+individual and their family at mealtime, which may improve the well‐being of the child and the familial unit
+(Angell,2010).Comprehensiveservicesarerecommendedtocollaboratebetweenthechild'smedicalandmental/
+behavioralhealthneeds,impactingfamilialwell‐beingandschool‐basedfunctioning.
+3.3 | Auditory
+Ourabilitytohearandspeakwithothersisdependentonthedevelopmentofourauditorysystem.Theauditory
+systemisprimarilyresponsibleforfilteringthenoisethatcomesfromexternalstimulitofocusonthemostcritical
+auditoryinformation.IndividualswithASDcommonlyhavedifficultyaccuratelyprocessingandperceivingauditory
+stimuli in their external environment. In fact, of all sensory disorders, auditory hypersensitivity is the most
+commonly observed in individuals with ASD (Gomes et al., 2008) and is thought to be an inherent part of the
+disorder(O'Connor,2012).HearinglossordeficitsarealsoassociatedwithASD,buttheprevalenceisstillunclear
+(Hitoglouetal.,2010).BehavioralresearchofASDandauditoryprocessingchallengessuggeststhatperceptionof
+pitch,loudness,prosody(partsofcommunicationusedtoconveymeaning,i.e.,intonation),auditoryorientation,and
+noisediscriminationarecommonchallengesforindividualswithASD(O'Connor,2012).
+Auditoryfilteringdeficits,suchashyper‐/hyposensitivitytostimuli,correlatewithcommunicationdifficulties,
+specificallyintheuseofverbalandnonverbalexpressions(Kojovic&Franchini,2019).Communicationdeficitsdue
+toauditoryabnormalitiesposemanychallengesasindividualswithASDnavigatesocialcontexts.Further,Kojovic
+andFranchini(2019)foundthatauditoryfilteringdeficitswerenegativelyassociatedwithadaptivefunctioningin
+socializationanddailylivingskillsthatrelyonthecapacitytoprocessauditoryinformationandtrackconversational
+patterns. In specific regard to hyperacusis, or low tolerance for loud noises, individuals with ASD may perceive
+averageorlowlevelsofnoisetobebothersomeorintolerable(Rosenhalletal.,1999).Asaresult,theymayrespond
+in atypical verbal and nonverbal ways (Volkmar, 2005). In addition, hypersensitivity to an auditory stimulus can
+interferewithanindividual'swell‐being,causingdistressandanxiety(O'Connor,2012).Overall,auditoryprocessing
+issuesimpactanindividual'smasteryoflanguageand,asaresult,canhavedetrimentaleffectsontheirlearning.
+Poorsignal‐to‐noiseratioandirrelevantauditorystimulinegativelyaffectschoolperformanceandparticipation
+of all students (Mallory & Keehn, 2021) thus, more concerning for those with auditory processing issues. For
+studentswithASD,atypicalauditoryprocessingandsensitivitytoauditorystimuliposeasignificantthreattoschool
+engagementandperformance(Lucker,2013).Schoolinterventionsforauditoryprocessingissuescomorbidwith
+ASDlackempiricalsupportatthistime.Nonetheless,school‐basedpersonnelmustunderstandtheimplicationsof
+auditoryprocessingonastudent'slearningandhowtoaccommodatetheirauditoryneedsbest.
+3.4 | Visual
+The term visual impairment encompasses a range of conditions, including blindness. The prevalence of visual
+impairment in people with autism remains nondefinitive (Butchart et al., 2017). However, it is understood that
+10 | TRUDELETAL.
+individuals with disabilities have a much higher rate of having a congenital or progressive visual impairment
+(Batshawetal.,2019).Inaddition,thecausesassociatedwithcertaindisabilities,suchascerebralpalsy,hearingloss,
+andDownsyndrome,arealsothoughttoimpactthevisionsystem(Batshawetal.,2019).Researchindicatesthat
+visualimpairmentsoftengoundetectedinindividualswithintellectualdisabilities,includingindividualswithautism,
+speculatedtobeanissuestemmingfromdiagnosticovershadowing(Butchartetal.,2017),whichisthemistaken
+attributionofsymptomstooneprimarydisorderordisability.
+Impaired vision, especially if undetected, can impact an individual's stress and emotional well‐being and,
+therefore,affecttheirbehavioralresponse.Commonlysharedbehavioraltraitsbetweenindividualswithautismand
+individualswithavisualimpairmentincludesocialandcommunicationdeficits,delayedacquisitionofsymbolicplay,
+andcertainrepetitiveorstereotypicbehaviors,suchaseye‐pokingorrocking(Fazzietal.,2007).Thus,discerning
+the associativecommon sharedbehaviors fromthe originofthecause posesmany challengesfor cliniciansand
+other professionals working with individuals who present with both ASD and ophthalmic visual impairment
+(Butchart et al., 2017). In addition, frequent screening to rule out or detect visual impairments in children with
+ASD may assist in disentangling the similarities in presentation (Butchart et al., 2017). Finally, cognitive and
+social/relationaldevelopmentaldelaysmaybepresentinchildrenwithvisualimpairment,ASD,orASD(Batshaw
+etal.,2019;Fazzietal.,2007).Thus,educationalinterventionandplanningmustincludeawarenessandsensitivity
+todifferentialdiagnosis,diagnosticovershadowing,andknowledgeandskillsrelatedtoworkingwithstudentswith
+comorbidvisualandsocial/communicationdeficitsassociatedwithASD.
+Visualattentionistheprocessinwhichoureyesorienttowardthedesiredobjectandthenlookawaywhenthe
+objectis acquired. Early markersofASD,such aseye contact, orienting to name,and joint attention, all require
+visualattentionanddisengagement.Abnormalsocialandcommunicationdevelopmentissometimesevidencedby
+theseearlymarkersofASDininfants.Thusimpairmentsinvisualattentionareassociatedwithsocialdeficitsof
+youngchildrenwithASD(Sacreyetal.,2013).Inlaterchildhood,deficitsinfacialrecognitionarealsoassociated
+withimpairmentsinvisualattention(Parish‐Morrisetal.,2013).Overall,visualattentionisanimportantattributeto
+thesocialdevelopmentofyoungpeoplewithASD.
+3.5 | Tactile
+The DSM‐V explicitly includes abnormal sensory patterns as diagnostic criteria for ASD, including hyper‐/
+hyposensitivitytoorexcessiveinterestinsomatosensory‐relatedstimuli(AmericanPsychiatricAssociation,2013).
+Thesomatosensorysystemreferstothephysiologicalexperienceofsomaticsensation,includingpain,temperature,
+tactile (touch), and proprioception (Batshaw et al., 2019). Children with ASD may have an excessive interestin
+particular types of sensory input, such as a greater time spent touching certain objects (American Psychiatric
+Association, 2013). They may also show or report hyper‐responsiveness toward certain tactile stimuli, such as
+heightened aversion to tags on a shirt and hyposensitivity to stimuli (e.g., temperature or pain) (Foss‐Feig
+et al., 2012). It should be noted that hyporesponsiveness to pain is theorized to be more likely attributed to
+differencesinpainexpression(Tordjmanetal.,2009)thanwhatappearstobetypicallyunderstoodaspossessinga
+higher paintolerance. Observeddifferences in howan individual with ASDmay express pain includebehavioral
+responsesrelatedtoverbalcommunicationimpairmentsandothercognitiveproblems.However,differencesinpain
+expressionarenotuniversallyunderstoodasafeatureofASD(Allely,2013).Additionally,abnormalitiesinpatterns
+of responses to tactile stimuli are heterogeneous across and within individuals and environments (Brown &
+Dunn,2010).
+There is a high prevalence of somatosensory‐related symptoms in children with ASD, and abnormalities in
+responsetotactilestimuliareamongthemostcommonbehavioralconcernsreportedbyparentsofchildrenwith
+ASD(Putsetal.,2014).DiagnosticinquiriestoassesssomatosensorydifferencespresentinginchildrenwithASD
+are almost entirely reliant upon observational or behavioral assessment measures (Riquelme et al., 2016). Along
+TRUDELETAL. | 11
+with heightened aversion to certain stimuli, dysfunction in the tactile system is speculated to impact the
+communicationandsocialdevelopmentofchildrenwithASD(Mikkelsenetal.,2018).AccordingtoastudybyFoss‐
+Feig and colleagues (2012), an increase in the tactile response patterns, including tactile seeking and
+hyporesponsive behaviors, are more highly associated with severe social impairment. However, the literature
+studying the link between somatosensory abnormalities and social development is inconsistent (Mikkelsen
+et al., 2018). As such, there is little consensus on how to clinically assess tactile abnormalities (Mikkelsen
+etal.,2018)thatgobeyondobservationandparent/teacherreports.
+3.6 | Vestibular
+Thevestibularsystemcollaborateswithorgansandourcentralnervoussystemtoprovidesensoryfeedbackonour
+head'spositionrelativetogravity(Bialer&Miller,2011,p.23:Pelligrino,2019,p.100).Impairmentofthevestibular
+systeminchildrencouldimpactmotorskills,posturalcontrol,andevensleep(Kosakaetal.,2021;Limetal.,2017;
+Perinetal.,2020).Therearetwomainwaysthatvestibularfunctionisassessedinchildrenwithneurodevelopmental
+disorders within research. One way is through physical means, such as the rotatory chair test. The second way is
+throughneuroimagingofstructuresrelatedtothevestibularsystem(VanHeckeetal.,2019).Currentresearchdoes
+not show a clear relationship between vestibular function and ASD (Van Hecke et al., 2019). While findings from
+physicalassessmentidentifiedvestibulardifferencesinchildrenwithASD,thesedifferenceswereoftenconflicting,
+likelyduetodifferentassessmentmethodsused(VanHeckeetal.,2019,p.3343).However,neuroimagingassessment
+hasshowndifferencesinbrainstructures,suchasthecerebellum,thatmayberesponsiblefordifficultiesrelatedto
+hand–eyecoordinationandposturalcontrol(VanHeckeetal.,2019).
+Standing itself necessitates integrating a wide range of sensory information, including that of the vestibular
+system (Lim et al., 2017; Perin et al., 2020). As a result, any impairment of these sensory systems can lead to
+difficultiesinposturalcontrol,acommonchallengeforthosewithASD.Furthermore,posturalcontrolisanecessary
+skill used to coordinate movement and balance in social and functional interactions (Perin et al., 2020). Since
+multiplesensorysystemsareinvolvedinposturalcontrol,thevestibularfunctionaloneisnottheonlycontributorto
+poor postural control and balance. Still, the vestibular function is vital for postural control. While evidence of
+vestibulardifficultiesisnotconclusive,thereisevidencethatpersonswithASDshowdifficultyintegratingsensory
+informationtoenactmotorresponseslikestanding(Limetal.,2017).
+Abnormalities in vestibular function may also lead to differences in sleep quality and behaviors (Kosaka
+etal.,2021;Reynoldsetal.,2011).SleepdisturbancesareunfortunatelyprevalentinchildrenwithASD,andsome
+hypothesize that this high prevalence is due to sensory differences (Kosaka et al., 2021). Research comparing
+childrenwithASDtotheirtypicallydevelopingpeersresultedinsignificantdifferencesinsleepdisturbanceswhich
+couldbepredictedthroughbehavioralandsensoryassessmentmeasures(Reynoldsetal.,2011).ChildrenwithASD
+werealsomorelikelytohavemoresleepactivityduringsleepwhentheyalsohadlowthresholdsforvestibular
+sensorystimuli,whichcanleadtoworsesleepquality(Kosakaetal.,2021,p.60).
+3.7 | Proprioceptive
+Proprioception,orthesensoryfeedbackregardingourmuscles,tendons,andjoints,workstogetherwithourtactile
+andvestibularsystemtoprovideasenseofourbodyinspaceorbodilyawareness(Bialer&Miller,2011,p.25).Our
+bodilyawarenessallowsustosuccessfullycompletefunctional,academic,andsocialtasks(Bialer&Miller,2011;
+Lidstone&Mostofsky,2021;Riquelmeetal.,2016).Thissensorysystemistheorizedtoaffectmultipleaspectsof
+individualswithASD'slife,includingbehaviorregulation,motorcontrol,andposturalcontrol(Blancheetal.,2012;
+Lidstone&Mostofsky,2021).Still,itisessentialtonotethattherearecontradictoryfindingsontheproprioceptive
+12 | TRUDELETAL.
+abilitiesofindividualswithASD,withsomeparticipantsshowingabilitiesdifferentfromtheirneurotypicalpeersand
+someshowingsimilarabilities(Blancheetal.,2012;Perinetal.,2020).Inonestudy,one‐quarterofthechildand
+adolescent participants with ASD showed difficulties when their proprioception was tested (Perin et al., 2020).
+ThisfindingdemonstratesthatwhilealargegroupofchildrenwithASDmayhavepoorproprioceptiveabilities,this
+willnotapplytoallindividualswithASD.
+To mimic others, we must process the visual stimuli we are presented with and use that to guide our own
+movements.Thisabilityrequiresbodilyawarenessorproprioceptiveabilityalongwiththeabilitytoprocessvisual
+information. This formoflearning, alsocalled imitation,is importantforlearning manysocial and motorskillsin
+childhood(Lidstone&Mostofsky,2021;Riquelmeetal.,2016).Currentliteratureshowsthatwhengivenmotor
+learningandmanipulationtasks,thosewithASDtendtorelyonproprioceptiveabilityovervisualinformationwhen
+comparedtotheirpeerswithoutASD(Lidstone&Mostofsky,2021).Thisoverreliancecanleadtogreatererrorson
+tasksrequiringimitationorintegratingproprioceptiveandvisualfeedback(Lidstone&Mostofsky,2021).
+Thereisevidencethatalteredproprioceptiveabilitiesmayalsoinfluencemotorandposturalcontrolinthose
+with ASD. As discussed previously, visual information may be discounted by individuals with ASD, and this
+proprioceptivebiashasbeenshowntocauseissuesrelatedtoposturalcontrol.Whenassessingposturalcontrol,
+participantswith ASDinmultiplestudiesstruggledtoadjustwhenproprioceptivestimuliwereaffected through
+experimental manipulation (Lidstone & Mostofsky, 2021). Studies on both lower limb proprioception, related to
+postural control, and upper limb proprioception, related to motor control, have shown both impairments to
+proprioceptionanddecreasedcontrol(Perinetal.,2020;Riquelmeetal.,2016).
+3.8 | Interoceptive
+Theinteroceptivesystemintegratesthestimuliourbody'sinternalsensorsreceiveandtheperceptualprocesses
+thatturnthosestimuliintosensations(Cameron,2001).Ourabilitytosenseandfeelthirst,hunger,pain,satiety,
+nausea,andourGIandurinaryneedsareallrelatedtothissystem(Bialer&Miller,2011;Cameron,2001;Garfinkel
+etal.,2015).Interoceptioncanbebrokendownintothreeparts:interoceptiveaccuracy,sensibility,andawareness.
+Interoceptive accuracy is the accuracy in detecting internal sensations such as bladder fullness or heart rate.
+Interoceptivesensibilityistheexperienceofthoseinternalsensations,andinteroceptiveawarenessisourabilityto
+accuratelypredictandassessourinternalsensations(Garfinkeletal.,2015).
+There is limited research into interoception and how interoception is experienced in individuals with ASD,
+especiallyintermsofneurologicalexperienceandfunction(DuBoisetal.,2016).Inmixedmethodsresearch,people
+withautismhaveself‐reportedhighinteroceptivesensibilityorsensitivitytobodilyprocessesbutscoredlowon
+measureswheretheyweretaskedwithpredictingtheirownbodysignals(Garfinkeletal.,2015).Thesefindings,like
+othersinresearch,suggestamismatchbetweenthesignalsthebodyissendingandhowtheyareprocessedby
+individualswithASD(DuBoisetal.,2016;Garfinkeletal.,2015).
+While research in this area is not conclusive, the literature indicates a slight leaning toward the
+hyporesponsivityofthosewithASD,especiallyduringearlychildhood(Baraneketal.,2013;DuBoisetal.,2016).
+It is important to note that hyporesponsiveness does not denote a lack of pain, just a lack of the expected
+behavioralresponsecommunicatingpain(Baraneketal.,2013).Thereissomeevidencethathyporesponsiveness
+mayberelatedtothecognitivefunctioningandageoftheindividualwithASD,withhighercognitivefunctioning
+and age being related to less hyporesponsiveness (Baranek et al., 2013). Behavior is often one of the ways
+nonverbalindividualscanexpresstheirdiscomfortordistress(Potvin&Ratto,2019).However,ifachildwithASD
+isbothnonverbalandhyporesponsive,parentsandcliniciansmaystruggletonotewhenthatchildisexperiencing
+internalpain(Paleseetal.,2021).WhenindividualswithASDaremorelikelytoexperienceinternalpainthroughthe
+high co‐occurrence of disorders, this difficulty conveying pain is a serious issue (DuBois et al., 2016; Potvin &
+Ratto, 2019). To evaluate pain in nonverbal children, service providers may want to use an observational
+TRUDELETAL. | 13
+assessment,liketheNoncommunicatingChildren'sPainChecklist‐Revised(NCCPC‐R),whichisareliableandvalid
+measureforchildrenwithASD(Breauetal.,2002;Paleseetal.,2021).
+4 | IMPLICATIONS AND ASSESSMENT STRATEGIES
+Asnotedthroughtheliteratureabove,theimportanceofunderstandingandexaminingphysicalhealthandsensory
+processingiscriticalfortheoverallwell‐beingofachildwithASD.Therehavebeenseveralassessmenttoolsand
+strategies noted throughout this paper. To streamline this information for the practitioner, we have created a
+screeningguidewithsuggestedtoolsforeachareaofphysicalhealthandsensoryprocessing.Theguideincludes
+semistructured interview questions for parents, students, and school personnel, further testing suggestions,
+impressions, and future recommendations. This information can be used to guide further testing and
+recommendationstootherschool‐basedserviceproviders(e.g.,occupationaltherapists,physicaltherapists).These
+suggestions should be used as supplemental data to inform comprehensive assessment and should not solely
+determineachild'sabilities.Additionally,beforemeetingwithastudentorfamily,besuretomodifyquestionsto
+meet the ability level of the respondent. For example, using simple, easy‐to‐understand language, providing
+questions in the family's preferred language, or modifying questions and responses using a talking device. The
+synthesisoftheinformationonphysicalhealthandsensoryprocessingforthestudent cansupportinproviding
+meaningful,comprehensive,andcollaborativeservicesathomeandschool.
+School‐basedchildhoodphysicalhealthandsensoryprocessingscreeningguideforautismspectrumdisorder
+Childname:_____________________ Grade:__________________________
+Age:____________________________ Classroomteacher:________________
+Gender:_________________________ Examiner:________________________
+Parent/caregiver(s):_______________ Date:____________________________
+Physicalhealth
+Physicalactivity
+1. Duringthepastweek,onhowmanydaysdidyourchildexercise,playasport,orparticipateinphysicalactivityforat
+least60min?(Ifaparenthasdifficultyformingaresponse,useresponseprobe:0days,1–3days,4–6days,orevery
+day)1Isthisamountofactivitytypical?
+2. Howmanytimesinthepastweekdidyourchildengageinphysicalactivitiesthatmadethembreathefast,theirheart
+beatfaster,orsweat?2Isthisamountofactivitytypical?
+3. Areyouphysicallyactivewithyourchild?4Ifyes,whatphysicalactivitiesdoyoudotogether?
+1. Whatkindsofphysicalactivitiesdoyouenjoy?3
+a. Enjoymentprobes:Walking,gymclass,playingteamsports,individualsports,exercisingorworkingout,playingor
+workingintheyard
+1. Whatdoyouprefertodoinyourfreetime?3
+2. Howmuchfundoyouhavewhenyou'reactivelyplayingoraredoingasport?(Ifthechildhasdifficultyforminga
+response,useresponseprobe:nofunatall,somefun,lotsoffun)3
+3. Doyouhavefriends,siblings,orfamilymemberswhoenjoybeingactivewithyou?Whattypesofactivitiesdoyou
+liketodotogether?4
+4. Howmanytimesinthepastweekhaveyouplayedorwereactiveinawaythatmadeyoubreathefast,makeyour
+heartbeatfast,ormadeyousweat?2
+(Continues)
+14 | TRUDELETAL.
+1. Howactiveisthestudentduringphysicalactivitiesatschool?Forexample,recess,gymclass,otherschool
+programs/activities?
+2. Whatarethestudent'spreferredactivitiesduringunstructuredtimes?
+Sleep
+1. Howwelldoyouthinkyourchildsleepsatnight?
+2. Dotheyusetechnologybeforebed?
+3. Dotheywakeupeasilyinthemorning?
+4. Doesyourchildstayasleeponcesleeping?
+5. Doesyourchildnapoftenduringtheday?
+1. Howwelldoyousleepatnight?
+2. Howmanyhoursofsleepdoyouthinkyouget?
+3. Doyouusetechnologybeforebed?Forexample,atablet,phone,orTV.
+4. Doyoufeelrestedwhenyouwakeinthemorning?
+5. Doyoufeeltiredatschool?
+6. Doyounapalotduringtheday?
+7. Onceyoufallasleep,doyoustaysleeping?
+1. Doesthestudentappearrestedwhenarrivingatschool?
+2. Doesthestudentfallasleepatschool?
+3. Doesthestudentcomplainoffeelingtired?
+4. Doesthestudentputtheirheaddownonthedeskoften?
+Diet/foodsensitivities
+1. Doesyourchildeatbreakfast,lunch,dinner?
+2. Doesyourchildhaveanyfoodstheydonotorrefusetoeat?
+3. Doesyourchildeveroverorundereat?
+4. Howdoesyourfamilytalkaboutfoodandweight?
+5. Doesyourfamilyeatregularmealstogether?Whatfoodsaremade?Whatfoodsarenotmade?
+6. Doesyourchildhaveanygastrointestinalsymptoms(i.e.,nausea,vomiting,upsetstomach,diarrhea,
+heartburn,reflux,constipation,abdominalpain)?
+1. Haveyoupurposelylimitedtheamountoffoodyoueat?5
+2. Haveyougoneforlongperiodsoftimewithouteating?5
+3. Haveyoutriedtoexcludefoodsfromyourdiet?5
+4. Haveyoueatenunusuallylargeamountsoffoodinashortperiodoftime?5
+5. Haveyoumadeyourselfsick(i.e.,vomiting,laxativeuse)aftereating?5
+6. Haveyoueatenitemsthatarenotsupposedtobeeaten?
+7. Areyoupickyaboutfood?6
+8. Doyouavoidcertainfoodsbecauseyoufearyoumightchokeorvomitbecauseofeating?6
+Elimination
+1. Doesyourchildhavedifficultygoingtothebathroom?
+2. Doesyourchildhavefrequentaccidents?BowelandorUrinary?
+3. Doesyourchildhavefrequentstomachaches?
+TRUDELETAL. | 15
+1. Doyouhavedifficultygoingtothebathroom?
+2. Doyouhavefrequentaccidents?BowelandorUrinary?
+3. Doyouhavefrequentstomachaches?
+4. Doyouhaveanyproblemusingtheschoolbathroom?
+Sensoryprocessing
+Auditory
+1. Doesyourchildhaveamedicalhistoryofhearingloss/problems?
+2. Doesyourchildhavedifficultypayingattention?
+3. Isyourchildeasilydistractedbysoundsintheenvironment?
+4. Doesyourchildrespondnegativelytoloudnoises(e.g.,covertheirearswiththeirhands)?
+5. Doesyourchildrespondtotheirnamewhencalled?
+1. Doyouhavedifficultypayingattention?
+2. Doyougeteasilydistractedbysounds?
+3. Arenoisessometimesreallyloudtothepointthattheymakeyoufeeluncomfortable/stressed?
+4. Dopeopleoftentellyoutheyweretalkingtoyou,butyoudidnothearthem?
+1. Isyourstudenteasilydistractedbysounds?
+2. Dotheyshowdifficultypayingattention?
+3. Doesyourstudentdemonstratebehaviorsthatmayindicateasensitivitytosound?
+4. Doesyourstudentrespondtotheirname?
+Visual
+1. Doesyourchildwearglasses?
+2. Doesyourchildseemtovisuallyfocusonitemsintheirenvironment(e.g.,lights,spinningitems,etc.)
+forlongerthanexpected?
+3. Doesyourchildrespondnegatively(e.g.,covertheireyes,indicatediscomfort)tobrightlights?
+1. Doyouwearglasses?
+2. Doyoueverhavetroubleseeing?
+3. Arelightssometimesreallybrighttothepointtheymakeyoufeeluncomfortableorstressed?
+1. Doesyourstudentwearglasseswhileatschool?
+2. Doesyourstudentseemtovisuallyfocusonitemsintheirenvironment(e.g.,lights,spinningitems,etc.)
+3. Doesyourstudentrespondnegatively(e.g.,covertheireyes,indicatediscomfort)tobrightlights?
+Olfactory
+1. Doesyourchildseekoutcertainsmells?Whichsmells?
+2. Doesyourchildavoidcertainsmells?Whichsmells?
+3. Isyourchildabletosmellstrongodors?Aretheyoverlysensitivetocertainodors?
+1. Doyounotlikecertainsmells?Whatsmells?
+16 | TRUDELETAL.
+Taste
+1. Doesyourchildseekoutcertaintastes?Whichtastes?
+2. Doesyourchildavoidcertaintastes?Whichtastes?
+3. Isyourchildoverlysensitivetocertainfoodtextures?
+4. Isyourchildoverlysensitivetocertainfoodtemperatures?
+5. Doesyourchildingestsubstancesthatarenotfooditems?
+1. Whatfoodsdoyouliketoeat?Whydoyoulikethosefoods?
+2. Doyounotlikecertaintastes?Whattastes?
+3. Aretherewaysthatcertainfoodsfeelinyourmouththatyoudonotlike?Whatfoods?
+Tactilesystem
+1. Doesyourchildhaveanadverseoratypicalresponsetotouch?
+2. Doesyourchildexpressordemonstratedistresswhenwearingcertainclothingitems
+(e.g.,clothingfabrics,tagsonclothing)?
+3. Dotheyavoidcertainsensoryactivities,likeplayinginthesandorwater?DotheyavoidORdo
+theynotnoticewhentheygetmessy?
+4. Dotheyhavedelayedoratypicalresponsestopainortemperature?
+5. Dotheyspendmoretimethanexpectedtouchingpeopleorobjects(e.g.,playingwithasquishytoy,
+strokingasoftblanket,etc.)
+1. Doyouhavedifficultywhenothersarephysicallyclosetoyou,suchaswhentheygiveyouahug?
+2. Aretherecertainitemsofclothingthatyoudonotlikewearing?
+3. Aretherecertainactivitiesyoudon'tlikethefeelingof,suchassand,slime,waterplay,etc.?
+1. Doesyourstudenthaveanadverseoratypicalresponsetotouch?
+2. Dotheyavoidcertainsensoryactivities,likeplayinginthesandorwater?DotheyavoidORdothey
+notnoticewhentheygetmessy?
+3. Dotheyhavedelayedoratypicalresponsestopainortemperature?
+4. Doesyourstudenthaveastronginterestintouchingcertainobjectsortextures?
+Vestibular(movementinspace)
+1. Doesyourchildhavedifficultykeepingtheirbalance?
+2. Dotheytripmoreoftenthanyouwouldexpectthemto?
+3. Hasstandingeverbeendifficultforyourchild?
+4. Dotheystruggletokeeptheirbodystraightwhensitting?
+1. Doyouliketositstraightup?Isithardforyoutositstraight?
+2. Doyoufeellikeyoutriporfallalot?
+3. Whenyoutrytostandononefoot,doyoustruggletokeepyourbalance?
+Proprioceptive(sensationsinmusclesandjoints)
+1. Whenaskedtocopythemovementofothers,doesyourchildstruggletomimicthemovements?
+2. Doesyourchildhavedifficultywithmovementslikewriting,playinganinstrument,orholdingutensils?
+3. Didyourchildhavedifficultywhenlearningtocrawlandwalk?
+TRUDELETAL. | 17
+1. Isithardforyoutocopywhatyouseeotherpeopledo?
+2. Isholdingapencilorcrayonhardforyoutodo?
+1. Doesthestudenthavedifficultywithholdingapencil?
+2. Whenyouaskthechildtoimitateyou,dotheystruggletoappropriatelycopyyourmovements?
+Interoceptive(internalsensations)
+1. Whenyourchildisinjuredorhurt,howdotheyrespond?Dotheyappearoverwhelmedbythepain,ordo
+theyseemlessbotheredthanyoumightexpect?
+2. Whenyourchildisinjuredorhurt,dotheyletyouknow?
+3. Iftheyletyouknowtheyarehurt,dotheytellyouwhenthepainisextremeorrightwhentheywereinjured?
+4. Doesyourchildstruggletotellyouorindicatetoyouwherethepainiscomingfromintheirbody?
+5. Ifthechildhasgastrointestinalproblems,areyouorthechildabletoidentifywhatfoodsmightcausestomachor
+intestinalpain?
+1. Whenyougethurt,isithardforyoutofigureoutwherepainiscomingfrominyourbody?
+2. Whenyougethurt,dopeoplesometimestellyouyou'reoverreactingorexaggerating?
+3. Doyoutrytoavoidgettinghurtordoingthingsthatmightgetyouhurt?(e.g.,running,monkeybars,contactsports)
+Cliniciannotes
+Impressions:
+Behavioralmeaning:(Whatcouldthechild'sphysicalhealthandsensoryprofileindicateforbehaviorsseenatschool
+andhome?Whatarebehaviorscommunicating?)
+Furthertestingsuggestions:
+• ShortSensoryProfile(McIntoshetal.,1999)orShortSensoryProfile2(Dunn,2014)
+• GrossMotorMotorDevelopment—ThirdEdition(Webster&Ulrich,2017)
+• NoncommunicatingChildren'sPainChecklist—Revised(Breauetal.,2002)
+• Other:_____________________________________________________________
+Multidisciplinarycollaboration:(Whoneedstobeinvolved?Consulted?)
+• Parent(s)/caregiver(s)
+• Schoolnurse
+• Occupationaltherapist
+• Physicaltherapist
+• Socialworker
+• Schoolpsychologist
+• Classroomteacher
+• Specialeducationteacher
+• Outsideproviders(e.g.,physicians,BCBA,therapists)
+• Other:_______________________
+Recommendations:
+1Gehrickeetal.(2020).
+2Healyetal.(2017).
+3Stanishetal.(2015).
+4ObrusnikovaandCavalier(2011).
+5FairburnandBeglin(1994).
+6Psymed(2014).
+18 | TRUDELETAL.
+DATA AVAILABILITY STATEMENT
+Datasharingisnotapplicabletothisarticleasnodatasetsweregeneratedoranalyzedduringthecurrentstudy.
+ORCID
+SierraM.Trudel http://orcid.org/0000-0001-6093-8832
+REFERENCES
+Allely, C. S. (2013). Pain sensitivity and observer perception of pain in individuals with autistic spectrum disorder.
+TheScientificWorldJournal,2013,1–20.https://doi.org/10.1155/2013/916178
+AmericanPsychiatricAssociation.(2013).Diagnosticandstatisticalmanualofmentaldisorders(5thed.)https://doi.org/10.
+1176/appi.books.9780890425596
+American Psychological Association. (2017). Ethical principles of psychologists and code of conduct (2002, amended
+effectiveJune1,2010,andJanuary1,2017).https://www.apa.org/ethics/code.
+Angell,A.(2010).Selectiveeatersandtactilesensitivity:Areviewofclassificationandtreatmentmethodsthataddress
+anxietyandsupportachild'sneedforasenseofcontrol.ICAN:Infant,Child,&AdolescentNutrition,2(5),299–303.
+https://doi.org/10.1177/1941406410382904
+Arce,D.A.,Ermocilla,C.A.,&Costa,H.(2002).Evaluationofconstipation.AmericanFamilyPhysician,65(11),2283–2291.
+Ashwin,C.,Chapman,E.,Howells,J.,Rhydderch,D.,Walker,I.,&Baron‐Cohen,S.(2014).Enhancedolfactorysensitivityin
+autismspectrumconditions.MolecularAutism,5(1),1–9.https://doi.org/10.1186/2040-2392-5-53
+Bandini,L.G., Anderson,S.E.,&Curtin,C.,Cermak,S.,Evans,E.W.,Scampini,R. Maslin,M.&Must,A.(2010).Food
+selectivity in children with autism spectrum disorders and typically developing children. The Journal of pediatrics,
+157(2),259‐264.
+Bandini,L.G.,Gleason,J.,Curtin,C.,Lividini,K.,Anderson,S.E.,Cermak,S.A.,Maslin,M.,&Must,A.(2013).Comparisonof
+physicalactivitybetweenchildrenwithautismspectrumdisordersandtypicallydevelopingchildren.Autism,17(1),
+44–54.https://doi.org/10.1177/1362361312437416
+Baranek,G.T.,Watson,L.R.,Boyd,B.A.,Poe,M.D.,David,F.J.,&McGuire,L.(2013).Hyporesponsivenesstosocialand
+nonsocial sensory stimuli in children with autism, children with developmental delays, and typically developing
+children.DevelopmentandPsychopathology,25(2),307–320.https://doi.org/10.1017/S0954579412001071
+Batshaw,M.L.,Roizen,N.J.,&Pellegrino,L.(2019).Childrenwithdisabilities.PaulH.BrookesPublishingCo.
+Bennetto,L.,Kuschner,E.S.,&Hyman,S.L.(2007).Olfactionandtasteprocessinginautism.BiologicalPsychiatry,62(9),
+1015–1021.https://doi.org/10.1016/j.biopsych.2007.04.019
+Benson,N.F.,Floyd,R.G.,Kranzler,J.H.,Eckert, T.L.,Fefer, S.A.,&Morgan,G.B.(2019).Testuseandassessment
+practices of school psychologistsin the United States: Findings from the 2017 National Survey. Journal of School
+Psychology,72,29–48.https://doi.org/10.1016/j.jsp.2018.12.004
+Bialer, D., & Miller, L. J. (2011). No longer a secret: Unique common sense strategies for children with sensory or motor
+challenges.FutureHorizons.
+Blanche,E.I.,Reinoso,G.,Chang,M.C.,&Bodison,S.(2012).Proprioceptiveprocessingdifficultiesamongchildrenwith
+autismspectrumdisordersanddevelopmentaldisabilities.AmericanJournalofOccupationalTherapy,66(5),621–624.
+https://doi.org/10.5014/ajot.2012.004234
+Boudjarane,M.A.,Grandgeorge,M.,Marianowski,R.,Misery,L.,&Lemonnier,É.(2017).Perceptionofodorsandtastesin
+autismspectrumdisorders:Asystematicreviewofassessments.AutismResearch,10(6),1045–1057.https://doi.org/
+10.1002/aur.1760
+Breau,L.M.,McGrath,P.J.,Camfield,C.S.,&Finley,G.A.(2002).Psychometricpropertiesofthenon‐communicating
+children'spainchecklist‐revised.Pain,99(1‐2),349–357.https://doi.org/10.1016/S0304-3959(02)00179-3
+Brede,J.,Babb,C.,Jones,C.,Elliott,M.,Zanker,C.,Tchanturia,K.,Serpell,L.,Fox,J.,&Mandy,W.(2020).“Forme,the
+anorexiaisjustasymptom,andthecauseistheautism”:Investigatingrestrictiveeatingdisordersinautisticwomen.
+JournalofAutismandDevelopmentalDisorders,50(12),4280–4296.https://doi.org/10.1007/s10803-020-04479-3
+Brewer,W.J.,Brereton,A.,&Tonge,B.J.(2008).DissociationofageandabilityonavisualanalogueoftheUniversityof
+Pennsylvaniasmellidentificationtestinchildrenwithautism.ResearchinAutismSpectrumDisorders,2(4),612–620.
+https://doi.org/10.1016/j.rasd.2008.01.003
+Butchart,M.,Long,J.J.,Brown,M.,McMillan,A.,Bain,J.,&Karatzias,T.(2017).Autismandvisualimpairment:Areviewof
+theliterature.ReviewJournalofAutismandDevelopmentalDisorders,4(2),118–131.https://doi.org/10.1007/s40489016-0101-1
+Cameron,O.G.(2001).Visceralsensoryneuroscience:Interoception.OxfordUniversityPress.
+TRUDELETAL. | 19
+Cashin,A.,Buckley,T.,Trollor,J.N.,&Lennox,N.(2018).Ascopingreviewofwhatisknownofthephysicalhealthofadults
+withautismspectrumdisorder.JournalofIntellectualDisabilities,22(1),96–108.https://doi.org/10.1177/174462951
+6665242
+CentersforDiseaseControlandPrevention.(2020).Physicalactivityfacts.CentersforDiseaseControlandPrevention.
+https://www.cdc.gov/healthyschools/physicalactivity/facts.htm
+Cermak,S.A.,Curtin,C.,&Bandini,L.G.(2010).Foodselectivityandsensorysensitivityinchildrenwithautismspectrum
+disorders. Journal of the American Dietetic Association, 110(2), 238–246. https://doi.org/10.1016/j.jada.2009.
+10.032
+Chaidez,V.,Hansen,R.L.,&Hertz‐Picciotto,I.(2014).Gastrointestinalproblemsinchildrenwithautism,developmental
+delaysortypicaldevelopment.JournalofAutismandDevelopmentalDisorders,44(5),1117–1127.https://doi.org/10.
+1007/s10803-013-1973-x
+Chatoor,I.(2009).Diagnosisandtreatmentoffeedingdisordersininfants,toddlers,andyoungchildren.ZerotoThree.
+Cheung, P. P., & Siu, A. M. (2009). A comparison of patterns of sensory processing in children with and without
+developmentaldisabilities.ResearchinDevelopmentalDisabilities,30(6),1468–1480.https://doi.org/10.1016/j.ridd.
+2009.07.009
+Child&AdolescentHealthMeasurementInitiative.(2016).NationalSurveyofChildren'sHealth.DataResourceCenterfor
+ChildandAdolescentHealth.https://www.childhealthdata.org/learn-about-the-nsch/NSCH
+Cohen, S., Conduit, R., Lockley, S. W.,Rajaratnam, S. M., &Cornish, K. M. (2014). The relationship between sleepand
+behaviorinautismspectrumdisorder(ASD):Areview.JournalofNeurodevelopmentalDisorders,6(1),1–10.https://doi.
+org/10.1186/1866-1955-6-44
+Cortesi, F., Giannotti, F., Ivanenko, A., & Johnson, K. (2010). Sleep in children with autistic spectrum disorder.
+SleepMedicine,11(7),659–664.https://doi.org/10.1016/j.sleep.2010.01.010
+Dahlgren,J.,Healy,S.,MacDonald,M.,Geldhof,J.,Palmiere,K.,&Haegele,J.A.(2021).Physicalactivityandscreentime
+amongyouthwithautism:Alongitudinalanalysisfrom9to18years.Autism,25(4),1090–1099.https://doi.org/10.
+1177/1362361320981314
+DeBoth,K.K.,&Reynolds,S.(2017).Asystematicreviewofsensory‐basedautismsubtypes.ResearchinAutismSpectrum
+Disorders,36,44–56.https://doi.org/10.1016/j.rasd.2017.01.005
+Delahooke,M.(2019).Beyondbehaviors:Usingbrainscienceandcompassiontounderstandandsolvechildren'sbehavioral
+challenges.PESIPublishingandMedia.
+Dell'Osso, L., Carpita, B., Gesi, C., Cremone, I. M., Corsi, M., Massimetti, E., Calderani, E., Castellini, G., Lucianao, M.,
+Ricca,V.,Carmassi,C.,&Maj,M.(2018).Subthresholdautismspectrumdisorderinpatientswitheatingdisorders.
+ComprehensivePsychiatry,81,66–72.https://doi.org/10.1016/j.comppsych.2017.11.007
+Dell'Osso, L., Gesi, C., Massimetti, E., Cremone, I. M., Barbuti, M., Maccariello, G., Moroni, I., Barlati, S., Castellini, G.,
+Luciano,M.,Bossini,L.,Rocchetti,M.,Signorelli,M.,Aguglia,E.,Fagiolini,A.,Politi,P.,Ricca,V.,Vita,A.,Carmassi,C.,&
+Maj,M.(2017).AdultAutismSubthresholdSpectrum(AdASSpectrum):Validationofaquestionnaireinvestigating
+subthreshold autism spectrum. Comprehensive Psychiatry, 73, 61–83. https://doi.org/10.1016/j.comppsych.2016.
+11.001
+de Theije, C. G., Wu, J., da Silva, S. L., Kamphuis, P. J., Garssen, J., Korte, S. M., & Kraneveld, A. D. (2011). Pathways
+underlying the gut‐to‐brain connection in autism spectrum disorders as future targets for disease management.
+EuropeanJournalofPharmacology,666(S1),S70–S80.https://doi.org/10.1016/j.ejphar.2011.07.013
+Devnani, P. A., & Hegde, A. U. (2015). Autism and sleep disorders. Journal of Pediatric Neurosciences, 10(4), 304–307.
+https://doi.org/10.4103/1817-1745.174438
+DuBois,D.,Ameis,S.H.,Lai,M.C.,Casanova,M.F.,&Desarkar,P.(2016).Interoceptioninautismspectrumdisorder:
+Areview.InternationalJournalofDevelopmentalNeuroscience,52,104–111.https://doi.org/10.1016/j.ijdevneu.2016.
+05.001
+Dudova,I.,Vodicka,J.,Havlovicova,M.,Sedlacek,Z.,Urbanek,T.,&Hrdlicka,M.(2011).Odordetectionthreshold,butnot
+odoridentification,isimpairedinchildrenwithautism.EuropeanChild&AdolescentPsychiatry,20,333–340.https://
+doi.org/10.1007/s00787-011-0177-1
+Dunn,W.(1999).Thesensoryprofile:User'smanual.PsychologicalCorporation.
+Dunn,W.(2014).Thesensoryprofile2:User'smanual.Pearson.
+Fairburn,C.G.,&Beglin,S.J.(1994).Assessmentofeatingdisorders:intervieworself‐reportquestionnaire?InternationalJournal
+of Eating Disorders, 16(4), 363–370. https://doi.org/10.1002/1098-108X(199412)16:4%3C363::AID-EAT226016040
+5%3E3.0.CO;2-%23
+Fattinger,S.,deBeukelaar,T.T.,Ruddy,K.L.,Volk,C.,Heyse,N.C.,Herbst,J.A.,Hahnloser,R.G.R.,Wenderoth,N.,&
+Huber,R.(2017).Deepsleepmaintainslearningefficiencyofthehumanbrain.NatureCommunications,8(1),1–14.
+https://doi.org/10.1038/ncomms15405
+20 | TRUDELETAL.
+Fazzi,E.,Rossi,M.,Signorini,S.,Rossi,G.,Bianchi,P.E.,&Lanzi,G.(2007).Leber'scongenitalamaurosis:isthereanautistic
+component?DevelopmentalMedicine&ChildNeurology,49(7),503–507.https://doi.org/10.1111/j.1469-8749.2007.
+00503.x
+Ferreira, J. P., Ghiarone, T., Cabral Júnior, C. R., Furtado, G. E., Moreira Carvalho, H., Machado‐Rodrigues, A. M., &
+AndradeToscano, C. V. (2019). Effects of physical exercise on the stereotyped behavior of children with autism
+spectrumdisorders.Medicina,55(10),685.https://doi.org/10.3390/medicina55100685
+Ferreri,S.J.,Tamm,L.,&Wier,K.G.(2006).Usingfoodaversiontodecreaseseverepicabyachildwithautism.Behavior
+Modification,30(4),456–471.https://doi.org/10.1177/0145445504272970
+Fields,V.L.,Soke,G.N.,Reynolds,A.,Tian,L.H.,Wiggins,L.,Maenner,M.,DiGuiseppi,C.,Kral,T.V.E.,Hightshow,K.,&
+Schieve,L.A.(2021).Pica,autism,andotherdisabilities.Pediatrics,147(2),e20200462.https://doi.org/10.1542/peds.
+2020-0462
+Filce,H.G.,&LaVergne,L.(2015).Absenteeism,educationalplans,andanxietyamongchildrenwithincontinenceandtheir
+parents.JournalofSchoolHealth,85(4),241–250.https://doi.org/10.1111/josh.12245
+Foss‐Feig, J. H., Heacock, J. L., & Cascio, C. J. (2012). Tactile responsiveness patterns and their association with core
+featuresinautismspectrumdisorders.ResearchinAutismSpectrumDisorders,6(1),337–344.https://doi.org/10.1016/
+j.rasd.2011.06.007
+Franklin, L., & Rodger, S. (2003). Parents' perspectives on feeding medically compromised children: Implications for
+occupationaltherapy.AustralianOccupationalTherapyJournal,50(3),137–147.https://doi.org/10.1046/j.1440-1630.
+2003.00375.x
+Garfinkel,S.N.,Seth,A.K.,Barrett,A.B.,Suzuki,K.,&Critchley,H.D.(2015).Knowingyourownheart:Distinguishing
+interoceptiveaccuracyfrominteroceptiveawareness.BiologicalPsychology,104,65–74.https://doi.org/10.1016/j.
+biopsycho.2014.11.004
+Garner,D.M.(1991).EatingDisorderInventory‐2;ProfessionalManual.PsychologicalAssessmentResources.
+Gehricke,J.G.,Chan,J.,Farmer,J.G.,Fenning,R.M.,Steinberg‐Epstein,R.,Misra,M.,Parker,R.A.,&Neumeyer,A.M.
+(2020).Physicalactivityratesinchildrenandadolescentswithautismspectrumdisordercomparedtothegeneral
+population.Researchinautismspectrumdisorders,70,101490.https://doi.org/10.1016/j.rasd.2019.101490
+Geraghty,M.E.,Depasquale,G.M.,&Lane,A.E.(2010).Nutritionalintakeandtherapiesinautism:Aspectrumofwhatwe
+know:Part1.ICAN:Infant,Child,&AdolescentNutrition,2(1),62–69.https://doi.org/10.1177/1941406409358437
+Gomes,E.,Pedroso,F.S.,&Wagner,M.B.(2008).Auditoryhypersensitivityintheautisticspectrumdisorder.Pró‐Fono
+RevistadeAtualizaçãoCientífica,20(4),279–284.https://doi.org/10.1590/s0104-56872008000400013
+Grandin,T.(1995).Thinkinginpictures:Andotherreportsfrommylifewithautism.VintageBooks.
+Hawkes,C.(2003).Olfactioninneurodegenerativedisorder.MovementDisorders:OfficialJournaloftheMovementDisorder
+Society,18(4),364–372.https://doi.org/10.1002/mds.10379
+Healy, S., & Garcia, J. M. (2019). Psychosocial correlates of physical activity participation and screen‐time in typically
+developing children and children on the autism spectrum. Journal of Developmental and Physical Disabilities, 31(3),
+313–328.https://doi.org/10.1007/s10882-018-9642-9
+Healy,S.,Haegele,J.A.,Grenier,M.,&Garcia,J.M.(2017).Physicalactivity,screen‐timebehavior,andobesityamong13‐
+yearoldsinIrelandwithandwithoutautismspectrumdisorder.JournalofAutismandDevelopmentalDisorders,47(1),
+49–57.https://doi.org/10.1007/s10803-016-2920-4
+Healy,S.,Nacario,A.,Braithwaite,R.E.,&Hopper,C.(2018).Theeffectofphysicalactivityinterventionsonyouthwith
+autismspectrumdisorder:Ameta‐analysis.AutismResearch,11(6),818–833.https://doi.org/10.1002/aur.1955
+Hedner, M., Larsson, M., Arnold, N., Zucco, G. M., & Hummel, T. (2010). Cognitive factors in odor detection, odor
+discrimination,andodoridentificationtasks.JournalofClinicalandExperimentalNeuropsychology,32(10),1062–1067.
+https://doi.org/10.1080/13803391003683070
+Herrmann,S.(2016).Countingsheep:Sleepdisordersinchildrenwithautismspectrumdisorders.JournalofPediatricHealth
+Care,30(2),143–154.https://doi.org/10.1016/j.pedhc.2015.07.003
+Hinkley,T.,Teychenne,M.,Downing,K.L.,Ball,K.,Salmon,J.,&Hesketh,K.D.(2014).Earlychildhoodphysicalactivity,
+sedentarybehaviorsandpsychosocialwell‐being:Asystematicreview.PreventiveMedicine,62,182–192.https://doi.
+org/10.1016/j.ypmed.2014.02.007
+Hitoglou,M., Ververi,A.,Antoniadis,A.,&Zafeiriou,D. I.(2010).Childhoodautismandauditory systemabnormalities.
+PediatricNeurology,42(5),309–314.https://doi.org/10.1016/j.pediatrneurol.2009.10.009
+Hodge,D.,Parnell,A.M.,Hoffman,C.D.,&Sweeney,D.P.(2012).Methodsforassessingsleepinchildrenwithautism
+spectrum disorders: A review. Research in Autism Spectrum Disorders, 6(4), 1337–1344. https://doi.org/10.1016/j.
+rasd.2012.05.009
+Hubbard, K. L., Anderson, S. E., Curtin, C., Must, A., & Bandini, L. G. (2014). A comparison of food refusal related to
+characteristics of food in children with autism spectrum disorder and typically developing children. Journal of the
+AcademyofNutritionandDietetics,114(12),1981–1987.https://doi.org/10.1016/j.jand.2014.04.017
+TRUDELETAL. | 21
+Huke,V.,Turk,J.,Saeidi,S.,Kent,A.,&Morgan,J.F.(2013).Autismspectrumdisordersineatingdisorderpopulations:
+Asystematicreview.EuropeanEatingDisordersReview,21(5),345–351.https://doi.org/10.1002/erv.2244
+Johnson, C. R., Smith, T., DeMand, A., Lecavalier, L., Evans, V., Gurka, M., Swiezy, N., Bearss, K., & Scahill, L. (2018).
+Exploringsleepqualityofyoungchildrenwithautismspectrumdisorderanddisruptivebehaviors.SleepMedicine,44,
+61–66.https://doi.org/10.1016/j.sleep.2018.01.008
+Jones,R.A.,Downing,K.,Rinehart,N.J.,Barnett,L.M.,May,T.,McGillivray,J.A.,Papadopoulos,N.V.,Skouteris, H.,
+Timperio,A.,&Hinkley,T.(2017).Physicalactivity,sedentarybehaviorandtheircorrelatesinchildrenwithautism
+spectrumdisorder:Asystematicreview.PLOSOne,12(2),1–23.https://doi.org/10.1371/journal.pone.0172482
+Jyonouchi, H., Geng, L., Ruby, A., Reddy, C., & Zimmerman‐Bier, B. (2005). Evaluation of an association between
+gastrointestinalsymptomsandcytokineproductionagainstcommondietaryproteinsinchildrenwithautismspectrum
+disorders.JournalofPediatrics,146(5),605–610.https://doi.org/10.1016/j.jpeds.2005.01.027
+Karjalainen,L.,Gillberg,C.,Råstam,M.,&Wentz,E.(2016).Eatingdisordersandeatingpathologyinyoungadultandadult
+patientswithESSENCE.ComprehensivePsychiatry,66,79–86.https://doi.org/10.1016/j.comppsych.2015.12.009
+Kodak,T.,&Piazza,C.C.(2008).Assessmentandbehavioraltreatmentoffeedingandsleepingdisordersinchildrenwith
+autismspectrumdisorders.ChildandAdolescentPsychiatricClinicsofNorthAmerica,17(4),887–905.https://doi.org/
+10.1016/j.chc.2008.06.005
+Kojovic,B.H.,&Franchini,S.(2019).Sensoryprocessingissuesandtheirassociationwithsocialdifficultiesinchildrenwith
+autismspectrumdisorders.JournalofClinicalMedicine,8(10),1508.https://doi.org/10.3390/jcm8101508
+Koomar, T. R. T., Pottschmidt, N. R., Lutter, M., & Michaelson, J. J. (2021). Estimating the prevalence and genetic risk
+mechanismsofARFIDinalargeautismcohort.FrontiersinPsychiatry,12,12.https://doi.org/10.3389/fpsyt.2021.
+668297
+Kosaka,T.,Kawatani,M.,Ohta,G.,Mizuno,Y.,Takiguchi,S.,Kumano,A.,Hayashi,H.,Fujine,A.,Tsuda,A.,Fujisawa,T.X.,
+Tomoda,A.,&Ohshima,Y.(2021).Lowthresholdtovestibularandoralsensorystimulimightaffectqualityofsleep
+among children with autism spectrum disorder. Brain and Development, 43(1), 55–62. https://doi.org/10.1016/j.
+braindev.2020.07.010
+Krakowiak,P.,Goodlin‐Jones,B.,Hertz‐Picciotto,I.,Croen,L.A.,&Hansen,R.L.(2008).Sleepproblemsinchildrenwith
+autism spectrum disorders, developmental delays, and typical development: A population‐based study. Journal of
+SleepResearch,17(2),197–206.https://doi.org/10.1111/j.1365-2869.2008.00650.x
+Kuhlthau, K. A., McDonnell, E., Coury, D. L., Payakachat, N., & Macklin, E. (2018). Associations of quality of life with
+health‐related characteristics among children with autism. Autism, 22(7), 804–813. https://doi.org/10.1177/
+1362361317704420
+Lane,A.E.,Young,R.L.,Baker,A.E.,&Angley,M.T.(2010).Sensoryprocessingsubtypesinautism:Associationwith
+adaptivebehavior.JournalofAutismandDevelopmentalDisorders,40(1),112–122.https://doi.org/10.1007/s10803009-0840-2
+Leader, G., Tuohy, E., Chen, J. L., Mannion, A., & Gilroy, S. P. (2020). Feeding problems, gastrointestinal symptoms,
+challengingbehaviorandsensoryissuesinchildrenandadolescentswithautismspectrumdisorder.JournalofAutism
+andDevelopmentalDisorders,50,1401–1410.https://doi.org/10.1007/s10803-019-04357-7
+Lidstone,D.E.,&Mostofsky,S.H.(2021).Movingtowardunderstandingautism:Visual‐motorintegration,imitation,and
+socialskilldevelopment.PediatricNeurology,122,98–105.https://doi.org/10.1016/j.pediatrneurol.2021.06.010
+Lim,Y.H.,Partridge,K.,Girdler,S.,&Morris,S.L.(2017).Standingposturalcontrolinindividualswithautismspectrum
+disorder: Systematic review and meta‐analysis. Journal of Autism and Developmental Disorders, 47(7), 2238–2253.
+https://doi.org/10.1007/s10803-017-3144-y
+Lockwood,A.B.,Benson,N.,Farmer,R.L.,&Klatka,K.(2022).Testuseandassessmentpracticesofschoolpsychology
+trainingprograms:Findingsfroma2020surveyofUSfaculty.PsychologyintheSchools,59,698–725.https://doi.org/
+10.1002/pits.22639
+Lucker, J. R. (2013). Auditory hypersensitivity in children with autism spectrum disorders. Focus on Autism and Other
+DevelopmentalDisabilities,28(3),184–191.https://doi.org/10.1177/1088357613475810
+Ludyga,S.,Pühse,U.,Gerber,M.,&Mücke,M.(2021).Musclestrengthandexecutivefunctioninchildrenandadolescents
+withautismspectrumdisorder.AutismResearch,14,2555–2563.https://doi.org/10.1002/aur.2587
+Mak,K.K.,Lee,S.L.,Ho,S.Y.,Lo,W.S.,&Lam,T.H.(2012).SleepandacademicperformanceinHongKongadolescents.
+JournalofSchoolHealth,82(11),522–527.https://doi.org/10.1111/j.1746-1561.2012.00732.x
+Mallory,C.,&Keehn,B.(2021).Implicationsofsensoryprocessingandattentionaldifferencesassociatedwithautismin
+academic settings: An integrative review. Frontiers in Psychiatry, 12, 1–14. https://doi.org/10.3389/fpsyt.2021.
+695825
+McCoy, S. M., Jakicic, J. M., & Gibbs, B. B. (2016). Comparison of obesity, physical activity, and sedentary behaviors
+between adolescents with autism spectrum disorders and without. Journal of Autism and Developmental Disorders,
+46(7),2317–2326.https://doi.org/10.1007/s10803-016-2762-0
+22 | TRUDELETAL.
+McIntosh,D.N.,Miller,L.J.,Shyu,V.,&Dunn,W.(1999).Developmentandvalidationoftheshortsensoryprofile.Sensory
+ProfileManual,61,59–73.
+Mikkelsen, M., Wodka, E. L., Mostofsky, S. H., & Puts, N. A. (2018). Autism spectrum disorder in the scope of tactile
+processing.DevelopmentalCognitiveNeuroscience,29,140–150.https://doi.org/10.1016/j.dcn.2016.12.005
+Moberg,P.J.,Kamath,V.,Marchetto,D.M.,Calkins,M.E.,Doty,R.L.,Hahn,C.G.,Borgmann‐Winter,K.E.,Kohler,C.G.,
+Gur,R.E.,&Turetsky,R.I.(2014).Meta‐analysisofolfactoryfunctioninschizophrenia,first‐degreefamilymembers,
+andyouthsat‐riskforpsychosis.SchizophreniaBulletin,40(1),50–59.https://doi.org/10.1093/schbul/sbt049
+Moore,M.,Evans,V.,Hanvey,G.,&Johnson,C.(2017).Assessmentofsleepinchildrenwithautismspectrumdisorder.
+Children,4(8),72.https://doi.org/10.3390/children4080072
+Must,A.,Phillips,S.M.,Carol,C.,&Bandini,L.G.(2015).Barrierstophysicalactivityinchildrenwithautismspectrum
+disorders:Relationshiptophysicalactivityandscreentime.JournalofPhysicalActivityandHealth,12(4),529–534.
+https://doi.org/10.1123/jpah.2013-0271
+Nadon,G.,Feldman,D.E.,Dunn,W.,&Gisel,E.(2011).Associationofsensoryprocessingandeatingproblemsinchildren
+withautismspectrumdisorders.AutismResearchandTreatment,2011,1–8.https://doi.org/10.1155/2011/541926
+National Association of School Psychologists. (2020). The professional standards of the National Association of School
+Psychologists. Data Resource Center for Child and Adolescent Health. https://www.nasponline.org/standards-andcertification/nasp-2020-professional-standards-adopted
+Obrusnikova,I.,&Cavalier,A.R.(2011).Perceivedbarriersandfacilitatorsofparticipationinafter‐schoolphysicalactivity
+bychildrenwithautismspectrumdisorders.JournalofDevelopmentalandPhysicalDisabilities,23(3),195–211.
+O'connor, K. (2012). Auditory processing in autism spectrum disorder: A review. Neuroscience & Biobehavioral Reviews,
+36(2),836–854.https://doi.org/10.1016/j.neubiorev.2011.11.008
+Owens,J.A.,Spirito,A.,&McGuinn,M.(2000).Thechildren'ssleephabitsquestionnaire(CSHQ):Psychometricproperties
+ofasurveyinstrumentforschool‐agedchildren.Sleep,2,1043–1051.
+Palese,A.,Conforto,L.,Meloni,F.,Bordei,V.,Domenighini,A.,Bulfone,E.,Grassetti,L.,&Gonella,S.(2021).Assessingpain
+inchildrenwithautismspectrumdisorders:Findingsfromapreliminaryvalidationstudy.ScandinavianJournalofCaring
+Sciences,35(2),457–467.https://doi.org/10.1111/scs.12857
+Palmer, C. A., Oosterhoff, B., Bower, J. L., Kaplow, J. B., & Alfano, C. A. (2018). Associations among adolescent sleep
+problems,emotionregulation,andaffectivedisorders:Findingsfromanationallyrepresentativesample.Journalof
+PsychiatricResearch,96,1–8.https://doi.org/10.1016/j.smrv.2015.12.006
+Pang,K.H.,&Croaker,G.D.H.(2011).Constipationinchildrenwithautismandautisticspectrumdisorder.PediatricSurgery
+International,27(4),353–358.https://doi.org/10.1007/s00383-010-2680-8
+Parish‐Morris,J.,Chevallier,C.,Tonge,N.,Letzen,J.,Pandey,J.,&Schultz,R.T.(2013).Visualattentiontodynamicfaces
+andobjectsislinkedtofaceprocessingskills:Acombinedstudyofchildrenwithautismandcontrols.Frontiersin
+Psychology,4,185.https://doi.org/10.3389/fpsyg.2013.00185
+Pelligrino,L.(2019).Thesenses:Theworldwesee,hear,andfeel.InM.L.Batshaw(Ed.),Childrenwithdisabilities(8thed.,
+pp.99–117).PaulH.BrookesPublishingCompany.
+Perin,C.,Valagussa,G.,Mazzucchelli,M.,Gariboldi,V.,Cerri,C.G.,Meroni,R.,Grossi,E.,Cornaggia,C.M.,Menant,J.,&
+Piscitelli,D. (2020). Physiologicalprofile assessment ofposture inchildren and adolescents with autismspectrum
+disorderandtypicallydevelopingpeers.BrainSciences,10(10),681.https://doi.org/10.3390/brainsci10100681
+Potvin,D.,&Ratto,A.B.(2019).Autismspectrumdisorder.InM.L.Batshaw(Ed.),Childrenwithdisabilities(8thed.,pp.
+249–264).PaulH.BrookesPublishingCompany.
+Psymed.(2014).Avoidant‐restrictivefoodintakedisordertest.https://psymed.info/arfid-test
+Puts,N.A.,Wodka,E.L.,Tommerdahl,M.,Mostofsky,S.H.,&Edden,R.A.(2014).Impairedtactileprocessinginchildrenwith
+autismspectrumdisorder.JournalofNeurophysiology,111(9),1803–1811.https://doi.org/10.1152/jn.00890.2013
+Reinders,N.J.,Branco,A.,Wright,K.,Fletcher,P.C.,&Bryden,P.J.(2019).Scopingreview:Physicalactivityandsocial
+functioning in young people with autism spectrum disorder. Frontiers in Psychology, 10, 1–17. https://doi.org/10.
+3389/fpsyg.2019.00120
+Reynolds,S.,Lane,S.J.,&Thacker,L.(2011).Sensoryprocessing,physiologicalstress,andsleepbehaviorsinchildrenwith
+andwithoutautismspectrumdisorders.OTJR:Occupation,ParticipationandHealth,32(1),246–257.https://doi.org/
+10.3928/15394492-20110513-02
+Riquelme,I.,Hatem,S.M.,&Montoya,P.(2016).Abnormalpressurepain,touchsensitivity,proprioception,andmanual
+dexterity in children with autism spectrum disorders. Neural Plasticity, 2016, 1–9. https://doi.org/10.1155/2016/
+1723401
+Rizvi,R.M.,&Ather,M.H.(2017).Assessmentofurinaryincontinence(UI)inadultpatients,SynopsisintheManagementof
+UrinaryIncontinence.IntechOpen.https://doi.org/10.5772/66953
+Rosenhall,U.,Nordin,V.,Sandström,M.,Ahlsén,G.,&Gillberg,C.(1999).Autismandhearingloss.JournalofAutismand
+DevelopmentalDisorders,29(5),349–357.https://doi.org/10.1023/a:1023022709710
+TRUDELETAL. | 23
+Rydzewska,E.,Dunn,K.,&Cooper,S.A.(2021).Umbrellasystematicreviewofsystematicreviewsandmeta‐analyseson
+comorbidphysicalconditionsinpeoplewithautismspectrumdisorder.TheBritishJournalofPsychiatry,218(1),10–19.
+https://doi.org/10.1192/bjp.2020.167
+Sacrey,L.A.R.,Bryson,S.E.,&Zwaigenbaum,L.(2013).Prospectiveexaminationofvisualattentionduringplayininfants
+athigh‐riskforautismspectrumdisorder:Alongitudinalstudyfrom6to36monthsofage.BehavioralBrainResearch,
+256,441–450.https://doi.org/10.1016/j.bbr.2013.08.028
+Sala,R.,Amet,L.,Blagojevic‐Stokic,N.,Shattock,P.,&Whiteley,P.(2020).Bridgingthegapbetweenphysicalhealthand
+autism spectrum disorder. Neuropsychiatric Disease and Treatment, 16, 1605–1618. https://doi.org/10.2147/NDT.
+S251394
+Sowa,M.,&Meulenbroek,R.(2012).Effectsofphysicalexerciseonautismspectrumdisorders:Ameta‐analysis.Researchin
+AutismSpectrumDisorders,6(1),46–57.https://doi.org/10.1016/j.rasd.2011.09.001
+Sparks,B.,Cooper,J.,Hayes,C.,&Williams,K.(2018).Constipationinchildrenwithautismspectrumdisorderassociated
+with increased emergency department visits and inpatient admissions. The Journal of Pediatrics, 202, 194–198.
+https://doi.org/10.1016/j.jpeds.2018.05.004
+Srinivasan, S. M., Pescatello, L. S., & Bhat, A. N. (2014). Current perspectives on physical activity and exercise
+recommendations for children and adolescents with autism spectrum disorders. Physical Therapy, 94(6), 875–889.
+https://doi.org/10.2522/ptj.20130157
+Stanish,H.,Curtin,C.,Must,A.,Phillips,S.,Maslin,M.,&Bandini,L.(2015).Enjoyment,barriers,andbeliefsaboutphysical
+activity in adolescents with and without autism spectrum disorder. Adapted Physical Activity Quarterly, 32(4),
+302–317.https://doi.org/10.1123/APAQ.2015-0038
+Staples, K. L., & Reid, G. (2010). Fundamental movement skills and autism spectrum disorders. Journal of Autism and
+DevelopmentalDisorders,40(2),209–217.
+Suzuki,Y.,Critchley,H.D.,Rowe,A.,Howlin,P.,&Murphy,D.G.M.(2003).ImpairedolfactoryidentificationinAsperger's
+syndrome.TheJournalofNeuropsychiatry&ClinicalNeurosciences,15(1),105–107.
+Tomchek,S.D.,&Dunn,W.(2007).Sensoryprocessinginchildrenwithandwithoutautism:Acomparativestudyusingthe
+short sensory profile. American Journal of Occupational Therapy, 61(2), 190–200. https://doi.org/10.5014/ajot.61.
+2.190
+Tordjman, S., Anderson, G. M., Botbol, M., Brailly‐Tabard, S., Perez‐Diaz, F., Graignic, R., & Bronsard, G. (2009). Pain
+reactivityandplasmaβ‐endorphininchildrenandadolescentswithautisticdisorder.PLOSOne,4(8),e5289.https://
+doi.org/10.1371/journal.pone.0005289
+Tse,C.Y.A.,Lee,H.P.,Chan,K.S.K.,Edgar,V.B.,Wilkinson‐Smith,A.,&Lai,W.H.E.(2019).Examiningtheimpactof
+physicalactivityonsleepqualityandexecutivefunctionsinchildrenwithautismspectrumdisorder:Arandomized
+controlledtrial.Autism,23(7),1699–1710.https://doi.org/10.1177/1362361318823910
+VanHecke,R.,Danneels,M.,Dhooge,I.,VanWaelvelde,H.,Wiersema,J.R.,Deconinck,F.J.,&Maes,L.(2019).Vestibular
+functioninchildrenwithneurodevelopmentaldisorders:Asystematicreview.JournalofAutismandDevelopmental
+Disorders,49(8),3328–3350.https://doi.org/10.1007/s10803-019-04059-0
+Volkmar,F.R.(2005).Diagnosis,development,neurobiology,andbehavior.JohnWiley&Sons.
+vonGontard,A,Pirrung,M,Niemczyk,J,&Equit,M.(2015).Incontinenceinchildrenwithautismspectrumdisorder.Journal
+ofPediatricUrology,11(5),264.e1–264.e17.
+Webster,E.K.,&Ulrich,D.A.(2017).Evaluationofthepsychometricpropertiesofthetestofgrossmotordevelopment—
+thirdedition.JournalofMotorLearningandDevelopment,5(1),45–58.https://doi.org/10.1123/jmld.2016-0003
+Xu,G.,Strathearn,L.,Liu,B.,&Bao,W.(2018).PrevalenceofautismspectrumdisorderamongUSchildrenandadolescents,
+2014‐2016.JournaloftheAmericanMedicalAssociation,319(1),81–82.https://doi.org/10.1001/jama.2017.17812
+Brown, N. B., & Dunn, W. (2010). Relationship between context and sensory processing in children with autism.
+TheAmericanJournalofOccupationalTherapy,64(3),474‐483.https://doi.org/10.5014/ajot.2010.09077
+Howtocitethisarticle:Trudel,S.M.,Winter,E.L.,Fitzmaurice,B.,Norman,G.,&Bray,C.R.(2022).
+Integrationofphysicalhealthandsensoryprocessingassessmentforchildrenwithautismspectrumdisorder
+inschools.PsychologyintheSchools,1–23.https://doi.org/10.1002/pits.22704

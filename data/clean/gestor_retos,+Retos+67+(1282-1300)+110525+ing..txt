@@ -1,0 +1,834 @@
+2025 (junio), Retos, 67, 1282-1300 ISSN: 1579-1726, eISSN: 1988-2041 https://recyt.fecyt.es/index.php/retos/index
+Sensory-based intervention in improving sensory processing,
+social, and play skills among children on the autism spectrum: a
+systematic review
+Intervención basada en los sentidos para mejorar el procesamiento sensorial,
+las habilidades sociales y de juego entre los niños en el espectro autista: una
+revisión sistemática
+Authors Abstract
+Hanizah Mohd Ali Piah 1 , 2 Introduction: Sensory-based intervention (SBI) is commonly implemented by occupational
+Dzalani Harun 1 therapists for children on the autism spectrum. Despite its widespread use, evidence regarding
+Farahiyah Wan Yunus 1
+its effectiveness remains mixed and inconclusive.
+Hanif Farhan Mohd Rasdi 1
+Objective: This review aimed to evaluate the clinical evidence and effectiveness of SBI in im1 University Kebangsaan Malaysia, proving sensory processing, social interaction, and play skills in children with autism spectrum
+Malaysia
+disorder (ASD).
+2 University Technology MARA,
+Puncak Alam, Selangor, Malaysia Methodology: A systematic search was conducted across five databases: EBSCOhost, Web of
+Science, OT Seeker, PubMed, and Scopus. From 1345 identified articles, six met the inclusion
+Corresponding author: criteria and were reviewed. The review followed PRISMA guidelines, with methodological qualDzalani Harun
+ity assessed using the PEDro scale and risk of bias evaluated through the RoB 2 tool.
+dzalani@ukm.edu.my
+Results: The included studies reported SBI activities targeting tactile, vestibular, proprioceptive, visual, auditory, and olfactory systems. Interventions were delivered two to seven times
+weekly, with durations ranging from 15 to 60 minutes per session. Outcomes were measured
+How to cite in APA
+across eleven domains, including sensory processing, social skills, play, sleep, cognition, autism
+Harun, D., Mohd Ali Piah, H., Wan Yunus, symptomology, behaviour, adaptive functioning, language, goal attainment, and quality of life.
+F., & Mohd Rasdi, H. F. (2025). Sensory- Discussion: While some studies showed improvements in specific areas, the findings were inbased intervention in improving sensory
+processing, social, and play skills among consistent. Variations in intervention frequency, duration, assessment tools, and participant
+children on the autism spectrum: a characteristics contributed to the lack of consensus in the literature.
+systematic review. Retos, 67, 1282–1300.
+https://doi.org/10.47197/retos.v67.110 Conclusions: This review revealed limited and conflicting evidence on the effectiveness of SBI
+525 for children with ASD. Further rigorous research is needed to clarify its clinical value in addressing sensory processing challenges.
+Keywords
+Autism spectrum disorder; play; sensory-based intervention; sensory processing; social.
+Resumen
+Introducción: La intervención basada en los sentidos (IBS) es comúnmente aplicada por terapeutas ocupacionales en el tratamiento de niños dentro del espectro autista. A pesar de su uso
+generalizado, la evidencia sobre su eficacia sigue siendo mixta e inconclusa.
+Objetivo: Esta revisión tuvo como objetivo evaluar la evidencia clínica y la eficacia de la IBS para
+mejorar el procesamiento sensorial, la interacción social y las habilidades de juego en niños con
+trastorno del espectro autista (TEA).
+Metodología: Se realizó una búsqueda sistemática en cinco bases de datos: EBSCOhost, Web of
+Science, OT Seeker, PubMed y Scopus. De los 1345 artículos identificados, seis cumplieron con
+los criterios de inclusión y fueron analizados. La revisión se llevó a cabo según las directrices
+PRISMA, evaluando la calidad metodológica con la escala PEDro y el riesgo de sesgo mediante
+la herramienta RoB 2.
+Resultados: Los estudios incluidos informaron sobre actividades de IBS dirigidas a los sistemas
+táctil, vestibular, propioceptivo, visual, auditivo y olfativo. Las intervenciones se aplicaron entre
+dos y siete veces por semana, con sesiones de entre 15 y 60 minutos. Los resultados se midieron
+en once dominios, incluyendo procesamiento sensorial, habilidades sociales, juego, sueño, cognición, sintomatología del autismo, conducta, funcionamiento adaptativo, lenguaje, logro de
+metas y calidad de vida.
+Discusión: Aunque algunos estudios mostraron mejoras en áreas específicas, los hallazgos fueron inconsistentes. Las variaciones en la frecuencia y duración de las intervenciones, los instrumentos de evaluación y las características de los participantes dificultaron el consenso en la
+literatura.
+Conclusiones: Esta revisión reveló evidencia limitada y contradictoria sobre la eficacia de la IBS
+en niños con TEA. Se requiere investigación rigurosa adicional para esclarecer su valor clínico
+en el abordaje de dificultades del procesamiento sensorial.
+Palabras clave
+Del espectro autista; intervención sensorial; jugar; procesamiento sensorial; social.
+1282
+Introduction
+According to the World Health Organisation (WHO), the prevalence of children with an autism spectrum
+disorder is estimated to be 1 in 160 globally (Rosca et.al, 2022). According to the Centres for Disease
+Control and Prevention (CDC) in the United States, the estimated prevalence of children with autism
+spectrum was approximately 145 per 10,000 in 2012 (Christensen et. al, 2019). This prevalence increased to approximately 230 per 10,000 children in 2018 (Maenner et. al, 2018). Zeidan et al. (2022)
+conducted a comprehensive analysis of 71 research done from 2012 to 2021, which revealed a prevalence rate of 100 cases per 10,000 children. The prevalence of children with an autism spectrum disorder in Asia is 185 per 10,000 children, according to Skonieczna-Żydecka et al. (2022). According to the
+DSM-5-TR, children with autism spectrum are defined as experiencing ongoing challenges in social interaction, communication, and engaging in repetitive motor movements that are stereotyped in nature
+(APA, 2022). The following difficulties in social-emotional reciprocity challenges show a persistent impairment in social interaction and communication across multiple contexts, resulting in reduced nonverbal communicative behavior and a decreased capacity to create, sustain, and understand relationships in the present or in the past (APA, 2022). As shown by the following stereotyped or repetitive
+motor movements, persistent impairment in constrained, repetitive patterns of behaviour, hobbies, or
+activities. Tight adherence to routines, intensely constrained, fixated interests that are substantially
+more intense or narrowly focused than those of neurotypical children, and hyper- or hypo reactivity to
+sensory input or unusual interest in sensory aspects of the environment currently or in the past (APA,
+2022). Symptoms that impede and limit daily functioning and are believed to be present as early as
+childhood, although full manifestations may not occur until adulthood (Pfeiffer et al., 2005). In addition,
+sensory reactivity, which is prevalent in children on the autism spectrum, have a substantial impact on
+social functioning and adaptive behavior (Boyd et al. 2009; Hilton et al. 2010; Suarez, 2012). Input from
+the senses is registered, arranged, and interpreted as part of a series of processes known as sensory
+processing (Lane, 2020).
+Children on the autism spectrum have substantially different sensory processing skills than neurotypical children, and up to 96% of children on the autism spectrum exhibit sensory processing disorder
+(Schaaf, 2013; Lane et al., 2010). However, sensory processing disorder as a distinct disorder versus
+sensory processing difficulties alone or as a co-morbidity is debatable. (Allen & Casey, 2017) suggest
+that SPD may be a population-specific disorder that emerges as a distinct disorder in the context of autism. Miller et al. (2007), on the other hand, discovered that SPD differed significantly between individuals with and without co-morbid autism spectrum, suggesting that it may be more closely related to comorbid conditions than to a discrete disorder. There are three types of sensory processing disorder
+(SPD) identified by Camarata et al. (2020), which includes (i) sensory modulation disorder, (ii) sensory
+discrimination disorder and (iii) sensory-based disorder. SPD is characterised by sensory modulation
+disorder and disruption of sensory integration in the central nervous system (Henderson et al., 2011;
+Rogers & Ozonoff, 2005). SPD affects 35–95% of individuals with developmental disorders, including
+children on the autism spectrum (Ben-Sasson et al., 2009; Miller et al., 2007). In the United Kingdom, 1
+to 2% of children are diagnosed on the autism spectrum, and over 90% of these children also have some
+degree of SPD. Note that SPD can impact daily functioning, learning and social skills (Cosbey et al., 2012;
+Miller et al., 2017; Armstrong et al., 2012) as well as increase difficulty of peer interaction during play
+(Miller et al., 2017; Hellendoorn, 2014). In addition, higher levels of atypical visual processing in children on the autism spectrum were associated with lower social skills evaluation scores (Foss-Feig et al.,
+2012). Increased tactile hypo-responsiveness and tactile sensory-seeking behaviors were associated to
+increased social impairments in children on the autism spectrum (Case-Smith et al., 2015). Consequently, when it is thought that a child's behavior is affected by problems with sensory processing, interventions involving sensory modalities are often suggested (McCornick et al., 2016). The early emergence of sensory symptoms emphasises the need for an occupational therapist to be part of an interdisciplinary early intervention team (Sterman et al., 2022).
+Recently, occupational therapy intervention has been in high demand as the number of children on the
+autism spectrum has increased (Schaaf et al., 2010). Occupational therapy intervention includes sensory
+intervention (Reynolds et al., 2017), multifaceted approach (Reis et al., 2018), and DIR/floor time (Parham et al., 2019). SBI of the common use interventions among occupational therapists (Pena et al., 2021)
+and commonly choose by parents with children on the autism spectrum (Watling & Hauer, 2015). SBI is
+1283
+an intervention that uses an OT-SI frame of reference recommended by occupational therapist (Camarata et al., 2020) but does not adhere to the core principles of Ayres Sensory Integration® (ASI) (Parham
+et al., 2011). SBI is defined as adult-directed sensory modalities that are unnecessary clinic based which
+can be applied at home, school, or community environments and can be administered passively similarly
+across individuals (Watling, 2011). In addition, SBIs may provide either solitary or multisensory stimulation, as well as environmental modifications (Reis et al., 2018). The postulated mechanism of SBI involves a transient modification of an individual's physiological state of arousal, resulting in a reduction
+in sympathetic nervous system activity and an increase in parasympathetic responses, to improve attention, behaviour, or function (McCormick et al., 2016; Watling et al., 2011; Barton et al., 2015). According to McCormick et al. (2016), SBI for children is used to address difficulties associated with modulation disorders and is designed to integrate into the child's regular schedule. However, despite the
+wide use of the intervention among occupational therapists, the evidence for the effectiveness of SBI is
+still limited, and studies on SBI are reported to have inadequate experimental designs or a high risk of
+bias (Baranek et al., 2006).
+Recently, researchers have debated the use of SBI among professionals (Watling & Hauer, 2015). A systematic review by Baranek et al. (2006) found contradictory evidence regarding the effectiveness of SBI
+in treating children on the autism spectrum to increase sensory processing. The review consists of thirty
+studies involving 856 participants and concluded that empirical support for SBI is limited (Baranek et
+al., 2006). However, interventions focused on the senses have been shown to improve sensory processing among children on the autism spectrum (Weitlauf et al., 2017). In a systematic review study by
+Basuki (2019), which comprises twenty-four studies, twenty randomized controlled trials (RCT) found
+that SBI intervention improved outcomes in sensory challenges and motor skills, whereas massage substantially enhanced sensory responses related to sensory processing (Basuki, 2019). The finding by
+Basuki (2019) supports the Theory of Change that suggests sensory processing is essential to a child's
+motor, social skills, and behavior development (Henderson et al., 2011). Thus, it is hypothesized that
+SPD has demonstrable cascading consequences on several "higher-level" domains, including social
+skills, and these disturbances result in decreased engagement in participation and functional skill (Henderson et al., 2011). In addition, a survey with 94 participants showed that 78% of occupational therapists at the school agree that SBI adder can address the requirements of their children on the autism
+spectrum (Cosbey et al., 2012). However, other research reports that SBI may have only a temporary
+effect on the disorder's underlying SPD (Cosbey et al., 2012). For instance, a study among children on
+the autism spectrum demonstrated that improvements in sensory processing after SBI were not maintained over time (Cosbey et al., 2012). Hence, this current systematic review aims to evaluate the clinical
+evidence on the effectiveness of SBI in improving sensory processing, social and play skills among children on the autism spectrum.
+Method
+Literature Search
+This review process was formed using the Preferred Reporting Items for Systematic Reviews and MetaAnalyses (PRISMA) guidelines (Page et al., 2021). This systematic review was updated to December
+2024. Using five databases, we sought out published studies documenting the efficacy of SBI for children
+on the autism spectrum who experienced SPD, social and play skills impairment. The five databases
+included were EBSCOhost, Web of Science, OT Seeker, PubMed, and Scopus. According to Nurhidayah et
+al., (2023) searching using a variety of databases may not restrict the conclusion. Keywords used for
+searching were tailored to three key areas: condition (focusing on sensory processing disorder), intervention (sensory-based intervention), and outcome (sensory processing, social skills, and play). MeSH
+Terms: Autism Spectrum Disorder, social skills and play.
+Boolean Operators: AND is used to combine different concepts (“sensory-based intervention” AND “children with autism” AND “social” AND “play” AND “proprioceptive” AND “vestibular” AND “tactile”); OR is
+used to include synonyms or related terms (“sensory-based intervention” OR “sensory stimulation” OR
+“SBI” OR “proprioceptive*” OR “vestibular” OR “tactile” OR “motor sensory”) (“children with autism” OR
+“children on autism spectrum,” OR “Autism Spectrum Disorder” OR “ASD,”)( “social” OR “socialize” OR
+1284
+“social participation”) (“play” OR “playskill*” OR “playfulness”). Truncation: An asterisk (*) after a word
+stem to search for all variations of a word (“proprioceptive*”) and (“playskill*”). Hand searches were
+augmented by manually seeking and obtaining any extra articles that met the eligibility criteria mentioned in reference lists (34). In this search, specific focus on certain modalities due to sensory-based
+intervention more focusing on proprioceptive, vestibular, and tactile. This research also focused on the
+broader and more commonly used terms like "autism spectrum disorder" and "ASD" to capture a wide
+range of relevant studies. Besides that, the initial search terms social and play skill have been chosen to
+reflect the most relevant aspects of social and play skills in the context of autism and focus on general
+skills rather than specific skills.
+Inclusion and Exclusion Criteria
+To be included in this review, studies are required to meet the specific criteria below:
+Inclusion:
+• Participants: Children on the autism spectrum aged between 3 to 12 years
+• Interventions: SBI, sensory stimulation, proprioceptive, vestibular, or tactile activity,
+• motor-sensory, and sensory play
+• Outcome: examined outcomes related to sensory, play, or social
+• Study designs: Randomized Controlled Trials and Quasi-Experimental Experimental
+• Publication date: Studies published until December 2024
+Exclusion:
+• The type of stimulation, duration, and frequency were not specified
+• The source was not available in English
+• No full text was available
+• Grey literature
+• The application of Ayres Sensory Integration in studies
+Data Extraction, Quality Assessment
+After removing 245 duplicate articles from the total search, H.M.A.P. independently screened the titles
+of 1100 articles found in databases. From the title screening, 704 articles were excluded, and only 396
+articles from databases searching were screened for abstract screening. In addition, hand-searching was
+conducted, in which 55 articles were screened as abstract. The abstract screening was screened by three
+independent reviewers H.M.A.P., D.H., and F.W.Y. Subsequently, the same reviewers reviewed the full
+texts of 55 articles from databases and hand-searching. From the full-text screening, six articles were
+ultimately selected for inclusion. The inter-rater agreement analysis between H.M.A.P., D.H., and F.W.Y.
+yielded a percentage agreement of 80%, indicating a substantial level of agreement. The inter-rater
+agreement analysis demonstrated a substantial level of agreement among the three independent reviewers. Disagreements were resolved through a consensus resolution method, leading to the final inclusion of six studies. The transparent and standardized screening methods enhance the reliability and
+validity of the systematic review. Finally, all three reviewers completed the full-text screening and selection and rated the methodological quality of the retrieved study. Only six articles were accepted in
+this systematic review and underwent the methodological quality assessment.
+The final included study was extracted based on participants, the type of interventions (tactile, proprioceptive, vestibular, auditory, visual, and olfactory stimulations), intervention duration, and assessment
+used. The methodological quality of the randomized control trials was evaluated using the Physiotherapy Evidence Database (PEDro) scale (Moher et al., 2009). On a ten-point scale, the PEDro evaluates the
+study based on eleven criteria, including blinding techniques, randomization techniques, outcome
+measures that are appropriate for analysis, and intention to treat. According to the PEDro scale, quality
+is rated from nine to ten as excellent, six to eight as good, four to five as fair, and zero to four as poor
+(Moher et al., 2009).
+1285
+Study Identification
+The database and the manual searches yielded 1345 studies for review. Six studies remained after fulfilling the inclusion and exclusion criteria. Six reviewed studies included four randomized controlled
+trials and two quasi-experimental designs. The final included studies were analyzed narratively. This
+procedure is depicted in Figure 1 using the PRISMA flow diagram (Page et al., 2021).
+Figure 1. PRISMA 2020 flow diagram (Page et. al, 2021)Methodological Quality Assessment of Studies
+In this review, SBI was defined as an intervention that employs adult-directed sensory modalities that
+can be implemented actively and passively across individuals and does not adhere to the core principles
+of Ayres Sensory Integration® (ASI). In addition, SBIs may provide either a single sensory or multisensory stimulation as well as environmental modifications (Reis et al., 2018). SBI employs combinations
+of sensory and kinetic components, such as materials with different textures, touch/massage, swinging
+and trampoline exercises, and balancing and muscle resistance exercises (interventions incorporating
+touch-based approaches by a therapist or caregiver). According to PEDro scoring, four randomized control trials (RCT) and one quasi-experimental experimental were of good quality. Two articles received
+an eight out of ten (Escalona et al., 2001; Abshirini et al., 2016), and three received a seven (Padmanabha
+et al., 2019; Woo & Leon, 2013; Mundy, 2003). The details of each study's scoring are provided in Table
+1.
+1286
+Table 1. The Physiotherapy Evidence Database (PEDro) scale result.
+Bauminger- Kuliński & Padmanabha et Escalona
+Questions Abshirini et al. Woo & Leon
+Zviely et al. Nowicka al. et al.
+(2019) (2020) (2019) (2016) (2013) (2001)
+1. Eligibility criteria were
+1 1 0 1 1 0
+specified
+2. Randomly allocation 1 1 1 0 1 1
+3. Concealed allocation 1 0 1 0 0 1
+4. Groups similar at baseline 1 1 1 1 1 1
+5. Subject blinding 1 0 0 0 0 1
+6. Therapist blinding 0 0 0 0 0 0
+7. Assessor blinding 1 0 0 1 1 0
+8. Less than 15% dropouts 1 1 1 1 1 1
+9. Intention-to-treat analysis 1 0 1 1 1 1
+10. Between-group statistical
+1 1 1 1 1 1
+comparisons
+11. Point measures and variability data 1 1 1 1 1 1
+Total score 8 6 7 7 7 8
+% of Agreement 80 60 70 70 70 80
+Risk of Bias
+Two reviewers (H.M.A.P and F.W.Y) independently involved in completed the revised Cochrane Risk of
+Bias instrument for randomised trials (RoB 2). This is to minimise the possible bias of the included studies. The 3rd reviewer (D.H) was consulted to resolve any discrepancies that arose between the two reviewers (Higgins et al., 2016). RoB2 evaluates the following five domains: bias arising from selection,
+performance, detection, attrition, reporting, and other of the reported results. In evaluating the risk of
+bias, the following criteria were applied: (1) low risk—the research was assessed as having a low risk
+of bias across all domains for this outcome; (2) some concerns—the research is assessed as having some
+concerns in at least one domain for this outcome, but not as having a high risk of bias in any domain; (3)
+high risk—the research was assessed as having a high risk of bias in at least one domain, which significantly undermines confidence in the findings (Sterne et al., 2021). Table 2 below presents the risk of
+bias assessment using RoB2 for each study.
+Table 2. Risk of bias assessment using RoB2.
+Risk of bias domains
+Study Allocation con- Blinding of par- Blinding outcome Incomplete out- Selective reRandom sequence Others
+cealment ticipant assessment come data porting
+Kuliński & Nowicka
+LR SC HR SC LR SC LR
+(2020)
+Bauminger-Zviely et
+LR SC HR HR SC SC LR
+al. (2019)
+Padmanabha et al.
+LR LR HR SC LR SC LR
+(2018)
+Abshirini et al.
+LR SC HR SC LR SC SC
+(2016)
+Woo & Leon (2013) LR SC HR SC LR SC SC
+Escalona et al.
+LR SC HR SC SC SC SC
+(2001)
+Note: LR: Low risk; SC: Some concerns; HR: High Risk
+Results
+Participants
+The six studies involved 233 children on the autism spectrum. The ages of the participants ranged from
+3 to 12 years. All studies used diagnostic criteria, such as the Autism Diagnostic Observation Schedule
+(ADOS), Autism Diagnostic Observation Schedule-Generic (ADOS-G), Diagnostic and Statistical Manual
+of Mental Disorders-V (DSM-V) and DSM-III-R and Childhood Autism Rating Scale (CARS).
+Summary of Study Details
+Details of the six reviewed studies are presented in Table 3. This table summarises study details, including: i) objectives; ii) characteristics; iii) interventions; iv) outcome measures; v) results and vi) future
+research.
+1287
+Table 3. Synthesis of Studies Examining Sensory-based Intervention (SBI) in Children on the Autism Spectrum (ASD).
+Study/
+Objective Participant Intervention Outcome measure Result/Finding
+Design
+Significant improvements
+in motor (100%), sensory
+(100%), cognitive (90%),
+Assess the effects Sensory integration Sensorimotor Develop- emotional (90%), and soKuliński & Nowicka
+of sensory integra- 20 children (15 boys, therapy (vestibular, tac- ment Questionnaire, cial (95%) aspects. No sig(2020),
+tion therapy on fit- 5 girls), aged 3–10 tile, proprioceptive fo- Obserwacja Kliniczna nificant improvement in
+ness skills in chil- years cus), twice weekly or (selected items), parent standing on one leg or
+Quasi-experimental
+dren with autism. weekly for two years. history. putting on shoes.
+Interact Group: Social
+skills (group joining,
+conflict resolution, prosocial behaviors).
+Evaluate the effiPragmatic Rating Scalecacy of peer pre- Increased peer engagePlay Group: Social and Young (PRS-Y),
+school social inter- 65 children (4.0–5.2 ment, play skills, and soBauminger- Zviely et al. pretend play develop- Social Play Questionvention (PPSI) in years), divided into: cial conversational abili(2019) ment. naire (SPQ),
+enhancing social Interact (n=15), Play ties across all categories.
+Converse Group: Con- Social Conversation
+engagement in pre- (n=20), Converse Improvement in social
+RCT versational develop- Questionnaire (SCQ),
+schoolers with (n=15), Wait (n=15) play levels, including comment (e.g., initiating, Vineland Adaptive Behigh-functioning plex pretend play.
+maintaining, ending havior Scale (VABS).
+ASD.
+conversations).
+Wait Group: Usual occupational therapy treatment.
+Assess the feasibil- Intervention Group:
+ity and efficacy of Home-based sensory in- Reduction in hyperactivity
+home-based sen- 40 children, aged 3– tervention + standard Parent-rated 10-item and stereotypic movePadmanabha et al.
+sory interventions 12 years (Interven- therapy (speech ther- Likert Scale (PRILS), ments (rocking, spinning,
+for children with tion: n=21, Control: apy, applied behavior Children's Global As- climbing). Improved eye
+RCT
+ASD and sensory n=19) analysis). sessment Scale (CGAS). contact, tactile and audiprocessing abnor- Control Group: Stand- tory sensitivities.
+malities. ard therapy only.
+SIT Group: Sensory-motor activities (e.g., yoga
+ball, tug-o-war, imitaCompare the effection games, bouncing,
+tiveness of Sensory Reduced autism symp60 children, aged 3–9 chasing).
+Integration Ther- Autism Treatment Eval- toms in communication,
+Abshirini et al. (2016) years (SIT: n=20, TEACCH Group: Homeapy (SIT) and uation Checklist sociability, sensory awareQuasi-experimental TEACCH: n=20, Con- based caregiver trainTEACCH ap- (ATEC). ness, and physical/behavtrol: n=20) ing, environmental
+proaches in chil- ioral domains.
+structuring, daily living
+dren with ASD.
+activities.
+Control Group: No
+treatment.
+Intervention Group:
+Sensorimotor enrichLeiter International
+Investigate ment + standard care
+Performance Scale-Rewhether sen- 28 children, aged 3– (speech therapy, occu- Reduction in autism
+vised (Leiter-R), ExWoo & Leon (2013) sorimotor enrich- 12 years (Interven- pational therapy, ap- symptom severity across
+pressive One-Word PicRCT ment therapy re- tion: n=13, Control: plied behavior analysis, age groups, decreased
+ture Vocabulary Test,
+duces autism n=15) social skills training). atypical responsiveness.
+Childhood Autism Ratsymptoms.
+ing Scale (CARS).
+Control Group: Standard care only.
+Assess the effects Intervention Group: Revised Conners Scales Improved classroom perof massage therapy 20 children, aged 3–6 Massage therapy. (hyperactivit, impul- formance, increased attenEscalona et al. (2001)
+on behavioral and years (Intervention: Control Group: Reading sivity, emotional, inat- tiveness and social relatRCT
+sleep outcomes in n=10, Control: n=10) attention (Dr. Seuss sto- tentiveness subscales), edness, reduced sleep
+children with ASD. ries). Sleep Diaries. problems.
+Intervention
+SBI was used in the selected studies, encompassing various sensory modalities, including tactile, proprioceptive, vestibular, olfactory, visual, and auditory stimulation. Some studies incorporated multiple
+sensory activities within their interventions (Escalona et al., 2001; Padmanabha et al., 2019; Woo &
+Leon, 2013; Mundy, 2003; Kuliński and Nowicka, 2020). The most common intervention included in the
+1288
+review was tactile stimulation (n=6) (Escalona et al., 2001; Abshirini et al., 2016; Padmanabha et al.,
+2019; Woo & Leon, 2013; Mundy, 2003; Kuliński and Nowicka, 2020), followed by visual stimulation
+(n=5) (Escalona et al., 2001; Padmanabha et al., 2019; Woo & Leon, 2013; Mundy, 2003; Kuliński and
+Nowicka (2020)), vestibular stimulation (n=4) (Padmanabha et al., 2019; Woo & Leon, 2013; Mundy,
+2003; Kuliński and Nowicka, 2020), proprioception stimulation (n =3) (Padmanabha et al., 2019; Woo
+& Leon, 2013; Kuliński and Nowicka, 2020), auditory stimulation (n =2) (Escalona et al., 2001; Padmanabha et al., 2019; Woo & Leon, 2013) and olfactory stimulation (n =1) (Mundy, 2003).
+Tactile Activities
+Four of the six studies that used tactile stimulations were randomized control trials (Escalona et al.,
+2001; Abshirini et al., 2016; Woo & Leon, 2013; Mundy, 2003). The activities using tactile stimulations
+were massage (Abshirini et al., 2016; Mundy, 2003), brushing (Woo & Leon, 2013) and touching or walking with different textures (Woo & Leon, 2013, Mundy, 2003). Textures used in the studies included play
+with dough, clay, or rice and the use of toys (Escalona et al., 2001; Woo & Leon, 2013; Mundy, 2003). In
+addition, some studies use multiple tactile stimulations (Escalona et al., 2001; Woo & Leon, 2013;
+Mundy, 2003; Kuliński and Nowicka, 2020).
+Targeted issues to address using tactile activities were sensory, social, and play in children on the autism
+spectrum. According to Abshirini et al. (2016), the intensity for massaging a child’s body was firmly held
+with moderate pressure. Massage must follow the sequence from arms, hands, legs, front, and back.
+Teachers’ and parents’ rating forms were reported that massage improved the play and social skills of
+children on the autism spectrum (Woo & Leon, 2013). The mean change in scores at pretest and posttest
+showed that children in sensory intervention group (Mean = 9.33, SD = 3.52) scored significantly improved on Parent Rated 10-item Likert Scale (PRILS-10), as compared to standard therapy group (Mean
+= 2.47, SD = 1.46), t(36) = 8.16, p < 0.001; d = 2.54. In addition, post hoc pairwise comparison showed
+significant improvement in Vineland Adaptive Behavior Assessments (VABS) for therapist-rated play
+subdomain (p<0.01), educator-rated play subdomain (p<0.01) and therapist-rated socialization subdomain (p<0.01). The massage lasted 15 minutes every night before sleep for one month (Escalona et al.,
+2001). The massage was performed for approximately four to seven minutes twice daily with scented
+oil (Mundy, 2003).
+In addition to massage, tactile activity involving various textures is also considered as tactile stimulations. Both studies involving touch were conducted at home, with parental supervision. Each parent was
+given a sensory kit containing different textures, such as squares of a plastic doormat, smooth foam, a
+rubber sink mat, aluminium foil, fine sandpaper, felt, and sponges (Mundy, 2003). The parents were
+trained and received written instructions for sensorimotor exercises. The sensorimotor activities consisted of four to seven exercises performed twice daily for 15-30 minutes to complete. Every two weeks
+for six months, the various exercise regimes varied. Children on the autism spectrum squeezed objects
+of various shapes and textures and drew lines on their palms as they observed. In addition, another
+study employed different textures of wool, jute, and sandpaper (Woo & Leon, 2013). The investigator
+provided training on home-based intervention, manual, and training videos to the parents in this study
+(Woo & Leon, 2013). The activities were in sequence from tactile, proprioception, vestibular, visual, and
+auditory stimulation. Each activity lasted 45 to 60 minutes, five days a week for 12 weeks (Woo & Leon,
+2013).
+These tactile activities were combined with other sensory activities. Other tactile activities included in
+the four studies were playing with materials, objects, or toys (Escalona et al., 2001; Woo & Leon, 2013;
+Mundy, 2003; Kuliński and Nowicka, 2020). Brushing was also stated as tactile stimulation in the study
+of Woo & Leon (2013).
+Proprioceptive Activities
+Proprioceptive stimulation activities showed a reduced in hyperactivity and hypersensitivities (Woo &
+Leon, 2013) and reduced autism symptom and atypical responsiveness (Mundy, 2003). This reduction
+in hyperactivity and hypersensitivity can enhance social and play skills in children on the autism spectrum by addressing underlying motor and sensory deficits that contribute to social impairments in autism (Green et al., 2018). In addition, therapeutic exercise given were not to learn skills, but to improve
+the sensory processing disorder (Kuliński and Nowicka, 2020). Additionally, the dorsal medial-frontal
+cortex and anterior cingulate system, which are involved in monitoring proprioceptive information and
+1289
+integrating it with exteroceptive perceptual information, may play a role in the development of social
+cognition and joint attention in autism Green et al., (2018). Two RCT studies used proprioceptive stimulation with various activities in combination with other stimulation (Woo & Leon, 2013; Mundy, 2003)
+and two quasi-experimental study designs (Padmanabha, 2019; Kuliński and Nowicka, 2020). The most
+common activities implemented in the studies are ball and weight-bearing activities. The activities required the child to sit on the therapy ball to improve balance and proprioception (Woo & Leon, 2013).
+In addition, Padmanabha (2019) conducted a study in which a practitioner rolled a yoga ball towards a
+child while the child was lying prone on a child walker and moving 10 meters (20 seconds) with both
+hands. In addition, the practitioner applies mild resistance to the ankles, knees, thighs, and shoulders
+for 20 seconds during child crawling (Padmanabha, 2019). Two studiesalso stated joint proprioception
+and deep pressure as proprioception activities (Woo & Leon, 2013; Kuliński and Nowicka, 2020).
+Vestibular Activities
+Two RCTs (Woo & Leon, 2013; Mundy, 2003) and two quasi experimental studies (Padmanabha, 2019;
+Kuliński and Nowicka, 2020) combined vestibular stimulation with other activities. Mundy (2003)
+found that walking on uneven surfaces and up and down stairs increases vestibular stimulation. Spinning activities, such as spinning at the wall and spinning with a child’s walker, were implemented in
+previous studies (Padmanabha, 2019; Mundy, 2003). For example, spinning at the wall required the
+child to stand near a wall and turn around while the upper body stayed close to the wall, the child turned
+in one direction for 10 meters and then turned in the opposite direction for 10 meters and then in the
+opposite direction for another 10 meters (Padmanabha, 2019). Additionally, vestibular stimulation activities included using a wooden horse with a swaying motion. Children bounced on two legs or alternated legs for 30 seconds (Padmanabha, 2019; Mundy, 2003). One study utilized vestibular stimulation
+involving the use of swings, balance beams, and dynamic balance exercises to improve motor coordination and sensory processing (Kuliński and Nowicka, 2020).
+Auditory Activities
+Auditory stimulation activities were found to decrease auditory hypersensitivities, as demonstrated by
+Woo & Leon (2013). Auditory hypersensitivity, a prevalent characteristic observed in children with autism spectrum, is linked to increased social difficulties (van Laarhoven et al., 2020). Research has indicated that children with autism spectrum experience changes in visual-auditory predictive coding,
+which can impact their capacity to anticipate and integrate sensory stimuli (Koegel et al., 2004). By reducing auditory hypersensitivity, children with autism spectrum may exhibit a reduced response to unpredictable auditory stimuli, enabling them to anticipate and comprehend social cues in their surroundings more accurately (Bella & Evaggelinou, 2018). Engaging in this activity can strengthen individuals'
+ability to perceive and interpret social information, hence resulting in improved social and play skills.
+Two research included auditory stimulation as an intervention (Woo & Leon, 2013; Mundy, 2003). Classical music was used in both studies as auditory stimulation during the activities. The intervention was
+enhanced by the inclusion of classical music, which provided environmental enrichment. The activity
+involved using materials with varying textures to draw imaginary lines on the child's upper and lower
+limbs, while classical music played in the background (Mundy, 2003).
+Visual Activities
+In these reviewed studies, visual stimulation activities were the second most implemented after tactile
+stimulation. Visual stimulation activities were applied in the intervention of four studies (Escalona et
+al., 2001; Padmanabha, 2019; Woo & Leon, 2013; Mundy, 2003). Two studies utilised flashcards or carts
+to display everyday activities sequentially, arranged from less to more captivating activities (Padmanabha, 2019; Woo & Leon, 2013). A separate investigation utilised photographs as visual stimuli for
+children with autism spectrum, wherein they were asked to select a square with a specific texture from
+a set of options and then shown a corresponding photograph of a square with the same texture. Besides
+that, another method involves presenting images to the child and diverting their attention via verbal
+cues Mundy (2003). Kuliński and Nowicka (2020) incorporated visual stimulation as part of their sensory integration therapy. Activities like eye-hand coordination tasks and motor exercises included elements of visual tracking and focus, supporting improvements in sensory processing and motor functioning. Visual stimulation activities have been found to increase eye contact Woo & Leon (2013) and improve social play and interaction among peers Escalona et al. (2001). Theatrical play has also been
+1290
+shown to be a successful strategy for encouraging the development of social skills, such as eye contact,
+in children on the autistic spectrum (Reséndiz-Benhumea et al., 2021). Moreover, studies have shown
+that eye contact can regulate neural reactions in the social brain, specifically the amygdala, which plays
+a role in the processing of social and emotional stimuli (Stuart et al., 2023; Hilton et al. 2010).
+Olfactory Activities
+The study conducted by Mundy (2003) showed that olfactory stimulation activities resulted in a reduction of abnormal responses in touch, taste, and smell domain in individuals with CARS. Previous research has established a correlation between sensory responsiveness, namely olfactory responsiveness,
+and the level of social severity observed in children on the spectrum disorder (Lahera et al., 2016). By
+decreasing atypical responses to olfactory stimulation, children on the autism spectrum may experience
+improved emotional regulation and reduced sensory sensitivities, which can contribute to enhanced
+social and play skills (Wan Yunus, 2015). Only one RCT uses olfactory stimulation Mundy (2003). Four
+different smells were given to the children at different times of the day. The parents placed one drop of
+essential oil on a cotton ball in a glass vial and then gave the child one minute to smell the cotton ball
+several times. within addition to this olfactory stimulation, the children’s backs were massaged gently
+with a closed hand to stimulate their sense of touch. Additionally, the children were also exposed to an
+odour throughout the night by placing a scented cotton ball in their pillowcase before bed. Parents were
+asked to try the seven odorants, including anise, apple, hibiscus, lavender, lemon, sweet orange, and
+vanilla, all of which were chosen for their pleasant aromas.
+Assessments
+The assessment consists of eleven categories (sensory processing, social, play, sleep, cognitive, autism
+symptomatology, behavior, adaptive, language, goal attainment scaling, and quality of life). Three (n=3)
+studies in the systematic review examined sensory processing outcomes (Padmanabha et al., 2019; Woo
+& Leon, 2013; Mundy, 2003; Kuliński and Nowicka 2020), three (n=4) studies measured social outcomes
+(Escalona et al., 2001; Kuliński and Nowicka 2020), and two (n=2) studies measured play skills outcomes out of the total number of studies reviewed (Escalona et al., 2001; Abshirini et al., 2016). Six (n =
+6) studies measured multiple assessment categories, with the most common assessments being issues
+in sensory processing, social, and play skills, each measured in all studies reviewed. The measurement
+systems across the six (n = 6) studies included a checklist and standardized assessments such as SPQ,
+SCQ, ATEC, and Leiter-R. Direct observations such as positive response to touch, on-task behavior, social
+relatedness, sleep diary, and questionnaire, such as rating scale includes PRILS, CGAS, Sensorimotor Development Questionnaire, Revised Conners Scales: Five subscales (hyperactivity, restless-impulsive behaviors, restless-impulsive, emotional index, global index, inattentiveness) and PRS-Y. Note that two (n
+= 2) studies included direct observation to measure at least one assessment. Four (n = 5) studies used
+standardized assessments to measure at least one assessment. One (n = 1) study used a checklist as the
+assessment.
+Duration and frequency of intervention
+The structure of SBI differed across the reviewed studies. The duration of treatment sessions ranged
+from 15 to 60 minutes. The duration of the sessions was between 15 and 30 minutes (n =2) (33%) (Abshirini et al., 2016, Mundy, 2003), over 30 minutes (n = 3) (50%) (Escalona et al., 2001; Woo & Leon,
+2013; Kuliński and Nowicka, 2020) and one study did not state any duration for the one session (17%)
+(Padmanabha et al., 2019). The number of treatment sessions was reported in all studies and ranged
+from 2 to 168 sessions. The length of treatment ranged from one to two years. Two (33%) of the six
+studies provide education and training for parents and therapists (Escalona et al., 2001; Abshirini et al.,
+2016). As depicted in Table 3, the structure of SBI in all reviewed studies.
+Outcome
+For sensory outcome, (Woo & Leon, 2013) investigated the effects of SBI on play outcomes using the
+Parent-rated 10-item Likert Scale (PRILS). They observed a significant difference between the two
+groups (p<0.01) with a post-test mean difference of -5.73. Marked improvement showed a reduction in
+stereotype and hyperactivity in tactile and auditory. In addition, Padmanabha et al., (2019) compared
+the effectiveness of SIT and TEACCH approaches in children on the autism spectrum using the Autism
+Treatment Evaluation Checklist (ATEC) as measures. The mean ATEC score decreased significantly (p <
+1291
+0.05) between the pretest and posttest in the intervention group. Next, Mundy (2003) aimed to determine whether autism symptoms improved with sensorimotor enrichment therapy using the Childhood
+Autism Rating Scale (CARS). There is a significant mean difference between intervention and control
+groups by 2.8 points (p=0.03). Marked improvement showed a reduction in the child’s autism symptoms. Kuliński and Nowicka (2020) also showed 100% improvement in sensory processing for the patients who received sensory integration. For the social outcome, Escalona et al., (2001) examined the
+effects of a preschool peer social intervention (PPSI) in facilitating social engagement of preschoolers
+with high-functioning autism spectrum stated that therapist ratings at T2 for the intervention group
+also showed higher socialization compared to the control group (MD = 12.03, p = 0.000, CI [5.32, 18.74])
+using the Vineland Adaptive Behavior Scales (VABS). Padmanabha et al. (2019) showed significant improvement in stereotypic movements and hyperactivity (p < 0.001) in the intervention group, thus increasing social skills. In addition, Kuliński and Nowicka (2020) stated that 95% of patients who received
+sensory integration improved in social aspects.
+For the play skills outcomes, Escalona et al. (2001) examined the effects of a preschool peer social intervention (PPSI) in facilitating social engagement of preschoolers with high-functioning autism spectrum.
+The report showed significant improvement in play skills (p < 0.01), as observed by the therapist using
+The Pragmatic Rating Scale-Young (PRS-Y), which is to observe free-play during snack time. In addition,
+Abshirini et al. (2016) investigated to assess the effects of therapy on various behaviors using revised
+Corners Scales. Results showed there is a significant day’s effect and groups by days interaction effect
+in play behavior (p<0.05). Escalona et al. (2001) examined the effects of a preschool peer social intervention (PPSI) in facilitating social engagement of preschoolers with high-functioning autism spectrum
+stated that therapist ratings at T2 for the intervention group showed higher in play subdomain scores
+than in control group (INTERACT: MD = 1.37, p = 0.03, CI [0.12, 2.61]; PLAY: MD = 1.50, p = 0.039, CI
+[0.073, 2.93]; WAIT: MD = 2.83, p = 0.000, CI [1.60, 4.06]).
+Table 4. Structure of SBI across reviewed studies.
+A total
+Duration
+Studies/Design Frequency/ week Month of Modalities
+per session
+Swings, balance beams, sensory balls, proprioceptive wraps, platforms, and sensory play
+tools were used for vestibular, propriocepKuliński & Nowicka (2020) 45-60 minutes 1-2/7 24
+tive, and tactile stimulation. Activities included eye-hand coordination tasks, dynamic
+balance, jumping, and motor planning.
+Home-based items used were blankets, a
+swing, a sofa, a bed, a wooden horse, dough,
+rice, and soft toys. The sensory kit contained
+Padmanabha et al. (2018) 45-60
+5/7 3 sensory brushes, materials like wool and jute,
+RCT minutes
+as well as sandpapers of various textures,
+flashcards, lighting
+balls, toys, and music CDs.
+Concept clarification; problem- solving; roleBauminger- Zviely et al. play; doll play; various visual or audio-visual
+45
+(2019) 3/7 6 stimuli like illustrations, photos, and short
+minutes
+RCT video clips; fun play activities like various
+games and creative crafts.
+Abshirini et al. (2016) Wall, yoga ball, child walker, ball, visual
+Not stated 2-3/7 6
+Quasi- experimental framework (cart), shoelaces, computer.
+Seven vials containing scented essential oils
+(anise, apple, hibiscus, lavender, lemon,
+sweet orange, and vanilla; Essential Oils,
+Portland, OR), seven empty vials with caps,
+and cotton balls, different textures, the kit
+contained squares of plastic doormat, smooth
+foam, a rubber sink mat, aluminum foil, fine
+sandpaper, felt, and sponges, small piggy
+Woo & Leon (2013) 15-30
+7/7 6 bank with plastic coins, miniature plastic
+fruits, colored beads, a small fishing pole with
+a magnetic “hook,” colorful paper clips, a
+large button, and 20 small toys of varying
+shapes/colors/textures, straws, colored construction paper, four bowls for water, pictures of well- known paintings, pictures of
+fruits, and a can of Play-Doh, classical music
+CD (Classical Music For People Who Hate
+1292
+Classical Music, Vol. 1; Direct Source) and a
+portable CD player with headphones, wooden
+plank (2”x 8”x5”) for a walking exercise,
+scented bath soap and body oils, and miscellaneous other household items, a large salad
+bowl for water at different temperatures,
+metal spoons, ice, blindfold, noise maker (e.g.,
+a bell or buzzer), picture book, cookie sheet,
+oven dish, mirror, ball or pillow, pillowcase,
+felt-tip markers, and music that matched pictures (e.g., Hawaiian music and a
+beach picture).
+Escalona et al. (2001)
+15 minutes 7/7 1 Dr Seuss's storybooks.
+Discussion
+This study has attempted to systematically analyze the existing literature on SBI in improving sensory
+processing, social and play skills in children on the autism spectrum. Occupational therapists should
+apply appropriate and consistent interventions to children on the autism spectrum to provide an effective outcome. Evidence-based interventions aid in focusing the intervention according to the problem
+list and shortening the duration spent on single intervention. This was agreed by Mikkelsen et al. (2018),
+stating that appropriate intervention across targeted issues could reduce the amount of time spent on
+unnecessary stimulations. Consequently, the outcome of this review suggests that SBI has the potential
+to increase outcomes in sensory processing, social and play skills in children on autism. It is strongly
+recommended that the efficacy of SBI may vary across diverse outcomes, and additional research is required to acquire an in-depth understanding of the domains in which SBI may yielded successful results.
+A notable observation pertains to the significant variability in the structure of SBI across diverse research. In addition, some interventions targeted distinct sensory modalities, such as auditory, visual, or
+tactile stimulation, whereas others utilized a combination of various sensory inputs. Moreover, the duration, intensity, and frequency of the interventions exhibited significant variability, posing challenges
+in identifying the ideal structure for gaining the intended result. For instance, Kuliński and Nowicka
+(2020) implemented sensory integration therapy over two years, combining vestibular, proprioceptive,
+and tactile stimuli using tools like swings, balance beams, sensory balls, and proprioceptive wraps. This
+intervention significantly improved sensory, motor, emotional, cognitive, and social domains in children
+with autism spectrum.
+Six studies were included in this systematic review, four were RCT and one was a quasi-experimental
+study. In medical and health sciences, it is common for SLRs to include a limited number of studies following the research question. The SBI implemented included tactile, proprioceptive, vestibular, auditory, visual, and olfactory stimulation activities. Each stimulation used different methods and activities.
+Tactile stimulation was the most applied in the review. This review identified a theory called Theory of
+Change, which was one of several theories and may not be the most investigated. According to the Theory of Change, addressing sensory processing difficulties with SBI could result in an increase in play and
+social skills among children with autism spectrum. Although this theory has garnered some attention
+within the discipline, it is imperative to acknowledge that the fundamental mechanisms and causal connections are intricate and diverse. In addition, it is important to acknowledge the broader body of research on cognitive, behavioral, environmental, and social factors that influence play and social skills.
+By considering multiple theoretical perspectives and incorporating diverse methodologies, future research can shed further light on the complex nature of these skills in children on autism and provide a
+more comprehensive understanding of the potential benefits and limitations of SBI. According to the
+Theory of Change, tactile stimulation, such as playing with sand, increases touch activity and decreases
+tactile defensiveness. Improvement in tactile processing abnormalities, which include over-, or underresponsiveness Christopher (2019) can lead to improved play skills and increased social interaction
+(Henderson et al., 2011). In the study by Kuliński and Nowicka (2020), tactile interventions were integrated into broader sensory-based therapies, showing significant improvements in sensory and motor
+functioning.
+1293
+Tactile hypersensitivity disturbs the child from play and interaction, hence impacting social interactions
+(Silva et al., 2009). Silva et al. (2009) also suggested that tactile hypersensitivity activities and instructions for managing tactile sensations could be included in the portable kit. In this reviewed study, massage showed significant positive results in children on the autism spectrum (Abshirini et al., 2016). Children who received massages had greater development on a parents' rating scale of sensory challenges
+than children who did not receive massage (Piravej et al. 2009). According to Mikkelsen et al. (2018),
+massage was recommended between 15 and 30 minutes two to three times per week for one to three
+months. Morrison et al. (2002) suggested that massage for 1 hour or longer may not be beneficial.
+Based on the review findings, visual stimulation was the second most used stimulation in SBI. Findings
+showed increased peer engagement, social play, and pretend-to-play with visual stimulation (role-playing puppet) (Escalona et al., 2001). In addition, findings from Padmanabha et al. (2019) suggested reduced autism symptoms during social and sensory awareness from visual framework flashcards. Supported by a previous study, it has been demonstrated that the effectiveness of photographic activity with
+correspondence training helped four preschoolers with autism to improve their functional, play, and
+social skills (Hayes et al., 2010). Individuals on the autism spectrum may benefit from visual stimulation
+in the context of sensory processing, socialization, and play interventions. Note that communication,
+activity of daily living independence, and socialization can benefit from visual aids, such as graphic
+schedules, social stories, and visual support. Children on the autism spectrum can benefit from visual
+cues since it provides structure and predictability. Interventions for sensory processing that include the
+use of visual aids have been shown to be successful in fostering better sensory regulation and organization (van Laarhoven, 2020). Visual aids have been shown to increase participation, interaction, and joint
+attention in therapeutic settings (Koegel et al., 2014). Finally, visual aids can enhance imaginative play
+and engagement in play (Boucher et al., 2022).
+In vestibular stimulation, movement and balance activities include swinging, jumping, walking, and
+spinning. Vestibular stimulation activates the vestibular system to produce a response. Kuliński and
+Nowicka (2020) emphasized vestibular inputs in their interventions, highlighting improvements in balance and dynamic motor skills. A study by Bagatell et al. (2010) indicated an increase in play duration
+after vestibular activity for one to two sessions per week for 15 minutes. Vestibular stimulation is commonly used to overcome behavior problems in children. For children with behavioral issues, therapy
+balls were used for 16 minutes classroom sessions over 19 days, according to Baranek et al. (2006).
+Although the therapy ball intervention appears promising, there is not enough data to support its application or to draw firm judgments about its positive effect on vestibular processing (Baranek et al., 2006)
+On the other hand, the variety of assessments used to assess the effectiveness of SBI generates obstacles.
+A variety of assessment instruments, such as tools, scales, and questionnaires, were utilized to evaluate
+the results, encompassing alterations in sensory processing, social conduct, communication aptitudes,
+and general adaptive performance. The lack of standardization in assessment instruments poses a challenge in making direct comparisons across studies and constrains the generalizability of research findings. Moreover, it is crucial to take into consideration the consequences of using non-standardize assessment. While certain research has indicated great impacts on sensory, social, and play skills of the
+children on the autism spectrum’s development, it is vital to acknowledge that these results were assessed through a variety of standardized tests for reliability and validity. The lack of standardized assessments in this area further complicates the interpretation of results and makes it difficult to determine the long-term implications of the SBI approach towards children on the autism spectrum.
+In addition, the SBI must apply the duration and frequency accordingly and accurately. The best duration for occupational therapy SBI for children on the autism spectrum is not well established and may
+vary depending on the child's needs and goals. In this review, the minimum duration was 15 minutes,
+and the maximum duration was 45 minutes. The duration was a combination of 4-7 activities ranging
+from 15 to 30 minutes (Mundy et al., 2003). The best frequency for occupational therapy SBI for children
+on the autism spectrum is also not well established and may vary depending on the child's needs and
+goals. In this review, the minimum was twice a week (Padmanabha et al., 2019), and the maximum was
+every day (Rosca et al., 2022). Kuliński and Nowicka (2020) conducted sessions for 45-60 minutes, one
+to two times a week, over 24 months, yielding substantial improvements in sensory domains. Some
+studies also applied intervention sessions once or twice a week, while others are much more frequent.
+One study that found positive results from the short-term SBI for children on the autism spectrum was
+1294
+by Baranek et al. (2006), which used 60 minutes/session twice a week for twelve weeks. Another study
+by Willems et al. (2018) found that the frequency of intervention may play a bigger role in the outcome
+than the intensity of the sessions. They suggest that more frequent sessions (3-5 times per week) may
+be more beneficial than less frequent sessions (once or twice a week). On the other hand, referring to
+SIT, the duration of the intervention is from 30 minutes to an hour each time, and each session can be
+held once per week to several times per week. In this review, one study did the intervention for one
+month and another for three months. The other three studies were conducted for six months. Some
+studies have shown positive results with shorter intervention periods of 8-12 weeks, while others have
+found that longer intervention periods of 12-26 weeks may be more effective. In a systematic review,
+usual activity at the school showed effectiveness when implemented most frequently between 10-16
+weeks for two to three times a week (Robles-Campos et al., 2023). A previous study showed no significant improvement in sensory for 45 minutes once a week for 6-8 weeks of intervention (Pfeiffer, 2011).
+However, there is a significant improvement in 45-60 minutes, once a week for 12 weeks intervention
+had significant improvement in sensory and social impairment (Fazlioǧlu & Baran, 2008; Kashefimehr
+et al., 2018).
+Limitations
+There were several limitations in this systematic literature review. The potential to miss relevant research was still possible, although we used a comprehensive search strategy to identify eligible studies.
+This study also only includes RCT and clinical control trial design which limits the potential article. In
+addition, grey literature was excluded, and we only included research published in English.
+For future studies, several recommendations for studies related to SBI for children on the autism spectrum. First, larger, well-designed studies that include a control group are needed for the study that uses
+a large sample size and RCT to establish the effectiveness of SBI. Secondly, long-term follow-up studies
+are needed to determine the maintenance of treatment gains over time to assess the durability of the
+effects of SBI. Thirdly, subgroup analysis is needed to determine which children most likely benefit from
+SBI. Studies that include subgroup analysis based on factors such as age, level of functioning, and comorbid conditions are needed. Next, by combining interventions to optimize treatment outcomes, studies
+that examine the effectiveness of combining SBI with other forms of therapy, such as behavioral interventions, are needed. In addition, parent, and caregiver involvement to ensure that interventions are
+implemented in the natural environment, studies that include parent and caregiver training and involvement are needed. Finally, it is important to establish standardized protocols or modules in SBI to ensure
+that interventions are consistent across studies and practitioners. Therefore, establishing standardized
+intervention protocols and measurement tools for SBI is necessary.
+Furthermore, the presence of heterogeneity among the reviewed studies, including differences in sample sizes, participant demographics, and research methodologies, adds another level of complexity to
+the process of formulating conclusions. The presence of variability in the data limits the applicability of
+the findings to a larger population. These emphases the need for future research to implement standardised protocols and rigorous research methodologies. In summary, the results of the current study
+support the potential advantages of sensory-focused interventions for children on autism. However, the
+heterogeneity of intervention design, assessment measures, and career influence makes it difficult to
+establish conclusive outcomes. Future research endeavours should prioritise the standardisation of procedures and methodological rigour to increase our understanding of the SBI approach and its effects on
+children on the autism spectrum and their families.
+Conclusions
+This systematic review aimed to evaluate the clinical evidence and effectiveness of SBI in improving sensory processing, social, and play skills in children with autism spectrum. The studies included in this
+review employed several different types of SBI activities that engaged multiple senses. The evaluation
+encompassed the assessment of sensory processing, social abilities, and play skills. In conclusion, this
+systematic review suggests that SBI should be regarded as a viable intervention for improving sensory
+processing and social and play skills in children with autism spectrum. The use of PEDro determined
+that the evidence quality was high, with most studies indicating beneficial outcomes for SBI in enhancing
+1295
+sensory processing and social and play skills in children with autism spectrum. Nevertheless, this review
+highlights that a particular study employed a multi-component intervention, which encompassed sensory-based therapies as one of its constituents. However, it is important to note that the intervention's
+primary objective, structure, and outcome were centred around SBI. This highlights the need to employ many strategies to fulfil the intricate requirements of children with autism spectrum. Further investigation is necessary to determine the effectiveness of this method in achieving this objective.
+Financing
+This work was supported by the Research Incentive Grant of the Faculty of Health Sciences,
+Universiti Kebangsaan Malaysia, under Grant NN-2023-015.
+References
+Abshirini, M., Khafaie, M.A., Bahrani, M.R., Rayshahri, A.P., & Khafaie, B. (2016) TEACCH and SIT approach program in children with autism spectrum disorders. Online J Health Allied Sci 15(3), 1–
+5.
+Aguiar, R. S., Lopes, G. C., de Castro, J. B. P., Prince, V. A., Mazini, F.M. L., Nogueira da Gama, D. R., Nunes,
+R.A., dos Santos, J.L.P., & Vale, R. G. S. (2021). Effects of high-intense resistance training on salivary cortisol in trained individuals: A systematic review. Retos, 41, 265–271.
+https://doi.org/10.47197/retos.v0i41.82770
+Allen, S., & Casey, J. (2017). Developmental coordination disorders and sensory processing and integration: Incidence, associations, and co-morbidities. British Journal of Occupational Therapy, 80(9),
+549–557. https://doi.org/10.1177/0308022617709183
+American Psychiatric Association. (2013). In Diagnostic and statistical manual of mental disorders (5th
+ed.). Journal American Psychology Association.
+https://doi.org/10.1176/appi.books.9780890425596.
+Armstrong, J. E., Bregman, J. D., & Farmer, J. E. (2012). Autism spectrum disorders: Guide to evidencebased interventions. Missouri Autism Guidelines Initiative. Retrieved May 14, 2023, from
+http://www.autismguidelines.dmh.mo.gov
+Bagatell, N., Mirigliani, G., Patterson, C., Reyes, Y., & Test, L. (2010). Effectiveness of therapy ball chairs
+on classroom participation in children with autism spectrum disorders. American Journal of Occupational Therapy, 64, 895–903.
+Baranek, G. T., David, F. J., Poe, M. D., Stone, W. L., & Watson, L. R. (2006). Sensory Experiences Questionnaire: Discriminating sensory features in young children with autism, developmental delays, and
+typical development. Journal of Child Psychology and Psychiatry, 47, 591–601.
+https://doi.org/10.1111/j.1469-7610.2005.01546.x
+Barton, E. E., Reichow, B., Schnitz, A., Smith, I. C., & Sherlock, D. (2015). A systematic review of sensorybased treatments for children with disabilities. Research in Developmental Disabilities, 37, 64–
+80. https://doi.org/10.1016/j.ridd.2014.11.006
+Basuki, K. (2019). Supplementary material to explanation document. Journal of Online International Research, 7(3), 1689–1699. https://doi.org/1010.1136/bmj.n160.Correspondence
+Bauminger-Zviely, N., Eytan, D., Hoshmand, S., & Rajwan Ben–Shlomo, O. (2020). Preschool Peer Social
+Intervention (PPSI) to enhance social play, interaction, and conversation: Study outcomes. Journal of Autism and Developmental Disorders, 50, 844–863.
+Bella, M., & Evaggelinou, C. (2018). Theatrical play and social skills development: Teachers’ perspectives
+on educating autistic students. Cypriot Journal of Educational Sciences, 13, 408–421.
+Ben-Sasson, A., Carter, A. S., & Briggs-Gowan, M. J. (2009). Sensory over-responsivity in elementary
+school: Prevalence and social-emotional correlates. Journal of Abnormal Child Psychology, 37(5),
+705–716. https://doi.org/10.1007/s10802-009-9303-8
+Boucher, H., Carder, D., & Schoen, S. A. (2022). A pilot study investigating the methodology for studying
+the effectiveness of intervention for toddlers with vestibular over-responsivity. Journal of Occupational Therapy, Schools, & Early Intervention.
+1296
+Boyd, B. A., McBee, M., Holtzclaw, T., et al. (2009). Relationships among repetitive behaviors, sensory
+features, and executive functions in high-functioning autism. Research in Autism Spectrum Disorders, 3(4), 959–966. https://doi.org/10.1016/j.rasd.2009.05.003
+Camarata, S., Miller, L. J., & Wallace, M. T. (2020). Evaluating sensory integration/sensory processing
+treatment: Issues and analysis. Frontiers in Integrative Neuroscience, 14(31).
+https://doi.org/10.3389/fnint.2020.00031
+Carnahan, R. and Kee, V. (2012). A systematic review of validated methods for identifying transfusion‐
+related abo incompatibility reactions using administrative and claims data. Pharmacoepidemiology and Drug Safety, 21(S1), 230-235. https://doi.org/10.1002/pds.2325
+Case-Smith, J., Weaver, L. L., & Fristad, M. A. (2015). A systematic review of sensory processing interventions for children with autism spectrum disorders. Autism, 19(2), 133–148.
+https://doi.org/10.1177/1362361313517762
+Christensen, D. L., Maenner, M. J., Bilder, D., et al. (2019). Prevalence and characteristics of autism spectrum disorder among children aged 8 years—Autism and developmental disabilities monitoring
+network, 11 sites, United States, 2012. MMWR Surveillance Summaries, 68(1), 1–19.
+https://doi.org/10.15585/mmwr.ss6811a1
+Christopher, S. (2019). Hypersensitivity in children with autism: An analysis. IJRAR-International Journal of Research and Analytical Reviews, 6, 616–622. Available from: http://ijrar.com/
+Cosbey, J., Johnston, S. S., & Dunn, M. L. (2012). Playground behaviors of children with and without sensory processing disorders. OTJR: Occupation, Participation and Health, 32(1), 39–47.
+https://doi.org/10.3928/15394492-20110930-02
+Escalona, A., Field, T., Singer-Strunck, R., Cullen, C., & Hartshorn, K. (2001). Improvements in the behavior of children with autism following massage therapy. Journal of Autism and Developmental Disorders, 31, 513–516.
+Fazlioğlu, Y., & Baran, G. A. (2008). Sensory integration therapy program on sensory problems for children with autism. Perceptual and Motor Skills, 106, 415–422.
+Foss-Feig, J. H., Heacock, J. L., & Cascio, C. J. (2012). Tactile responsiveness patterns and their association
+with core features in autism spectrum disorders. Research in Autism Spectrum Disorders, 6(1),
+337–344. https://doi.org/10.1016/j.rasd.2011.06.007
+Green, M., Kirby, J. N., & Nielsen, M. (2018). The cost of helping: An exploration of compassionate responding in children. British Journal of Developmental Psychology, 36, 673–678.
+https://doi.org/10.1111/bjdp.12252
+Hayes, G. R., Hirano, S., Marcu, G., Monibi, M., Nguyen, D. H., & Yeganyan, M. (2010). Interactive visual
+supports for children with autism. Personal and Ubiquitous Computing, 14, 663–680.
+Hellendoorn, A. (2014). Understanding social engagement in autism: Being different in perceiving and
+sharing affordances. Frontiers in Psychology, 5(268).
+https://doi.org/10.3389/fpsyg.2014.00268
+Higgins, J. P., Sterne, J. A., Savović, J., Page, M. J., Hróbjartsson, A., Boutron, I., et al. (2016). A revised tool
+for assessing risk of bias in randomized trials. Cochrane Database of Systematic Reviews, 29–31.
+Hilton, C. L., Harper, J. D., Kueker, R. H., et al. (2010). Sensory responsiveness as a predictor of social
+severity in children with high-functioning autism spectrum disorders. Journal of Autism and Developmental Disorders, 40(8), 937–945. https://doi.org/10.1007/s10803-010-0944-8
+Kashefimehr, B., Kayihan, H., & Huri, M. (2018). The effect of sensory integration therapy on occupational performance in children with autism. OTJR: Occupation, Participation, and Health, 38, 75–
+83.
+Koegel, R., Openden, D., & Koegel, L. (2004). A systematic desensitization paradigm to treat hypersensitivity to auditory stimuli in children with autism in family contexts. Research and Practice for
+Persons with Severe Disabilities, 29(2), 122–134. https://doi.org/10.2511/rpsd.29.2.122
+Koegel, L. K., Koegel, R. L., Ashbaugh, K., & Bradshaw, J. (2014). The importance of early identification
+and intervention for children with or at risk for autism spectrum disorders. International Journal
+of Speech-Language Pathology, 16, 50–56.
+Kuliński, W. & Nowicka, A. (2020). Effects of sensory integration therapy on selected fitness skillss in
+autistic children. Wiad Lek 73(8), 1620-1625. https://doi.org/10.36740/Wlek202008106
+Lahera, G., Ruiz-Murugarren, S., Fernández-Liria, A., Saiz-Ruiz, J., Buck, B., Penn, D., & others. (2016).
+Relationship between olfactory function and social cognition in euthymic bipolar patients. CNS
+Spectrums, 21, 53–59. https://doi.org/10.1007/s10928-529-13000-382
+1297
+Lane, A. E. (2020). Effective management of functional difficulties associated with sensory symptoms in
+children and adolescents. Journal of Child Psychology and Psychiatry, 61(9), 943–958.
+https://doi.org/10.1111/jcpp.13216
+Lane, A. E., Young, R. L., Baker, A. E. Z. & Angley, M.T. (2010). Sensory processing subtypes in autism:
+Association with adaptive behavior. Journal of Autism and Developmental Disorders, 40(1), 112–
+122. https://doi.org/10.1007/s10803-009-0840-2
+Maenner, M. J., Shaw, K. A., Bakian, A. V., Bilder, D. A., Durkin, M. S., Esler, A., Furnier, S. M., Hallas, L., HallLande, J., Hudson, A., Hughes, M. M., Patrick, M., Pierce, K., Poynter, J. N., Salinas, A., Shenouda, J.,
+Vehorn, A., Warren, Z., Constantino, J. N., ... & Cogswell, M. E. (2021). Prevalence and characteristics of autism spectrum disorder among children aged 8 years—Autism and Developmental
+Disabilities Monitoring Network, 11 sites, United States, 2018. MMWR Surveillance Summaries,
+70(11), 1–19. https://doi.org/10.15585/mmwr.ss7011a1
+McCormick, C., Hepburn, S., Young, G. S., & Rogers, S. J. (2016). Sensory symptoms in children with autism
+spectrum disorder, other developmental disorders, and typical development: A longitudinal
+study. Autism, 20(5), 572–579. https://doi.org/10.1177/1362361315599755
+Mikkelsen, M., Wodka, E. L., Mostofsky, S. H., & Puts, N. A. J. (2018). Autism spectrum disorder in the
+scope of tactile processing. Developmental Cognitive Neuroscience, 29, 140–150.
+http://dx.doi.org/10.1016/j.dcn.2016.12.005
+Miller, L. J., Anzalone, M. E., Lane, S. J., Cermak, S. A., & Osten, E. T. (2007). Concept evolution in sensory
+integration: A proposed nosology for diagnosis. American Journal of Occupational Therapy, 61(2),
+135–142. https://doi.org/10.5014/ajot.61.2.135
+Miller, L. J., Schoen, S. A., Camarata, S. M., et al. (2017). Play in natural environments: A pilot study quantifying the behavior of children on playground equipment. Journal of Occupational Therapy in
+Schools & Early Intervention, 10(3), 213–231.
+https://doi.org/10.1080/19411243.2017.1325818
+Morrison, R. S., Sainato, D. M., Benchaaban, D., & Endo, S. (2002). Increasing play skills of children with
+autism using activity schedules and correspondence training. Journal of Early Intervention, 25,
+58–72.
+Moseley, A. M., Herbert, R. D., Sherrington, C., & Maher, C. G. (2002). Evidence for physiotherapy practice:
+A survey of the Physiotherapy Evidence Database (PEDro). Australian Journal of Physiotherapy,
+48(1), 43–49.
+Mundy, P. (2003). Annotation: The neural basis of social impairments in autism: The role of the dorsal
+medial-frontal cortex and anterior cingulate system. Journal of Child Psychology and Psychiatry,
+44, 793–809. https://doi.org/10.1111/1469-7610.00165
+Padmanabha, H., Singhi, P., Sahu, J. K., & Malhi, P. (2019). Home-based sensory interventions in children
+with autism spectrum disorder: A randomized controlled trial. Indian Journal of Pediatrics, 86,
+18–25.
+Page, M. J., McKenzie, J. E., M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Aki,
+E. A., Brennan, S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T.,
+Loder, E. W., Mayo-Wilson, E., McDonald, S.,...Moher, D. (2021). The PRISMA 2020 statement: An
+updated guideline for reporting systematic reviews. PLOS Medicine, 18(3), 136. https://doi.org/10.1371/journal.pmed.1003583
+Parham, L. D., Clark, G. F., Watling, R., & Schaaf, R. (2019). Occupational therapy interventions for children and youth with challenges in sensory integration and sensory processing: A clinic-based
+practice case example. American Journal of Occupational Therapy, 73(3).
+https://doi.org/10.5014/ajot.2019.030460
+Patejak, S., Forrest, J., Harting, E., Sisk, M., & Schussler, E. (2021). A systematic review of center of mass
+as a measure of dynamic postural control following concussion. International Journal of Sports
+Physical Therapy, 16(5). https://doi.org/10.26603/001c.27983
+Peña, M., Ng, Y., Ripat, J., & Anagnostou, E. (2021). Brief report: Parent perspectives on sensory-based
+interventions for children with autism spectrum disorder. Journal of Autism and Developmental
+Disorders, 51, 2109–2114. https://doi.org/10.1007/s10803-020-04644-8
+Pfeiffer, B. A. (2011). Effectiveness of sensory integration interventions in children with autism spectrum disorders: A pilot study. American Journal of Occupational Therapy, 26.
+1298
+Pfeiffer, B., Kinnealey, M., Reed, C., & Herzberg, G. (2005). Sensory modulation and affective disorders in
+children and adolescents with Asperger’s disorder. American Journal of Occupational Therapy,
+59(3), 335–345. https://doi.org/10.5014/ajot.59.3.335
+Piravej, K., Tangtrongchitr, P., Chandarasiri, P., Paothong, L., & Sukprasong, S. (2009). Effects of Thai
+traditional massage on autistic children’s behavior. Journal of Alternative and Complementary
+Medicine, 15, 1355–1361.
+Reis, H. I. S., Pereira, A. P. S., & Almeida, L. S. (2018). Intervention effects on communication skills and
+sensory regulation in children with ASD. Journal of Occupational Therapy, Schools, & Early Intervention, 11(1), 45–59. https://doi.org/10.1080/19411243.2018.1455552
+Reséndiz-Benhumea, G., Sangati, E., Sangati, F., & Keshmiri, S. (2021). Social brains? A minimal model of
+the role of social interaction in neural complexity. Frontiers in Neurorobotics, 15.
+https://doi.org/10.3389/fnbot.2021.634085
+Reynolds, S., Glennon, T. J., Ausderau, K., Bendixen, R. M., Kuhaneck, H. M., & Pfeiffer, B. (2017). Using a
+multifaceted approach to working with children who have differences in sensory processing and
+integration. American Journal of Occupational Therapy, 71(5), 1–10.
+https://doi.org/10.5014/ajot.2017.019281
+Robles-Campos, A., Gallegos-Abello, C., Ulloa-Campos, N., Cabrera-Castillo, M., Zapata-Lamana, R., TapiaFigueroa, A., Reyes-Molina, D., Chavez-Askins, M., Ortiz, C., & Cigarroa, I. (2023). Characteristics
+and effects of school-based physical activity programs for schoolchildren with autism spectrum
+disorder: A scoping review. Retos, 49, 203–213. https://doi.org/10.47197/retos.v49.95002
+Rogers, S. J., & Ozonoff, S. (2005). What do we know about sensory dysfunction in autism? A critical
+review of the empirical evidence. Journal of Child Psychology and Psychiatry, 46(12), 1255–1268.
+https://doi.org/10.1111/j.1469-7610.2005.01431.x
+Roșca, A. M., Rusu, L., Marin, M. I., Ene Voiculescu, V., & Ene Voiculescu, C. (2022). Physical activity design
+for balance rehabilitation in children with autism spectrum disorder. Children, 9(1).
+https://doi.org/10.3390/children9010009
+Schaaf, R. C., Benevides, T., Mailloux, Z., Faller, P., Hunt, J., van Hooydonk, E., Freeman, R., Leiby, B.,
+Sendecki, J. & Kelly, D. (2013). An intervention for sensory difficulties in children with autism: A
+randomized trial. Journal of Autism and Developmental Disorders, 43(7), 1446–1459.
+https://doi.org/10.1007/s10803-012-1700-4
+Shamseer, L., Moher, D., Clarke, M., Ghersi, D., Liberati, A., Petticrew, M., et al. (2015). Preferred reporting
+items for systematic review and meta-analysis protocols (PRISMA-P) 2015: Elaboration and explanation. BMJ, 349, 1–25. http://dx.doi.org/doi:10.1136/bmj.g7647
+Silva, L. M. T., Schalock, M., Ayres, R., Bunse, C., & Budden, S. (2009). Qigong massage treatment for sensory and self-regulation problems in young children with autism: A randomized controlled trial.
+American Journal of Occupational Therapy, 63, 423–432.
+Skonieczna-Żydecka, K., Gorzkowska, I., Pierzak-Sominka, J., & Adler, G. (2017). The prevalence of autism
+spectrum disorders in West Pomeranian and Pomeranian regions of Poland. Journal of Applied
+Research in Intellectual Disabilities, 30(3), 283–289. https://doi.org/10.1111/jar.12238
+Sterman, J., Gustafson, E., Eisenmenger, L., Hamm, L., & Edwards, J. (2022). Autistic adult perspectives
+on occupational therapy for autistic children and youth. OTJR: Occupation, Participation and
+Health. https://doi.org/10.1177/15394492221103850
+Sterne, J., Savović, J., Page, M. J., Elbers, R. G., Blencowe, N. S., Boutron, I., et al. (2021). RoB 2: A revised
+tool for assessing risk of bias in randomized trials. Retrieved from
+https://sites.google.com/site/riskofbiastool/welcome/rob-2-0-tool/current-version-of-rob-2
+Stuart, N., Whitehouse, A., Palermo, R., Bothe, E., & Badcock, N. (2023). Eye gaze in autism spectrum
+disorder: A review of neural evidence for the eye avoidance hypothesis. Journal of Autism and
+Developmental Disorders, 53, 1884–1905. https://doi.org/10.1007/s10803-022-05443-z
+Suarez, M. A. (2012). Sensory processing in children with autism spectrum disorders and impact on
+functioning. Pediatric Clinics of North America, 59(1), 203–214.
+https://doi.org/10.1016/j.pcl.2011.10.013
+van Laarhoven, T., Stekelenburg, J. J., Eussen, M. L. J. M., & Vroomen, J. (2020). Atypical visual-auditory
+predictive coding in autism spectrum disorder: Electrophysiological evidence from stimulus
+omissions. Autism, 24, 1849–1859.
+1299
+Wan Yunus, F., Liu, K. P. Y., Bissett, M., & Penkala, S. (2015). Sensory-based intervention for children with
+behavioral problems: A systematic review. Journal of Autism and Developmental Disorders, 45,
+3565–3579. https://doi.org/10.1007/s10803-015-2503-9
+Watling, R., & Hauer, S. (2015). Effectiveness of Ayres sensory integration® and sensory-based interventions for people with autism spectrum disorder: A systematic review. American Journal of
+Occupational Therapy, 69(5).
+Watling, R., Koenig, K., Schaaf, R., & Davies, P. (2011). Occupational therapy practice guidelines for children and adolescents with challenges in sensory processing and integration. AOTA Press.
+Weitlauf, A. S., Sathe, N., & McPheeters, M. L. (2017). Interventions targeting sensory challenges in autism spectrum disorder: A systematic review. Pediatrics, 139(1).
+https://doi.org/10.1542/peds.2017-0347
+Willems, M., Waninge, A., & Hilgenkamp, T. I. M. (2018). Effects of lifestyle change interventions for people with intellectual disabilities: Systematic review and meta-analysis of randomized controlled
+trials. Journal of Applied Research in Intellectual Disabilities, 31, 929–961.
+Woo, C. C., & Leon, M. (2013). Environmental enrichment as an effective treatment for autism: A randomized controlled trial. Behavioral Neuroscience, 127, 487–497.
+Yaakop, N., Koh, D., & Mohammad Yasin, R. (2023). Tendencias Globales del Conocimiento Docente de
+Educación Física: Un Análisis Bibliométrico (Global Trends of the Teacher Knowledge of Physical
+Education: A Bibliometric Analysis). Retos, 49, 174–188. https://doi.org/10.47197/retos.v49.97291
+Zeidan, J., Fombonne, E., Scorah, J., Ibrahim, A, Durkin, M.S., Saxena, S., Yusuf, A., Shih, A. & Elsabbagh, M.
+(2022). Global prevalence of autism: A systematic review update. Autism Research, 15(5), 778–
+790. https://doi.org/10.1002/aur.2696
+Authors' and translators' details:
+Hanizah Mohd Ali Piah hanizahmohdalipiah@gmail.com Author
+Dzalani Harun dzalani@ukm.edu.my Author
+Farahiyah Wan Yunus farahiyahwanyunus@ukm.edu.my Author
+Hanif Farhan Mohd Rasdi hanif_ot@ukm.edu.my Author
+1300

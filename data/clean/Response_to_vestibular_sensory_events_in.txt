@@ -1,0 +1,276 @@
+ResearchinAutismSpectrumDisorders1(2007)67–74
+http://ees.elsevier.com/RASD/default.asp
+Response to vestibular sensory events in autism
+Janet K. Kerna,*, Carolyn R. Garverb, Bruce D. Grannemanna,
+Madhukar H. Trivedia, Thomas Carmodya,
+Alonzo A. Andrewsc, Jyutika A. Mehtad
+aDepartmentofPsychiatry,UniversityofTexasSouthwesternMedicalCenteratDallas,
+6363ForestParkRoad,Suite13.354,Dallas,TX75390-9119,USA
+bAutismTreatmentCenter,Dallas,TX,USA
+cAutismTreatmentCenter,SanAntonio,TX,USA
+dUniversityofTexasatDallas,Dallas,TX,USA
+Abstract
+Thepurposeofthisstudywastoexaminetheresponsetovestibularsensoryeventsinpersonswith
+autism.Thedataforthisstudywascollectedaspartofacross-sectionalstudythatexaminedsensory
+processing(usingtheSensoryProfile)in103personswithautism,3–43yearsofage,comparedto
+age- and gender-matched community controls. The Vestibular Processing section of the Sensory
+Profile was used. The results showed that Vestibular Processing (both high and low threshold
+processing)ontheSensoryProfilewassignificantlydifferentinpersonswithautismascomparedto
+communitycontrols,withpersonswithautismengaginginthebehaviorsmorefrequentlythanthe
+controls.Vestibularprocessingdifferencescouldexplaincertainproblemsinautism.Itisimportantto
+trytounderstandsensoryproblemsinautismbecauseitcanenableustobetterunderstandtheneeds
+ofpersons withautism, andin turn,influencetreatment protocols.
+#2006Elsevier Ltd.Allrightsreserved.
+Keywords: Autism;Sensoryprocessing;Vestibular;Thresholds
+1. Introduction
+Althoughhumansarenotasawareofthesenseofbalanceastheyareoftheothersenses,
+suchassmell,taste,hearing,andsight,thesenseofbalanceisanimportantandessential
+* Correspondingauthor.Tel.:+12146480159;fax:+12146480167.
+E-mailaddress:janet.kern@UTSouthwestern.edu(J.K.Kern).
+1750-9467/$–seefrontmatter#2006ElsevierLtd.Allrightsreserved.
+doi:10.1016/j.rasd.2006.07.006
+68 J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74
+sensoryprocess.Thesenseofbalanceisnecessaryforpropermotorresponses,posture,and
+eyemovements,andrequiressensoryinputfromthehead andbodyinitsrelationshipin
+space. This information is received through the eyes, muscles, joints, skin, and the
+cerebellum(Kandel,Schwartz,&Jessell,1991).Theperipheralvestibularsystemconsists
+of the components of the inner ear concerned with balance and body orientation (the
+semicircularcanals,utricle,andsaccule).Thecentralvestibularsystem,ontheotherhand,
+includes parts of the central nervous system (brain and brainstem) responsible for
+informationprocessingrelatedtobalanceandspatialorientation.Sensoryinputinvolvedin
+balanceengagesboththeperipheralandcentralvestibularsystem.Fornormalbalanceto
+occur,theprocessrequiresfeed-forwardandfeedbackinformation.Thevariousactivities
+of the vestibular system are modulated by the cerebellum. Therefore, pathology of the
+cerebellum can result in abnormal eye movements and posturing (Kandel et al., 1991).
+As early as 1979, there have been published reports of vestibular problems in autism
+(Maurer & Damasio, 1979), and pathology of the cerebellar-vestibular axis has been
+suggested(Ritvoetal.,1986).Thecerebellummodulatessensoryinformation,including
+vestibularinformation(Crispino&Bullock,1984;Kandeletal.,1991),andevidencefrom
+manystudiessuggestspathologyofthecerebelluminautism,mainlyreducedPurkinjecell
+numbers (Kemper & Bauman, 1993; Ritvo et al., 1986; Bailey et al., 1998).
+Abnormalposturing,balance,andeyemovementshavebeenreportedinautism.Molloy,
+Dietrich, and Bhattacharya (2003), for example, found that eight children with autism
+spectrumdisorder(ASD)hadsignificantlylargerswayareasthaneightage-,gender-,and
+race-matchedcontrols.Takarae,Minshew,Luna,andSweeney(2004),forexample,found
+increased variability in saccade accuracy in autism (n=46) as compared to controls
+(n=104).Kernet al. (2001) foundthat some children with autism (n=39)have obvious
+balanceproblems.Motorcontrolproblemsarealsoreported(Vernazza-Martinetal.,2005).
+This article reports on an analysis that examines the response to vestibular sensory
+events,asmeasuredbytheSensoryProfile,in103personswithadiagnosisofautism,3–43
+yearsofage,ascomparedtogender-andage-matchedcommunitycontrols.Theanalysis
+examines both high and low thresholds.
+2. Methods
+2.1. Subject selection and participation
+Thedataforthisstudywascollectedaspartofacross-sectionalstudyof103persons
+with a diagnosis of autism, 3–43 years of age, as compared to gender- and age-matched
+community controls (see Table 1 for demographic information). The participants were
+recruitedacrosssevenagecategories(3–7;8–12;13–17;18–22;23–27;28–32;and33+)in
+ordertoensureafullrangeofagesandabalanceofparticipants inthesevencategories.
+Each categoryhad no less than 12 participants. Other data from this study is reported in
+Kern et al. (2006).
+The persons in the group with autism had been given a diagnosis of autism during
+childhood. The diagnosis was confirmed at the time of the study by one of the
+investigators (JKK, CRG, AAA, or JAM) based on the Diagnostic and Statistical
+J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74 69
+Table1
+Demographics
+Setting Agemean(S.D.) Agerange CARSmean(S.D.) CARSrange
+ATC-Dallasn=39 22.9(12.0) 5–43 43.1(9.1) 26.5–58.5
+ATC-SanAntonion=28 27.3(8.6) 10–37 46.3(7.2) 33.5–58
+Autismsocietiesn=36 11.1(7.8) 3–31 36.7(7.0) 20.5–50.5
+Allsettingsn=103 19.9(11.4) 3–43 41.7(8.8) 20.5–58.5
+Gender
+Femalesn=25 21.5(10.6) 4–37 41.8(8.9) 26.5–58.5
+Malesn=78 19.4(11.7) 3–43 41.7(8.8) 20.5–58
+Manual of Mental Disorders, Fourth Edition (DSM-IV) criteria and clinical judgment.
+Each of these investigators (JKK, CRG, AAA, or JAM) has had at least 8 years of
+experience as a professional in the field. To determine the severity of the autistic
+symptoms, the Childhood Autism Rating Scale (CARS; Schopler, Reichler, & Renner,
+1994) was completed on all participants in the autism group (see Table 1 for CARS
+information). The only exclusion criteria were the presence of blindness or deafness.
+Thirty-nine (39) of the 103 participants with autism were residents of the Autism
+TreatmentCenter(ATC)inDallas;28oftheparticipantswerefromtheATCinSanAntonio;
+and36werefromthelocalautismsocieties(seeTable1fordemographicinformation).For
+theautismgroup,informedconsentwassignedbytheparent,legalguardian,orcaseworker.
+Thecontrolshadnohistoryofmentalillness,learning,neurological,ordevelopmental
+disorders (as reported by the parent or participant on a survey and history). No formal
+psychiatric assessment was conducted on the control participants. Participants for the
+controlgroupwereidentifiedfromtheDallasMetroplexandCollinCountyarea.Forthe
+controlgroup,informedconsentwassignedbytheparticipant(if18yearsofageorolder),
+or by the parent (if less than 18 years of age).
+2.2. Measures
+The Sensory Profile (Dunn, 1999) and the Childhood Autism Rating Scale (CARS;
+Schopleretal.,1994)werecompletedforeachofthe103participantsintheautismgroup.
+At the ATC, the Sensory Profile was completed by a teacher, a job coach, a facilitator,
+grouphomemanager,oratherapistwhowasveryfamiliarwiththesubject,seeinghimor
+her at least 5 days per week. For the participants with autism from the local autism
+societies, the Sensory Profile was completed by a family member (typically a parent).
+TheCARSwascompletedbythesamepersonthatcompletedtheSensoryProfilewith
+theassistanceofoneoftheinvestigators:JKK(39participantsfromtheATCinDallasand
+31participantsfromthegeneralpopulationintheDallasMetroplex,FortWorth,andCollin
+Countyareaofcommunity);AAA(28participantsfromtheATCinSanAntoniowherehe
+is the director); or JAM (5 participants from her practice).
+2.2.1. Sensory profile
+The Sensory Profile is a 125-question caregiver-completed profile that reports the
+frequency of the person’s response to various sensory experiences (Dunn, 1999).
+70 J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74
+Caregivers are asked to check the box that best describes the frequency with which the
+subject engages in the listed behaviors. Choices are: never (five points); seldom (four
+points);occasionally(threepoints);frequently(twopoints);andalways(onepoint).Itis
+important to note that, on the Sensory Profile, lower scores indicate greater symptoms.
+MostofthesectionsontheSensoryProfile(andthesectionusedinthisanalysis)include
+highthresholdandlowthresholditems.Highthresholditemsmeasureanindividual’slack
+of response or need for more intense stimuli. Low threshold items measure a person’s
+notice of or annoyance with sensory stimuli. This analysis used only one section of the
+Sensory Profile: Vestibular Processing.
+TheCronbach’sAlphafortheinternalconsistencyforthevarioussectionsrangedfrom.47
+to.91(Dunn,1999).Constructvaliditywasratedashighwhencomparedtothefunctional
+tasksmeasuredbytheSchoolFunctionAssessment(Coster,Deeney,Haltiwanger,&Haley,
+1998).Internalvaliditycorrelationsrangedfrom.25to.76,suggestingthatthesectionsofthe
+SensoryProfileuserelativelyuniqueconstructsandsupportthefactorstructuredeveloped.
+Construct validity was obtained by comparing the results of the Sensory Profile to
+electrodermalresponserating(EDR)thatcapturesthephysiologicalresponsetosensation.
+TheEDRandtheSensoryProfileshowedacorrelation(p<.05)(Dunn,1999).TheSensory
+ProfileisrecommendedbyoccupationtherapiststhatworkwithchildrenwithASDbecause
+the Sensory Profile accurately reflects the person’s sensory processing and measures
+threshold(personalcommunication,SandyButtine,OT,Kidnetics,08/01/2002).
+2.2.2. Autism rating
+TheCARSisa15-itembehavioralratingscaledevelopedtoidentifyautismaswellas
+quantitatively describe the severity of the disorder. The CARS is a well-established
+measure and the psychometrics are available (Schopler et al., 1994). The authors
+acknowledge that the CARS was designed for children; however, the items used by the
+CARStorateautismaddressfeaturesthatareseeninadolescentsandadultsaswell.The
+CARShasbeenusedinpreviousstudiestorateautisminadolescentsandadults(Njardvik,
+Matson, & Cherry, 1999).
+2.3. Statistical analyses
+Ananalysisofcovariance(ANCOVA)wasusedtocomparethetwogroupsonVestibular
+ProcessingontheSensoryProfile.Agegroup(3to12,13to22,and23+)anddiagnosticgroup
+by age group interaction were included in the model. Sensory scores for high and low
+thresholdswerealsoanalyzedusingthesamemodeltodetermineiftheeffectsweredueto
+generaldifferencesinsensoryprocessingortoeitherhyper-orhypo-sensitivity.
+3. Results
+3.1. Vestibular sensory processing
+TheANOVAforvestibularprocessingshowedasignificantmaineffectforgroup(F(1,
+191)=119.9, p<.0001): with persons with autism (mean=4.0, S.D.=.6), engaging in
+J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74 71
+Fig.1. Lowthresholdvestibularprocessingmeans.
+the behaviors more frequently than the controls (mean=4.8, S.D.=.3). The main effect
+foragewasnotsignificant(F(2,191)=.32,p=.73).Thegroupbyageeffectwasalsonot
+significant (F(2, 191)=.19, p=.83).
+3.1.1. Low threshold vestibular processing
+Low threshold vestibular processing also showed a significant main effect for group
+(F(1,191)=35.2,p<.0001):withpersonswithautism(mean=4.4,S.D.=.7),showing
+more sensory avoidant responses to vestibular sensory events than the controls
+(mean=4.8, S.D.=.3). There was not a significant main effect for age (F(2,
+191)=2.4, p=.10), nor group by age interaction (F(2, 191)=.02, p=.98) (Fig. 1).
+3.1.2. High threshold vestibular processing
+Highthreshold vestibularprocessing showedasignificantmain effect forgroup (F(1,
+199)=99.1,p<.0001),withpersonswithautism(mean=3.6,S.D.=1.0)showingmore
+sensory seeking responses to vestibular sensory events than the controls (mean=4.7,
+Fig.2. Highthresholdvestibularprocessingmeans.
+72 J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74
+S.D.=.4).Therewasalsoamaineffectforage(F(2,199)=4.5,p=.01).Scoresonhigh
+thresholdvestibularprocessingtendedtoincreaseatlateragesinboththeautismgroups
+(means=3.4(S.D.=.8),3.7(S.D.=1.0),and3.8(S.D.=1.1)for2–12yearolds,13–22
+yearolds,and23+yearolds,respectively)andthecontrolgroup(means=4.5(S.D.=.4),
+4.7(S.D.=.4),and4.8(S.D.=.4)for2–12yearolds,13–22yearolds,and23+yearolds,
+respectively);thisindicatesanimprovementatlateragesinbothgroups(Fig.2).Therewas
+no group by age interaction (F(2, 199)=.37, p=.69).
+4. Discussion
+The response to vestibular sensory events (high and low threshold) is significantly
+different in persons with autism as compared to community controls with persons with
+autismengaginginthebehaviorsmorefrequentlythanthecontrols.Consideringprevious
+findings from Kern et al. (2006) that persons with autism havedifferent auditory, visual,
+touch, and oral sensory processing, this finding (responses to vestibular sensory events)
+provides more evidence that sensory processing is comprehensively different in autism.
+Forhighthresholdvestibularprocessing,bothgroupsshowedanimprovementinlater
+ages.AnexaminationoftheitemsinhighthresholdsectionoftheSensoryProfilereveals
+why there is an improvement in these scores in both groups at later ages. Some of the
+questionsincludeaspectsthatonewouldexpecttoimprovewithage,forexample,‘‘Seeks
+out all kinds of movement (fidgets, playground equipment, being whirled by an adult).’’
+Thus, that finding is not surprising.
+Maintaininganuprightposturerequiresproperfunctioningofthevestibularsystem;
+however,integrationofvestibularinformationwithvisualandsomatosensoryinformation
+isalsorequired(Molloyetal.,2003).Forexample,studieshaveshownthatchildrenwith
+reduced vestibular input, who had accuratevisual and somatosensory information, had
+lessposturaldifficultiesthanchildrenwhofailedtointegratevisualandsomatosensory
+informationwithvestibularinput(evenwhenthevestibularsystemwasrelativelyintact)
+(Horak, Shumway-Cook, Crowe, & Black, 1988). Minshew, Sung, Jones, and Furman
+(2004)alsofoundthatin79personswithautismcomparedto61healthycontrols,postural
+stability in the group with autism was reduced in all conditions; however, it was
+significantlydifferentonlywhensomatosensoryinputwasdisruptedoranothersensory
+challengewasusedincombination.Minshewetal.(2004)suggestedthattheirfindingsare
+suggestive of sensory integration problems. These studies elucidate the importance of
+sensoryintegration,andsuggestthatthevestibularsymptomsinautismmaybeattributed
+tovestibularprocessingasapartofamultisensoryconflictorproblemswithintegrationof
+sensory information. The study mentioned earlier by Kern et al. (2006) showed that
+persons with autism have auditory, visual, touch, and oral sensory processing that was
+significantlydifferentfromcontrols.Thesymptomsseeninautism,suchasspinningor
+having difficulty navigating steps or uneven ground, may be related to vestibular
+processing abnormalities as well as problems with sensory integration. Molloy et al.
+(2003)statedthatthefindingfromtheirstudythatexaminedswayinchildrenwithautism
+wasconsistentwithproblemswithintegrationofthevisual,somatosensory,andvestibular
+systems.
+J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74 73
+Vestibular processing differences could explain certain problems in autism. It is
+importanttotrytounderstandsensoryproblemsinautismbecauseitcanenableustobetter
+understand the needs of persons with autism, and in turn, influence treatment protocols.
+Normal vestibular processing helps us to orient ourselves to our world. Being able to
+orient in space may be crucially important in the understanding of other sensory
+information.Someresearchershavesuggestedthatsensoryinformationmaybeconfusing
+in autism due to weak central coherence (Frith, 1997). It may prove to be beneficial to
+specifically address vestibular processing in the treatment of children with ASD,
+particularly children with sensory integration issues.
+Acknowledgements
+ThisresearchwasfundedinpartbyagrantfromtheHoggFoundation#4456.Theauthors
+wish to acknowledge the help of Anna Hundley, the Executive Director of the Autism
+Treatment Center, Dallas and San Antonio, Texas; Anne Russell-Bramlett of East Side
+SpeechandLanguageClinicinPlano,Texas;andtheAutismSocietyofCollinCounty.
+References
+Bailey,A.,Luthert,P.,Dean,A.,Harding,B.,Janota,I.,Montgomery,M.,Rutter,M.,&Lantos,P.(1998).A
+clinicopathologicalstudyofautism.Brain,121(Pt5),889–905.
+Coster,W.,Deeney,T.,Haltiwanger,J.,&Haley,S.(1998).Schoolfunctionassessment.SanAntonio,TX:The
+PsychologicalCorporation.
+Courchesne,E.(1991).Neuroanatomicimaginginautism.Pediatrics,87(5part2),781–790.
+Courchesne,E.(1995).Newevidenceofcerebellarandbrainstemhypoplasiainautisticinfants,children,and
+adolescents:TheMRimagingstudybyHashimotoandcolleagues.JournalofAutismandDevelopmental
+Disorders,25,19–22.
+Crispino,L.,&Bullock,T.H.(1984).Cerebellummediatesmodality-specificmodulationofsensoryresponsesof
+midbrainandforebraininrat.ProceedingsfromtheNationalAcademyofSciences,81,2917–2920.
+Dunn,W.(1999).SensoryProfile.SanAntonio,TX:ThePsychologicalCorporation.
+Elia,M.,Ferri,R.,Musumeci,S.A.,DelGracco,S.,Bottitta,M.,Scuderi,C.,Miano,G.,Panerai,S.,Bertrand,T.,
+&Gruber,J.C.(2000).Sleepsubjectswithautisticdisorder:Aneurophysiologicalandpsychologicalstudy.
+Brain&Development,22,88–92.
+Frith,U.(1997).Autism:Explainingtheenigma.Oxford,UK:BlackwellPublishersLtd.
+Horak,F.B.,Shumway-Cook,A.,Crowe,T.K.,&Black,F.O.(1988).Vestibularfunctionandmotorproficiency
+of children with impaired hearing, or with learning disability and motor impairments. Developmental
+MedicineandChildNeurology,30,64–79.
+Kandel, E., Schwartz, J., & Jessell, T. (1991). Principles of neural science (3rd ed.). Norwalk, Connecticut:
+AppletonandLange.
+Kemper,T.L.,&Bauman,M.L.(1993).Thecontributionofneuropathologicstudiestotheunderstandingof
+autism.NeurologicClinics,11,175–187.
+Kern,J.K.(2002).Thepossibleroleofthecerebelluminautism/PDD;dysruptioninamultisensoryfeedback
+loop.MedicalHypotheses,59,255–260.
+Kern,J.K.,Miller,V.S.,Cauller,L.J.,Kendall,R.,Mehta,J.,&Dodd,M.(2001).TheeffectivenessofN,Ndimethylglycineinautism/PDD.JournalofChildNeurology,16,169–173.
+Kern,J.K.,Trivedi,M.H.,Garver,C.R.,Grannemann,B.D.,Andrews,A.A.,Savla,J.S.,Johnson,D.G.,Mehta,J.
+A.,&Schroeder,J.L.(2006).Thepatternofsensoryprocessingabnormalitiesinautism.Autism,10,480–494.
+74 J.K.Kernetal./ResearchinAutismSpectrumDisorders1(2007)67–74
+Njardvik,U.,Matson,J.L.,&Cherry,K.E.(1999).Acomparisonofsocialskillsinadultswithautisticdisorder,
+pervasive developmental disorder not otherwise specified, and mental retardation. Journal of Autism and
+DevelopmentalDisorders,29,287–295.
+Maurer,R.G.,&Damasio,A.R.(1979).Vestilbulardysfunctioninautisticchildren.DevelopmentalMedicine&
+ChildNeurology,21,656–659.
+Minshew,N.J.,Sung,K.,Jones,B.L.,&Furman,J.M.(2004).Underdevelopmentoftheposturalcontrolsystem
+inautism.Neurology,63,2056–2061.
+Molloy,C.A.,Dietrich,K.N.,&Bhattacharya,A.(2003).Posturalstabilityinchildrenwithautismspectrum
+disorder.JournalofAutismandDevelopmentalDisorders,33,643–652.
+Ritvo,E.R.,Freeman,B.J.,Scheibel,A.B.,Duong,T.,Robinson,H.,Guthrie,D.,&Ritvo,A.(1986).Lower
+Purkinjecellcountsinthecerebellaoffourautisticsubjects:InitialfindingsoftheUCLA-NSACautopsy
+researchreports.AmericanJournalofPsychiatry,143,862–866.
+Schopler,E.,Reichler,R.J.,&Renner,B.R.(1994).Thechildhoodautismratingscale.LosAngeles,California:
+WesternPsychologicalServices.
+Takarae,Y.,Minshew,N.J.,Luna,B.,&Sweeney,J.A.(2004).Oculomotorabnormalitiesparallelcerebellar
+histopathologyinautism.JournalofNeurologicalandNeurosurgicalPsychiatry,75,1359–1361.
+Vernazza-Martin,S.,Martin,N.,Vernazza,A.,Lepellec-Muller,A.,Rufo,M.,Massion,J.,&Assaiante,C.(2005).
+Goal directed locomotion and balance control in autistic children. Journal of Autism and Developmental
+Disorders,35,91–102.

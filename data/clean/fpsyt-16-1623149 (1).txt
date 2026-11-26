@@ -1,0 +1,570 @@
+TYPESystematicReview
+PUBLISHED19November2025
+DOI10.3389/fpsyt.2025.1623149
+Effectiveness of sensory
+integration-based intervention
+OPENACCESS
+in autistic children, focusing on
+EDITEDBY
+AntonioNarzisi,
+StellaMarisFoundation(IRCCS),Italy
+Chinese children: a systematic
+REVIEWEDBY
+TeresaA.May-Benson,
+TMBEducationalEnterprises,LLC, review and meta-analysis
+UnitedStates
+SambasivamoorthySivayokan,
+UniversityofJaffna,SriLanka
+Bingchen Lyu1, Yi Ba2, De Ma2, Niu Liu2, Limin Fu3*
+*CORRESPONDENCE
+LiminFu and Yaqi Xue2*
+fulimin@hepec.edu.cn
+YaqiXue
+1SecondAffiliatedMiddleSchoolInternationalDepartment,BeijingNormalUniversity,Beijing,China,
+xueyaqi555@mail.bnu.edu.cn 2CollegeofPhysicalEducationandSports,BeijingNormalUniversity,Beijing,China,3Departmentof
+SportArts,HeibeiSportUniversity,Shijiazhuang,China
+RECEIVED06May2025
+ACCEPTED22October2025
+Objective:Inrecentyears,theprevalenceofautismspectrumdisorder(ASD)has
+CITATION
+been increasing year by year, bringing huge economic and mental burdens to
+LyuB,BaY,MaD,LiuN,FuLandXueY
+(2025)Effectivenessofsensoryintegration- societyandfamilies.AyresSensoryIntegrationIntervention(ASI)isawidelyused
+basedinterventioninautisticchildren,
+approach in the treatment of ASD. A more common sensory integration
+focusingonChinesechildren:asystematic
+reviewandmeta-analysis. approachinChinaiscalledsensoryintegration-basedintervention(SIBI),which
+Front.Psychiatry16:1623149.
+isdevelopedbasedonASI.ThisstudysystematicallyanalyzestheeffectsofSIBI
+doi:10.3389/fpsyt.2025.1623149
+on the sensory integration abilities and autism-related behaviors of
+COPYRIGHT autisticchildren.
+©2025Lyu,Ba,Ma,Liu,FuandXue.Thisisan
+open-accessarticledistributedundertheterms Methods:WesearchedPubMed,CochraneLibrary,WebofScience,EBSCO,and
+oftheCreativeCommonsAttributionLicense CNKIdatabasesfrominceptiontoFebruary2025.Randomizedcontrolledtrials
+(CCBY).Theuse,distributionorreproduction
+(RCTs)usingSIBItoimproveautisticchildrenwereincluded.Afterselection,data
+inotherforumsispermitted,providedthe
+originalauthor(s)andthecopyrightowner(s) wereextractedonauthor,year,country,samplesize,age,interventiontypeand
+arecreditedandthattheoriginalpublication
+duration,andoutcomeindicators.Qualityassessmentanddataextractionwere
+inthisjournaliscited,inaccordancewith
+acceptedacademicpractice.Nouse, conducted independently by two researchers. Statistical analyses were
+distributionorreproductionispermitted performed in Stata 17, including forest plots, funnel plots with Egger’s test for
+whichdoesnotcomplywiththeseterms.
+publicationbias,andmeta-regressionforheterogeneity.
+Results: A total of 16 studies with 1319 samples were included. The results
+showedthatcomparedtothecontrolgroup,SIBIhadapositiveeffectonthetotal
+score of sensory integration ability scales for autistic children [mean difference
+(MD),11.53;95%confidenceinterval(CI)(10.53,12.53);P<0.5].Comparedtothe
+control group, SIBI also positively improved the total score of the ATEC scale
+[MD,-16.12;95%CI(-22.61,-9.64);P<0.05]andthetotalscoreoftheABCscale
+[MD,-16.12;95%CI(-22.61,-9.64);P<0.05].TheresultsfromEgger’stestandthe
+funnelplotindicatednopublicationbias.Duetothehighheterogeneity(I2>50%)
+in the results of SIBI intervention on the total ABC score, a meta-regression
+analysis was conducted. The results of the meta-regression analysis indicated
+thatagewasnotthesourceofheterogeneity,whiletheinterventiondurationwas
+foundtobethesourceofheterogeneity(b=-0.51,P<0.05,95%CI[-1.01,-0.01]).
+FrontiersinPsychiatry 01 frontiersin.org
+Conclusion: SIBI can effectively improve the sensory integration ability and
+autism-relatedbehaviorsofautisticchildren.
+Systematic Review Registration: https://www.crd.york.ac.uk/PROSPERO/,
+identifierCRD420250639991.
+KEYWORDS
+autism spectrum disorder, sensory integration-based intervention, meta-analysis,
+children,systematicreview
+1 Introduction processing sensory stimuli accurately. While sensory factors are not
+specific elements for diagnosing autism, they can affect the vast
+Autismspectrumdisorder(ASD)isacommon,highlyheritable, majorityofautisticchildren(10,11).Sensoryintegrationdysfunction
+and heterogeneous neurodevelopmental disorder that encompasses mainlyincludestactiledefensivedisorder,motordifficulties,auditory
+conditions such as autism, Asperger syndrome, and pervasive language disorders, vestibular balance dysfunction, and spatial and
+developmental disorder. These disorders are characterized by structural perception disorders (12). The sensory system issues in
+underlying cognitive features and frequently co-occur with other autistic children are significant factors affecting other behavioral
+conditions (1). The core symptoms of ASD include social problems, such as social skills, social engagement, and academic
+communication difficulties and repetitive patterns of behavior, performance(13).Therefore,improvingthesensorysystemfunction
+interests,oractivities.Itisoftenaccompaniedbysensoryintegration in autistic children is also a crucial measure to enhance the overall
+disorders, emotional issues, and language communication difficulties treatmenteffectiveness.
+(2). The etiology of ASD is complex and not yet fully understood, ASI, developed by A. Jean Ayres, is a therapeutic approach
+involvingacombinationofgeneticandenvironmentalfactors(3).Early designedtoenhancesensoryintegrationfunctionsbyinfluencingthe
+environmental insults may lead to abnormal brain structure and waythebrainprocessesandorganizessensoryinformationthroughthe
+function, affecting neurodevelopmental processes and increasing the provision of controlled sensory stimuli in the context of playful and
+risk of ASD (4). At present, the prevalence of ASD is increasing meaningfulactivities(14).ASIisaclinical-basedapproachthatfocuses
+annually, with the World Health Organization (WHO) estimating a on the relationship between the therapist and the child, using playglobalprevalenceof0.76%(5).In2023,theCentersforDiseaseControl basedsensory-motoractivitiesaimedatimprovingsensoryprocessing
+andPrevention(CDC)reportedaprevalencerateof1in36among8- and integration (15). Currently, ASI has been widely applied in
+year-oldchildren in the UnitedStates(6).In China, epidemiological research involving children with various diseases, with ASD being
+studies indicate that the prevalence of ASD among school-aged oneofthem(16–18).ASIcaneffectivelyimprovethesocialskillsand
+children (6–12 years) is 0.7%, suggesting that nearly 700, 000 self-care abilities of autistic children (19, 20).At the same time,
+children in China are affected by ASD (7). The increasing incidence occupational therapy using the principles of ASI is one of the most
+of ASD, with its early and often lifelong onset, places an enormous requested services by parents of autistic children (21). A survey of
+economicandemotionalburdenonfamiliesandsociety.The“Analysis occupationaltherapistsalsoshowedthat82%ofrespondentsindicated
+of the Current Situation of Autistic Children in China” report they‘always’usesensoryintegrationmethodsintheirtreatmentwhen
+highlights that the monthly rehabilitation costs for children with working with autistic children (22). Several systematic reviews have
+ASDaccountforhalfofafamily’stotalexpenditure.Currently,there examined the impact of ASI on autistic children, focusing on issues
+arenospecificpharmacologicaltreatmentsforASD,withmedications suchasthefidelityofinterventionimplementation,thestrengthand
+suchasrisperidoneandaripiprazolebeingusedprimarilyforsymptom certainty of the available evidence, and the reproducibility of
+management. As a result, ASD interventions mainly rely on non- intervention procedures (23–25). In China, a more commonly used
+pharmacological approaches, including Applied Behavior Analysis sensoryintegrationapproachisreferredtoassensoryintegration-based
+®
+(ABA), the Early Start Denver Model, Ayres Sensory Integration intervention(SIBI),whichwasdevelopedbasedontheASIframework.
+(ASI) and so on, which form an essential component of the overall However, despite its widespread application, research conducted in
+treatmentstrategy(8,9). Chinaremainslimitedinbothqualityandconsistency,characterized
+Sensory integrationisaprocessthat involvescombiningsensory by relatively small sample sizes and variability in outcome
+informationreceivedfromvarioussensesinthehumanbody.Afterthis measurement tools. Therefore, our review aims to contribute by
+information is processed and integrated into the central nervous providing quantitative evidence specific to Chinese populations,
+system, it enables individuals to perceive their internal and external therebycomplementingthebroaderinternationalliterature.
+environments and triggers appropriate physical responses. However, Therefore, to address this potential issue, this meta-analysis
+individualswithsensoryintegrationdysfunctionmaymakeerrorsin conducted searches in both Chinese and English databases to
+FrontiersinPsychiatry 02 frontiersin.org
+supplementthelackofsufficientRCTs,withthehopeofprovidinga In instances of disagreement, a third researcher was consulted to
+theoreticalbasisfortheeffectsofSIBIinterventionsonautisticchildren. mediateandreachconsensus.Duringthestudiesscreeningprocess,
+Thisstudyaimstosynthesizepublishedresearchtoanalyzetheimpacts theinitialstepinvolvedreadingthetitlesandabstracts,followedby
+of SIBI on the sensory integration abilities and behaviors of autistic athoroughexaminationofthefulltextstodeterminethestudiesto
+children,exploringthespecificeffectsofSIBIonthispopulation. beexcluded.
+2 Methods
+2.4 Quality assessment
+Meta-analysisisperformedaccordingtothepreferredreporting
+Two researchers independently screened literature, extracted
+items in the System Review and Meta-analysis (PRISMA)
+relevant data, and conducted cross checks. Disagreements were
+guide(26).(CRD420250639991).
+resolvedthroughdiscussionor,ifnecessary,withtheassistanceofa
+third researcher. The extracted data includes basic research
+2.1 Literature search strategy information, characteristics of research participants, specific
+details of interventions, measured outcome indicators, and
+Thestudiessearchwasperformedfortherelatedresearchstudies, research quality. Evaluating the methodological quality of
+mainly from the following databases: PubMed, Cochrane Library, included studies using the Physical Therapy Evidence Database
+WebofScience,EBSCO,CNKI.Thesearchkeywordsweusedwere (PEDro) scale(https://pedro.org.au/simplified-chinese/resources/
+(“ayres sensory integration intervention OR sensory integration pedro-scale/)There are a total of 11 evaluation items. Meeting
+therapy OR ayres sensory integration OR sensory integration each standard earns 1 point and does not meet or apply any
+training” ORSITORSII ORAITOR“sensory integration”) AND standardsearns0points.Researchwithascoreof0–3isclassified
+(autism OR ASD OR autism spectrum disorder) AND (RCT OR as low-quality, 4–7 as moderate quality, and 8–11 as highrandom OR random controlled trial). This is limited to quality(27).
+February2025.
+2.2 Inclusion and exclusion criteria 2.5 SIBI description
+ThefollowingPICOScriteriawereemployedfortheselectionof TheSIBIcurrentlyusedandmostwidelypracticedinChinaare
+studiesincludedintheresearch. culturally adapted programs derived from Ayres’ sensory
+integration approach (14, 28). These interventions were originally
+Participant (p): Inclusion criteria for research subjects are developedin1992throughacollaborationbetweentheInstituteof
+children under the age of 18 diagnosed with ASD in MentalHealthatPekingMedicalUniversityandProfessorWen-De
+hospitals.Alsodoesnotincludeothermentalillnesses. Chen, who analyzed and modified Ayres’ model to create an
+integratedprogramsuitedtotheChinesecontext(28).
+Intervention(I):usingSIBItherapytointerveneinASD.
+Comparison (C): In the control group, autistic children only
+receivedstandardcareordidnotreceiveanyintervention.
+2.6 Statistical analysis
+Outcomes(O):outcomesindicatorscontainingABC(Autism
+Behavior Checklist)OR ATEC (Autism Treatment
+EvaluationChecklist)ORSIS(SensoryIntegrationScale). We used Stata 17.0 to conduct a meta-analysis on the data
+fromallincludedstudies.Alloutcomeindicatorsselectedinthis
+Study design (S): Randomized Controlled Trials, Controlled
+study were continuous variables, and there were no differences
+Studies,Studieswith.
+amongtheoutcomemeasurementtoolsusedinindividualstudies.
+Therefore, the weighted mean difference (MD) was used for
+Criteria for exclusion: (1) observational designs rather than
+calculation. The criteria for judging heterogeneity were as
+randomized controlled trials; (2) involved non-human subjects
+follows: When I2 ≤ 50%, it indicates that the meta-analysis
+include rats, mice, etc.; (3) included children with ADHD or
+results show low heterogeneity, and a fixed-effect model should
+other neurodevelopmental disorders instead of ASD; (4) The
+be applied. When I2 > 50%, it indicates that the meta-analysis
+outcome measures do not include ATEC, ABC, SIS; and
+resultshavehighheterogeneity,andarandom-effectmodelshould
+(5)inabilitytoextractoutcomeindicators.
+be used (29). Additionally, we conducted a meta-regression
+analysis on results with high heterogeneity to explore the
+2.3 Data extraction sources of that heterogeneity. Subsequently, a funnel plot was
+constructed,andEgger’stestwasusedtoanalyzepublicationbias.
+Twoauthorsindependentlyscreenedtheabstractsandfull-text Ifpublicationbiaswasdetected,thetrimandfillmethodwasused
+articlesoftheselectedworks,extractedandcross-verifiedthedata. tocorrectit.
+FrontiersinPsychiatry 03 frontiersin.org
+3 Result to7,suggestingmedium-qualityliterature(SupplementaryTable1).
+ThespecificcomponentsoftheSIBIappliedintheincludedstudies
+3.1 Search results arepresentedinSupplementaryTable2.
+Atotalof2739studieswereinitiallycollectedfromthedatabase
+for meta-analysis. After removing 394 duplicate studies, 2345 3.3 The effect of SIBI on SIS in autistic
+studies remained. Following the evaluation of titles and abstracts, children
+2028studieswereexcluded.Subsequently,afull-textreviewof217
+potentially relevant studies was conducted, during which 201 TheSISisusedtoassesschildren’ssensoryintegrationabilities
+studies were deemed ineligible. Ultimately, only 16 publications and includes three dimensions, vestibular balance, tactile
+mettheinclusioncriteria.Figure1providesthestepsinvolvedinthe defensiveness, and proprioception. SIS was used as an outcome
+screeningprocedure. measuretoevaluatetheeffectofSIBIonsensoryintegrationability
+in autistic children. The SIS was developed by Professor Zheng
+Xinxiong from Taiwan, based on the checklist presented in
+3.2 Study characteristics “Sensory Integration and the Child” from the University of
+Southern California (46). The SIS has since been widely applied
+Atotalof16studiesincluded1,319ASDpatients,with645inthe inclinicalandresearchsettingsacrossChina.IntermsoftotalSIS
+control group and 674 inthe intervention group.AllASDpatients scores, 3 studies met the inclusion criteria, with 136 participants
+werediagnosedinhospitalsorthroughspecializeddiagnosticscales, receivingSIBIand136participants assignedtothecontrolgroup.
+withanaverageageofunder10years.ThedurationofSIBIranged (Figure2A).Duetostatisticallyinsignificantheterogeneity(I2=0%,
+from 12 to 24 weeks, with the frequency of intervention sessions P>0.05), a fixed-effect model was applied in the meta-analysis.
+varyingfrom3to7timesperweek,andeachsessionlastingbetween Considering the combined effects, a statistically significant
+40 and 240 minutes. Five studies used the ATEC as an outcome improvement was observed [MD = 11.53, 95% CI (10.53, 12.53)].
+measure,elevenstudiesusedtheABCasanoutcomemeasure,andsix Adiamond-shapedsquareontherightsideofthezerolinecrosses
+studies used the SISasan outcome measure(Table1).The PEDro it,indicatingthatcomparedtothecontrolgroup,theSIBIeffectively
+resultsindicatethatthequalityscoresofallliteraturerangedfrom5 enhancessensoryintegrationabilityinchildrenwithASD.
+FIGURE1
+Flowchartofliteraturesearchandscreening.
+FrontiersinPsychiatry 04 frontiersin.org
+TABLE1 Characteristicsoftheincludedstudies.
+Age N Intervention
+Author,year SIassessment Participants Region Cycle Outcomes PEDro
+C/T C/T C/T
+DengHongzhu,2003(30) NO DSM-IVdiagnosis China 6.48±2.87/7.11±1.96 15/30 N/SIBI 90min,4t,24w ATEC 6
+YangHong,2009(31) NO DSM-IVdiagnosis China 6.24±2.62/7.21±1.86 14/28 N/SIBI 40min,7t,24w ATEC 6
+ChenLingjiao,2017(32) YES DSM-IVdiagnosis China 6.9±1.1 34/34 N/SIBI 240min,7t,24w ABC,SIS 7
+LiuLong,2017(33) NO Hospitaldiagnosis China 7.38±5.14/8.52±5.49 30/30 NT/SIBI+NT 90min,4t,24w ATEC 6
+JinXin,2018(34) YES Hospitaldiagnosis China 03-Dec 40/40 NT/SIBI+NT 240min,7t,24w ATEC,SIS 7
+LiXiaoyan,2018(35) NO Hospitaldiagnosis China 7.56±2.1/7.16±2.37 20/20 N/SIBI Total120t,24w ATEC 5
+ZhangYanmin,2018(36) NO Hospitaldiagnosis China 8.3±1.0/8.5±1.1 20/20 NT/SIBI+NT 40min,7t,24w ABC 6
+HeFengying,2019(37) YES Hospitaldiagnosis China 5.9±2.6 46/46 NT/SIBI+NT 240min,7t,24w ABC,SIS 6
+HuangYimin,2019(38) YES DSM-IVdiagnosis China 5.8±1.4/6.2±1.3 75/75 NT/SIBI+NT Total84t,12w ABC,SIS 5
+LiHaiyu,2019(39) YES DSM-IVdiagnosis China 5.1±1.5/5.4±1.4 79/79 NT/SIBI+NT 120min,6t,12w ABC,SIS 6
+LiHuihui,2021(40) YES DSM-IVdiagnosis China 8.3±0.2/8.4±0.3 41/41 NT/SIBI+NT 40min,60t,24w ABC,SIS 6
+WanKai,2021(41) NO Hospitaldiagnosis China 8.06±0.67/7.94±0.53 58/58 NT/SIBI+NT 75min,3t,12w ABC 6
+ZhangXiaoyu,2022(42) NO DSM-Vdiagnosis China 3.71±0.61/3.8±0.65 60/60 NT/SIBI+NT 120min,7t,12w ABC 6
+ZhangGuixin,2020(43) NO Hospitaldiagnosis China 8.62±1.54/8.16±1.29 31/34 NT/SIBI+NT 60min,3t,24w ABC 7
+PiXiang,2020(44) NO DSM-Vdiagnosis China 5.11±1.01/5.08±1.02 29/29 NT/SIBI+NT 7t,24w ABC 5
+WenxinXu,2019(45) NO CCMD-3diagnosis China 6.18±2.94/6.17±2.44 53/50 NT/SIBI+NT 7t,12w ABC 6
+NT,normaltreatment;N,none;C,controlgroup;T,treatmentgroup;t,times;w,week.
+FrontiersinPsychiatry
+05
+frontiersin.org
+Lyuetal.
+10.3389/fpsyt.2025.1623149
+FIGURE2
+ForestplotoftheeffectsofSIBIinterventiononsensoryintegrationabilitiesinautisticchildren.(A)TotalSIS(B)Balance(C)Tactiledefensiveness
+(D)Proprioception.
+First, in the balance dimension, a total of 4 studies met the 6.35, 95% CI (3.10, 9.60)] (Figure 2B). Then, in the dimension of
+inclusioncriteriaandwereincluded.Duetostatisticallysignificant tactiledefensiveness,atotaloffourstudiesmettheinclusioncriteria
+heterogeneity (I2 = 83.2%, P<0.05), a random-effect model was and were included. Due to statistically insignificant heterogeneity
+appliedinthemeta-analysis.Theresultsshowedthatbalanceability (I2=40.4%,P>0.05),afixed-effectmodelwasappliedinthemetain autistic children was significantly improved after SIBI [MD = analysis. The results showed that tactile defensiveness in autistic
+FrontiersinPsychiatry 06 frontiersin.org
+FIGURE3
+ForestplotoftheeffectsofSIBIonATECinautisticchildren.
+childrenwassignificantlyimprovedafterSIBI[MD=5.50,95%CI meta-analysis.TheresultsshowedthatSIBIeffectivelyreducedthe
+(3.25,5.47)](Figure2C).Finally,intheproprioceptiondimension, totalATECscoreofautisticchildren[MD=-16.12,95%CI(-22.61,
+atotaloffourstudiesmettheinclusioncriteriaandwereincluded. -9.64)], indicating that SIBI has a significant alleviating effect on
+Duetostatisticallysignificantheterogeneity(I2=92.3%,P<0.05),a autism-relatedbehaviorsinautisticchildren.Firstly,inperception/
+random-effectsmodelwasappliedinthemeta-analysis.Theresults cognitiveability,duetostatisticallyinsignificantheterogeneity(I2=
+showed that proprioception in autistic children significantly 0%, P>0.05), a fixed-effect model was used for meta-analysis. The
+improved after SIBI [MD = 8.94, 95% CI (4.83, 13.50)] results showed that SIBI effectively improved the perception/
+(Figure2D).Overall,althoughhighheterogeneitywasobservedin cognitive ability score of autistic children [MD=-3.81, 95%CI
+thebalance andproprioception subdimensions,theresults forthe (-5.22, -2.40)]. Secondly, in social ability, 4 studies met the
+total SIS score were robust with low heterogeneity. This indicates inclusion criteria. Due to statistically insignificant heterogeneity
+thatSIBIcansignificantlyenhancethesensoryintegrationabilities (I2=0%,P>0.05),afixed-effectmodelwasusedformeta-analysis.
+ofautisticchildren. The results showed that SIBI could effectively improve the social
+ability of autistic children [MD=-1.81, 95%CI (-3.07, -0.55)].
+Thirdly, regarding behavior, 4 studies met the inclusion criteria.
+3.4 The effect of SIBI on ATEC in autistic Duetostatisticallyinsignificantheterogeneity(I2=0%,P>0.05),a
+children fixed-effectmodelwas used formeta-analysis. Theresults showed
+thatSIBIcouldeffectivelyimprovethebehavioralabilitiesofautistic
+TheATECassessmentscaleisatoolforevaluatingsymptoms children [MD=-3.99, 95%CI (-5.51, -2.47)]. Finally, in terms of
+andtreatmenteffectsinautisticchildren.Itcoverstheperformance communication skills, 4 studies met the inclusion criteria. Due to
+of autistic children in perception/cognitive ability, social ability, statistically insignificant heterogeneity (I2 = 0%, P>0.05), a fixedbehavior, and communication aspects. Regarding the total ATEC effect model was used for meta-analysis. The results showed that
+score, 3 studies met the inclusion criteria, with 90 participants SIBIcouldeffectivelyimprovethecommunicationskillsofautistic
+receiving SIBI intervention and 59 participants assigned to the children[MD=-2.62,95%CI(-3.87,-1.36)](Table2).Overall,SIBI
+control group. (Figure 3). On account of statistically insignificant hasasignificanteffectonimprovingthetotalscoresofATECand
+heterogeneity(I2=0%,P>0.05), afixed-effectmodelwasusedfor thescoresofvarioussub-dimensionsinautisticchildren,withlow
+heterogeneity and robust results. This indicates that SIBI can
+significantlyimprovetheautisticbehaviorsofautisticchildren.
+TABLE2 TheimpactofSIBIonvarioussub-dimensionsofATECin
+autisticchildren.
+3.5 The effect of SIBI on ABC in autistic
+Results
+ATEC children
+n I2 Model
+subgroup SMD P
+[95%CI]
+The ABC assessment scale serves as a tool to evaluate the
+Perception/ 4 0 Fixedmodel -3.81[-5.22,-2.40] P<0.05 severity of autistic children, encompassing sensory, physical
+cognitiveability
+movement, social skills, self-care, and language abilities.
+Socialability 4 40.2 Fixedmodel -1.81[-3.07,-0.55] P<0.05 Concerning the total ABC score, 5 studies met the inclusion
+Behavior 4 48 Fixedmodel -3.99[-5.51,-2.47] P<0.05 criteria, with 231 participants receiving SIBI and 231 participants
+assignedtothecontrolgroup.Theresultofheterogeneityanalysis
+Communication 4 31.6 Fixedmodel -2.62[-3.87,-1.36] P<0.05
+indicated significant heterogeneity (I2 = 86.8%) (Figure 4).
+FrontiersinPsychiatry 07 frontiersin.org
+FIGURE4
+ForestplotoftheeffectsofSIBIonABCinautisticchildren.
+A random-effects model was employed for meta-analysis. The 3.6 Publication bias detection
+findingsrevealthatSIBIeffectivelyreducesthetotalABCscorein
+autistic children [MD=-16.12, 95%CI (-22.61, -9.64)], suggesting In this study, the Egger test and funnel plots were utilized to
+that SIBI beneficially modifies autistic behaviors in these children assesspublicationbias.RegardingtheimprovementofSISbySIBI,
+(Figure4).Firstly,intheareaofSensory,atotalof7studiesmetthe the Egger test results indicated p>0.05, suggesting no evidence of
+inclusion criteria. The heterogeneity results indicated statistically publication bias. In the context of SIBI’s effect on improving the
+significantheterogeneity(I2=72.5%,P<0.05),andarandom-effects
+total ATEC score, the Egger test results also showed p>0.05,
+modelwasemployedforthemeta-analysis.Theresultsshowedthat indicating no publication bias. Similarly, for the improvement of
+SIBIcaneffectivelyreducesensoryissuesinautisticchildren[MD=- thetotalABCscorebySIBI,theEggertestresultsrevealedp>0.05,
+1.58,95%CI(-2.05,-1.11)].Secondly,regardingSomaticmovement, signifying no publication bias. Concurrently, the analysis of the
+7 studies met the inclusion criteria. The results indicated funnelplotyieldedconsistentresults,asillustratedinFigure5.
+insignificant heterogeneity (I2 = 22.4%, P>0.05), and a fixedeffects model was used for statistical analysis. The results
+demonstrated that SIBI can significantly improve Somatic 3.7 Meta regression analyses
+movement issues in autistic children [MD=-1.37, 95%CI (-1.67,
+-1.06)]. Thirdly, in the domain of social skills, 7 studies met the InordertoexaminetheheterogeneityoftheeffectsofSIBIon
+inclusioncriteria.Theresultsrevealedsignificantheterogeneity(I2
+thetotalABCscoreinautisticchildren,ameta-regressionanalysis
+= 74.6%, P>0.05), and a random-effects model was applied for was conducted to identify variables that may influence the
+statisticalanalysis.ThefindingsshowedthatSIBIcansignificantly
+intervention outcomes. The results of the regression analysis
+alleviatesocialskillsissuesinautisticchildren[MD=-2.28, 95%CI indicated that age did not have a significant effect on the total
+(-3.08, -1.49)]. Then, in terms of Self-care, 6 studies met the score of the ABC scale improved by SIBI in autistic children
+inclusion criteria. The results indicated significant heterogeneity
+(I2=90.5%,P<0.05),andarandom-effectsmodelwasutilizedfor
+TABLE3 TheimpactofSIBIonvarioussub-dimensionsofABCin
+statistical analysis. The results demonstrated that SIBI can autisticchildren.
+significantly enhance Self-care issues in autistic children [MD=Results
+2.42,95%CI(-3.99,-0.84)].Finally,intheareaoflanguage,5studies ABC n I2 Model
+met the inclusion criteria. The results showed significant subgroup SMD[95%CI] P
+heterogeneity (I2 = 83.6%, P<0.05), and a random-effects model
+Sensory 7 72.5 Randommodel -1.58[-2.05,-1.11] P<0.05
+was employed for statistical analysis. The findings indicated that
+SIBI can significantly improve language issues in autistic children Somatic 7 22.4 Fixedmodel -1.37[-1.67,-1.06] P<0.05
+movement
+[MD=-1.53, 95%CI (-1.86, -1.19)] (Table 3). Overall, SIBI has a
+significant effect on improving the total scores of ABC and the Socialskills 7 74.6 Randommodel -2.28[-3.08,-1.49] P<0.05
+scores of various sub-dimensions in autistic children, but there is Self-care 6 90.5 Randommodel -2.42[-3.99,-0.84] P<0.05
+high heterogeneity, and the results are not robust, with only the
+Language 5 83.6 Randommodel -1.53[-1.86,-1.19] P<0.05
+Somaticmovementsub-dimensionshowinglowheterogeneity.
+FrontiersinPsychiatry 08 frontiersin.org
+FIGURE5
+Funnelplot(A)FunnelplotoftheimpactofSIBIonSIS(B)FunnelplotoftheimpactofSIBIonATEC(C)FunnelplotoftheimpactofSIBIonABC.
+(b=0.33, P>0.05, 95%CI[-2.33, 3.00]) (Figure 6B). However, the This approach is based on the principles of neuroplasticity,
+number of intervention weeks had a significant impact on the facilitating the brain’s hierarchical processing of multisensory
+effectivenessofSIBIinreducingthetotalABCscore,demonstrating signals by integrating information received from different sensory
+thatalongerdurationofinterventionweekswasassociatedwitha modalities (19). As a result, it coordinates the body’s adaptive
+greater reduction inthe totalABC score (b=-0.51, P<0.05,95%CI responses to external environmental stimuli and internal
+[-1.01,-0.01])(Figure6A). physiological states. By reinforcing the information integration
+capabilities of the nervous system through targeted training, SIBI
+can effectively enhance children’s behavioral organization levels,
+4 Discussion specifically reflected in improvements in joint attention, increased
+proactivityinsocialinteractions,enhancedmotorcoordination,and
+This meta-analysis investigated the impact of SIBI on sensory improved sensory discrimination skills (48). The SIS scale
+processing abilities and autism-related behaviors in autistic encompasses sensory integration ability assessments across three
+children. The analysis provides empirical evidence regarding the dimensions: balance, tactile defensiveness, and proprioception.
+efficacy of SIBI in enhancing sensory processing capabilities and Maintaining balance necessitates the integration of diverse
+amelioratingautism-relatedbehaviors. informationfromthe vestibular,visual,andproprioceptivesystems
+OurresearchfindingsindicatethatSIBIcaneffectivelyenhance to effectively sustain equilibrium (49). Individuals with autism face
+thesensoryintegrationabilitiesofautisticchildreninthreeaspects: greater challenges in balance (50). Further research indicates that
+balance, tactiledefensiveness, and proprioception. Additionally, the postural and balance difficulties are related to other autistic
+heterogeneitytestresultsshowthattheimprovementofthetotalSIS characteristics, such as social communication deficiencies and
+score for autistic children through SIBI is robust (I2<50%). In repetitive behaviors (51, 52). SIBI appears to have a compensatory
+normally developing children, sensory integration dysfunction effectonsensoryinputdeficitsinchildrenwithASD,particularlyin
+significantly impactslearning,behavior,andsocialcommunication. the areas of visual, vestibular perception, and proprioception. SIBI
+Thisphenomenoncanbeamelioratedthroughtargetedinterventions canenhancethebalanceabilitiesofchildrenwithASDbymodulating
+(47). SIBI is a method that helps individuals regulate their the corresponding posture control mechanisms in different brain
+neurologicalfunctionsandpromotestheintegrationandprocessing regions(25).Moreover,fNIRSevidenceindicatesthattheenhanced
+of environmental information through systematic intervention. neuralactivationinspecificregionsofthePFChighlightstheroleof
+FrontiersinPsychiatry 09 frontiersin.org
+FIGURE6
+Meta-regressionanalysisbubbleplotoftheeffectsofSIBIonABCinautisticchildren(A)Theimpactofthenumberofinterventionweeksonthe
+results.(B)Theimpactofageontheresults.
+SIBI in cognitive improvement, including inhibitory control and autisticbehaviors.SIBIcaneffectivelyreducethetotalscoresofthe
+cognitive flexibility (53). However, this emerging compensatory ATECscaleandtheABCscaleinautisticchildren.TheATECscale
+effect deserves further exploration in future studies utilizing more includesfourdimensions:perception/cognitiveability,socialability,
+sophisticatedneuroscientificinstruments. behavior, and communication. The results show that SIBI can
+Sensoryintegrationdisorderisnotexclusivetoindividualswith effectively reduce both the total score and the symptom scores of
+ASD, but it is crucial to study SIBI in ASD children because this eachsub-dimensionontheATECscale,andimportantly,theresults
+anomaly is commonly found in ASD patients and has a relatively are robust (I2 < 50%). Additionally, the ABC scale, which is an
+high prevalence. Some atypical sensory behaviors can be clearly autistic behavior assessment scale that can be used by parents,
+observed in autistic children in the early stages of life (around 1 includes 5 dimensions: Sensory, Somatic Movement, Social Skills,
+year old), and these behaviors are more common in infancy and Self-Care,andLanguage.Themeta-analysisalsofoundthattheSIBI
+childhoodthaninadulthood(54).Researchhasshownthatchildren canreducethetotalscoreoftheABCscaleandthescoresofeachsubwithASDexhibitseveraldifferentatypicalsensorypatterns,including dimension for autistic children. However, the results of the metahyperresponsiveness (HYPER), hyporesponsiveness (HYPO), and analysisshowedhighheterogeneity.Wethenusedmeta-regressionto
+sensory interests, repetitions, and seeking behaviors (SIRS), as well examinethesourcesofheterogeneity,andtheresultsindicatedthat
+asthepotentialroleofsensoryprocessingasacrucialcomponentof theinterventioncycleofSIBIisasourceofheterogeneityaffectingthe
+higher social and cognitive functions. Additionally, the atypical overallscoreoftheABCscale.Atthesametime,thisresulthighlights
+sensorybehaviorsdisplayedbyindividualswithsensoryintegration thatalongerinterventioncycleisassociatedwithbetterimprovement
+disorderarealsopartofthediagnosticcriteriaforcoresymptomsof effectsonthetotalscoreoftheABC.TheseresultsindicatethatSIBI
+autism spectrum disorder in DSM-5. Individuals with ASD exhibit can not only directly improve the sensory integration ability of
+abnormalities in central sensory processing, and these atypical children with autism but also enhance their social cognitive
+characteristics related to the integration of somatosensory function by reinforcing these fundamental abilities, thereby
+informationareassociatedwithanincreaseinautistictraits,further improving their social skills, language skills, and self-care abilities.
+supportedbytheneurobiologicalcharacteristicsofASD(55,56).The Thepotentialmechanismunderlyingtheseresultsmaybeduetothe
+sensory processing abnormalities in children with ASD not only continuous SIBI providing comfortable sensory stimulation for
+impair their sensory integration abilities but also have a significant children with autism, enabling them to reach an appropriate level
+impact on their behavioral issues, including core symptoms (12). of arousal through sensory input, and that SIBI stimulation can
+Therefore,improvingthesensoryintegrationabilitiesofindividuals developtheirvisualprocessingabilities,influencingchangesintheir
+withASDmayhavesignificantbenefitsfortheimprovementoftheir psychological and social functions through changes in physical
+coresymptoms. abilities(57,58).
+SIBI is a program that can enhance their sensory integration ThesefindingsunderscoretheimportanceofSIBIinenhancing
+abilities. In individuals with autism, SIBI can reduce stereotypical sensory integration processing abilities and improving autismbehaviors, improve self-care and social interaction abilities, and related behaviors, providing support for non-pharmacological
+positively influence motor skills, socialization, attention, behavior interventions in autism treatment based on neuroplasticity.
+control, reading skills, participation in play activities, and the However,therearestillsomedifficultiesintheimplementationof
+achievement of personal goals (16, 20). The meta-analysis results SIBI for ASD currently, such as the distinction between SIBI and
+also found similar outcomes. SIBI not only improves sensory sensory-based interventions in practical applications. SIBI is an
+integration abilities in autistic children but also alleviates their important rehabilitation approach for ASD and must be strictly
+FrontiersinPsychiatry 10 frontiersin.org
+performedaccordingtoASIprinciplestoensuretheeffectivenessof children. Furthermore, the intervention effects gradually increase
+theintervention. with the duration of SIBI. Additionally, this study has some
+Recent international systematic reviews and empirical studies limitations, including that the sample comprised only Chinese
+onASIhaveprovidedincreasingevidencethatthisinterventioncan children with autism, the number of studies included is relatively
+improve social participation, communication, and sensory small, and dissertations were excluded. Future research needs to
+processing in autistic children across different cultural contexts includelargersamplesandhigh-qualityRCTexperimentsfroman
+(23).OurfindingsbasedonChinesestudiesaregenerallyconsistent internationalperspectivetosupportthesefindings.
+withtheseoutcomes,particularlyindemonstratingimprovements
+in core autistic behaviors and sensory integration function.
+6 Limitation
+However, several differences are noteworthy. First, the version of
+SIBIappliedinChinaisanadaptationdevelopedbyProfessorWenDeChenincollaborationwithPekingMedicalUniversity,basedon All randomized controlled trials were conducted in China.
+ASI and modified to fit the Chinese cultural context. Next, Therefore, these findings may have limited generalizability to
+comparedwithinternationalstudies,Chinesetrialsoftenfocuson otherregionsandculturalbackgrounds.
+symptom reduction scales such as the ABC or SIS rather than on
+functional outcomes. In contrast, contemporary international
+Data availability statement
+research has increasingly emphasized ecologically valid measures,
+includingGoalAttainmentScaling(GAS),activitiesofdailyliving
+(ADLs), social skills, and reductions in caregiver burden. These Theoriginalcontributionspresentedinthestudyareincluded
+similaritiesanddifferencessuggestthatwhileASIholdspromisein in the article/Supplementary Material. Further inquiries can be
+the Chinese context, future research would benefit from adopting directedtothecorrespondingauthors.
+internationally recognized fidelity measures and incorporating
+more functional outcome indicators. Such efforts would not only
+Author contributions
+enhancethecomparabilityofChinesestudieswithglobalevidence
+butalsoprovidestrongerguidanceforclinicalpractice.
+CurrentguidelinesforASIresearchemphasizethatassessment BL: Data curation, Writing – original draft, Software.
+ofASIconcernsshouldbeconductedpriortointerventiontoensure YB: Software, Data curation, Formal Analysis, Writing – original
+appropriate participant inclusion and accurate evaluation of draft,Methodology.DM:FormalAnalysis,Methodology,Writing–
+treatment effects. However, in this review, we found that several original draft. NL: Formal Analysis, Data curation, Writing –
+included studies did not perform formal SI assessments before original draft, Funding acquisition. LF: Methodology,
+intervention,andsomeprovidedinsufficientinformationregarding Conceptualization, Funding acquisition, Writing – review &
+assessment procedures. This inconsistency reflects the fact that a editing, Writing – original draft. YX: Writing – review & editing,
+number of studies were conducted before such standards were Writing–originaldraft,Conceptualization.
+widely adopted. The absence of standardized pre-intervention SI
+assessmentrepresentsamajorlimitationofthepresentreviewand
+Funding
+highlights the need for future studies to implement rigorous
+assessment protocols to enhance the validity of intervention
+outcomes. Although praxis difficulties are known to occur in a Theauthor(s)declarethatnofinancialsupportwasreceivedfor
+largeproportionofchildrenwithautismandrepresentacoreaspect theresearchand/orpublicationofthisarticle.
+ofsensory integration,most ofthestudies included inthisreview
+did not specifically assess or report praxis-related outcomes.
+Conflict of interest
+Consequently, the absence of praxis assessment limits the ability
+tofullyevaluatetheintervention’seffectiveness,andfuturestudies
+should incorporate standardized measures of praxis to provide a The authors declare that the research was conducted in the
+more comprehensive understanding of sensory integration-based absenceofanycommercialorfinancialrelationshipsthatcouldbe
+interventionsinchildrenwithautism. construedasapotentialconflictofinterest.
+5 Conclusion Generative AI statement
+This study aims to provide theoretical evidence for the The author(s) declare that no Generative AI was used in the
+effectiveness of SIBI by exploring its impact on children with creationofthismanuscript.
+autism. The results indicate that SIBI can effectively improve the Anyalternativetext(alttext)providedalongsidefiguresinthis
+sensoryintegrationabilityandautism-relatedbehaviorsofautistic articlehasbeengeneratedbyFrontierswiththesupportofartificial
+FrontiersinPsychiatry 11 frontiersin.org
+intelligence and reasonable efforts have been made to ensure reviewers. Any product that may be evaluated in this article, or
+accuracy, including review by the authors wherever possible. If claimthatmaybemadebyitsmanufacturer,isnotguaranteedor
+youidentifyanyissues,pleasecontactus. endorsedbythepublisher.
+Publisher’s note Supplementary material
+All claims expressed in this article are solely those of the TheSupplementaryMaterialforthisarticlecanbefoundonline
+authors and do not necessarily represent those of their affiliated at: https://www.frontiersin.org/articles/10.3389/fpsyt.2025.
+organizations, or those of the publisher, the editors and the 1623149/full#supplementary-material
+References
+1. LordC,BrughaTS,CharmanT,CusackJ,DumasG,FrazierT,etal.Autism 20. SchaafRC,BenevidesT,MaillouxZ,FallerP,HuntJ,VanHooydonkE,etal.An
+spectrumdisorder.NatRevDisPrimers.(2020)6:5.doi:10.1038/s41572-019-0138-4 intervention for sensory difficulties in children with autism: a randomized trial.
+2. Levy SE, Mandell DS, Schultz RT. Autism. Lancet. (2009) 374:1627–38.
+JAutismDevDisord.(2014)44:1493–506.doi:10.1007/s10803-014-2111-0
+doi:10.1016/S0140-6736(09)61376-3 21. Goin-KochelRP,MackintoshVH,MyersBJ.Parentalreportsontheefficacyof
+treatmentsandtherapiesfortheirchildrenwithautismspectrumdisorders.ResAutism
+3. Lord C, Elsabbagh M, Baird G, Veenstra-Vanderweele J. Autism spectrum
+disorder.Lancet.(2018)392:508–20.doi:10.1016/S0140-6736(18)31129-2 SpectrDisord.(2009)3:528–37.doi:10.1016/j.rasd.2008.11.001
+4. EmbertiGialloretiL,MazzoneL,BenvenutoA,FasanoA,AlconAG,Kraneveld 22. WatlingR,DeitzJ,KannyEM,McLaughlinJF.Currentpracticeofoccupational
+A,etal.Riskandprotectiveenvironmentalfactorsassociatedwithautismspectrum
+therapyforchildrenwithautism.AmJOccupTher.(1999)53:498–505.doi:10.5014/
+disorder:evidence-basedprinciplesandrecommendations.JClinMed.(2019)8:217. ajot.53.5.498
+doi:10.3390/jcm8020217 23. Acuña C, Gallegos-Berrios S, Barfoot J, Meredith P, Hill J. Ayres sensory
+5. Baxter AJ, Brugha TS, Erskine HE, Scheurer RW, Vos T, Scott JG. The integration® With children ages 0 to 12: A systematic review of randomized
+epidemiologyandglobalburdenofautismspectrumdisorders.psycholMed.(2015) controlled trials. Am J Occup Ther. (2025) 79:7903205180. doi: 10.5014/
+45:601–13.doi:10.1017/S003329171400172X ajot.2025.051023
+6. MaennerMJ,WarrenZ,WilliamsAR,AmoakoheneE,BakianAV,BilderDA, 24. ParhamLD,RoleySS,May-BensonTA,KoomarJ,Brett-GreenB,BurkeJP,etal.
+etal.Prevalenceandcharacteristicsofautismspectrumdisorderamongchildrenaged8 Developmentofafidelitymeasureforresearchontheeffectivenessoftheayressensory
+years-autismanddevelopmentaldisabilitiesmonitoringnetwork,11sites,United integration® Intervention. Am J Occup Ther. (2011) 65:133–42. doi: 10.5014/
+States,2020.MmwrSurveillSumm.(2023)72:1–14.doi:10.15585/mmwr.ss7202a1 ajot.2011.000745
+7. ZhouH,XuX,YanW,ZouX,WuL,LuoX,etal.Prevalenceofautismspectrum 25. SchoenSA,LaneSJ,MaillouxZ,May-BensonT,ParhamLD,SmithRoleyS,
+disorderinChina:Anationwidemulti-centerpopulation-basedstudyamongchildren etal.Asystematicreviewofayressensoryintegrationinterventionforchildrenwith
+aged6to12years.NeurosciBull.(2020)36:961–71.doi:10.1007/s12264-020-00530-6 autism.AutismRes.(2019)12:6–19.doi:10.1002/aur.2046
+8. TatenoY,KumagaiK,MondenR,NanbaK,YanoA,ShiraishiE,etal.Theefficacy 26. HuttonB,SalantiG,CaldwellDM,ChaimaniA,SchmidCH,CameronC,etal.
+of early start denver model intervention in young children with autism spectrum ThePRISMAextensionstatementforreportingofsystematicreviewsincorporating
+disorderwithinJapan:Apreliminarystudy.SoaChongsonyonChongsinUihak.(2021) networkmeta-analysesofhealthcareinterventions:checklistandexplanations.Ann
+32:35–40.doi:10.5765/jkacap.200040 InternalMed.(2015)162:777–84.doi:10.7326/M14-2385
+9. WarrenZ,Veenstra-VanderWeeleJ,StoneW,BruzekJL,NahmiasAS,Foss-Feig 27. ElkinsMR,MoseleyAM,SherringtonC,HerbertRD,MaherCG.Growthinthe
+JH,etal.“TherapiesforChildrenwithAutismSpectrumDisorders,”inTherapiesfor PhysiotherapyEvidenceDatabase(PEDro)anduseofthePEDroscale.BrJSptsMed.
+ChildrenwithAutismSpectrumDisorders.Unitedstates:Rockville(MD(2011). (2013)47:188–9.doi:10.1136/bjsports-2012-091804
+10. LeekamSR,NietoC,LibbySJ,GouldJ.Describingthesensoryabnormalitiesof 28. Wende C. Guidebook for children with learning difficulties: positive sensory
+childrenandadultswithautism.JAutismDevDisord.(2007)37:894–910.doi:10.1007/ integrationtherapy.China:ChinaChildren’sPublishingHouse(1996).
+s10803-006-0218-7 29. HigginsJP,AltmanDG,GotzschePC,JuniP,MoherD,OxmanAD,etal.The
+11. RogersSJ,OzonoffS.Annotation:Whatdoweknowaboutsensorydysfunction CochraneCollaboration’stoolforassessing riskofbiasinrandomised trials. BMJ.
+inautism?Acriticalreviewoftheempiricalevidence.JChildPsycholPsychiatry.(2005) (2011)343:d5928.doi:10.1136/bmj.d5928
+46:1255–68.doi:10.1111/j.1469-7610.2005.01431.x
+30. HongzhuD,XiaobingZ,ChunT,JianyingL,YuuanyuanZ,YuehuaY,etal.A
+12. CumminsRA.Sensoryintegrationandlearning-disabilities-ayresfactor-analyses study on the recent efficacy of sensory integration training in the treatment of
+reappraised.JLearnDisabil.(1991)24:160–8.doi:10.1177/002221949102400304 childhood autism. J Pract Med. (2003) 19:984–6. doi: 10.3969/j.issn.10065725.2003.09.021
+13. Weitlauf AS, Sathe N, McPheeters ML, Warren ZE. Interventions targeting
+sensorychallengesinautismspectrumdisorder:Asystematicreview.Pediatrics.(2017) 31. Hong Y. Analysis of factors influencing the efficacy of sensory integration
+139:e20170347.doi:10.1542/peds.2017-0347 training in treating childhood loneliness syndrome. HL Med J. (2009) 33:35–7.
+doi:10.3969/j.issn.1004-5775.2009.01.011
+14. Ayres AJ. Sensory integration and learning disorder. CA: Western
+PsychologicalServices,LosAngeles(1972). 32. LingjiaoC,WenhuiH,MianC.Theimprovementeffectofsensoryintegration
+therapyonsensorydysfunctionandbehavioralsymptomsinchildrenwithautism.
+15. OhS,JangJS,JeonAR,KimG,KwonM,ChoB,etal.Effectivenessofsensory
+integrationtherapyinchildren,focusingonKoreanchildren:Asystematicreviewand
+ChinJRuralMedPharm.(2017)24:37–8.doi:10.19542/j.cnki.1006-5180.001134
+meta-analysis.WorldJClincases.(2024)12:1260–71.doi:10.12998/wjcc.v12.i7.1260 33. Long L. Analysis of the therapeutic effect of sensory integration therapy on
+autism in children. Guide China Med. (2017) 15:186. doi: 10.15912/j.cnki.gocm.
+16. May-Benson TA, Koomar JA. Systematic review of the research evidence
+2017.10.145
+examiningtheeffectivenessofinterventionsusingasensoryintegrativeapproachfor
+children.AmJOccupTher.(2010)64:403–14.doi:10.5014/ajot.2010.09071 34. Xin J. The improvement effect of sensory integration training on sensory
+dysfunctionandbehavioralsymptomsinchildrenwithautism.DietHealth.(2018)
+17. SchoenSA,LaneSJ,MaillouxZ,May-BensonT,ParhamLD,RoleySS,etal.A
+5:65–6.
+systematicreviewofayressensoryintegrationinterventionforchildrenwithautism.
+AutismRes.(2019)12:6–19.doi:10.1002/aur.2046 35. XiaoyanL.Analysisofthetherapeuticeffectofsensoryintegrationtrainingon
+autism in children. Clin J Traditional Chin Med. (2018) 30:2117–9. doi: 10.3969/
+18. TzangRF,ChangYC,KaoKL,HuangYH,HuangHC,WangYC,etal.Increased
+riskofdevelopingpsychiatricdisordersinchildrenwithattentiondeficitandhyperactivity j.issn.2095-8439.2018.14.076
+disorder(ADHD)receivingsensoryintegrationtherapy:apopulation-basedcohortstudy. 36. YanminZ,QingS.Observationoftheapplicationeffectofsensoryintegration
+EurChildAdolesPsy.(2019)28:247–55.doi:10.1007/s00787-018-1171-7 trainingintherehabilitation ofchildrenwithautism.MedJChin People’sHealth.
+(2018)30:78–83.doi:10.3969/j.issn.1672-0369.2018.23.037
+19. PfeifferBA,KoenigK,KinnealeyM,SheppardM,HendersonL.Effectivenessof
+sensoryintegrationinterventionsinchildrenwithautismspectrumdisorders:apilot 37. FengyingH,XiaoyingL,XiaoyanL,CuifangZ,HongguangM,LanyingH.The
+study.AmJOccupTher.(2011)65:76–85.doi:10.5014/ajot.2011.09205 improvement effect of sensory integration training on sensory dysfunction and
+FrontiersinPsychiatry 12 frontiersin.org
+behavioral symptoms in children with autism. Special Health. (2019) 16:219–20. 48. WatlingR,HauerS.Effectivenessofayressensoryintegration(R)andsensorydoi:10.3969/j.issn.2095-6851.2019.16.284 basedinterventionsforpeoplewithautismspectrumdisorder:Asystematicreview.
+AmJOccupTher.(2015)69:6905180030p1–12.doi:10.5014/ajot.2015.018051
+38. Yimin H. The impact of sensory integration training on the rehabilitation
+outcomesofchildrenwithautism.PractClinJIntegrTraditionalChinWestMed. 49. Bojanek EK, Wang Z, White SP, Mosconi MW. Postural control processes
+(2019)19:107–8.doi:10.13638/j.issn.1671-4040.2019.10.053 duringstandingandstepinitiationinautismspectrumdisorder.JNeurodevDisord.
+(2020)12:1.doi:10.1186/s11689-019-9305-x
+39. HaiyuL.Analysisoftheapplicationeffectofsensoryintegrationtrainingin
+childrenwithautism.PractClinJIntegrTraditionalChinWestMed.(2019)19:103–4. 50. TraversBG,LeeL,KlansN,EngeldingerA,TaylorD,AusderauK,etal.Associations
+doi:10.13638/j.issn.1671-4040.2019.12.053 amongdailylivingskills,motor,andsensorydifficultiesinautisticandnonautisticchildren.
+AmJOccupTher.(2022)76:7602205020.doi:10.5014/ajot.2022.045955
+40. HuihuiL.Analysisoftheimpactofsensoryintegrationtrainingonchildrenwith
+autism. China Cont Med Educ. (2021) 13:93–6. doi: 10.3969/j.issn.1674- 51. TraversBG,PowellPS,KlingerLG,KlingerMR.Motordifficultiesinautism
+9308.2021.17.026 spectrum disorder: linking symptom severity and postural stability. J Autism Dev
+Disord.(2013)43:1568–83.doi:10.1007/s10803-012-1702-x
+41. KaiW,QingS,JingjieL,CaiyunM.Theeffectofsensoryintegrationtrainingon
+thebalanceabilityandABC,CARSscoresofchildrenwithautism.ChinJPractMed. 52. RadonovichKJ,FournierKA,HassCJ.Relationshipbetweenposturalcontrol
+(2021)48:53–6.doi:10.3760/cma.j.cn115689-20210715-02319 andrestricted,repetitivebehaviorsinautismspectrumdisorders.FrontIntegrNeurosci.
+(2013)7:28.doi:10.3389/fnint.2013.00028
+42. XiaoyuZ,YanleiZ.Theimpactofsensoryintegrationtrainingbasedonthe
+Denvermodelonthesocialskillsandparentalparentingpressureofchildrenwith 53. DengJ,LeiT,DuX.Effectsofsensoryintegrationtrainingonbalancefunctionand
+autismspectrumdisorderaged2–5yearsold.ChinPediatrIntegrTraditionalWest executivefunctioninchildrenwithautismspectrumdisorder:evidencefromFootscan
+Med.(2022)14:41–4.doi:10.3969/j.issn.16743865.2022.01.011 andfNIRS.FrontPsychol.(2023)14:1269462.doi:10.3389/fpsyg.2023.1269462
+43. GuixinZ,YaoW.Applicationofsensoryintegrationtraininginthetreatmentof 54. RamappaS,AndersonA,JungJ,ChuR,CummingsKK,PattersonG,etal.An
+children with high functioning autism spectrum disorder. Henan Med Res. (2020) observedassessmentofsensoryresponsivityinautismspectrumdisorders:associations
+29:5269–71.doi:10.3969/j.issn.1004-437X.2020.28.035 with diagnosis, age, and parent report. J Autism Dev Disord. (2023) 53:3860–72.
+doi:10.1007/s10803-022-05653-5
+44. XiangP.Theapplicationeffectofsensoryintegrationtrainingoncognitiveand
+motor development in children with autism. China Mod Med. (2020) 27:103–6. 55. CraneL,GoddardL,PringL.Sensoryprocessinginadultswithautismspectrum
+doi:10.3969/j.issn.1674-4721.2020.12.030 disorders.Autism.(2009)13:215–28.doi:10.1177/1362361309103794
+45. XuW,YaoJ,LiuW.Interventioneffectofsensoryintegrationtrainingonthe 56. Minshew NJ, Williams DL. The new neurobiology of autism: cortex,
+behaviorsandqualityoflifeofchildrenwithautism.PsychDanub.(2019)31:340–6. connectivity, and neuronal organization. Arch Neurol. (2007) 64:945–50.
+doi:10.24869/psyd.2019.340 doi:10.1001/archneur.64.7.945
+46. XinxiongZ.Children’ssensorydevelopmentchecklist.Taiwan,China:Psychology 57. TanakaJW,SungA.The“Eyeavoidance”Hypothesisofautismfaceprocessing.
+PublishingHouse.p.(1998). JAutismDevDisord.(2016)46:1538–52.doi:10.1007/s10803-013-1976-7
+47. CritzC,BlakeK,NogueiraE.Sensoryprocessingchallengesinchildren.Jnp-J 58. RobertsonCE,Baron-CohenS.Sensoryperceptioninautism.NatRevNeurosci.
+NrsPract.(2015)11:710–6.doi:10.1016/j.nurpra.2015.04.016 (2017)18:671–84.doi:10.1038/nrn.2017.112
+FrontiersinPsychiatry 13 frontiersin.org

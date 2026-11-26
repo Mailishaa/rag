@@ -1,0 +1,1025 @@
+Sensory perception in autism
+Caroline E. Robertson1,2,3* and Simon Baron-Cohen4
+Abstract | Autism is a complex neurodevelopmental condition, and little is known about its
+neurobiology. Much of autism research has focused on the social, communication and cognitive
+difficulties associated with the condition. However, the recent revision of the diagnostic criteria
+for autism has brought another key domain of autistic experience into focus: sensory processing.
+Here, we review the properties of sensory processing in autism and discuss recent computational
+and neurobiological insights arising from attention to these behaviours. We argue that sensory
+traits have important implications for the development of animal and computational models of
+the condition. Finally, we consider how difficulties in sensory processing may relate to the other
+domains of behaviour that characterize autism.
+The ability to reflect on our own and others’ thoughts However, the issue of primacy is key. Is autism, as
+Cognitive empathy
+The ability to understand and and emotions (that is, theory of mind) is a defining often posited, a disorder of the ‘social brain’ (REF. 15), with
+respond appropriately to characteristic of human cognition. Children with sensory differences representing either secondary con‐
+others’ mental states and autism spectrum conditions (ASCs; henceforth ‘autism’) sequences after a lifetime of reduced social interaction
+emotions (unlike affective show delays in the development of this capacity1, with or alterations in domain‐general mechanisms (such as
+empathy, the ability to respond
+knock‐on consequences for cognitive empathy2 across attention) that affect both social processing and sensory
+with an appropriate emotion to
+others’ mental states or the lifespan. Interestingly, these alterations in social processing? Or are the sensory differences primary in
+feelings). cognition are accompanied by a very different percep‐ terms of both development and neurobiology?
+tual experience of the world. Atypical sensory experi‐ Here, we explore whether sensory traits are, in fact,
+ence is estimated to occur in as many as 90% of autistic core phenotypic markers of autism. To do this, we apply
+individuals3,4 and to affect every sensory modality: four tests of core phenotypic status, by asking whether
+taste5, touch6,7, audition8, smell9,10 and vision11. A central autistic sensory traits are present in early development,
+challenge of autism research is to identify the common substantially improve diagnostic accuracy when included
+thread that unites these various aspects of cognition and in diagnostic assessments, reflect alterations to neural cir‐
+sensation. What neurobiological alterations might affect cuitry in sensory‐dedicated regions of the brain, and are
+processes as disparate as social cognition and sensory evident in genetic animal models of the condition.
+perception? The evidence we review suggests that the autistic cortex
+1Harvard Society of Fellows,
+Harvard University, This challenge is highlighted by the latest interna‐ is affected by distinct, low‐level changes in neural circuitry
+Cambridge, Massachusetts, tional diagnostic criteria for autism, which now include that is dedicated to perceptual processing (including pri‐
+02138, USA. sensory sensitivities as a core diagnostic feature12. mary sensory areas). Further, perceptual symptoms in
+2McGovern Institute for Brain
+Although sensory symptoms were noted in early reports individuals with autism are evident early in development,
+Research, Massachusetts
+of the condition13, they have historically been construed account for independent variance in diagnostic criteria of
+Institute of Technology,
+Cambridge, Massachusetts, as secondary aspects of autistic cognition rather than as the condition, and show a persistent relationship to clini‐
+02139, USA. primary phenotypic markers (see Supplementary infor‐ cal measures of higher‐order social cognition and behav‐
+3Department of Psychological mation S1 (box)). As well as having clinical implications iour. We suggest that an understanding of the perceptual
+and Brain Sciences,
+for creating autism‐friendly environments, understand‐ symptoms in autism may provide insight into signature
+Dartmouth College,
+Hanover, New Hampshire, ing the importance of sensory differences in autism is differences in canonical neural circuitry that might under‐
+03755, USA. crucial for neurobiological accounts of the condition. pin multiple levels of autistic features, and may thus help
+4Autism Research Centre, Because the neural computations underlying sensory to elucidate autistic neurobiology. We also discuss how
+Department of Psychiatry,
+processing are relatively well understood in typically primary sensory changes might relate to higher‐order
+Cambridge University,
+developing individuals and are conserved between aspects of cognition in autism.
+Cambridge, CB2 8AH, UK
+humans and other animals, studies of sensory behaviour
+*Correspondence to C.E.R
+carolinerobertson@fas. have considerable potential for shedding light on autistic Sensory processing in autism
+harvard.edu neurobiology14. Further, as precursors to developmental Sensory symptoms have been clinically documented as
+milestones in social cognition, sensory symptoms could early as 6 months of age in infants later diagnosed with
+doi:10.1038/nrn.2017.112
+Published online 28 Sep 2017 potentially serve as early diagnostic markers. autism16,17 — considerably earlier than children reach key
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 671
+©2017MacmillanPublishersLimited,partofSpringerNature.Allrightsreserved.
+developmental milestones in social cognition, such as joint However, perplexingly, basic measures of visual sen‐
+attention (14–18 months)18. Sensory symptoms not only sitivity such as visual acuity37,42, contrast discrimina‐
+precede17 but also are predictive of social‐c ommunication tion43,44, orientation processing, crowding45,46 and flicker
+deficits19 and repetitive behaviours in childhood20, as well detection47,48 have all been shown to be typical in autism,
+as eventual diagnostic status19. Assessments of sensory leaving unresolved the question of how the autistic brain
+traits in the broader autism phenotype suggest a genetic gives rise to rapid and accurate perception of detail.
+component to these symptoms: the parents and sib‐ There are some replicated atypicalities in low‐level
+lings of individuals with autism show higher levels of visual processing in autism, particularly in the domain of
+self‐r eported sensory traits relative to the general pop‐ high‐spatial‐frequency stimuli49,50, but these are unlikely
+ulation21,22. Importantly, greater atypicalities in sensory to account for the full magnitude of autistic superiority
+processing are observed in families that are thought to in visual search, where stimuli are not necessarily of high
+have higher genetic liability for autism (multi plex families) spatial frequency.
+than in families with a single individual diagnosed with
+autism (simplex families), in which the genetic basis Temporal synthesis of sensory signals
+of autism is likely to be de novo21. If basic visual detection thresholds for static, local stim‐
+Taken together, these findings suggest that such traits uli are typical in autism, why do individuals with autism
+represent early markers of autism. Yet, are these traits pri‐ display altered local–global processing? One possibility is
+mary, or do they simply reflect secondary outcomes of that perceptual processing in autism may be marked not
+alterations in domain‐general neural mechanisms, such by an overall bias towards enhanced local perception but
+as attention? In this section, we briefly review laboratory‐ rather by a shift in the temporal pattern of local–global
+based characterizations of autistic sensory behaviour, processing towards slower global processing51. This may
+drawing particular attention to replicated findings in the particularly affect dynamic visual representations, which
+literature (for in‐depth reviews, see REFS 11,23–27), before are by their nature built up over time. This hypothesis
+approaching this question. rests on evidence from research suggesting that temporal
+processing of local sensory signals is slower and/or nois‐
+Visual detection ier in individuals with autism in the domains of visual,
+Individuals with autism have been characterized as ‘see‐ tactile, auditory and multisensory processing.
+ing the trees, but not the forest’: attuned to details of
+the perceptual world at the expense of the global per‐ Visual motion processing. Unlike with static stimuli,
+cept they compose28. This framework for understanding individuals with autism often exhibit atypical process‐
+autistic sensory experience emphasizes that perceptual ing of dynamic (social or non‐social) visual stimuli52–54
+processing cannot simply be characterized as a talent or a (FIG. 1). Although detection thresholds for local motion
+deficit29 or as reflecting hypersensitivity or hypo sensitivity. are typical55 or even superior in autism56,57, individuals
+Rather, perceptual representation in autism exhibits a rel‐ with autism often struggle with global motion percep‐
+ative bias towards local over global features of a sensory tion: that is, the ability to discern the global direction
+scene, which can be more or less advantageous depending (for example, rightward or leftward motion) of a ‘cloud’
+on task demands30. of local visual motion signals (for instance, moving
+This detail‐focused perceptual style is well captured dots)58,59. These deficits are predictive of the severity of
+Joint attention by two studies of autistic visual behaviour (FIG. 1). First, higher‐order autistic symptoms58,59 and are particularly
+An early-developing individuals with autism often show faster detection of sin‐ pronounced when the motion signal is weak or the time
+cornerstone of social cognition:
+gle details (targets) embedded in cluttered visual displays to integrate is short58,59, suggesting that global motion
+the child’s ability to use
+another person’s gestures and (that is, among distractors) and a relative insensitivity processing in autism is not disrupted per se but evolves
+gaze to direct his or her to the number of distractors in the display31. This visual more slowly over time.
+attention to objects or events search superiority in autism has been widely replicated31–37
+in the environment.
+and extended as a promising early marker in toddlers Tactile perception. As in the visual domain, evidence for
+through eye‐tracking38,39. Second, machine‐learning alterations in basic tactile detection thresholds in autism
+Broader autism phenotype
+Mild autistic traits (in both approaches have shown that gaze patterns from individ‐ is mixed — with some studies finding typical60,61 and oth‐
+social and sensory processing uals with autism during passive viewing of naturalistic, ers reporting superior62 or reduced sensitivity compared
+domains) often observed in complex scenes favour scene regions that rank high in with controls7 — although the tactile paradigms used
+relatives of individuals with
+pixel‐level saliency (for example, regions that are sali‐ in these studies vary. One difference in autistic tactile
+autism in multiplex families.
+ent in terms of contrast, colour or orientation) com‐ perception is well replicated: whereas control individuals
+Multiplex families pared with object‐level saliency (for example, relating present worse detection thresholds for stimuli that grad‐
+Families in which multiple to the size, density or contour complexity of objects) ually increase in amplitude over time into a detectable
+individuals have an autism
+or semantic‐level saliency (for example, of text, tools or range (reflective of dynamic thresholds) relative to acute
+diagnosis; family members
+faces), which drive gaze biases in neurotypical individu‐ stimuli (which require static thresholds), dynamic pres‐
+may carry shared genetic
+risk factors. als40. This data‐driven approach provides a compelling entation does not impair tactile sensitivity in individuals
+demonstration of detail‐focused visual preferences in with autism7,63. This difference is proposed to stem from
+Crowding autism, even in the context of naturalistic viewing. reduced feedforward inhibition in the autistic sensory
+The breakdown of visual
+One prediction from these demonstrations would be cortex7,64, consistent with magnetoencephalography
+recognition of peripheral
+stimuli in cluttered visual that individuals with autism might have superior detec‐ findings65, and again suggests alterations in the temporal
+environments. tion or discrimination thresholds for static stimuli41. features of sensory processing in autism.
+672 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn
+©2017MacmillanPublishersLimited,partofSpringerNature.Allrightsreserved. ©2017MacmillanPublishersLimited,partofSpringerNature.Allrightsreserved.
+a Individuals with autism show higher pixel-level saliency
+Pixel level
+(e.g. colour, intensity,
+orientations)
+Object level
+(e.g. size, solidity,
+convexity, eccentricity
+of objects)
+Semantic level
+Where do you naturally look in a scene? (e.g. tactile contact
+between people and
+objects, actions,
+text, faces)
+b Individuals with autism show atypical perception c Individuals with autism show weaker binocular rivalry
+of global motion
+40%
+coherence
+Face, house or mixture?
+Global direction of motion?
+Left Right Time
+Figure 1 | Trade-off in visual perception in autism. a | In naturalistic viewing, gaze patterns of individuals with autism
+reveal greater preferences for scene regions with high pixel-level saliency (for example, regions of high contrast, colour or
+orientation) at the expense of regions rich in semantic-level saliency (for example, regions including tactile contact
+between people and objects, actions, text and faces)40. The photograph has been modified as an example to highlight
+these various levels of image features. b | In dynamic visual displays, individuals with autism require longer presentation
+times and higher signal-to-noise ratios to determine the general direction of dynamic stimuli (in the example, a set of dots
+moving generally to the right with 40% coherence)53,59. c | Individuals with autism show weaker binocular rivalry. Here, two
+images, one presented to each of an individual’s eyes, alternate back and forth in perception as each is suppressed in turn
+by competitive interactions in visual cortex. In autism, individuals report (via button press) fewer perceptual switches
+between the inputs to their left and right eyes, as well as a reduced strength of perceptual suppression (when one image is
+fully suppressed from visual awareness). This replicated behavioural signature of autism in vision is predictive of the
+severity of social cognition symptoms measured using the Autism Diagnostic Observation Schedule (ADOS)127,132,133.
+Auditory perception. Similar disruptions in the tempo‐ sounds)70, raising the hypothesis that this difference
+ral envelope of sensory processing have been observed might precipitate higher‐order autistic difficulties in
+in the domain of auditory processing in autism. Children communication71,72.
+with autism often show difficulty discerning the rela‐
+tive presentation order of two closely occurring tones66 Multisensory binding. Converging evidence suggests
+and show delayed evoked neural responses to auditory a deficit in multisensory integration in autism, both in
+tones compared with typically developing children67,68. humans69,70,73–78 and in animal models76,79. Specifically,
+This latency in auditory responses predicts autism symp‐ individuals with autism demonstrate an elongated win‐
+tom severity69 and is observed in response to pure tones dow of audio–visual temporal binding: relative to control
+as well as to complex, social stimuli (such as speech individuals, they are less able to discern the presentation
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 673
+order of a tone and flash at close temporal offsets and motion signals can be integrated into a global percept
+are more likely to perceive asynchronous events as syn‐ at higher‐order processing stages59. Atypical V1 and
+chronous74,80. Further, whereas control individuals are MT responses in autism have been observed in several
+faster to detect a visual stimulus when presented with motion‐processing studies94–97, although whether they
+an auditory tone as opposed to when presented alone, can account for deficits in perceiving biological motion
+this behavioural benefit is reduced in autism, paralleled in the condition, or simply contribute to differences in
+by a reduction in multisensory facilitation measured processing non‐social global motion stimuli, is debated98.
+using electroencephalography81. Deficits in multisensory In further support of a low‐level origin of autistic sen‐
+binding are particularly observed with audiovisual speech sory differences, a robust signature of autistic sensory cor‐
+paradigms74,80,82,83 and may be developmental cornerstones tices is an increase in the inter‐trial (within‐i ndividual)
+of deficits in language and communication84 (see below). variability of evoked responses99–101 (FIG. 2b). This repli‐
+cated difference affects the visual, somatosensory and
+A temporal processing problem? In sum, altered tem‐ auditory cortices of individuals with autism (with some
+poral processing of sensory stimuli is seen in several exceptions102) and differentiates people with autism from
+sensory modalities in autism. Specifically, in autism, individuals with schizophrenia103 (BOX 1). This finding
+local stimuli often elicit delayed evoked responses in the may reflect a disruption of the excitatory–inhibitory
+auditory domain, and integration of multiple local stim‐ balance (E–I balance), which typically modulates the
+uli into a global percept often requires a wider window trial‐by‐trial reliability of evoked sensory responses, in
+of temporal binding. These differences may particularly the autistic cortex104. Alterations in the functional archi‐
+tax multisensory processing, in which stimuli must be tecture of sensory cortex have been observed as well:
+integrated from two sensory modalities85, and dynamic larger population receptive fields have been measured in
+perception, in which signals are built up over time. extrastriate regions of the autistic visual cortex, includ‐
+Yet are these processing differences actually differ‐ ing MT, and these co‐vary with autistic traits105 (FIG. 2b).
+ences in sensation, or could they result from atypical Another persistent finding in neuroimaging studies of
+modulation of sensory processing by higher‐order autism is unexpected cross-activation of visual cortex dur‐
+cognitive mechanisms? For example, superiority dur‐ ing auditory tasks77 — potentially reflecting auditory–
+ing conjunctive search could arise from differences in visual synaesthesia, which is more common in people
+parallel processing86, deficits in judging global motion with autism than in the general population106.
+in two‐alternative forced‐choice tasks could arise from Together, these findings indicate that neural signa‐
+altered decision criteria87, and reductions in multi‐ tures of autism are evident in early sensory processing
+sensory binding could arise from differences in the — as early as in primary sensory regions of the autistic
+cognitive mechanisms involved in drawing causal infer‐ brain. Granted, attention modulates neural responses
+ences88. In the next section, we discuss neuro imaging in these early sensory regions107,108; thus, it is difficult to
+findings that demonstrate differences in the low‐level attribute group differences in primary sensory areas
+primary sensory areas of the autistic brain. to local changes in sensory signalling rather than to top‐
+down attentional modulation, especially given that direct
+Neuroimaging evidence manipulations of attentional load are lacking in the fMRI
+Consistent with the psychophysical evidence indicating a studies described above. However, neuro anatomical
+low‐processing‐level origin of the local–global perceptual changes in low‐level primary sensory regions of the autis‐
+style in autism, neuroimaging evidence strongly suggests tic brain suggest local alterations in the circuitry of sensory
+that autistic sensory traits are indeed low‐level in origin cortex. For example, cortical minicolumns are reported to be
+Population receptive fields (FIG. 2). Atypical responses in primary sensory cortices wider in both the primary auditory cortex and higher‐
+A model-driven quantitative have been observed in autism, across sensory modalities order association areas in autism109 (but see REF. 110).
+measurement of the average and during multimodal perception. Moreover, behavioural studies suggest that atypical atten‐
+size and shape of receptive
+Global‐motion perception tasks (FIG. 1b) involve both tional deployment is unlikely to explain the detail‐focused
+fields contained within a single
+sensory and decision‐making processes and have there‐ visual perception in autism: although people with autism
+functional MRI voxel.
+fore been particularly useful in determining whether show sharper enhancement of visual performance around
+Cross-activation autistic perceptual differences are truly sensory in a cued location than do control individuals111,112 and have
+Activation of one origin89–91. The slower integration of local motion signals difficulties tracking multiple moving objects regardless of
+sensory-dedicated cortical
+into a global percept observed in autism58,59,92,93 (discussed object speed113, these individuals show typical measures
+region by sensory stimulation
+of another modality. above) could be caused either by an atypical representa‐ of visual performance at the peak of a cued location46,114.
+tion of local motion signals in early visual cortex (in Overall, this pattern of findings is compatible with
+Synaesthesia the primary visual area (V1) and the primary motion the hypothesis that sensory differences are core pheno‐
+The cross-activation of one
+area (MT)) or by alterations in the decision criteria by typic markers of autism. Higher‐order neural processes
+sensory modality by
+which these signals are integrated (in the intraparietal that govern how sensory representations are modified
+stimulation of another.
+sulcus (IPS)) over time into a global percept58. Functional by attention, integrated towards decision criteria, or
+Cortical minicolumns MRI (fMRI) studies have revealed that whereas the IPS influenced by task demands and expectation may also
+Basic anatomical units of the response is typical in autism in these tasks, V1 and MT be altered in autism. However, given the evidence for
+neocortex, in which neurons
+show reduced responses to low‐strength motion signals alterations in primary sensory cortex during perceptual
+are arranged in vertical
+columns across cortical layers (that is, with short durations and/or low coherence) processing in autism, higher‐order differences alone
+of the brain. in autism — presumably limiting the rate at which are unlikely to account for the perceptual experience of
+674 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn
+a Gross organization of visual cortex
+is typical in autism
+b Neurochemical and functional properties
+are atypical in autism
+GABA levels do not regulate visual function
+Larger population receptive fields
+Polar angle
+Upper Periphery
+Fovea
+Meridian
+Lower
+Less-reliable evoked potentials
+Visual field Eccentricity
+Figure 2 | Neuroimaging evidence for low-level origin of visual symptoms in autism. Atypical representations in
+primary sensory areas have been observed in autism in different sensory modalities. a | In the visual cortex, the gross
+organizational properties of visual areas are typical in terms of the surface area devoted to each early visual cortical region
+(V1, V2, V3 and V4); the cortical magnification function (that is, the ratio in the cortical area dedicated to foveal versus
+peripheral representations; not shown); and retinotopic maps, the cortical area dedicated to each part of the visual field,
+assessed in terms of polar angle (upper and lower visual fields) or eccentricity (distance from the fovea)105. b | However,
+distinct changes in the neurochemical composition, functional architecture and signalling fidelity of early visual cortex
+are observed in autism. Specifically, magnetic resonance spectroscopy (MRS) measurements implicate GABA in visual
+suppression deficits in autism127. Control individuals evidence a tight linkage between the strength of visual suppression
+and GABA levels in visual cortex, but this link is absent in autism (upper graphs). Measurements of the size of population
+receptive fields in the visual cortex find larger population receptive fields in autism105 (shown schematically in the middle
+graphs). Cortical responses evoked by sensory stimuli (including moving dots, auditory tones and tactile stimuli), as
+measured using functional MRI, are less reliable in individuals with autism100,103 (schematic responses shown here in the
+lower two graphs). The upper two graphs in part b are adapted with permission from REF. 127, Cell Press/Elsevier.
+individuals with autism. With this in mind, we consider to tests of neural circuitry theories of the condition in
+some putative alterations in low‐level neural circuitry that the domain of sensory perception. Here, we focus in par‐
+may characterize sensory regions of the autistic brain. ticular on the hypothesis that the autistic sensory cortex
+might be marked by differences in GABAergic signalling,
+Circuit-level insights as this hypothesis has been tested using neuroimaging
+As the neural mechanisms of sensory perception have approaches as well as computational approaches.
+been well characterized using electrophysiology and psy‐
+chophysical approaches, sensory symptoms may offer Reduced GABAergic signalling
+concrete insights into circuit‐level differences in the E–I imbalance is posited to be a central characteristic of the
+autistic brain14. Indeed, our understanding of the neuro‐ neurobiology of autism, inspired in part by the high preva‐
+biology of autism has undergone many advances owing lence of seizures (perhaps as high as 1 in 3 by adolescence)
+noisserppus
+lausiV
+GABA GABA
+edutilpmA
+Sizes of visual regions
+V3
+V2
+V1
+V4
+Calcarine
+sulcus
+Visual field
+Stimulus onset Stimulus onset
+Time Time
+Autism Control
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 675
+among people with autism115. GABA receptor per‐ Several behavioural and neuroimaging findings
+Binocular rivalry
+A visual phenomenon in which turbations have been associated with autism through regarding autistic visual perception have been theo‐
+two images, presented genetic116–121 and histological studies122, and GABAergic retically linked to altered inhibitory neurotransmission in
+simultaneously to the two eyes, signalling is disrupted in several different mouse models the brain. Findings of decreased spatial suppression134,135,
+alternate in perception as
+of autism123,124. The pivotal roles of GABA in canonical atypical representations of motion signals58,59, more
+neuronal pools coding for each
+cortical computations125 and neurodevelopment126 indi‐ within‐individual variability in evoked responses100,136
+eye’s percept compete for
+perceptual dominance. cate that the GABAergic signalling pathway is key to the and expanded population receptive fields105,137 each
+neurobiology of autism12. recapitulate the effects of blocking GABAergic sensory
+Spatial suppression Magnetic resonance spectroscopy (MRS) stud‐ signalling in animal studies104,138,139. Yet, which part of
+A visual phenomenon in which
+ies have linked disruptions in autistic visual process‐ the GABAergic pathway might be atypical in autism
+motion discrimination is
+counter- intuitively attenuated ing126,127 to GABA concentrations in early visual cortex remains unclear. Mixed evidence implicates the avail‐
+at larger, instead of smaller, (including V1). Specifically, binocular rivalry — a basic ability of GABA itself140, the prevalence or integrity of
+stimulus sizes, probably owing visual function that depends on the strength of inhib‐ GABA receptors141–144, the polarity of GABAergic action
+to suppressive interactions
+itory interactions in visual cortex128–131 — is weaker in (which shifts from excitatory to inhibitory during the
+(centre–surround antagonism
+autism127,132,133, and this deficit is associated with reduced critical period of development)145, and the density of cortical
+or inhibitory feedback).
+GABAergic action in early visual cortex127 (FIGS 1c,2b). inhibitory interneurons123.
+Critical period This replicated behavioural signature of autism is also Moreover, various other neurotransmitters and
+A developmental period during predictive of the severity of social cognition symptoms neuro modulators of GABAergic signalling may have a
+which a neural system (such as
+measured using the Autism Diagnostic Observation role in autistic sensory symptoms. For example, given
+vision) is particularly plastic
+and sensitive to environmental Schedule (ADOS)127,132. Two further MRS studies have that excitatory and inhibitory signalling typically exhibit
+influence. reported reduced GABA levels in auditory and soma‐ homeostatic coupling during sensory development146
+tosensory cortex of autistic individuals127,134, suggesting and learning147, alterations in GABAergic signalling in
+that reduced inhibition may characterize several corti‐ autism might be expected to be accompanied by alter‐
+cal regions and perhaps underpin several sensory traits ations in excitatory signalling. Indeed, higher levels
+in autism. of glutamate in blood plasma148 and higher glutamate
+Box 1 | Comparison with other psychiatric conditions
+Although much progress has been made in characterizing differences in sensory processing in autism, less is known
+about which of these differences are unique to autism or are seen in other neurodevelopmental conditions. This point is
+crucial for the early identification and translational potential of sensory behavioural assays. Survey-based studies have
+detected higher rates of sensory abnormalities in autism compared with other developmental disabilities, such as Down
+syndrome219. However, these questionnaire-based observations can only measure the magnitude of sensory sensitivities
+in a condition, rather than the characteristics of sensory processing. Below, we review key empirical findings that
+highlight similarities and differences in sensory function between autism and other psychiatric conditions. This
+evidence of patterns of sensory-processing differences in Rett syndrome, schizophrenia and dyslexia that are distinct
+from those in autism lends support to the notion that specific deficits in autistic sensory behaviour may indeed be able
+to serve as selective, objective markers of autism.
+Rett syndrome
+Until the recent revision of the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-V)12, Rett
+syndrome (RTT) was included under the diagnostic umbrella of the autism spectrum, as individuals with RTT have many
+phenotypic similarities to individuals on the autism spectrum. However, the sensory profile of individuals with RTT is
+distinct from that of individuals with autism. Notably, individuals with RTT exhibit differences to control individuals even
+in basic visual acuity paradigms171,220, whereas similarly basic measures of low-level visual function (including visual
+acuity, contrast sensitivity and flicker detection) are typical in individuals with autism42.
+Schizophrenia
+Given the evidence for genetic overlap between schizophrenia and autism221, common sensory paradigms have been
+used to investigate these conditions. Importantly, such paradigms have revealed distinct patterns of sensory behaviour
+differences in autism and schizophrenia. For example, whereas neural responses evoked by sensory stimuli are more
+variable in autism100, individuals with schizophrenia show typical response variance and lower-amplitude evoked
+responses103. Second, although reduced surround suppression is consistently observed in schizophrenia in many
+perceptual tasks222–224, similar deficits are only seen in autism at low stimulus contrasts134. Last, whereas a robust
+reduction in perceptual suppression during binocular rivalry has been observed in autism127,132,133, the opposite finding
+— increased perceptual suppression — is reported in schizophrenia225. Together, these findings illustrate distinct
+profiles of alterations in sensory processing in people with autism and individuals with schizophrenia.
+Dyslexia
+Individuals with dyslexia, similar to individuals with autism, often demonstrate deficits in global-motion perception
+compared with controls226 and reduced activity in the primary motion area in neuroimaging studies227. However,
+evidence suggests that global-motion-processing deficits in dyslexia are secondary to reduced time spent reading,
+rather than being primary to the condition228: deficits are not observed when individuals with dyslexia are compared
+with reading-matched typical controls and are ameliorated by reading training229.
+676 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn
+receptor expression149 have been observed in individu‐ and to dampen sensitivity to activity from outside the
+Divisive normalization
+A canonical neural als with autism, although empirical links with autistic self‐excitatory system, therefore decreasing the rate at
+computation in which the symptoms have not yet been reported. Other neuro‐ which saccadic switching between targets can occur
+activity of a neuron is divided modulators, such as testosterone and oxytocin, modu‐ (leading to hypometria). A second model158 implicates
+by the total activity of
+late GABAergic signalling150–152 and are associated with reduced inhibition in a specific neural computation in
+neighbouring neurons to reflect
+autistic traits153–155. Future research is needed to establish autism. The authors propose that reducing the spatial
+context-dependent responses.
+the role of these, and other, molecules in modulating spread of inhibition during divisive normalization may
+Pre-pulse inhibition inhibitory signalling in regions of the autistic brain. recapitulate two behavioural results in the autism liter‐
+A sensory phenomenon in ature: reduced spatial suppression134 and sharper spatial
+which the behavioural
+Computational accounts processing112 (but see REF. 14).
+response to a strong sensory
+stimulus is dampened by a To date, most circuit‐level computational accounts Computational approaches draw together disparate
+weak preceding stimulus, of autism build on a seminal theory that proposed an findings under a unifying framework that, when informed
+probably through feedforward excitation‐dominant imbalance of neurotransmission by circuitry‐level models of neural function, may reveal
+inhibition.
+in the autistic brain156. On the basis of this theory, two generalizable principles of neural differences in autism.
+computational models that attempted to recapitulate However, a key limitation of such approaches is that they
+specific aspects of autistic sensory behaviour support the are developed post hoc to recapitulate select behavioural
+hypothesis of reduced inhibition relative to excitation in deficits and thus risk losing explanatory and predictive
+autistic visual circuitry157,158. power. We recommend that future computational studies
+In the first account, Vattikuti and Chow157 demon‐ of autistic behaviour be coupled with empirical tests of
+strate that an excitation‐dominant circuit could simulate their predictions in novel experimental paradigms.
+reports of less‐precise saccadic targeting (dysmetria) and Overall, converging evidence from neuroimaging,
+reduced saccadic velocity (hypometria)159–162 in autism. psychophysics and computational modelling supports
+The model predicts an increase in recurrent excitatory the long‐held hypothesis that altered GABAergic inhi‐
+activity in the autistic cortex. In turn, this increase is pre‐ bition may underpin visual symptoms in autism. Given
+dicted to reduce the spatial specificity of the neural pop‐ the pivotal roles of GABA in canonical cortical compu‐
+ulation code for a saccadic target (leading to dysmetria) tations125 and neurodevelopment126, future work will
+need to interrogate whether the neural changes to the
+circuitry in the visual system also characterize other
+Box 2 | Genetic animal models of autism regions of the autistic cortex.
+Genetically modified animals represent a powerful tool for discovering circuit-level
+alterations in autistic neurobiology. The contribution of genetics to autism is well Translational research
+established: autism heritability is as high as 54–88% for monozygotic twins, compared Two lines of research support the notion that investiga‐
+with 10–33% for dizygotic twins230,231, and many genetic risk factors for autism have tions into sensory behaviours might provide promising
+been identified through copy number variant, genetic-linkage and genome-wide translational tools for autism research (BOX 2; FIG. 3). First,
+association studies232,233. Notably, gene variants that confer high penetrance for autism
+de novo mutations associated with autism converge on
+occur in a small subset of the autism population — fewer than 2% of individuals with
+pathways that influence synaptic connectivity, signal‐
+the condition234,235 — suggesting that the genetic aetiology of autism is complex and
+ling and plasticity163 and therefore would be predicted
+polygenic. Nevertheless, diverse genetic mutations may have converging downstream
+effects on specific biological pathways236. Thus, studying neural development in to affect wide‐ranging neural processes such as sensory
+single-gene mutant animal models of autism may shed light on the aetiology of the perception that are not necessarily confined to the ‘social
+condition by identifying common neurobiological pathways affected by different brain’. Second, increasing evidence suggests that sensory
+autism-associated mutations, along with their contributions to autistic-like traits traits are present in common genetic models of autism.
+in animals. For example, mice with mutations in Mecp2, Gabrb3,
+Animal models of human psychiatric conditions are typically held to three standards
+Shank3 or Fmr1 (which encode methyl‐CpG‐binding
+of validity: construct validity (whereby the condition is caused by the same biological
+protein 2, GABA type A receptor (GABA R) subunit‐β3,
+alteration as in humans), face validity (the behaviour of the animal bears a strong A
+SH3 and multiple ankyrin repeat domains protein 3, and
+resemblance to human behaviour), and predictive validity (the responses to therapy are
+likely to translate into humans)237. Genetic models of autism are exemplars of the first of fragile X mental retardation protein 1, respectively) all
+these standards, construct validity, as they model a specific genetic mutation that is demonstrate tactile hypersensitivity, as measured in
+found in people with autism. pre-pulse inhibition paradigms124,164. These sensory traits are
+However, a major challenge for animal research is the lack of face and predictive specifically linked to the loss of GABA R‐mediated inhi‐
+validity. Behavioural symptoms in animals rarely present a compelling analogue to bition in both Mecp2‐mutant mice and Gabrb3‐mutant
+human experience, in part because most core features associated with autism in mice124, suggesting that disrupted GABAergic neuro‐
+humans manifest in social cognitive functions, such as theory of mind or language
+transmission is a common feature in multiple genetic
+comprehension, which are arguably human-specific. Behavioural assays in animal
+models of autism123,124,165,166 (but see also REF. 167).
+models of autism have traditionally focused on analogues for repetitive behaviours and
+Genetic animal models of autism have also been
+social anxiety, such as marble burying and sociability237 — traits that are not specifically
+related to autism but that also manifest in models of obsessive–compulsive disorder shown to exhibit deficits in multisensory perception.
+and social anxiety. Mice harbouring genetic mutations in Gad2 (also known
+Translatable behavioural assays in autism research would facilitate the discovery of as Gad65; encoding glutamate decarboxylase 2), Shank3
+generalizable principles about neural circuitry that can move from animals to humans. or Mecp2 show reduced electrophysiological signatures
+Measures of sensory behaviour represent promising avenues for such translational of multisensory integration, which are again specifi‐
+assays, given the conserved nature of neural computations involved in sensory
+cally linked to reduced GABAergic signalling in neu‐
+processing between animals and humans14.
+ral regions implicated in integrating cross‐modal input
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 677
+Theories Humans
+•Computational accounts of
+behavioural findings in humans
+(e.g. divisive normalization,
+Bayesian inference, lateral inhibition) Neurochemical assays
+(e.g. MRS)
+•Circuit-level accounts of
+alterations in animals (e.g. reduced PV+
+neuron- or GABAR-mediated inhibition)
+Behaviour
+(e.g. psychophysics and
+clinical observation)
+Animals
+•Genetic models
+(e.g. Shank3, Gabrb3 or
+Mecp2 knockout, or 16p11.2 deletion) Neuroimaging of activity
+(e.g. fMRI, EEG and MEG)
+•Environmental risk models
+(e.g. MIA model or VPA model)
+Figure 3 | Sensory symptoms as translational behavioural markers of autism. Given the well-characterized and
+evolutionarily conserved nature of sensory circuitry in the brain, perceptual symptoms represent a clear tool for
+translational research. Animal-level research can motivate the design of sensory paradigms in humans and,
+conversely,aid in delineating alterations in neural circuitry that produce behavioural traits in humans as well as
+downstream neural targets that merit investigation in humans. When animal-level research implicates a specific
+neurotransmitter pathway, human neuroimaging methods (magnetic resonance spectroscopy (MRS) or positron
+emission tomography (PET)) can probe the integrity of this pathway in humans and test whether it underpins behavioural
+differences. Computational and circuit-level theories of human and animal-level findings can help to uncover principles
+of neural function that might generalize across sensory paradigms, across sensory modalities and even to other domains
+of autistic traits. A crucial next step is to test whether genetic models of autism recapitulate the observed human-level
+behavioural differences using identical sensory paradigms. EEG, electroencephalography; fMRI, functional MRI;
+GABAR, GABA type A receptor; MIA, maternal immune activation; MEG, magnetoencephalography; PV+, parvalbuminA
+expressing; VPA, valproic acid.
+(including the insular cortex), and which can be rescued used in the animal literature, such as startle response
+by pharmacologically enhancing GABAergic signalling or pre‐pulse inhibition, show mixed results in people
+in early development76. These atypical electrophysio‐ with autism168–170. Thus, we suggest that a standardized
+logical and behavioural markers of sensory processing set of sensory paradigms that demonstrate clear psycho‐
+across multiple monogenic models of autism inde‐ physical differences in humans and that are suitable for
+pendently implicate reduced GABAergic inhibition in translation into animals would enable validation of
+the aetiology of these features. animal models of autism and further research into the
+Interestingly, one animal model study argues for a neuro biology of the condition.
+feedforward developmental role for sensory deficits in An elegant example of work that paves such a clear
+the broader autism phenotype. Specifically, targeted pre‐ translational path can be found in the Rett syndrome
+natal (but not adult) silencing of GABAergic inhibition (RTT) literature. Here, neural and behavioural sensory
+in peripheral somatosensory neurons, sparing the CNS, phenotypes established in animal and human models
+produced tactile sensitivities and social interaction defi‐ strongly correspond: Mecp2‐knockout mice and indi‐
+cits in mice124. Importantly, this finding suggests that sen‐ viduals with RTT both exhibit a reduction in the ampli‐
+sory symptoms in development alone may be sufficient to tude of visually evoked responses in V1 and reduced
+produce social deficits. Further work is needed to isolate spatial visual acuity165,171. Interestingly, in the case of
+the subcircuits by which this GABAergic deficit in soma‐ the Mecp2‐knockout mice, these differences stem from
+tosensory pathways led to these social‐p rocessing defi‐ a reduction in the activity of GABAergic parvalbumin‐
+cits, as well as the relevance of these findings to humans. expressing interneurons, which affects both excitatory
+Despite these parallel findings in human and animal and inhibitory responses165. Current candidate para‐
+studies, a lack of directly comparable behavioural para‐ digms and measures for translational autism research may
+digms currently limits the potential of studies of sensory include binocular rivalry127,132,133, multisensory percep‐
+behaviour to serve translational research (BOX 2). One tion69,70,73–78 and latency of auditory responses67,68 (FIG. 3).
+naive assumption in animal research is that sensory per‐
+ception in autism can be ubiquitously characterized as Linking with higher-order traits
+‘hypersensitive’ — a generalization that, as we have seen, The co‐occurrence of autistic differences in both low‐level
+does not capture the nuances of sensory behaviour in perceptual behaviour and high‐level social‐c ognitive pro‐
+people with autism. Standard tests of ‘hypersensitivity’ cessing is a central puzzle of autism research. One clue
+678 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn
+is that perceptual differences in individuals with autism Sensory-first accounts
+McGurk effect
+A perceptual illusion in which often predict the severity of higher‐order autistic tra Sensory‐first accounts, which are motivated in part by
+a sound (for example, of the its36,38,52,69,105,112,127,172–177 in the laboratory setting. Large‐ studies of sensory deprivation during child institutional‐
+syllable /ba/) paired with a scale studies also demonstrate covariance between ization182,183, hold that atypical sensory processing during
+visual signal (a mouth
+questionnaire‐based measures of sensory sensitivities early development causally stunts typical development
+pronouncing /ga/) produces
+and autistic traits in the general population11,177,178, in of social cognition, in a feedforward manner. After all,
+a third percept (voice and
+mouth /da/). both Western and Japanese cultures179. This correlation dynamic sensory information is the medium of social
+presents a strong argument for a relationship between communication: subtle fluctuations in the pitch of spo‐
+Pragmatics
+sensory and social‐cognitive processing in autism (BOX 3). ken language cue prosody, coordinated motions of the
+The ability to use the social
+Neurobiological accounts of how and why these lower‐ face communicate emotions and cues relevant to empa‐
+context of an utterance to
+inform and communicate and higher‐order symptoms might be related in autism are thy184, and the preparatory motions of a person’s body
+meaning. largely divided into two camps. ‘Sensory‐first’ accounts relative to other objects in the world communicate inten‐
+posit that social‐cognitive symptoms may be downstream tions and requests185. Thus, a child who struggles to inte‐
+effects of atypical sensory processing in early develop‐ grate dynamic sensory information may also struggle to
+ment, whereas ‘top‐down’ accounts posit that symptoms build social information into meaningful representations
+in sensation and social cognition might co‐arise from or, alternatively, may find social information confusing
+alterations in domain‐general mechanisms (such as atten‐ and therefore self‐select away from exposure or engage‐
+tion, decision‐making or causal inference) that affect both ment with social information186,187. As discussed above,
+levels of information processing in the brain. this hypothesis seems consistent with recent findings
+In this section, we discuss evidence for and against in animals124.
+these accounts. There are, of course, many theories of Elegant research on the relationship between multi‐
+autism that offer elegant accounts of one domain — but sensory binding deficits and language processing in
+not multiple domains — of autistic features11,41,180,181; how‐ autism supports such a feedforward causal link. The abil‐
+ever, here we focus only on theories that offer a unifying ity to perceptually bind sensory signals across auditory
+account of diverse domains of autistic behaviour. Finally, and visual senses is fundamental to language perception,
+we highlight a third approach, which we call the ‘canonical as it facilitates the integration of vocal and facial cues188.
+micro‐circuitry view’, that posits that disparate levels of As discussed above, individuals with autism often show
+autistic features share common neural mechanisms. reduced multisensory binding66, particularly for social
+stimuli (such as faces and voices)72,83. Furthermore,
+altered audiovisual binding thresholds in autism pre‐
+dict less‐robust integration of visual and auditory sig‐
+Box 3 | Time to give up on a unified account of autism?
+nals of spoken language in tests of the McGurk effect189 as
+Some have argued that it is time to give up on a centralized account of autistic traits well as a lower ability to accurately perceive speech in a
+and that perhaps the disparate categories of autistic symptoms each have noisy auditory environment84. These studies clearly illus‐
+independent genetic causes and neural origins238. This argument largely rests on
+trate how differences in basic sensory processing might
+studies of autistic personality traits in large normative twin samples (including more
+affect the development of higher‐order functions such as
+than 3,000 twin pairs), which suggest that the degree of parent-reported autistic-like
+language perception.
+trait severity in social, communicative and repetitive behaviours are only modestly
+genetically related in typically developing children239–241. Further, autistic-like trait Sensory‐first accounts have strong merits but also
+severity in typically developing children sometimes ‘peaks’ in single trait areas: it is shortcomings. First, among verbal individuals with
+estimated that 10% of children show autistic traits in only one symptom domain238. autism, differences in language processing compared
+By contrast, studies of individuals with autism suggest stronger genetic overlap with that in neurotypical controls particularly peak in
+between autistic symptom domains. One small twin sample of autistic individuals the domain of pragmatics190, but why sensory differences
+found that common genetic factors represent the primary drivers of both socialwould particularly affect this feature is not clear. Second,
+communication symptoms and repetitive behaviours, with high heritability242.
+the neural basis of theory of mind is comparable in blind
+Furthermore, if autistic symptom domains are indeed fractionable, it remains
+and sighted individuals, suggesting its development
+perplexing that autistic perceptual symptoms often strongly co-vary with
+social-cognitive symptoms both at the population level175–178,214 and in the does not depend on typical sensory experience191. Thus,
+laboratory36,38,52,105,112,127,172–174, as well as with clinical assessments of repetitive although sensory‐first views may account for difficulties
+behaviours20,243,244. in certain aspects of language development, it is difficult
+Resolving the question of whether autistic behavioural domains are indeed to explain top‐level autistic deficits in theory of mind
+fractionable will require overcoming three limitations of past studies. First, strong from cascading difficulties in building stable sensory
+phenotypic measures of autistic behaviour across symptom domains that can be
+representations.
+adapted for large-scale studies are needed to directly probe the relationship between
+symptom domains, rather than relying on measures of parental report, which show
+Top-down accounts
+only modest test–retest reliability240. Second, genotyping individuals with autism may
+Top‐down accounts posit that a centralized deficit in
+provide more clarity regarding genetic factors shared by different autistic symptom
+domains than twin studies afford245. Last, sensory behaviours should be assessed domain‐general cognitive processes (such as attention,
+in genetic studies of the autistic phenotype, as they are now included in the decision‐making or causal inference) underpins defi‐
+diagnostic criteria of autism and show clear experimental links to social and cits in both sensory and social‐cognitive processing
+communicative traits12. in autism. One instantiation of this theory is the ‘weak
+In the meantime, we suggest it may be premature to give up on the hypothesis central coherence’ hypothesis, which posits that autistic
+that symptoms of autism in different domains spring from common neurobiological
+neurobiology is characterized by a centralized pertur‐
+and genetic origins.
+bation of neural processes that aggregate information
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 679
+(sensory or cognitive) into coherent percepts or cogni‐ computational principle might account for different
+tions192. In this account, sensory signalling is presumed domains of autistic symptomatology. For example, can
+to be unaffected in the autistic brain; rather, a higher‐ weaker priors aptly describe autistic performance on
+order mechanism that integrates these representations sensory, pragmatic‐l anguage and social‐cognitive tasks?
+is altered. A neurobiological realization of such a theory How might we go about identifying altered neural
+would be, for example, deficits in association areas of motifs in autism? We suggest that this is a two‐part
+the brain, where multimodal sensory representations are endeavour that involves both human and animal model
+integrated with task demands. research. In human research, we might start by identify‐
+However, top‐down accounts such as the weak cen‐ ing behavioural paradigms in which similar differences
+tral coherence hypothesis are not immediately com‐ in autism can be observed across different domains of
+patible with the empirical findings of alterations in processing (for example, in perception, language and
+low‐level sensory cortex discussed above. It is particu‐ cognition) and that might therefore engage a common
+larly challenging to use top‐down accounts to explain neural motif. One example of such a task might be
+the neuroanatomical observations of altered mini‐ ambiguity resolution. In visual perception, individuals
+column architecture in not only the association cortices with autism are slower than controls to resolve low‐
+but also the primary auditory cortex of post‐mortem level perceptual ambiguity of two conflicting inputs
+autistic brains109. It is therefore unlikely that centralized presented to the two eyes (binocular rivalry)127,132,133.
+cognitive accounts will be able to provide a unifying fac‐ Similarly, in pragmatic language, when presented
+tor for autistic symptoms in sensory and higher‐order with sentences containing words that could have two
+cognition. meanings (for example, homographs such as ‘bow’ or
+‘bass’), children with autism struggle to resolve this
+Canonical micro-circuitry view ambiguity, failing to use the sentence context to inform
+We turn now to a third hypothesis, which we call the their pronunciation and often defaulting to the more
+canonical micro‐circuitry view. This view is largely common pronunciation204,205. Ambiguity resolution in
+inspired by genetic studies in autism that implicate both domains of representation — in visual perception
+changes in synaptic connectivity, signalling and plas‐ and in language — may plausibly rely on neural motifs
+ticity in the condition163. Such low‐level changes would consisting of reciprocal inhibitory competitive interac‐
+not necessarily be confined to particular cortical regions tions between neural populations that vie for perceptual
+(such as the ‘social brain’) but would be predicted to representation206,207.
+affect basic components of neural circuits throughout Such a motif may even be a neural substrate of
+the brain163. Given that many cortical regions share neural theory‐ of‐mind challenges in autism1: during theory‐
+motifs14,193 that participate in common canonical compu‐ of‐mind judgements, the child must co‐activate and
+tations, genetic disruption of neural motifs might affect flexibly alternate between two, sometimes conflicting,
+many regions of the brain and produce structurally sim‐ representations of the world — their own understand‐
+ilar behavioural traits in various perceptual and cognitive ing and another person’s — to navigate social interac‐
+domains194. tions. Interestingly, the ability to resolve ambiguity in
+In addition to divisive normalization (mentioned perception (during perceptual bistability), in language
+Neural motifs above), another candidate neural motif‐mediated com‐ (homo graph understanding) and in social cognition
+Stereotyped, local neural putation that has recently been implicated in autism (theory of mind) tends to develop at approximately the
+circuits that are found in is Bayesian perceptual inference. Bayesian inference has fourth year of life208,209. Furthermore, individual dif‐
+multiple regions of the brain
+been shown to be implemented in every neural domain, ferences in the onset of these abilities correlate across
+and participate in common
+canonical computations (such including sensory perception195, motor planning196, domains209,210, suggesting that ambiguity resolution
+as habituation, response language197, social cognition198 and proprioception199. across these processing domains may be linked. Notably,
+normalization or biased Individuals with autism have been posited to have per‐ in children with autism, individual differences in percep‐
+competition).
+ceptual representations in which bottom‐up sensory tual bistability predict theory‐of‐mind performance and
+input is weighted more than top‐down predictions181. ADOS scores127,132,209.
+Bayesian perceptual
+inference Other theories challenge this hypothesis, holding that Once a potential neural motif has been identified in
+A model of perception in which autistic perception could instead be characterized by humans, animal model research may help to identify spe‐
+prior knowledge about a imprecise sensory representations200, aberrant weight‐ cific disruptions in neural circuitry that underpin this
+stimulus is combined with
+ing of sensory prediction errors201 or aberrant updating motif (FIG. 3). When animal model research implicates a
+noisy, stimulus-evoked sensory
+signals to infer the percept and of priors202. Compellingly, one recent study shows a specific neurotransmitter pathway, human neuroimaging
+generate prediction errors. reduced reliance on implicitly learned priors when dis‐ studies using MRS or positron emission tomography can
+criminating sensory representations in a volatile envi‐ probe the integrity of this pathway in humans and test
+Ambiguity resolution
+ronment, an effect that is reflected in reduced measures whether it underpins behavioural differences. Finally, a
+The ability to impose meaning
+of surprise, as derived from pupil dilation, in individu‐ crucial step will be to test whether genetic animal models
+on ambiguous sensory
+information. Two or more als with autism203. Further empirical studies of autistic of autism recapitulate the observed human‐behavioural
+interpretations may be equally behaviour are needed to disentangle these hypotheses differences. Given the relative ease of translating sen‐
+viable (as in bistable visual and to specify the levels of cortical processing at which sory behavioural findings between humans and animal
+phenomena, such as in
+Bayesian inference might be altered in autism. However, models, further research into symptoms of autism in
+binocular rivalry) or can be
+disambiguated using the rubric of Bayesian inference presents the opportu‐ the sensory domain may lead to promising translational
+contextual information. nity to test whether systematic failures of a common opportunities.
+680 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn
+Looking forward even with simple tests of sensory processing. Given the
+This Review posits that sensory symptoms are core, genetic heterogeneity of the autistic population, one
+primary characteristics of the neurobiology of autism. promising contribution of sensory paradigms may be
+Specifically, sensory processing differences in autism are the ability to stratify the autistic population into more
+visible early in development211–213, as early as infancy16, and homogeneous subgroups of individuals who share com‐
+are predictive of diagnostic status later in childhood19,38,39. mon underlying neurobiological alterations, such as on
+They predict higher‐order deficits in social and cognitive the basis of sensory differences that are associated with
+function in adults178,214 and explain independent variance certain genetic polymorphisms216,217. Indeed, sensory
+in social and communication symptoms in diagnostic subtypes are often reported in children with autism in
+assessments215. Moreover, autism‐associated sensory clinical surveys218. Identifying and characterizing such
+symptoms reflect alterations in sensory‐dedicated neural subgroups in the laboratory setting will require the
+circuitry59,100, including neuro molecular and anatomical analysis of larger samples than are typically used. In
+changes in primary sensory regions of the brain64,109,127, the meantime, replications in independent samples of
+rather than secondary consequences of alterations in participants and a number of statistical practices must be
+higher‐order cognitive processes. These differences used to ensure meaningful between‐group comparisons,
+manifest in both humans and genetic animal models of including using nonparametric statistics when data vio‐
+autism, in which GABAergic signalling is often commonly late assumptions of normality, bootstrapping statistical
+affected64,76,123,124,127, holding promise for translational comparisons to minimize the effects of outliers, match‐
+biomarkers of the condition. ing groups on relevant psychophysical factors, and eye
+This conclusion marks a revolutionary shift in our tracking when retinal position is a relevant variable for
+conception of autism from its early diagnostic charac‐ task performance.
+terizations13 and calls into question modern ‘social brain’ Autism affects every domain of human experience:
+theories15, in which sensory deficits are hypothesized to from sensation and perception to motor behaviour,
+be epiphenomenal to core deficits in social processing. emotion, communication and cognition. A central
+Moving forward, neurobiological theories of autism challenge of autism research is to understand how
+must account for atypical processing in both social and these disparate domains might be related. We sug‐
+sensory domains. gest that research on sensory symptoms may be able
+One of the biggest challenges to formulating neuro‐ to help untangle this complexity, shedding light on
+biological theories of autism has been the persistent circuit‐level alterations in the brain that might affect
+difficulty of documenting robust, replicable differ‐ various domains of cortical processing in autism and
+ences between individuals with autism and controls, offering avenues for translational research.
+1. Baron-Cohen, S., Leslie, A. M. & Frith, U. Does the 13. Kanner, L. Autistic disturbances of affective contact. 23. Mikkelsen, M., Wodka, E. L., Mostofsky, S. H. &
+autistic child have a ‘theory of mind’? Cognition 21, Nerv. Child 2, 217–250 (1943). Puts, N. A. J. Autism spectrum disorder in the scope
+37–46 (1985). 14. Heeger, D. J., Behrmann, M. & Dinstein, I. Vision as of tactile processing. Dev. Cogn. Neurosci. http://dx.
+2. Baron-Cohen, S. & Wheelwright, S. The empathy a beachhead. Biol. Psychiatry 81, 832–837 (2016). doi.org/10.1016/j.dcn.2016.12.005 (2017).
+quotient: an investigation of adults with Asperger 15. Pelphrey, K. A., Shultz, S., Hudac, C. M. & Vander 24. Haesen, B., Boets, B. & Wagemans, J. A review of
+syndrome or high functioning autism, and normal sex Wyk, B. C. Research review: constraining behavioural and electrophysiological studies on
+differences. J. Autism Dev. Disord. 34, 163–175 heterogeneity: the social brain and its development in auditory processing and speech perception in autism
+(2004). autism spectrum disorder. J. Child Psychol. Psychiatry spectrum disorders. Res. Autism Spectr. Disord. 5,
+3. Tomchek, S. D. & Dunn, W. Sensory processing in 52, 631–644 (2011). 701–714 (2011).
+children with and without autism: a comparative study 16. Baranek, G. T. et al. Hyporesponsiveness to social and 25. Baum, S. H., Stevenson, R. A. & Wallace, M. T.
+using the Short Sensory Profile. Am. J. Occup. Ther. nonsocial sensory stimuli in children with autism, children Behavioral, perceptual, and neural alterations in
+61, 190–200 (2007). with developmental delays, and typically developing sensory and multisensory function in autism
+4. Tavassoli, T., Miller, L. J., Schoen, S. A., children. Dev. Psychopathol. 25, 307–320 (2013). spectrum disorder. Prog. Neurobiol. 134, 140–160
+Nielsen, D. M. & Baron-Cohen, S. Sensory over- 17. Estes, A. et al. Behavioral, cognitive, and adaptive (2015).
+responsivity in adults with autism spectrum development in infants with autism spectrum disorder 26. Stevenson, R. A. et al. Keeping time in the brain:
+conditions. Autism 18, 428–432 (2014). in the first 2 years of life. J. Neurodev. Disord. 7, 24 autism spectrum disorder and audiovisual temporal
+5. Tavassoli, T. & Baron-Cohen, S. Taste identification in (2015). processing. Autism Res. 9, 720–738 (2016).
+adults with autism spectrum conditions. J. Autism Dev. This longitudinal study of infants at risk of autism 27. Wallace, M. T. & Stevenson, R. A. The construct of the
+Disord. 42, 1419–1424 (2012). diagnoses shows that high-risk infants have higher multisensory temporal binding window and its
+6. Marco, E. J. et al. Children with autism show reduced levels of sensorimotor symptoms at 6 months of dysregulation in developmental disabilities.
+somatosensory response: an MEG study. Autism Res. age and that these symptoms predict subsequent Neuropsychologia 64, 105–123 (2014).
+5, 340–351 (2012). diagnostic status.. 28. Shah, A. & Frith, U. An islet of ability in autistic
+7. Puts, N. A. J., Wodka, E. L., Tommerdahl, M., 18. Brooks, R. & Meltzoff, A. N. The importance of eyes: children: a research note. J. Child Psychol. Psychiatry
+Mostofsky, S. H. & Edden, R. A. E. Impaired tactile how infants interpret adult looking behavior. Dev. 24, 613–620 (1983).
+processing in children with autism spectrum Psychol. 38, 958–966 (2002). 29. Happe, F., Briskman, J. & Frith, U. Exploring the
+disorder. J. Neurophysiol. 111, 1803–1811 19. Turner-Brown, L. M., Baranek, G. T., Reznick, J. S., cognitive phenotype of autism: weak ‘central
+(2014). Watson, L. R. & Crais, E. R. The First Year Inventory: coherence’ in parents and siblings of children with
+8. Bonnel, A. et al. Enhanced pitch sensitivity in a longitudinal follow-up of 12-month-old to 3-year-old autism. Experimental tests. I. J. Child Psychol.
+individuals with autism: a signal detection analysis. children. Autism 17, 527–540 (2013). Psychiatry 42, 309–316 (2001).
+J. Cogn. Neurosci. 15, 226–235 (2003). 20. Boyd, B. A. et al. Sensory features and repetitive 30. Baron-Cohen, S., Ashwin, E., Ashwin, C., Tavassoli, T.
+9. Galle, S., Courchesne, V., Mottron, L. & Frasnelli, J. behaviors in children with autism and developmental & Chakrabarti, B. Talent in autism: hyper-systemizing,
+Olfaction in the autism spectrum. Perception 42, delays. Autism Res. 3, 78–87 (2010). hyper-attention to detail and sensory hypersensitivity.
+341–355 (2013). 21. Donaldson, C. K., Stauder, J. E. A. & Donkers, F. C. L. Phil. Trans. R. Soc. Lond. B Biol. Sci. 364,
+10. Rozenkrantz, L. et al. A mechanistic link between Increased sensory processing atypicalities in parents 1377–1383 (2009).
+olfaction and autism spectrum disorder. Curr. Biol. 25, of multiplex ASD families versus typically developing 31. Plaisted, K., O’Riordan, M. & Baron-Cohen, S.
+1904–1910 (2015). and simplex ASD families. J. Autism Dev. Disord. 47, Enhanced visual search for a conjunctive target in
+11. Simmons, D. R. et al. Vision in autism spectrum 535–548 (2017). autism: a research note. J. Child Psychol. Psychiatry
+disorders. Vision Res. 49, 2705–2739 (2009). 22. Glod, M., Riby, D. M., Honey, E. & Rodgers, J. Sensory 39, 777–783 (1998).
+12. American Psychiatric Association. Diagnostic and atypicalities in dyads of children with autism spectrum This foundational study shows faster target
+Statistical Manual of Mental Disorders (DSM-5) 5th disorder (ASD) and their parents. Autism Res. 10, detection during conjunctive visual search in autism
+edn (American Psychiatric Association, 2013). 531–538 (2017). — a finding now widely replicated.
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 681
+32. Plaisted, K., O’Riordan, M. & Baron-Cohen, S. 55. Koldewyn, K., Whitney, D. & Rivera, S. M. 79. Siemann, J. K. et al. An autism-associated serotonin
+Enhanced discrimination of novel, highly similar The psychophysics of visual motion and global form transporter variant disrupts multisensory processing.
+stimuli by adults with autism during a perceptual processing in autism. Brain 133, 599–610 (2010). Transl Psychiatry 7, e1067 (2017).
+learning task. J. Child Psychol. Psychiatry 39, 56. Manning, C. et al. Enhanced integration of motion 80. Noel, J. P., De Niear, M. A., Stevenson, R., Alais, D. &
+765–775 (1998). information in children with autism. J. Neurosci. 35, Wallace, M. T. Atypical rapid audio-visual temporal
+33. O’Riordan, M. A., Plaisted, K. C., Driver, J. & Baron- 6979–6986 (2015). recalibration in autism spectrum disorders. Autism
+Cohen, S. Superior visual search in autism. J. Exp. 57. Chen, Y. et al. Enhanced local processing of dynamic Res. 10, 121–129 (2017).
+Psychol. Hum. Percept. Perform. 27, 719–730 visual information in autism: evidence from speed 81. Brandwein, A. B. et al. The development of
+(2001). discrimination. Neuropsychologia 50, 733–739 multisensory integration in high-functioning autism:
+34. Keehn, B., Brenner, L., Palmer, E., Lincoln, A. J. & (2012). high-density electrical mapping and psychophysical
+Müller, R.-A. Functional brain organization for visual 58. Robertson, C. E., Martin, A., Baker, C. I. & Baron- measures reveal impairments in the processing of
+search in ASD. J. Int. Neuropsychol. Soc. 14, Cohen, S. Atypical integration of motion signals in audiovisual inputs. Cereb. Cortex 23, 1329–1341
+990–1003 (2008). autism spectrum conditions. PLoS ONE 7, e48173 (2013).
+35. Baldassi, S. et al. Search superiority in autism within, (2012). 82. Stevenson, R. A. et al. Multisensory speech perception
+but not outside the crowding regime. Vision Res. 49, 59. Robertson, C. E. et al. Global motion perception in autism spectrum disorder: From phoneme to whole2151–2156 (2009). deficits in autism are reflected as early as primary word perception. Autism Res. 10, 1280–1290
+36. Joseph, R. M., Keehn, B., Connolly, C., Wolfe, J. M. & visual cortex. Brain 137, 2588–2599 (2014). (2017).
+Horowitz, T. S. Why is visual search superior in autism 60. Güçlü, B., Tanidir, C., Mukaddes, N. M. & Ünal, F. 83. Foxe, J. J. et al. Severe multisensory speech
+spectrum disorder? Dev. Sci. 12, 1083–1096 (2009). Tactile sensitivity of normal and autistic children. integration deficits in high-functioning school-aged
+37. Kéïta, L., Mottron, L. & Bertone, A. Far visual acuity is Somatosens. Mot. Res. 24, 21–33 (2007). children with autism spectrum disorder (ASD) and
+unremarkable in autism: do we need to focus on 61. O’Riordan, M. & Passetti, F. Discrimination in autism their resolution during early adolescence. Cereb.
+crowding? Autism Res. 3, 333–341 (2010). within different sensory modalities. J. Autism Dev. Cortex 25, 298–312 (2015).
+38. Gliga, T., Bedford, R., Charman, T. & Johnson, M. H. Disord. 36, 665–675 (2006). 84. Stevenson, R. A. et al. The cascading influence of
+Enhanced visual search in infancy predicts emerging 62. Blakemore, S. et al. Tactile sensitivity in Asperger multisensory processing on speech perception in
+autism symptoms. Curr. Biol. 25, 1727–1730 (2015). syndrome. Brain Cogn 61, 5–13 (2006). autism. Autism http://dx.doi.
+39. Kaldy, Z., Kraper, C., Carter, A. S. & Blaser, E. 63. Tavassoli, T. et al. Altered tactile processing in children org/10.1177/1362361317704413 (2017).
+Toddlers with autism spectrum disorder are more with autism spectrum disorder. Autism Res. 9, 85. Brock, J., Brown, C. C., Boucher, J. & Rippon, G.
+successful at visual search than typically developing 616–620 (2016). The temporal binding deficit hypothesis of autism.
+toddlers. Dev. Sci. 14, 980–988 (2011). 64. Puts, N. A. J. et al. Reduced GABA and altered Dev. Psychopathol. 14, 209–224 (2002).
+40. Wang, S. et al. Atypical visual saliency in autism somatosensory function in children with autism 86. Nakayama, K. & Silverman, G. H. Serial and parallel
+spectrum disorder quantified through model-based spectrum disorder. Autism Res. 10, 608–619 (2017). processing of visual feature conjunctions. Nature 320,
+eye tracking. Neuron 88, 604–616 (2015). 65. Khan, S. et al. Somatosensory cortex functional 264–265 (1986).
+This data-driven analysis of gaze patterns during connectivity abnormalities in autism show opposite 87. Churchland, A. K., Kiani, R. & Shadlen, M. N.
+natural scene-viewing in individuals with autism trends, depending on direction and spatial scale. Decision-making with multiple alternatives.
+shows that gaze patterns in autism are biased Brain 138, 1394–1409 (2015). Nat. Neurosci. 11, 693–702 (2008).
+towards scene regions that are salient in terms of 66. Kwakye, L. D., Foss-Feig, J. H., Cascio, C. J., 88. Magnotti, J. F., Ma, W. J. & Beauchamp, M. S. Causal
+low-level pixel features (such as contrast, colour Stone, W. L. & Wallace, M. T. Altered auditory and inference of asynchronous audiovisual speech. Front.
+and orientation). multisensory temporal processing in autism spectrum Psychol. 4, 798 (2013).
+41. Mottron, L., Dawson, M., Soulières, I., Hubert, B. & disorders. Front. Integr. Neurosci. 4, 129 (2011). 89. Shadlen, M. N. & Newsome, W. T. Motion perception:
+Burack, J. Enhanced perceptual functioning in autism: 67. Edgar, J. C. et al. Neuromagnetic oscillations predict seeing and deciding. Proc. Natl Acad. Sci. USA 93,
+an update, and eight principles of autistic perception. evoked-response latency delays and core language 628–633 (1996).
+J. Autism Dev. Disord. 36, 27–43 (2006). deficits in autism spectrum disorders. J. Autism Dev. 90. Mikami, A., Newsome, W. T. & Wurtz, R. H. Motion
+42. Tavassoli, T., Latham, K., Bach, M., Dakin, S. C. & Disord. 45, 395–405 (2013). selectivity in macaque visual cortex. I. Mechanisms of
+Baron-Cohen, S. Psychophysical measures of visual 68. Roberts, T. P. L. et al. MEG detection of delayed direction and speed selectivity in extrastriate area MT.
+acuity in autism spectrum conditions. Vision Res. 51, auditory evoked responses in autism spectrum J. Neurophysiol. 55, 1308–1327 (1986).
+1778–1780 (2011). disorders: towards an imaging biomarker for autism. 91. Snowden, R. J., Treue, S., Erickson, R. G. &
+43. de Jonge, M. V. et al. Visual information processing in Autism Res. 3, 8–18 (2010). Andersen, R. The response of area MT and V1
+high-functioning individuals with autism spectrum 69. Brandwein, A. B. et al. Neurophysiological indices of neurons to transparent motion. J. Neurosci. 11,
+disorders and their parents. Neuropsychology 21, atypical auditory processing and multisensory 2768–2785 (1991).
+65–73 (2007). integration are associated with symptom severity in 92. Zaidel, A., Goin-Kochel, R. P. & Angelaki, D. E. Self44. Koh, H. C., Milne, E. & Dobkins, K. Spatial contrast autism. J. Autism Dev. Disord. 45, 230–244 (2014). motion perception in autism is compromised by visual
+sensitivity in adolescents with autism spectrum 70. Roberts, T. P. L. et al. Auditory magnetic mismatch noise but integrated optimally across multiple senses.
+disorders. J. Autism Dev. Disord. 40, 978–987 (2010). field latency: a biomarker for language impairment in Proc. Natl Acad. Sci. USA 112, 6461–6466 (2015).
+45. Freyberg, J., Robertson, C. E. & Baron-Cohen, S. autism. Biol. Psychiatry 70, 263–269 (2011). 93. Manning, C., Charman, T. & Pellicano, E. Processing
+Typical magnitude and spatial extent of crowding in 71. Oram Cardy, J. E., Flagg, E. J., Roberts, W. & slow and fast motion in children with autism spectrum
+autism. J. Vis. 16, 17 (2016). Roberts, T. P. L. Auditory evoked fields predict conditions. Autism Res. 6, 531–541 (2013).
+46. Grubb, M. A. et al. Endogenous spatial attention: language ability and impairment in children. 94. Takarae, Y., Luna, B., Minshew, N. J. & Sweeney, J. A.
+evidence for intact functioning in adults with autism. Int. J. Psychophysiol. 68, 170–175 (2008). Visual motion processing and visual sensorimotor
+Autism Res. 6, 108–118 (2013). 72. Stevenson, R. A., Segers, M., Ferber, S., control in autism. 20, 113–122 (2014).
+47. Bertone, A., Mottron, L., Jelenic, P. & Faubert, J. Barense, M. D. & Wallace, M. T. The impact of 95. Peiker, I. et al. Stronger neural modulation by visual
+Enhanced and diminished visuo-spatial information multisensory integration deficits on speech perception motion intensity in autism spectrum disorders. PLoS
+processing in autism depends on stimulus complexity. in children with autism spectrum disorders. Front. ONE 10, 1–17 (2015).
+Brain 128, 2430–2441 (2005). Psychol. 5, 379 (2014). 96. Herrington, J. D. et al. The role of MT+/V5 during
+48. Pellicano, E., Gibson, L., Maybery, M., Durkin, K. & This is a recent review of evidence for robust multi- biological motion perception in Asperger Syndrome:
+Badcock, D. R. Abnormal global processing along the sensory-integration deficits in autism and their an fMRI study. Res. Autism Spectr. Disord. 1, 14–27
+dorsal visual pathway in autism: a possible mechanism implications for difficulties in language (2007).
+for weak visuospatial coherence? Neuropsychologia development. 97. Greimel, E. et al. The temporal dynamics of coherent
+43, 1044–1053 (2005). 73. Bebko, J. M., Weiss, J. A., Demark, J. L. & Gomez, P. motion processing in autism spectrum disorder:
+49. Kéïta, L., Guy, J., Berthiaume, C., Mottron, L. & Discrimination of temporal synchrony in intermodal evidence for a deficit in the dorsal pathway. Behav.
+Bertone, A. An early origin for detailed perception in events by children with autism and children with Brain Res. 251, 168–175 (2013).
+autism spectrum disorder: biased sensitivity for high- developmental disabilities without autism. J. Child 98. Koldewyn, K., Whitney, D. & Rivera, S. M. Neural
+spatial frequency information. Sci. Rep. 4, 5475 (2014). Psychol. Psychiatry 47, 88–98 (2006). correlates of coherent and biological motion perception
+50. Caplette, L., Wicker, B. & Gosselin, F. Atypical time 74. Stevenson, R. A. et al. Multisensory temporal in autism. Dev. Sci. 14, 1075–1088 (2011).
+course of object recognition in autism spectrum integration in autism spectrum disorders. J. Neurosci. 99. Milne, E. Increased intra-participant variability in
+disorder. Sci. Rep. 6, 35494 (2016). 34, 691–697 (2014). children with autistic spectrum disorders: evidence
+51. Van der Hallen, R. Evers, K., Brewaeys, K., 75. Stevenson, R. A. et al. Evidence for diminished from single-trial analysis of evoked EEG. Front.
+Van den Noortgate, W. & Wagemans, J. Global multisensory integration in autism spectrum Psychol. 2, 51 (2011).
+processing takes time: a meta-analysis on local–global disorders. J. Autism Dev. Disord. 44, 3161–3167 100. Dinstein, I. et al. Unreliable evoked responses in
+visual processing in ASD. Psychol. Bull. 141, (2014). autism. Neuron 75, 981–991 (2012).
+549–573 (2015). 76. Gogolla, N., Takesian, A. E., Feng, G., Fagiolini, M. & This key study shows that, although the magnitude
+52. Blake, R., Turner, L. M., Smoski, M. J., Pozdol, S. L. & Hensch, T. K. Sensory integration in mouse insular of evoked responses to sensory stimuli is typical in
+Stone, W. L. Visual recognition of biological motion is cortex reflects GABA circuit maturation. Neuron 83, autism, the signal-to-noise ratio of sensory
+impaired in children with autism. Psychol. Sci. 14, 894–905 (2014). responses is poor, owing to higher intra-subject
+151–157 (2003). 77. Jao Keehn, R. J. et al. Impaired downregulation of variance in the response amplitude in autism.
+53. Spencer, J. et al. Motion processing in autism: visual cortex during auditory processing is associated 101. Haigh, S. M., Minshew, N., Heeger, D. J., Dinstein, I.
+evidence for a dorsal stream deficiency. Neuroreport with autism symptomatology in children and & Behrmann, M. Over-responsiveness and greater
+11, 2765–2767 (2000). adolescents with autism spectrum disorder. Autism variability in roughness perception in autism. 9,
+54. Koh, H. C., Milne, E. & Dobkins, K. Contrast sensitivity Res. 10, 130–143 (2017). 393–402 (2016).
+for motion detection and direction discrimination in 78. Collignon, O. et al. Reduced multisensory facilitation 102. Butler, J. S., Molholm, S., Andrade, G. N. & Foxe, J. J.
+adolescents with autism spectrum disorders and their in persons with autism. Cortex 49, 1704–1710 An examination of the neural unreliability thesis of
+siblings. Neuropsychologia 48, 4046–4056 (2010). (2013). autism. Cereb. Cortex 27, 1–16 (2017).
+682 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn
+103. Haigh, S. M. et al. Differential sensory fMRI signatures 125. Turkheimer, F. E., Leech, R., Expert, P., Lord, L.-D. & 148. Zheng, Z. et al. Blood glutamate levels in autism
+in autism and schizophrenia: analysis of amplitude Vernon, A. C. The brain’s code and its canonical spectrum disorder: a systematic review and metaand trial-to-trial variability. Schizophr. Res. 175, computational motifs. From sensory cortex to the analysis. PLoS ONE 11, e0158688 (2016).
+12–19 (2016). default mode network, a multi-scale model of brain 149. Fatemi, S. H., Folsom, T. D., Kneeland, R. E. &
+104. Shen, W., McKeown, C. R., Demas, J. A. & Cline, H. T. function in health and disease. Neurosci. Biobehav. Liesch, S. B. Metabotropic glutamate receptor 5
+Inhibition to excitation ratio regulates visual system Rev. 55, 211–222 (2015). upregulation in children with autism is associated with
+responses and behavior in vivo. J. Neurophysiol. 106, 126. Hensch, T. K. Critical period plasticity in local cortical underexpression of both fragile X mental retardation
+2285–2302 (2011). circuits. Nat. Rev. Neurosci. 6, 877–888 (2005). protein and GABA receptor beta 3 in adults with
+105. Schwarzkopf, D. S. et al. Larger extrastriate 127. Robertson, C. E., Ratai, E. M. & Kanwisher, N. autism. Anat. Rec. (Hoboken) 294, 1635–1645
+population receptive fields in autism spectrum Reduced GABAergic action in the autistic brain. (2011).
+disorders. J. Neurosci. 34, 2713–2724 (2014). Curr. Biol. 26, 80–85 (2016). 150. Zhang, L. et al. The expression of GABA receptor α2
+106. Baron-Cohen, S. et al. Is synaesthesia more common This recent study links a replicated autistic visual subunit is upregulated by testosterone in rat cerebral
+in autism? Mol. Autism 4, 40 (2013). deficit in binocular rivalry to disrupted GABAergic, cortex. Neurosci. Lett. 265, 25–28 (1999).
+107. Kastner, S., De Weerd, P., Desimone, R. & but preserved glutamatergic, action in the autistic 151. Harden, S. W. & Frazier, C. J. Oxytocin depolarizes
+Ungerleider, L. Mechanisms of directed attention in visual cortex. fast-spiking hilar interneurons and induces GABA
+the human extrastriate cortex as revealed by 128. Laing, C. R. & Chow, C. C. A spiking neuron model for release onto mossy cells of the rat dentate gyrus.
+functional MRI. Science 282, 108–111 (1998). binocular rivalry. J. Comput. Neurosci. 12, 39–53 Hippocampus 26, 1124–1139 (2016).
+108. Silver, M. A., Ress, D. & Heeger, D. J. Neural (2002). 152. Owen, S. F. et al. Oxytocin enhances hippocampal
+correlates of sustained spatial attention in human 129. Seely, J. & Chow, C. C. Role of mutual inhibition in spike transmission by modulating fast-spiking
+early visual cortex. J. Neurophysiol. 97, 229–237 binocular rivalry. 106, 2136–2150 (2012). interneurons. Nature 500, 458–462 (2013).
+(2007). 130. Said, C. P. & Heeger, D. J. A model of binocular rivalry 153. Baron-Cohen, S. et al. Why are autism spectrum
+109. Mckavanagh, R., Buckley, E. & Chance, S. A. Wider and cross-orientation suppression. PLoS Comput. Biol. conditions more prevalent in males? PLoS Biol. 9,
+minicolumns in autism: a neural basis for altered 9, e1002991 (2013). e1001081 (2011).
+processing? Brain 138, 2034–2045 (2015). 131. Van Loon, A. M. et al. GABA shapes the dynamics of 154. Baron-Cohen, S. et al. Elevated fetal steroidogenic
+This recent, large post-mortem study observed bistable perception. Curr. Biol. 23, 823–827 (2013). activity in autism. Mol. Psychiatry 20, 369–376
+wider minicolumns in the brains of individuals; this 132. Robertson, C. E., Kravitz, D. J., Freyberg, J., Baron- (2015).
+alteration to a basic building block of neural Cohen, S. & Baker, C. I. Slower rate of binocular 155. Gordon, I. et al. Oxytocin enhances brain function in
+architecture affects both primary sensory cortex rivalry in autism. J. Neurosci. 33, 16983–16991 children with autism. Proc. Natl Acad. Sci. USA 110,
+(A1) and higher-order association areas. (2013). 20953–20958 (2013).
+110. Casanova, M. F. et al. Minicolumnar abnormalities 133. Freyberg, J., Robertson, C. E. & Baron-Cohen, S. 156. Rubenstein, J. L. R. & Merzenich, M. M. Model of
+in autism. Acta Neuropathol. 112, 287–303 Reduced perceptual exclusivity during object and autism: increased ratio of excitation/inhibition in key
+(2006). grating rivalry in autism. J. Vis. 15, 11 (2015). neural systems. Brain 2, 255–267 (2003).
+111. Ronconi, L., Gori, S., Ruffino, M., Molteni, M. & 134. Foss-Feig, J. H., Tadin, D., Schauder, K. B. & 157. Vattikuti, S. & Chow, C. A computational model for
+Facoetti, A. Zoom-out attentional impairment in Cascio, C. J. A substantial and unexpected cerebral cortical dysfunction in autism spectrum
+children with autism spectrum disorder. Cortex 49, enhancement of motion perception in autism. disorders. Biol. Psychiatry 67, 672–678 (2010).
+1025–1033 (2013). J. Neurosci. 33, 8243–8249 (2013). 158. Rosenberg, A., Patterson, J. S. & Angelaki, D. E. A
+112. Robertson, C. E., Kravitz, D. J., Freyberg, J., Baron- 135. Sysoeva, O. V., Galuta, I. A., Davletshina, M. S., computational perspective on autism. Proc. Natl
+Cohen, S. & Baker, C. I. Tunnel vision: sharper Orekhova, E. V. & Stroganova, T. A. Abnormal size- Acad. Sci. USA 112, 9158–9165 (2015).
+gradient of spatial attention in autism. J. Neurosci. dependent modulation of motion perception in 159. Rosenhall, U., Johansson, E. & Gillberg, C.
+33, 6776–6781 (2013). children with autism spectrum disorder (ASD). Front. Oculomotor findings in autistic children. J. Laryngol.
+113. Koldewyn, K., Weigelt, S., Kanwisher, N. & Jiang, Y. Neurosci. 11, 164 (2017). Otol. 102, 435–439 (1988).
+Multiple object tracking in autism spectrum disorders. 136. Haigh, S. M., Heeger, D. J., Dinstein, I., Minshew, N. & 160. Takarae, Y., Minshew, N. J., Luna, B., Krisky, C. M. &
+J. Autism Dev. Disord. 43, 1394–1405 (2013). Behrmann, M. Cortical variability in the sensory- Sweeney, J. A. Pursuit eye movement deficits in
+114. Grubb, M. A. et al. Exogenous spatial attention: evoked response in autism. J. Autism Dev. Disord. 45, autism. Brain 127, 2584–2594 (2004).
+evidence for intact functioning in adults with autism 1176–1190 (2014). 161. Takarae, Y., Minshew, N. J., Luna, B. & Sweeney, J. A.
+spectrum disorder. J. Vis. 13, 9 (2013). 137. Schauder, K. B., Park, W. J., Tadin, D. & Bennetto, L. Oculomotor abnormalities parallel cerebellar
+115. Canitano, R. Epilepsy in autism spectrum disorders. Larger receptive field size as a mechanism underlying histopathology in autism. J. Neurol. Neurosurg.
+Eur. Child Adolesc. Psychiatry 16, 61–66 (2007). atypical motion perception in autism spectrum Psychiatry 75, 1359–1361 (2004).
+116. Sanders, S. J. et al. Multiple recurrent de novo CNVs, disorder. Clin. Psychol. Sci. http://dx.doi. 162. Luna, B., Doll, S. K., Hegedus, S. J., Minshew, N. J. &
+including duplications of the 7q11.23 Williams org/10.1177/2167702617707733 (2017). Sweeney, J. A. Maturation of executive function in
+syndrome region, are strongly associated with autism. 138. Thiele, A., Herrero, J. L., Distler, C. & Hoffmann, K. P. autism. Biol. Psychiatry 61, 474–481 (2007).
+Neuron 70, 863–885 (2011). Contribution of cholinergic and GABAergic 163. De Rubeis, S. et al. Synaptic, transcriptional and
+117. Griswold, A. J. et al. Evaluation of copy number mechanisms to direction tuning, discriminability, chromatin genes disrupted in autism. Nature 515,
+variations reveals novel candidate genes in autism response reliability, and neuronal rate correlations in 209–215 (2014).
+spectrum disorder-associated pathways. Hum. Mol. macaque middle temporal area. J. Neurosci. 32, 164. DeLorey, T. M. et al. Somatosensory and sensorimotor
+Genet. 21, 3513–3523 (2012). 16602–16615 (2012). consequences associated with the heterozygous
+118. Shao, Y. et al. Fine mapping of autistic disorder to 139. Lund, J. S., Wu, Q., Hadingham, P. T. & Levitt, J. B. disruption of the autism candidate gene, Gabrb3.
+chromosome 15q11-q13 by use of phenotypic Cells and circuits contributing to functional properties Behav. Brain Res. 216, 36–45 (2011).
+subtypes. Am. J. Hum. Genet. 72, 539–548 (2003). in area V1 of macaque monkey cerebral cortex: bases 165. Banerjee, A. et al. Jointly reduced inhibition and
+119. Ma, D. Q. et al. Identification of significant association for neuroanatomically realistic models. J. Anat. 187, excitation underlies circuit-wide changes in cortical
+and gene-gene interaction of GABA receptor subunit 563–581 (1995). processing in Rett syndrome. Proc. Natl Acad. Sci.
+genes in autism. Am. J. Hum. Genet. 77, 377–388 140. Yip, J., Soghomonian, J. J. & Blatt, G. J. Decreased USA 113, E7287–E7296 (2016).
+(2005). GAD67 mRNA levels in cerebellar Purkinje cells in 166. Selimbeyoglu, A. et al. Modulation of prefrontal cortex
+120. Chen, C. H. et al. Genetic analysis of GABRB3 as a autism: pathophysiological implications. Acta excitation/inhibition balance rescues social behavior in
+candidate gene of autism spectrum disorders. Mol. Neuropathol. 113, 559–568 (2007). CNTNAP2-deficient mice. Sci. Transl Med. 9,
+Autism 5, 36 (2014). 141. Blatt, G. J. et al. Density and distribution of eaah6733 (2017).
+121. Piton, A. et al. Analysis of the effects of rare variants hippocampal neurotransmitter receptors in autism: an 167. Tabuchi, K. et al. A neuroligin-3 mutation implicated in
+on splicing identifies alterations in GABA receptor autoradiographic study. J. Autism Dev. Disord. 31, autism increases inhibitory synaptic transmission in
+genes in autism spectrum disorder individuals. Eur. 537–543 (2001). mice. Science 318, 71–76 (2007).
+J. Hum. Genet. 21, 749–756 (2013). 142. Fatemi, S. H., Folsom, T. D., Reutiman, T. J. & 168. McAlonan, G. M. et al. Brain anatomy and
+122. Fatemi, S. H., Reutiman, T. J., Folsom, T. D. & Thuras, P. D. Expression of GABA receptors is altered sensorimotor gating in Asperger’s syndrome. Brain
+B
+Thuras, P. D. GABA receptor downregulation in brains in brains of subjects with autism. Cerebellum 8, 125, 1594–1606 (2002).
+of subjects with autism. J. Autism Dev. Disord. 39, 64–69 (2009). 169. Madsen, G. F., Bilenberg, N., Cantio, C. & Oranje, B.
+223–230 (2009). 143. Collins, A. L. et al. Investigation of autism and GABA Increased prepulse inhibition and sensitization of the
+123. Gogolla, N. et al. Common circuit defect of excitatory– receptor subunit genes in multiple ethnic groups. startle reflex in autistic children. Autism Res. 7,
+inhibitory balance in mouse models of autism. Neurogenetics 7, 167–174 (2006). 94–103 (2014).
+J. Neurodev. Disord. 1, 172–181 (2009). 144. Menold, M. M. et al. Association analysis of 170. Kohl, S. et al. Prepulse inhibition of the acoustic
+This study provides insights into common chromosome 15 GABA receptor subunit genes in startle reflex in high functioning autism. PLoS ONE 9,
+circuit-level differences observed in multiple mouse autistic disorder. J. Neurogenet. 15, 245–259 e92372 (2014).
+models of autism with distinct genetic origins, by (2001). 171. LeBlanc, J. J. et al. Visual evoked potentials detect
+reporting a reduction in parvalbumin-expressing 145. Ben-Ari, Y. Is birth a critical period in the pathogenesis cortical processing deficits in Rett syndrome.
+inhibitory neurons across parietal and occipital of autism spectrum disorders? Nat. Rev. Neurosci. 16, Ann. Neurol. 78, 775–786 (2015).
+cortex. 498–505 (2015). 172. Sutherland, A. & Crewther, D. P. Magnocellular
+124. Orefice, L. L. et al. Peripheral mechanosensory 146. Dorrn, A. L., Yuan, K., Barker, A. J., Schreiner, C. E. & visual evoked potential delay with high autism
+neuron dysfunction underlies tactile and behavioral Froemke, R. C. Developmental sensory experience spectrum quotient yields a neural mechanism for
+deficits in mouse models of ASDs. Cell 166, 299–313 balances cortical excitation and inhibition. Nature altered perception. Brain 133, 2089–2097
+(2016). 465, 932–936 (2010). (2010).
+This new study demonstrates that several mouse 147. Shibata, K. et al. Overlearning hyperstabilizes a skill 173. Flevaris, A. V. & Murray, S. O. Orientation-specific
+models of autism exhibit tactile hypersensitivities, by rapidly making neurochemical processing surround suppression in the primary visual cortex
+which arise from disruptions to GABAR-mediated inhibitory-dominant. Nat. Neurosci. 20, 470–475 varies as a function of autistic tendency. Front. Hum.
+inhibition. (2017). Neurosci. 8, 1–9 (2015).
+NATURE REVIEWS | NEUROSCIENCE VOLUME 18 | NOVEMBER 2017 | 683
+174. Keehn, B. & Joseph, R. M. Exploring what’s missing: 203. Lawson, R. P., Mathys, C. & Rees, G. Adults with 227. Eden, G. F. et al. Abnormal processing of visual motion
+what do target absent trials reveal about autism autism overestimate the volatility of the sensory in dyslexia revealed by functional brain imaging.
+search superiority? J. Autism Dev. Disord. 46, environment. 2017, 4–6 (2017). Nature 382, 66–69 (1996).
+1686–1698 (2016). 204. Frith, U. & Snowling, M. Reading for meaning and 228. Goswami, U. Sensory theories of developmental
+175. Mayer, J. L. The relationship between autistic traits reading for sound in autistic and dyslexic children. dyslexia: three challenges for research. Nat. Rev.
+and atypical sensory functioning in neurotypical and Br. J. Dev. Psychol. 1, 329–342 (1983). Neurosci. 16, 43–54 (2015).
+ASD adults: a spectrum approach. J. Autism Dev. 205. D’Souza, D., Booth, R., Connolly, M., Happé, F. & 229. Olulade, O. A., Napoliello, E. M. & Eden, G. F.
+Disord. 47, 1–12 (2016). Karmiloff-Smith, A. Rethinking the concepts of ‘local Abnormal visual motion processing is not a cause of
+176. Takayama, Y. et al. Standardization of the Japanese or global processors’: evidence from Williams dyslexia. Neuron 79, 180–190 (2013).
+version of the Glasgow Sensory Questionnaire (GSQ). syndrome, Down syndrome, and Autism Spectrum 230. Sandin, S. et al. The familial risk of autism. JAMA 311,
+Res. Autism Spectr. Disord. 8, 347–353 (2014). Disorders. Dev. Sci. 19, 452–468 (2016). 1770 (2014).
+177. Horder, J., Wilson, C. E., Mendez, M. A. & 206. Rayomnd, W. & Gibbs, Jr. A new look at literal 231. Hallmayer, J. et al. Genetic heritability and shared
+Murphy, D. G. Autistic traits and abnormal sensory meaning in understanding what is said and implicated. environmental factors among twin pairs with
+experiences in adults. J. Autism Dev. Disord. 44, J. Pragmat. 34, 457–486 (2002). autism. Arch. Gen. Psychiatry 68, 1095
+1461–1469 (2013). 207. Desimone, R. & Duncan, J. Neural mechanisms of (2011).
+178. Tavassoli, T., Hoekstra, R. A. & Baron-Cohen, S. The selective visual attention. Annu. Rev. Neurosci. 18, 232. Ronemus, M., Iossifov, I., Levy, D. & Wigler, M. The
+Sensory Perception Quotient (SPQ): development and 193–222 (1995). role of de novo mutations in the genetics of autism
+validation of a new sensory questionnaire for adults 208. Gopnik, A. & Rosati, A. Duck or rabbit? Reversing spectrum disorders. Nat. Rev. Genet. 15, 133–141
+with and without autism. Mol. Autism 5, 29 (2014). ambiguous figures and understanding ambiguous (2014).
+179. Ujiie, Y. & Wakabayashi, A. Psychometric properties representations. Dev. Sci. 4, 175–183 (2001). 233. Chen, J. A., Peñagarikano, O., Belgard, T. G.,
+and overlap of the GSQ and AQ among Japanese 209. Sobel, D. M., Capps, L. M., Gopnik, A., Capps, L. M. & Swarup, V. & Geschwind, D. H. The emerging picture
+university students. Int. J. Psychol. Stud. 7, 195–205 Gopnik, A. Ambiguous figure perception and theory of of autism spectrum disorder: genetics and
+(2015). mind understanding in children with autistic spectrum pathology. Annu. Rev. Pathol. 10, 111–144
+180. Mottron, L. & Burack, J. A. in The Development of disorders. Br. J. Dev. Psychol. 23, 159–174 (2005). (2015).
+Autism Perspectives from Theory and Research (eds 210. Doherty, M. J. & Wimmer, M. C. Children’s 234. Moessner, R. et al. Contribution of SHANK3 mutations
+Burack, J. A., Charman, T., Yirmiya, N. & Zelazo, P. R.) understanding of ambiguous figures: which cognitive to autism spectrum disorder. Am. J. Hum. Genet. 81,
+131–148 (Erlbaum, 2001). developments are necessary to experience reversal? 1289–1297 (2007).
+181. Pellicano, E. & Burr, D. When the world becomes ‘too Cogn. Dev. 20, 407–421 (2005). 235. Yi, F. et al. Autism-associated SHANK3
+real’: a Bayesian explanation of autistic perception. 211. Rogers, S. J., Hepburn, S. & Wehner, E. Parent reports haploinsufficiency causes I channelopathy in human
+h
+Trends Cogn. Sci. 16, 504–510 (2012). of sensory symptoms in toddlers with autism and neurons. Science 352, aaf2669 (2016).
+182. Cermak, S. A. & Daunhauer, L. A. Sensory processing those with other developmental disorders. J. Autism 236. Bourgeron, T. From the genetic architecture to
+in the postinstitutionalized child. Am. J. Occup. Ther. Dev. Disord. 33, 631–642 (2003). synaptic plasticity in autism spectrum disorder.
+51, 500–507 (1997). 212. Kern, J. K. et al. The pattern of sensory processing Nat. Rev. Neurosci. 16, 551–563 (2015).
+183. Nelson, C. A. A. Neurobiological perspective on early abnormalities in autism. Autism Int. J. Res. Pract. 10, 237. Silverman, J. L., Yang, M., Lord, C. & Crawley, J. N.
+human deprivation. Child Dev. Perspect. 1, 13–18 480–494 (2006). Behavioural phenotyping assays for mouse models
+(2007). 213. Baranek, G. T. Autism during infancy: a retrospective of autism. Nat. Rev. Neurosci. 11, 490–502
+184. Bassili, J. N. Facial motion in the perception of faces video analysis of sensory-motor and social behaviors (2010).
+and of emotional expression. J. Exp. Psychol. Hum. at 9–12 months of age. J. Autism Dev. Disord. 29, 238. Happé, F., Ronald, A. & Plomin, R. Time to give up on
+Percept. Perform. 4, 373–379 (1978). 213–224 (1999). a single explanation for autism. Nat. Neurosci. 9,
+185. Crane, E. & Gross, M. in Affective Computing and 214. Robertson, A. E. & Simmons, D. R. Sensory 1218–1220 (2006).
+Intelligent Interaction (eds Paiva, A. C. P., Prada, R. & sensitivities in autism spectrum disorders: 239. Ronald, A., Happé, F. & Plomin, R. The genetic
+Picard, R. W.) 95–101 (Springer Berlin Heidelberg, a qualitative analysis [Abstract]. International Meeting relationship between individual differences in social
+2007). for Autism Research (2010). and nonsocial behaviours characteristic of autism. 5,
+186. Markram, H., Rinaldi, T. & Markram, K. The intense This large-scale survey, now twice replicated, shows 444–458 (2005).
+world syndrome — an alternative hypothesis for that trait measures of sensory sensitivities and 240. Ronald, A. et al. Genetic heterogeneity between the
+autism. Front. Neurosci. 1, 77–96 (2007). social interaction difficulties co-vary in the general three components of the autism spectrum: a twin
+187. Brock, M. E. et al. Temperament and sensory features population. study. J. Am. Acad. Child Adolesc. Psychiatry 45,
+of children with autism. J. Autism Dev. Disord. 42, 215. Frazier, T. W. et al. Validation of proposed DSM-5 691–699 (2006).
+2271–2284 (2012). criteria for autism spectrum disorder. J. Am. Acad. 241. Robinson, E. B. et al. A multivariate twin study of
+188. Kuhl, P. K. & Meltzoff, A. N. The bimodal perception of Child Adolesc. Psychiatry 51, 28–40.e3 (2012). autistic traits in 12-year-olds: testing the fractionable
+speech in infancy. Science 218, 1138–1141 (1982). 216. Goodbourn, P. T. et al. Variants in the 1q21 risk region autism triad hypothesis. Behav. Genet. 42, 245–255
+189. McGurk, H. & MacDonald, J. Hearing lips and seeing are associated with a visual endophenotype of autism (2012).
+voices. Nature 264, 746–748 (1976). and schizophrenia. Genes Brain Behav. 13, 144–151 242. Frazier, T. W. et al. A twin study of heritable and
+190. Tager-Flusberg, H. On the nature of linguistic (2014). shared environmental contributions to autism.
+functioning in early infantile autism. J. Autism Dev. 217. Goodbourn, P. T. et al. Cortical patterning genes are J. Autism Dev. Disord. 44, 2013–2025 (2014).
+Disord. 11, 45–56 (1981). associated with individual differences in visual 243. Lidstone, J. et al. Relations among restricted and
+191. Bedny, M., Pascual-Leone, A. & Saxe, R. R. Growing orientation perception. Invest. Ophthalmol. Vis. Sci. repetitive behaviors, anxiety and sensory
+up blind does not change the neural bases of Theory 55, 6396 (2014). features in children with autism spectrum
+of Mind. Proc. Natl Acad. Sci. USA 106, 218. Ausderau, K. K. et al. Sensory subtypes in children disorders. Res. Autism Spectr. Disord. 8, 82–92
+11312–11317 (2009). with autism spectrum disorder: latent profile (2014).
+192. Happé, F. & Frith, U. The weak coherence account: transition analysis using a national survey of sensory 244. Boyd, B. A., McBee, M., Holtzclaw, T., Baranek, G. T.
+detail-focused cognitive style in autism spectrum features. J. Child Psychol. Psychiatry. 55, 935–944 & Bodfish, J. W. Relationships among repetitive
+disorders. J. Autism Dev. Disord. 36, 5–25 (2006). (2014). behaviors, sensory features, and executive
+193. Mountcastle, V. B. The columnar organization of the 219. Rogers, S. J. & Ozonoff, S. Annotation: what do we functions in high functioning autism. Res. Autism
+neocortex. Brain 120, 701–722 (1997). know about sensory dysfunction in autism? A critical Spectr. Disord. 3, 959–966 (2009).
+194. Reynolds, J. H. & Heeger, D. J. The normalization review of the empirical evidence. J. Child Psychol. 245. Lynch, M. & Walsh, B. Genetics and analysis of
+model of attention. Neuron 61, 168–185 (2009). Psychiatry. 46, 1255–1268 (2005). quantitative traits (Sinauer, 1998).
+195. Lee, T. S. & Mumford, D. Hierarchical Bayesian 220. Tetzchner, S. et al. Vision, cognition, and
+inference in the visual cortex. J. Opt. Soc. Am. A Opt. developmental characteristics of girls and women with Acknowledgements
+Image Sci. Vis. 20, 1434–1448 (2017). Rett syndrome. Dev. Med. Child Neurol. 38, 212–225 The authors thank M. Cohen, A. Spiegel, G. Choi,
+196. Shipp, S., Adams, R. A. & Friston, K. J. Reflections on (1996). N. Kanwisher, A. J. Haskins, and M. Sur for comments on
+agranular architecture: predictive coding in the motor 221. Lee, S. H. et al. Genetic relationship between five sections of this manuscript and helpful discussion.
+cortex. Trends Neurosci. 36, 706–716 (2013). psychiatric disorders estimated from genome-wide
+197. Frank, M. C. & Goodman, N. D. Predicting pragmatic SNPs. Nat. Genet. 45, 984–994 (2013). Author contributions
+reasoning in language games. Science 336, 998 222. Tibber, M. S. et al. Visual surround suppression in C.E.R. researched the article. C.E.R. and S.B.-C. equally con(2012). schizophrenia. Front. Psychol. 4, 88 (2013). tributed to discussions of the content, writing the article and
+198. Koster-Hale, J. & Saxe, R. Theory of Mind: a neural 223. Yoon, J. H. et al. Diminished orientation-specific to review and/or editing of the manuscript before
+prediction problem. Neuron 79, 836–848 (2013). surround suppression of visual processing in submission.
+199. Barrett, L. F. & Simmons, W. K. Interoceptive schizophrenia. 35, 1078–1084 (2009).
+predictions in the brain. Nat. Rev. Neurosci. 16, 224. Tadin, D. et al. Weakened center-surround interactions Competing interests statement
+419–429 (2015). in visual motion processing in schizophrenia. The authors declare no competing interests.
+200. Brock, J. Alternative Bayesian accounts of autistic J. Neurosci. 26, 11403–11412 (2006).
+perception: comment on Pellicano and Burr. Trends 225. Stanley, J., Park, S., Blake, R. & Carter, O. Binocular Publisher’s note
+Cogn. Sci. 16, 573–574 (2012). rivalry dynamics and mixed percept in schizophrenia. Springer Nature remains neutral with regard to jurisdictional
+201. Van de Cruys, S., Van der Hallen, R. & Wagemans, J. Front. Hum. Neurosci. http://dx.doi.org/10.3389/conf. claims in published maps and institutional affiliations.
+Disentangling signal and noise in autism spectrum fnhum.2015.217.00325 (2015).
+disorder. Brain Cogn. 112, 78–83 (2016). 226. Cornelissen, P., Richardson, A., Mason, A., Fowler, S.
+202. Haker, H., Schneebeli, M. & Stephan, K. E. Can & Stein, J. Contrast sensitivity and coherent motion SUPPLEMENTARY INFORMATION
+Bayesian theories of autism spectrum disorder help detection measured at photopic luminance levels in See online article: S1 (box)
+improve clinical practice? Front. Psychiatry 7, 107 dyslexics and controls. Vision Res. 35, 1483–1494
+ALL LINKS ARE ACTIVE IN THE ONLINE PDF
+(2016). (1995).
+684 | NOVEMBER 2017 | VOLUME 18 www.nature.com/nrn

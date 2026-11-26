@@ -1,0 +1,627 @@
+Patterns of sensory processing in children with an autism
+spectrum disorder
+Scott D. Tomcheka,c,*, Ruth A. Huebnerb,1, Winnie Dunnc
+aWeisskopf Child Evaluation Center, University of Louisville, School of Medicine, Department of Pediatrics, United States
+bEastern Kentucky University, United States
+cKansas University Medical Center, Occupational Therapy Education Program, United States
+1. Introduction
+In addition to the core social-communication features of autism, researchers have reported that children and adolescents
+with autism spectrum disorders (ASD) respond to sensory experiences differently than peers with or without disabilities.
+These differences in sensory responding are well documented in the basic science literature (Ornitz, 1989; Ornitz, Lane,
+Sugiyama, & de Traversay, 1993; Yeung-Courchesne & Courchesne, 1997), clinical literature by direct observation (Adrien
+et al., 1992, 1993; Adrien, Ornitz, Barthelemy, Sauvage, & Lelord, 1987), parent report (Baranek, David, Poe, Stone, & Watson,
+2006; Ben-Sasson et al., 2007; Ermer & Dunn, 1998; Kern et al., 2006; Kientz & Dunn, 1997; Lane, Young, Baker, & Angley,
+2010; Leekam, Nieto, Libby, Wing, & Gould, 2007; O’Donnell, Deitz, Kartin, Nalty, & Dawson, 2012; Rogers, Hepburn, &
+Wehner, 2003; Tomchek & Dunn, 2007; Watling, Deitz, & White, 2001) and first-person accounts of living with autism
+(Cesaroni & Garber, 1991; Grandin, 1995; Jones, Quigney, & Huws, 2003; Minshew & Hobson, 2008). In fact, the initial
+appearance of these sensory processing findings often predates diagnosis (Adrien et al., 1993; Baranek, 1999; Dahlgren &
+Gillberg, 1989; Lord, 1995).
+Using parent report measures of sensory responding in individuals with an ASD, several studies have described the
+prevalence of difficulties in comparison to typically developing peers. Parent report measures are based on the premise that
+all children exhibit sensory responses, and that parents can report about their children’s responses when given specific
+behavioral explanations. These investigations have consistently found differences in sensory processing across sensory
+systems when comparing those with an ASD to typically developing peers (Chen, Rodgers, & McConachie,
+Research
+2009;
+in Autism Spectrum Disorders 8 (2014) 1214–1224
+A R T I C L E I N F O
+Article history:
+Received 17 March 2014
+Received in revised form 10 June 2014
+Accepted 16 June 2014
+Available online 10 July 2014
+Keywords:
+Autism spectrum disorders
+Sensory
+A
+processing
+Assessment
+B S T R A C T
+The literature describing individuals with autism spectrum disorders (ASDs) commonly
+includes descriptions of differences in sensory processing. The purpose of this study was to
+describe patterns of sensory processing found in 400 children with an ASD. Exploratory
+factor analysis identified 6 parsimonious factors: low energy/weak, tactile and movement
+sensitivity, taste/smell sensitivity, auditory and visual sensitivity, sensory seeking/
+distractibility, and hypo-responsivity. These factors are consistent with other reports
+about differences in sensory processing. Findings provide insights about practice and
+future research.
+(cid:2) 2014 Elsevier Ltd. All rights reserved.
+* Corresponding author at: Weisskopf Child Evaluation Center, University of Louisville, Department of Pediatrics, 571 South Floyd Street, Suite 100,
+Louisville, KY 40202, United States. Tel.: +1 502 852 5691; fax: +1 502 852 0955.
+E-mail address: scott.tomchek@lousville.edu (S.D.
+Contents
+Tomchek).
+1 Retired.
+lists available at ScienceDirect
+Research in Autism Spectrum Disorders
+Jo u rn al h om ep ag e: h ttp ://ees .elsevier .co m /RASD/d efau lt.as p
+http://dx.doi.org/10.1016/j.rasd.2014.06.006
+1750-9467/(cid:2) 2014 Elsevier Ltd. All rights reserved.
+Kientz & Dunn, 1997; Lane et al., 2010; O’Donnell et al., 2012; Tomchek & Dunn, 2007). The existence of these difficulties has
+been reported to be as high as 92% of samples. Initially, Kientz and Dunn (1997) examined which Sensory Profile (SP; Dunn,
+1999) scores differentiated between children with autism (n = 32) and without autism (n = 64). Multivariate analysis showed
+that children with an ASD were reported to have higher rates of sensory processing differences than the children without
+autism on all categories of the SP, with 84 of the 99 items (85%) significantly differentiating the sensory processing skills
+between groups. Children with ASD had more difficulties with both sensory modulation and motor planning, in addition to
+differences in social and behavior characteristics often utilized in differential diagnosis. Similarly, in Tomchek and Dunn
+(2007), 95% of the sample (n = 266) of children with an ASD demonstrated some degree of sensory processing differences on
+the Short Sensory Profile (SSP; McIntosh, Miller, & Shyu, 1999) total score, with the greatest differences on the
+underresponsive/seeks sensation, auditory filtering, and tactile sensitivity sections. The ASD group was also rated as
+significantly different (p < .001) on 92% (35 of 38) of the items, total score, and all sections of the SSP compared to agematched typically developing peers aged 3–7 years. More recently, these findings have been replicated (Chen et al., 2009;
+Lane et al., 2010; O’Donnell et al., 2012).
+Similar methodologies have been used to investigate if these reported differences were unique to autism or related to
+developmental or intellectual disability. Rogers et al. (2003) compared parent report of sensory reactivity on the SSP for 102
+young children (19–36 months) in four groups: autism (n = 26), fragile X syndrome (n = 20), developmental disabilities of
+mixed etiology (n = 32), and children developing typically (n = 24). All groups were comparable in socioeconomic status,
+ethnic status, and overall mental age. Findings indicated that regardless of mental age, both children with fragile X syndrome
+and children with autism had significantly more sensory responses overall than the two comparison groups, with the
+children with ASD being described as having more difficulty with auditory filtering, taste/smell and tactile sensitivity. More
+recently, Wiggins, Robins, Bakeman, and Adamson (2009) found that children with an ASD (n = 17) had more tactile and
+taste/smell sensitivities and difficulties with auditory filtering than a comparison group of children (n = 17) with
+developmental delay.
+Studies have also attempted to define patterns of sensory responding using SP factor summary scoring based on
+performance of typically developing children. Initially, Ermer and Dunn (1998) sought to determine which of the nine factors
+on the SP best discriminated between children with autism or pervasive developmental disorder (PDD; n = 38), children with
+attention deficit hyperactivity disorder (ADHD; n = 61), and children without disabilities (n = 1075) aged 3–15 years. The
+results yielded two discriminant functions: one that differentiated children with disabilities from those without disabilities
+and another that differentiated the two groups with disabilities from each other. Nearly 90% of the cases were classified
+correctly using these two functions. Specific to children with autism/PDD, 4 of the 9 factors best discriminated from those
+with ADHD: a low incidence of behaviors reported within the sensory seeking factor, and a high incidence of behaviors noted
+within oral sensitivity, inattention/distractibility, and fine motor/perceptual factors. Watling, Deitz, and White (2001)
+compared sensory processing behaviors of children aged 3–6 years with (n = 40) and without (n = 40) autism, gathered via
+parent report on the Sensory Profile (SP; Dunn, 1999) and found that sensory processing of children with autism was
+significantly different from the sample without autism on 8 of 10 factors (sensory seeking, emotionally reactive, low
+endurance/tone, oral sensitivity, inattention/distractibility, poor registration, fine motor/perceptual, and other).
+A more recent approach to defining patterns of sensory processing compares performance to quadrant scoring on the
+Sensory Profile Supplement (SPS; Dunn, 2006). Standardization data form the SP was reanalyzed to identify quadrant scores
+reflecting four general pattern of sensory responsiveness: registration, seeking, sensitivity, and avoiding. In these studies,
+children with an ASD have been noted to significantly lower scores (i.e., greater difficulty) on all four quadrant scores when
+compared to typically developing peers (Brown, Leo, & Austin, 2008; Joosten & Bundy, 2010; Kern et al., 2006; Reynolds,
+Bendixen, & Lane, 2011). In general, children with autism have consistently been reported to have more avoiding, sensitivity,
+seeking and low registration than typical peers. Additional analysis by Joosten and Bundy (2010) compared children with an
+ASD and intellectual disability with those with intellectual disability aged 5–18 years and found that differences were noted
+between the groups on sensitivity and avoiding factors. In a study comparing a younger sample of 101 toddlers with an ASD
+(Ben-Sasson et al., 2007) to a typically developing age-matched group (n (cid:2) 100) using the Infant Toddler Sensory Profile, they
+found that the ASD group differed on all four sensory patterns/quadrants, with a high frequency of under-responsiveness and
+avoiding behaviors and a low frequency of sensory seeking as the primary patterns discriminating the ASD group from the
+typical groups. Additionally, these investigators found that mental age was not a substantial moderator in the presentation
+of extreme sensory behaviors.
+There have been limited attempts to subtype children with an ASD on sensory features. Recent cluster analysis (Lane
+et al., 2010) using the SSP with 54 children with an ASD aged 2–10 years, found three subtypes: Sensory-based Inattentive
+Seeking, Sensory Modulation with Movement Sensitivity, and Sensory Modulation with Taste/Smell Sensitivity. Follow-up
+replication with a separate sample of 29 children with an ASD by the same research group confirmed the triad subtypes,
+though further parsed the Sensory-based Inattentive Seeking and Sensory Modulation with Movement Sensitivity clusters
+based on degree of SP dysfunction, taste/smell sensitivity and vestibular/proprioceptive processing (Lane, Dennis, &
+Geraghty, 2011). Here, Children with a primary pattern of sensory-based inattention could be further described as sensory
+seekers or nonseekers. Children with a primary pattern of vestibular/proprioceptive dysfunction were also differentiated on
+movement and tactile sensitivity.
+The above review of sensory processing findings in ASDs converges to confirm the presence of sensory processing
+differences for most individuals who have ASD. It is also evident that this line of investigation has variability among the
+size
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1214–1224 1215
+(range n = 17–266) and ages (range 19 months to 18 years) of their samples, instruments used in measurement, and lack of
+direct replication. One explanation is that sensory processing has received less attention in the literature than other
+developmental variables in autism (Baranek, 2002; Goldstein, 2000; National Research Council [Council], 2001). As a result,
+findings are variable and likely reflect the variability in research questions and methods used in the studies. It may also
+reflect the heterogeneity of sensory processing in autistic disorders or the domains of the SP establish on typical populations
+may not be valid for the autistic population. As an example, review indicates some contradictory findings with both hyporesponsivity and hyper-responsivity noted. As a general pattern, hypo-responsivity more often has been associated with
+individuals with an ASD in the literature. Toddlers with an ASD were most distinct from a typically developing group in their
+high frequency of hypo-responsivity, followed by avoiding behaviors (Ben-Sasson et al., 2007). A pattern of hyporesponsivity in their ASD group was also identified by Liss, Saulnier, Fein, and Kinsbourne (2006). Similarly, ASD groups have
+been bound to have significantly higher symptoms in sensory hypo-responsivity than typically developing controls or those
+with developmental disabilities(DD)/MR or other DD (Baranek, Boyd, Poe, David, & Watson, 2007). In the studies, symptoms
+associated with hyper-responsivity were similar in ASD and DD groups, but greater than typical controls. Notably, hyperresponsivity in another study was found to be more discriminative of clusters of the sensory processing behavior in a group
+of toddlers (less than 3 years) with autism than hypo-responsive behaviors (Ben-Sasson et al., 2008). Differences in group
+sampling, age of participants and related maturation may be at the core of these paradoxical findings. Lower rates of sensory
+seeking behavior of ASD study groups have been associated in the literature with both hypo-responsive and hyperresponsive behaviors (Ben-Sasson et al., 2007; Ermer & Dunn, 1998; Liss et al., 2006). So, although this literature describes
+the prevalence and types of sensory processing symptoms, it fails to establish patterns unique to children who have ASD. This
+study is designed to identify the underlying factor structure of the SSP for a large sample of children with autism rather than
+for typically developing children.
+2. Methods
+2.1. Participants
+The sample demographics and developmental performance are summarized in Table 1 by diagnosis for the total sample of
+400 subjects. The majority of the children (n = 322, 80.5%) met full criteria for autism, with a smaller group representation for
+PDD-NOS (n = 67, 16.8%) and Asperger disorder (n = 11, 2.8%). Of the 400 subjects, 348 were male and 52 were female, a male
+to female gender distribution of 6.7:1. This ratio is within the range of recent prevalence data for autism that varied from
+2.7:1 to 7.2:1 male to female ratio (CDC, 2012). The average age of the sample was 49.58 months (5 years, 1 month). There
+were no differences in average age based on gender or diagnostic groups. Developmental performance varied for each
+variable consistent with diagnostic criteria. That is, the Asperger disorder group achieved at a higher level than either the
+PDD-NOS or autism groups.
+2.2. Instrumentation: short sensory profile
+The primary research variable in this study was reported behavioral sensory processing as measured by the SSP (McIntosh
+et al., 1999). The SSP is a 38-item caregiver-report measure comprised of the items that demonstrated the highest
+discriminative power of atypical sensory processing among all the items from the long version: The Sensory Profile (SP; Dunn,
+1999). The full SP, from which the norms were established, was standardized on 1200 typically developing children. Items
+are scored on a one- to five-point scale. The seven domains of the SSP were based on factor analysis of reported responding in
+daily life situations with the normative sample of typically developing children and include: tactile sensitivity (i.e.,
+responding to touch experiences), taste/smell sensitivity (i.e., responding to taste and smell experiences), movement
+sensitivity (i.e., responding to movement experiences), underresponsive/seeks sensation (i.e., level of noticing sensory
+events), auditory filtering (i.e., ability to use and screen out sounds), low energy/weak (i.e., ability to use muscles and move),
+and visual/auditory sensitivity (i.e., responding to sounds and sights). Internal consistency of the scale domains ranged from
+0.70 to 0.90 using Cronbach’s alpha, indicating that sections of the SSP tap relatively unique constructs and support the factor
+structure (Dunn, 1999). Internal validity correlations ranged from 0.25 to 0.76 and were all significant at p < .01.
+Table 1
+Sample demographics and developmental performance by diagnosis.
+Variable Autism (n = 322) PDD-NOS (n = 67) Asperger (n = 11) Total (N = 400)
+Mean age (SD) 49.35 (10.60) 49.61 (10.14) 56.09 (10.27) 49.58 (10.54)
+Adaptivea(SD) 53.63 (15.85) 68.48 (18.52) 80.46 (24.00) 56.85 (17.88)
+Sociala(SD) 44.93 (16.24) 62.18 (13.67) 73.42 (12.25) 48.60 (17.48)
+Receptive languagea(SD) 35.98 (19.87) 57.17 (18.58) 96.36 (8.94) 41.19 (22.93)
+Expressive languagea(SD) 35.07 (18.18) 57.16 (19.06) 96.55 (10.52) 40.46 (22.04)
+Gross motora(SD) 68.51 (9.47) 71.82 (7.53) 78.64 (7.15) 69.34 (9.31)
+Fine motora(SD) 67.76 (9.11) 70.25 (8.07) 81.00 (10.55) 68.54 (9.25)
+aValues reflect standard score or developmental quotient with the mean of
+100.
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1216 1214–1224
+Given its short administration time (10 min) and value in screening for atypical sensory processing, the SSP is
+recommended for research protocols (Dunn, 1999; McIntosh et al., 1999). The SSP is also appropriate because the socialcommunication and motor items in the SP were eliminated in the early phase of its development making the sensory items
+independent of either motor performance or social communication. Thus, the SSP isolates sensory responding with little item
+overlap with the diagnostic features of autism. Initial studies of the validity of the SSP demonstrated discriminate validity of
+>95% in identifying children with and without sensory modulation difficulties (McIntosh et al., 1999). Miller, Reisman,
+McIntosh, and Simon (2001) correlated SSP dysfunctional sensory processing scores with abnormal psychophysiological
+responses to a series of sensory challenges. Together, these findings provide initial support for use of the SSP as a valid
+measure of sensory processing.
+2.3. Procedures
+We conducted a retrospective chart review to compile existing clinical data on children diagnosed with an ASD at a
+tertiary diagnostic center. Individuals referred for evaluation because of suspected autism received a standard and
+comprehensive medical, psychological, speech and language, and occupational therapy team evaluation, consistent with
+ASD diagnostic practice standards or the American Academy of Neurology (Filipek et al., 2000), the American Academy of
+Child and Adolescent Psychiatry (Volkmar, Cook, Pomeroy, Realmuto, & Tanguay, 1999), the American Pediatric Association
+(Johnson, Myers, & the Council on Children with Disabilities, 2007), and a consensus panel with representation from multiple
+professionals societies (Filipek et al., 1999). At the center, highly trained clinical specialists in each discipline administer
+diagnostic measures using procedures appropriate to individuals on the autism spectrum. We used this clinical assessment
+data to develop a dataset for this study. Given the inherent difficulties with utilizing standardized instruments with this
+group of children, we occasionally selected criterion referenced instruments to capture developmental ages.
+Because symptoms of autism are most prevalent between ages 3 and 6 years and to gather consistent data on
+developmental measures, the study was limited to children 3–6.999 years. The ASD diagnosis was established by meeting
+the criteria on at least one of the following: Autism Diagnostic Interview-Revised (ADI-R; Lord, Rutter, & LeCouteur, 1994);
+Autism Diagnostic Observation Schedule (ADOS; Lord, Rutter, DiLavore, & Risi, 2002); or DSM-IV TR criteria (APA, 2001). A total
+of 400 participants with an ASD diagnosis were included.
+We originally identified 769 children between the ages of 3 and 6 years who participated in an interdisciplinary
+diagnostic evaluation that resulted in an ASD diagnosis between January of 1999 and January of 2005 using a query of the
+scheduling and billing software. The query sorted possible participants by date of service and represented a registry of the
+potential sample for inclusion in this study. Chart review began with children evaluated most recently and worked back until
+400 subjects with complete SSPs (i.e., no blank items) and developmental measures were enrolled. Those with comorbid
+diagnoses (e.g., intellectual disability, attention deficit disorder) were not excluded from enrollment. The first author
+completed chart reviews and data entry directly into SPSS version 12.0 for Windows (SPSS, 2003).
+2.4. Data analysis
+Initially, Cronbach’s alpha of internal consistency was conducted to assess the reliability of the SSP in this study. We
+conducted an exploratory factor analysis to identify latent sensory processing variables in this sample of children with an
+ASD (n = 400) and compare this to the published factor structure identified with children who were typically developing.
+Given the exploratory nature of the analysis, we employed a principal components factor analysis with varimax rotation on
+the 38 items of the SSP (McIntosh et al., 1999) to obtain the initial factor solution. The factors were interpreted by using the
+factor loadings and all factors with an eigenvalue of greater than one were retained for initial interpretation. Items were
+retained when loaded on only one factor with a loading of greater than .258 based on critical values for a correlation
+coefficient at a = 0.01 for a 400 subject sample (Stevens, 2002). Initial conceptual interpretation of the factors and percentage
+of variance they account for allowed for visual analysis and further exploration to determine the most parsimonious factor
+structure.
+3. Results
+3.1. Internal consistency of the SSP
+Acceptable alpha coefficients using Cronbach’s alpha were noted for the total scale (0.89). We also analyzed the
+contributions of each item to internal consistency; there were no items on the SSP that significantly diminished the alpha
+coefficients, suggesting the SSP items and whole measure were reliable.
+3.2. Latent factor structure
+The primary focus of this research was to identify the underlying factor structure of the SSP for children with autism
+rather than for typically developing children. The Kaiser–Meyer–Olkin (KMO) Measure of Sampling Adequacy evaluates tests
+of fit, and findings were good at 0.825. Bartlett’s test of sphericity was significant (approximate Chi-square =
+6966.66,
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1214–1224 1217
+df = 703, p = .000), indicating that some of the variables in the data set are correlated with each other. Both these tests
+confirmed that the assumptions for factor analysis were met.
+Initially the analysis produced 11 factors with eigenvalues greater than 1.00 accounting for 67.73% of the variance in the
+SSP data. Items were assigned to one factor in the 11 factor structure based on the previously determined factor loading of
+0.258. These initial results included factors with only one item loadings and factors that were conceptually confusing and
+difficult to label.
+To achieve parsimony, the plot of eigenvalues for components (see Fig. 1), showed a point of Scree between 6 and 8
+factors. Factor 7 had only one item loading. Consequently, we considered a 6 and 8 factor solution to identify the most
+parsimonious model, conceptually sound solution, and maximum explanation of cumulative variance. An 8-factor model
+accounted for 59.17% of the variance, but like the 11-factor model had factors with only two item loadings and was
+challenging to interpret.
+The 6-factor solution best fit the data, was consistent with concepts of sensory processing, and accounted for 52.27% of
+the variance. The 6-factor solution is outlined in Table 2. Two of the factors, labeled low energy/weak and taste/smell
+sensitivity included the same item loadings from the SSP with the typical sample. Of the other four factors, one represents a
+melding of Tactile Sensitivity and Movement Sensitivity sections from the SSP into a tactile and movement sensitivity factor.
+The other three factors are a complete redistribution of items and therefore represent a pattern of clustering that is different
+Table 2
+Derived factor structure on SSP items of individuals with an ASD.
+Factor with loadings
+1 2 3 4 5 6
+Factor 1: low energy/weak
+Seems to have weak muscles 0.822
+Poor endurance/tires easily 0.793
+Can’t lift heavy objects 0.779
+Has a weak grasp 0.750
+Tires easily, especially when standing or holding particular positions 0.745
+Props to support self 0.702
+Factor 2: tactile and movement sensitivity
+Reacts emotionally or aggressively to touch 0.637
+Withdraws from splashing water 0.631
+Rubs or scratches out a spot that has been touched 0.586
+Becomes anxious or distressed when feet leave the ground 0.584
+Fears falling or heights 0.574
+Has difficulty standing in line or close to other people 0.551
+Dislikes activities where head is upside down 0.486
+Expresses distress during grooming 0.460
+Avoids going barefoot, especially in grass or sand 0.402
+Prefers long-sleeves even when it is warm or short when it is cold 0.355
+Factor 3: taste/smell sensitivity
+Will only eat certain tastes 0.905
+Picky eater, especially regarding food textures 0.901
+Avoids certain tastes or food smells typically part of child’s diet 0.853
+Limits self to particular food textures/temperatures 0.852
+Factor 4: auditory and visual sensitivity
+Can’t work in background noise 0.718
+Has trouble completing tasks when the radio is on 0.699
+Holds hands over ears to protect ears from sound 0.635
+Is distracted or has trouble functioning if there is a lot of noise 0.631
+Responds negatively to unexpected loud noises 0.620
+Is bothered by bright lights after others have adapted to the light 0.596
+Covers eyes or squints to protect eyes from light 0.493
+Watches everyone when they move around the room 0.457
+Factor 5: sensory seeking/distractibility
+Becomes overly excitable during a movement activity 0.773
+Seeks all kinds of movement and this interferes with daily routines 0.761
+Jumps form one activity to another so that it interferes with play 0.663
+Has difficulty paying attention 0.650
+Enjoys strange noises/seeks to make noise for noise’s sake 0.556
+Touches people and objects 0.359
+Factor 6: hypo-responsivity
+Doesn’t seem to notice when face and hands are messy 0.563
+Doesn’t respond when name is called but hearing is OK 0.532
+Appears to not hear what you say 0.439
+Leaves clothing twisted on body 0.359
+Percent of variance explained 20.103 10.117 7.524 5.845 4.666
+4.016
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1218 1214–1224
+than that of typically developing children. These factors were labeled auditory and visual sensitivity, sensory seeking/
+distractibility, and hypo-responsivity. Factors scores from the 6-factor solution were normally distributed with kurtosis
+ranging from (cid:2)1.137 to 1.461 and skewness ranging from (cid:2)1.317 to 0.414.
+4. Discussion
+This study examined the underlying factor structure of the SSP to determine if the factor structure for children with ASD
+would differ from the factor structure reported for typically developing children. The exploratory factor analysis for the
+sample of children with an ASD yielded a six factor structure that was conceptually consistent with sensory processing. The
+six factors were: low energy/weak, tactile and movement sensitivity, taste/smell sensitivity, auditory and visual sensitivity,
+sensory seeking, and hypo-responsivity.
+Factor 1, low energy/weak consisted of the same item composition of the low energy/weak section of the SSP based on a
+typical population. This factor accounted for the most variance in the factor analysis (20.10% of the 52.27%), highlighting its
+importance in the diagnostic presentation of children with an ASD in this sample. Since this factor includes the same items
+found with typically developing children, it suggests that previous research using domain scores is reliable. Logic suggests
+that low energy and weakness might correlate with differences in actual performance of both gross (Ghaziuddin, Tsai, &
+Ghaziuddin, 1992; Haas et al., 1996; Jansiewicz et al., 2006; Jones & Prior, 1985; Klin, Volkmar, Sparrow, Cicchetti, & Rourke,
+1995; Leary & Hill, 1996; Ming, Brimacombe, & Wagner, 2007; Nass & Gutman, 1997; Staples & Reid, 2010) and fine motor
+development (Green et al., 2002, 2009; Hilton et al., 2007; Hughes, 1996; Manjiviona & Prior, 1995; Mari, Castiello, Marks,
+Marraffa, & Prior, 2003; Miyahara et al., 1997; Provost, Lopez, & Heimerl, 2006; Provost, Heimerl, & Lopez, 2007) have been
+noted in the literature. In fact, the authors of a recent meta-analysis concluded that motor coordination deficits were a
+fundamental feature of ASD as they were prevalent across the spectrum (Fournier, Hass, Naik, Lodha, & Cauraugh, 2010).
+Interestingly, the low energy/weak factor was the first, most powerful factor in describing the variance in this sample of
+children with an ASD, though was sixth among the seven factors based on the typical population. Analysis of the items in this
+factor highlight the participation limitations often seen in the presence of motor limitations. Additionally, they may also
+reflect difficulty with sustained engagement with in daily routines often see in children with an ASD. Parent and teacher
+report of child behavior often contrasts with SSP items seems to have weak muscles, poor endurance/tires easily, tires easily,
+especially when standing or holding particular positions, and props to support self. Instead, young children with an ASD are
+frequently described as being strong, active and having good endurance. Additional items, can’t lift heavy objects, has a weak
+grasp, may reflect the child’s participation limitations in adaptive and academic activities. As such, children with autism may
+be driven to move and explore their environment without an intended purpose or function. This theory is supported by
+recent literature characterizing individual and environmental determinants in social and activity engagement seen in
+children with an ASD (Kinnealey et al., 2012; Ruble & Robson,
+1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 33 35 37
+Component Number
+2007).
+eulavnegiE
+10
+8
+6
+4
+2
+0
+Fig. 1. Scree plot of SSP factor
+components.
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1214–1224 1219
+The taste/smell sensitivity factor (Factor 3) is also comprised of the same items of the taste/smell sensitivity section of the
+SSP based on a typical population. The factor items describe sensitivity to particular tastes, textures, and temperatures of food.
+Foods that are typically part of a child’s diet might be aversive to children who have a strong preference for or a strong
+aversion to smells (Ermer & Dunn, 1998). Analysis of this factor in other investigations indicates that sensory preference
+items relating to food texture and temperature were more frequently reported than items relating more directly to taste and
+smell were reported less frequently (Tomchek & Dunn, 2007; Wiggins et al., 2009). These finding may also reflect tactile
+processing difficulties frequently reported in the literature (Baranek, Foster, & Berkson, 1997; Cesaroni & Garber, 1991; Kern
+et al., 2006; Kientz & Dunn, 1997; Reynolds et al., 2011; Rogers et al., 2003; Tomchek & Dunn, 2007; Wiggins et al., 2009).
+Factor 2, tactile and movement sensitivity, represents a merging of items from both the tactile sensitivity and movement
+sensitivity sections of the SSP. With the exception of the expression of distress during grooming item in the tactile sensitivity
+section, the rest of the tactile sensitivity and movement sensitivity items in this factor were low frequency sensory behaviors
+in a previous report of this sample (Tomchek & Dunn, 2007). Similarly, movement sensitivity is the domain of highest
+reported typical performance for individuals with an ASD (Chen et al., 2009; Lane et al., 2010; O’Donnell et al., 2012). Tactile
+processing difficulties and a high frequency of behaviors in the Tactile Sensitivity section of the SSP are well documented in
+the autism literature (Baranek et al., 1997; Cesaroni & Garber, 1991; Chen et al., 2009; Kern et al., 2006; Kientz & Dunn, 1997;
+Rogers et al., 2003; Tomchek & Dunn, 2007; Wiggins et al., 2009). Given the high prevalence of tactile processing findings
+that are not well represented in a factor structure describing behavior of typically developing children, the Tactile and
+Movement Sensitivity factor identified in this study likely represents a clustering of behavior qualitatively different and
+unique to children autism that are not found in typically developing children.
+The auditory and visual sensitivity factor (Factor 4) includes all items from the visual/auditory sensitivity section of the
+SSP, as well as three additional items from the auditory filtering section relating to difficulty with filtering out environmental
+noises during task performance (i.e., can’t work in background noise, trouble completing tasks if the radio is on, distracted or has
+trouble functioning if there is background noise). There was significant variability in this sample in the incidence of reported
+behaviors in this factor, yet it accounted for 5.85% of the variance in the SSP data. As a whole, the auditory filtering section of
+the SSP does appear to represent an area of weakness for children with an ASD (Ashburner, Ziviani, & Rodger, 2008; Baker,
+Lane, Angley, & Young, 2008; Lane et al., 2010; Rogers et al., 2003; Tomchek & Dunn, 2007; Wiggins et al., 2009) and
+contributes to the communicative difficulties demonstrated. The presence of auditory hypersensitivity in ASDs is also well
+documented in the literature (Bettison, 1994; Dahlgren & Gillberg, 1989; Gillberg & Coleman, 1996; Grandin & Scariano,
+1986; Rimland & Edelson, 1995; Vicker, 1993). This Auditory and Visual Sensitivity factor has not differentiated children
+with an ASD from those with general developmental delay (Wiggins et al., 2009).
+The sensory seeking/distractibility factor (Factor 5) includes most of the items from the underresponsive/seeks sensation
+section of the SSP, along with one item from the auditory filtering section (i.e., has difficulty paying attention). It accounted
+for 4.666% of the variance in the SSP data. With the exception of the difficulty paying attention item, all other items in the
+sensory seeking/distractibility factor in this study are contained in the sensory seeking factor on the SP for typically
+developing children. Studies analyzing the discriminate properties of this factor have yielded mixed results. Significant
+differences in this factor have been reported when comparing to age and gender-matched controls without disabilities
+(Brown et al., 2008; Chen et al., 2009; Tomchek & Dunn, 2007; Watling et al., 2001). Ermer and Dunn (1998), on the other
+hand, reported a low incidence of sensory seeking behavior in their sample of children with autism when compared to both
+children with ADHD and children without disabilities. In a group of toddlers, Ben-Sasson et al. (2007) noted that the ASD
+group differed from both typical groups on all sensory patterns, with a low frequency of sensory seeking as one of the
+primary patterns discriminating the ASD group from the typical groups. In contrast sensory seeking in another study did not
+differentiate children with an ASD and intellectual disability from those with intellectual disability alone (Joosten & Bundy,
+2010). Distractibility/sensory seeking, then, may interfere with sustained engagement in directed activities and ultimately
+diminished learning and development.
+Factor 6, hypo-responsivity, contains items from several SSP sections. Two auditory filtering items reflecting diminished
+response to language are included, along with one item each from tactile sensitivity (doesn’t seem to notice when face and
+hands are messy) and underresponsive/seeks sensation (leaves clothing twisted on body) sections are contained in this
+factor. This factor accounted for 4.016% of the variance. As a general pattern, hypo-responsivity more often has been
+associated with individuals with an ASD in the literature. ASD groups have been bound to have significantly higher
+symptoms in sensory hypo-responsivity than typically developing controls or those with developmental disabilities (DD)/
+MR or other DD (Baranek et al., 2005, 2007). Toddlers with an ASD were most distinct from a typically developing group in
+their high frequency of hypo-responsivity, followed by avoiding behaviors (Ben-Sasson et al., 2007). Similar findings have
+been reported by (Joosten & Bundy, 2010). Further, hypo-sensitivity has also been associated with depressive symptoms in
+children and adolescents with Asperger disorder (Pfeiffer, Kinnealey, Reed, & Herzberg, 2005). Findings by Liss et al. (2006)
+also identified a pattern of hypo-responsivity in their ASD group and found it to be associated with lower adaptive, social and
+communication performance. Though this general pattern of diminished responding is hallmark in early diagnosis of
+individuals with an ASD (e.g., decreased response to name and social overtures), differentiation from the pattern also seen in
+children with developmental delay/intellectual disability has been difficult (Joosten & Bundy, 2010; Wiggins et al., 2009).
+The six factor solution identified in this study represents a factor structure for children with autism. Although there are
+similarities to the factor structure and some of the specific factors of typically developing children on the SSP, differences are
+evident. Tactile and movement sensitivity items of the SSP merged to form a single factor. Auditory filtering items from
+the
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1220 1214–1224
+SSP were spread across three factors describing auditory and visual sensitivity, distractibility, and sensory hyporesponsivity. Underresponsive/seeks sensation items from the SSP loaded on two separate factors (i.e., sensory seeking/
+distractibility and hypo-responsivity). These findings either suggest qualitative differences in sensory processing in autism
+that are not found in typically developing children in the SP standardization or that the factor structure of the SSP needs
+refinement to support a taxonomy of sensory processing. The noted differences between autism and non-autism subjects in
+multiple studies, provides support for the belief that qualitative differences in sensory processing in autism exist when
+compared to typically developing children.
+5. Conclusions, implications and research directions
+The nature of sensory processing in children with autism, the impact on learning, and the potential contributions to
+engagement are sparsely delineated. Because we had a larger sample, this study’s findings are a first step in more clearly
+defining overall patterns of sensory responding in autism. These identified behavioral patterns may directly impact the
+child’s ability to sustain engagement in activities. Children who are auditorily, visually, tactilely, taste/smell and/or
+movement sensitive may seek sensory input or appear distractible as they seek to avoid sensory input in the environment
+and/or hypo-responsive and passive as they fail to orient and respond to typical levels of sensory input in the environment
+(Dunn, 1997; Miller & Lane, 2000; Miller & Summers, 2001).
+Exploratory factor analysis identified six sensory processing factors: low energy/weak, tactile and movement
+sensitivity, taste/smell sensitivity, auditory and visual sensitivity, sensory seeking/distractibility, and hyporesponsivity. Together, these sensory processing deficits limit a child’s ability to sustain attention, regulate arousal,
+and ultimately achieve and maintain an optimal range of performance for adaptation and learning. These skills are
+fundamental to functional performance and therefore likely play a role in developmental performance. As such, sensory
+processing patterns identified in this study need further investigation to analyze their relative contributions to
+developmental performance (i.e., social, communication, motor, adaptive) that are associated with the diagnosis of
+autism.
+In part, the limitations of this study are directly related to the unique diagnostic aspects of ASDs and provide
+direction for future investigation. Developmental testing is a social communication process and optimal performance is
+in part dependent on the weakest skills for individuals on the autism spectrum, probably compromising the validity of
+developmental measures. As a result, criterion referenced instruments yielding developmental ages are often used in
+lieu of utilizing standardized instruments or parent report measures. Both were employed in this study. Although
+using parent report measures and developmental quotients are common practices in the autism literature
+(see Bibby, Eikeseth, Martin, Mudford, & Reeves, 2001; Lord & Schopler, 1989; Rogers et al., 2003; Stone, Ousley,
+Yoder, Hogan, & Hepburn, 1997), they introduce an unknown amount of bias that could either inflate or diminish true
+performance.
+Further, sensory symptoms were also considered only in the context of behavioral observations via a parent report
+measure. The source of behavioral observations as arising from discrepancies in sensory processing is assumed, rather than
+demonstrated. However, studies have begun to document that scores on the SSP are related to measurable changes in
+neurophysiologic responding (Bar-Shalita, Vatine, Seltzer, & Parush, 2009; Reynolds & Lane, 2009; Schoen, Miller, BrettGreen, & Nielsen, 2009). Further, this study employed a sample of convenience from one region of the country and therefore
+may not represent the entire population of children with autism. Therefore, interpreting the study findings was also
+somewhat limited by the lack of a comparison group of children with developmental difficulties other than autism. Use of a
+comparison group would allow for testing the effects of co-existing developmental deficits (e.g., language delay, adaptive
+functioning) on patterns of sensory processing.
+In spite of the above limitations, this study had much strength. Previous studies with similar research questions have
+employed smaller samples of children with an ASD; this study with an unprecedented sample size of 400 children with
+autism has greater statistical power to elucidate the research questions. Despite, the difficulties with obtaining valid
+developmental measures on the population with autism, the use of data from one diagnostic center specializing in autism
+likely improved the reliability of the scores because of the professional expertise, skill in evaluating autism, and small
+number of professionals. Additionally, consistent measures for all variables across subjects or cross-validation of measures
+were employed with complete data collected for all 400 subjects. These factors directly address potential concerns related to
+retrospective collection. Further, because there are normative samples for the SSP, the results of this study could be
+compared to findings with typically developing children.
+The findings of this study provide directions for potential future sensory processing research involving individuals with
+an autism spectrum disorder. Replication of study findings through confirmatory factor analysis in another group of children
+with an ASD will establish the generalizability of findings. Further, the study methods employed in this study need
+replication with groups of children with other disabilities to establish if the patterns identified in this study are specific to
+children with an ASD or whether they are consistent with developmental disability. To extent these questions, further
+investigation in to the relationship(s) of these patterns to the developmental and behavior presentation of individuals with
+an ASD is warranted. This line of investigation will ultimately allow for a clearer understanding of the contributions of
+sensory processing to the variable presentation of individuals with an ASD and will have implications for early diagnosis
+and
+intervention.
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1214–1224 1221
+Author notes
+This manuscript is adapted from the dissertation of the corresponding author. Although all research activities were
+conducted at the Weisskopf Child Evaluation Center at University of Louisville where the corresponding author was and
+continues to be affiliated, the corresponding author was a student in the Rehabilitation Sciences Doctoral Program at the
+University of Kentucky in the College of Health Sciences.
+Acknowledgments
+As this manuscript is adapted from the dissertation of the corresponding author, he would like to acknowledge the
+guidance of his committee Drs. Ruth Huebner, Lori Gonzalez, Susan Effgen, Hazel Forsythe, and Colleen Schneck.
+References
+Adrien, J. L., Lenoir, P., Martineau, J., Perrot, A., Hameury, L., Larmande, C., et al. (1993). Blind ratings of early symptoms of autism based upon home movies. Journal
+of the American Academy of Child and Adolescent Psychiatry, 32, 617–626.
+Adrien, J. L., Ornitz, E., Barthelemy, C., Sauvage, D., & Lelord, G. (1987). The presence or absence of certain behaviors associated with infantile autism in severely
+retarded autistic and nonautistic retarded children and very young normal children. Journal of Autism and Developmental Disorders, 17, 407–416.
+Adrien, J. L., Perrot, A., Sauvage, D., Leddet, I., Larmande, C., Hameury, L., et al. (1992). Early symptoms in autism from family home movies. Acta Paedopsychiatrica,
+55, 71–75.
+American Psychiatric Association (2001). Diagnostic and statistical manual of mental disorders (4th ed., rev.). Washington, DC: Author.
+Ashburner, J., Ziviani, J., & Rodger, J. (2008). Sensory processing and classroom emotional, behavioral, and educational outcomes in children with autism spectrum
+disorder. American Journal of Occupational Therapy, 62, 564–573.
+Baker, A. E. Z., Lane, A., Angley, M. T., & Young, R. L. (2008). The relationship between sensory processing patterns and behavioural responsiveness in autistic
+disorder: A pilot study. Journal of Autism and Developmental Disorders, 38, 867–875.
+Baranek, G. T. (1999). Autism during infancy: A retrospective video analysis of sensory-motor and social behaviors at 9–12 months of age. Journal of Autism and
+Developmental Disorders, 29, 213–224.
+Baranek, G. T. (2002). Effectiveness of sensory and motor interventions in autism. Journal of Autism and Developmental Disorders, 32, 397–422.
+Baranek, G. T., Boyd, B. A., Poe, M. D., David, F. J., & Watson, L. R. (2007). Hyperresponsive sensory patterns in young children with autism, developmental delay and
+typical development. American Journal of Mental Retardation, 112, 233–245.
+Baranek, G. T., David, F. J., Poe, M. D., Stone, W. L., & Watson, L. R. (2006). Sensory experiences questionnaire. Journal of Child Psychology and Psychiatry, 47, 591–601.
+Baranek, G. T., Foster, L. G., & Berkson, G. (1997). Tactile defensiveness and stereotypic behaviors. American Journal of Occupational Therapy, 51, 91–95.
+Bar-Shalita, T., Vatine, J., Seltzer, Z., & Parush, S. (2009). Psychophysical correlates in children with sensory modulation disorder. Physiology & Behavior, 98, 631–
+639.
+Ben-Sasson, A., Cermak, S. A., Orsmond, G. I., Tager-Flusberg, H., Carter, A. S., Kadlec, M. B., et al. (2007). Extreme sensory modulation behaviors in toddlers with
+autism spectrum disorders. American Journal of Occupational Therapy, 61, 584–592.
+Ben-Sasson, A., Cermak, S. A., Orsmond, G. I., Tager-Flusberg, H., Kadlec, M. B., & Carter, A. S. (2008). Sensory clusters of toddlers with autism spectrum disorders:
+differences in affective symptoms. Journal of Child Psychology and Psychiatry, 49, 817–825.
+Bettison, S. (1994). Auditory training as a treatment for sound sensitivity in autism: Preliminary results. Special Education Perspectives, 3(1).
+Bibby, P., Eikeseth, S., Martin, N. T., Mudford, O. C., & Reeves, D. (2001). Progress and outcomes for children with autism receiving parent-managed intensive
+interventions. Research in Developmental Disabilities, 22, 425–447.
+Brown, T., Leo, M., & Austin, D. W. (2008). Discriminant validity of the Sensory Profile in Australian children with an autism spectrum disorder. Physical &
+Occupational Therapy in Pediatrics, 28, 253–266.
+Center for Disease Control and Prevention (2012). Prevalence of autism spectrum disorders—Autism and Developmental Disabilities Monitoring Network,
+fourteen sites, United States, 2008. Morbidity and Mortality Weekly Report, 61(3), 1–24.
+Cesaroni, L., & Garber, M. (1991). Exploring the experience of autism through firsthand accounts. Journal of Autism and Developmental Disorders, 21, 303–313.
+Chen, Y. H., Rodgers, J., & McConachie, H. (2009). Restricted and repetitive behaviours, sensory processing and cognitive style in children with autism spectrum
+disorders. Journal of Autism and Developmental Disorders, 39, 635–642.
+Dahlgren, S. O., & Gillberg, C. (1989). Symptoms in the first two years of life: A preliminary population study of infantile autism. European Archives of Psychology
+and Neurological Sciences, 238, 169–174.
+Dunn, W. (1997). The impact of sensory processing on the daily lives of young children and their families: A conceptual Model. Infants and Young Children, 9, 23–35.
+Dunn, W. (1999). The sensory profile: User’s manual. San Antonio, TX: Psychological Corporation.
+Dunn, W. (2006). The sensory profile supplement. San Antonio, TX: Psychological Corporation.
+Ermer, J., & Dunn, W. (1998). The sensory profile: A discriminant analysis of children with and without disabilities. American Journal of Occupational Therapy, 52,
+283–290.
+Filipek, P. A., Accardo, P. J., Ashwal, S., Baranek, G. T., Cook, E. H., Jr., Dawson, G., et al. (2000). Practice parameter: Screening and diagnosis of autism: Report of the
+quality standards subcommittee of the American Academy of Neurology and the Child Neurology Society. Neurology, 55, 468–479.
+Filipek, P. A., Accardo, P. J., Baranek, G. T., Cook, E. H., Jr., Dawson, G., & Gordon, B. (1999). The screening and diagnosis of autistic spectrum disorders. Journal of
+Autism and Developmental Disorders, 29, 439–484.
+Fournier, K., Hass, C., Naik, S., Lodha, N., & Cauraugh, J. (2010). Motor coordination in autism spectrum disorders: A synthesis and meta-analysis. Journal of Autism
+and Developmental Disorders, 40, 1227–1240.
+Ghaziuddin, M., Tsai, L. Y., & Ghaziuddin, N. (1992). Brief report: A reappraisal of clumsiness as a diagnostic feature of Asperger syndrome. Journal of Autism and
+Developmental Disorders, 22, 651–656.
+Gillberg, C., & Coleman, M. (1996). Autism and medical disorders: A review of literature. Developmental Medicine and Child Neurology, 38, 191–202.
+Goldstein, H. (2000). Commentary: Interventions to facilitate auditory, visual, and motor integration in autism: ‘Show me the data’. Journal of Autism and
+Developmental Disorders, 30, 423–425.
+Grandin, T. (1995). Thinking in pictures. New York: Doubleday.
+Grandin, T., & Scariano, N. M. (1986). Emergence: Labeled autistic. Novato, CA: Arena Press.
+Green, D., Baird, G., Barnett, A. L., Henderson, L., Huber, J., & Henderson, S. E. (2002). The severity and nature of motor impairment in Asperger’s syndrome: A
+comparison with specific developmental disorder of motor function. Journal of Child Psychology and Psychiatry, 43, 655–668.
+Green, D., Charman, T., Pickles, A., Chandler, S., Loucas, T., Simonoff, E., et al. (2009). Impairment in movement skills of children with autistic spectrum disorders.
+Developmental Medicine & Child Neurology, 51, 311–316.
+Haas, R. H., Townsend, J., Courchesne, E., Lincoln, A. J., Schriebman, L., & Yeung-Courchesne, R. (1996). Neurological abnormalities in infantile autism. Journal of
+Child Neurology, 11,
+84–92.
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1222 1214–1224
+Hilton, C., Wente, L., LaVesser, P., Ito, M., Reed, C., & Herzberg, G. (2007). Relationship between motor skill impairment and severity in children with Asperger
+syndrome. Research in Autism Spectrum Disorders, 1, 339–349.
+Hughes, C. (1996). Brief report: Planning problems in autism at the level of motor control. Journal of Autism and Developmental Disorders, 26, 99–107.
+Jansiewicz, E. M., Goldberg, M. C., Newschaffer, C. J., Denckla, M. B., Landa, R., & Mostofsky, S. H. (2006). Motor signs distinguish children with high functioning
+autism and Asperger’s syndrome from controls. Journal of Autism and Developmental Disorders, 36, 613–621.
+Johnson, C. P., & Myers, S. M. the Council on Children with Disabilities. (2007). Identification and evaluation of children with autism spectrum disorders. Pediatrics,
+5, 1183–1215.
+Jones, R. S. P., Quigney, C., & Huws, J. C. (2003). First-hand accounts of sensory perceptual experiences in autism: A qualitative analysis. Journal of Intellectual and
+Developmental Disability, 28, 112–121.
+Jones, V., & Prior, M. (1985). Motor imitation abilities and neurological signs in autistic children. Journal of Autism and Developmental Disorders, 15, 37–46.
+Joosten, A. V., & Bundy, A. C. (2010). Sensory processing and stereotypical and repetitive behaviour in children with autism and intellectual disability. Australian
+Journal of Occupational Therapy, 57, 366–372.
+Kern, J. K., Trivedi, M. H., Garver, C. R., Grannemann, B. D., Andrews, A. A., Savla, J. S., et al. (2006). The pattern of sensory processing abnormalities in autism.
+Autism, 10, 480–494.
+Kientz, M. A., & Dunn, W. (1997). A comparison of the performance of children with and without autism on the sensory profile. American Journal of Occupational
+Therapy, 51, 530–537.
+Kinnealey, M., Pfeiffer, B., Miller, J., Roan, C., Shoener, R., & Ellner, M. L. (2012). Effect of classroom modification on attention and engagement of students with
+autism or dyspraxia. American Journal of Occupational Therapy, 66, 511–519.
+Klin, A., Volkmar, R. R., Sparrow, S. S., Cicchetti, D. V., & Rourke, B. P. (1995). Validity and neuropsychological characterization of Asperger syndrome: Convergence
+with nonverbal learning disabilities syndrome. Journal of Child Psychology and Psychiatry, 36, 1127–1140.
+Lane, A. E., Dennis, S. J., & Geraghty, M. E. (2011). Brief report: Further evidence of sensory subtypes in autism. Journal of Autism and Developmental Disorders, 41,
+826–831.
+Lane, A. E., Young, R. L., Baker, A. E. Z., & Angley, M. T. (2010). Sensory processing subtypes in autism: Association with adaptive behavior. Journal of Autism and
+Developmental Disorders, 40, 112–122.
+Leary, M., & Hill, D. (1996). Moving on: Autism and movement disturbance. Mental Retardation, 34, 39–53.
+Leekam, S. R., Nieto, C., Libby, S. J., Wing, L., & Gould, J. (2007). Describing sensory abnormalities of children and adults with autism. Journal of Autism and
+Developmental Disorders, 37, 894–910.
+Liss, M., Saulnier, C., Fein, D., & Kinsbourne, M. (2006). Sensory and attention abnormalities in autistic spectrum disorders. Autism, 10, 155–172.
+Lord, C. (1995). Follow-up of two-year olds referred for possible autism. Journal of Child Psychology and Psychiatry, 36, 1365–1382.
+Lord, C., Rutter, M., DiLavore, P. C., & Risi, S. (2002). Autism diagnostic observation schedule. Los Angeles: Western Psychological.
+Lord, C., Rutter, M., & LeCouteur, A. (1994). Autism Diagnostic Interview-Revised: A revised version of the diagnostic interview for caregivers of individuals with
+possible pervasive developmental disorder. Journal of Autism and Developmental Disorders, 24, 659–685.
+Lord, C., & Schopler, E. (1989). The role of age at assessment, developmental level, and test in the stability of intelligence scores in young autistic children. Journal of
+Autism and Developmental Disorders, 19, 483–499.
+Manjiviona, J., & Prior, M. (1995). Comparison of Asperger syndrome and high-functioning autistic children on a test of motor impairment. Journal of Autism and
+Developmental Disorders, 25, 23–39.
+Mari, M., Castiello, U., Marks, D., Marraffa, C., & Prior, M. (2003). The reach-to-grasp movement in children with autism spectrum disorder. Philosophical
+Transactions of the Royal Society of London, Series B, Biological Sciences, 358, 393–403.
+McIntosh, D. N., Miller, L. J., & Shyu, V. (1999). Development and validation of the short sensory profile. In W. Dunn (Ed.), The sensory profile examiner’s manual (pp.
+59–73). San Antonio, TX: Psychological Corporation.
+Miller, L. J., & Lane, S. J. (2000). Towards a consensus in terminology in sensory integration theory and practice: Part one: Taxonomy of neuropsychological
+processes. Sensory Integration Special Interest Section Quarterly, 23(March (1)), 1–4.
+Miller, L. J., Reisman, J., McIntosh, D., & Simon, J. (2001). An ecological model of sensory modulation. In S. Smith Roley, E. Blanche, & R. C. Schaaf (Eds.),
+Understanding the nature of sensory integration with diverse populations (pp. 57–85). Los Angeles: Harcourt.
+Miller, L. J., & Summers, C. (2001). Clinical applications in sensory modulation dysfunction: Assessment and intervention considerations. In S. Smith Roley, E.
+Blanche, & R. C. Schaaf (Eds.), Understanding the nature of sensory integration with diverse populations (pp. 247–273). Los Angeles: Harcourt.
+Ming, X., Brimacombe, M., & Wagner, G. C. (2007). Prevalence of motor impairment in autism spectrum disorders. Brain and Development, 29, 565–570.
+Minshew, N. J., & Hobson, J. A. (2008). Sensory sensitivities and performance on sensory perceptual tasks in high-functioning individuals with autism. Journal of
+Autism and Developmental Disorders, 38, 1485–1498.
+Miyahara, M., Tsujii, M., Hori, M., Nakanishi, K., Kageyama, H., & Sugiyama, T. (1997). Brief report: Motor incoordination in children with Asperger syndrome and
+learning disabilities. Journal of Autism and Developmental Disorders, 27, 595–603.
+Nass, R., & Gutman, R. (1997). Boys with Asperger’s disorder, exceptional verbal intelligence, and clumsiness. Developmental Medicine and Child Neurology, 39, 691–
+695.
+National Research Council (2001). Educating children with autism. Washington, DC: National Academy Press.
+O’Donnell, S., Deitz, J., Kartin, D., Nalty, T., & Dawson, G. (2012). Sensory processing, problem behavior, adaptive behavior, and cognition in preschool children with
+autism spectrum disorders. American Journal of Occupational Therapy, 66, 586–594.
+Ornitz, E. M. (1989). Autism at the interface between sensory and information processing. In G. Dawson (Ed.), Autism: Nature, diagnosis and treatment (pp. 174–
+207). New York: Guilford Press.
+Ornitz, E. M., Lane, S. J., Sugiyama, T., & de Traversay, J. (1993). Startle modulation studies in autism. Journal of Autism and Developmental Disorders, 23, 619–637.
+Pfeiffer, B., Kinnealey, M., Reed, C., & Herzberg, G. (2005). Sensory modulation and affective disorders in children and adolescents with Asperger syndrome.
+American Journal of Occupational Therapy, 59, 335–345.
+Provost, B., Heimerl, S., & Lopez, B. R. (2007). Levels of gross and fine motor development in Young children with autism spectrum disorder. Physical and
+Occupational Therapy in Pediatrics, 27(3), 21–36.
+Provost, B., Lopez, B. R., & Heimerl, S. (2006). A comparison of motor delays in young children: Autism spectrum disorder, developmental delay, and
+developmental concerns. Journal of Autism and Developmental Disorders, 37, 321–328.
+Reynolds, S., Bendixen, T. L., & Lane, S. J. (2011). A pilot study examining activity participation, sensory responsiveness, and competence in children with high
+functioning autism spectrum disorder. Journal of Autism and Developmental Disorders, 41, 1496–1506.
+Reynolds, S., & Lane, S. J. (2009). Physiological and neuroendocrine patterns in children with autism. Poster presentation at the American Occupational Therapy
+Association National Convention.
+Rimland, B., & Edelson, S. M. (1995). Brief report: A pilot study of auditory integration training in autism. Journal of Autism and Developmental Disorders, 25, 61–70.
+Rogers, S. J., Hepburn, S., & Wehner, E. (2003). Parent reports of sensory symptoms in toddlers with autism and those with other developmental disorders. Journal
+of Autism and Developmental Disorders, 33, 631–642.
+Ruble, L. A., & Robson, D. M. (2007). Individual and environmental determinants of engagement in autism. Journal of Autism and Developmental Disorders, 37, 1457–
+1468.
+Schoen, S. S., Miller, L. J., Brett-Green, B. A., & Nielsen, D. M. (2009). Physiological and behavioral differences in sensory processing: A comparison of children with
+autism spectrum disorder and sensory modulation disorder. Frontiers in Integrative Neuroscience, 3, 1–11.
+Staples, K. L., & Reid, G. (2010). Fundamental movement skills and autism spectrum disorders. Journal of Autism and Developmental Disorders, 40, 209–217.
+Stevens, J. P. (2002). Applied multivariate statistics for the social sciences (4th ed.). Mahwah, NJ: James Erlbaum Assoc.
+Stone, W. L., Ousley, O. Y., Yoder, P. J., Hogan, K. L., & Hepburn, S. L. (1997). Non-verbal communication in two- and three-year-old children with autism. Journal of
+Autism and Developmental Disorders, 27,
+677–696.
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1214–1224 1223
+Tomchek, S. D., & Dunn, W. (2007). Sensory processing in children with and without autism: A comparative study using the short sensory profile. American Journal
+of Occupational Therapy, 61, 190–200.
+Vicker, B. A. (1993). Tracking facilitated communication and auditory integration training in Indiana: Hope and outcomes. Proceedings 1993 international
+conference on Autism. Bethesda, MD: Autism Society of America.
+Volkmar, F., Cook, E. H., Jr., Pomeroy, J., Realmuto, G., & Tanguay, P. (1999). American Academy of Child and Adolescent Psychiatry practice parameter for the
+assessment and treatment of children, adolescents, and adults with autism and other pervasive developmental disorders. Journal of the American Academy of
+Child and Adolescent Psychiatry, 38(Suppl.), 32S–54S.
+Watling, R. L., Deitz, J., & White, O. (2001). Comparison of sensory profile scores of young children with and without ASDs. American Journal of Occupational Therapy,
+55, 416–423.
+Wiggins, L. D., Robins, D. L., Bakeman, R., & Adamson, L. B. (2009). Brief report: Sensory abnormalities as distinguishing symptoms of autism spectrum disorders in
+young children. Journal of Autism and Developmental Disorders, 39, 1087–1091.
+Yeung-Courchesne, R., & Courchesne, E. (1997). From impasse to insight in autism research: From behavioral symptoms to biological explanations. Development
+and Psychopathology, 9,
+389–419.
+Tomchek et al. / Research in Autism Spectrum Disorders 8 (2014) 1224 1214–1224

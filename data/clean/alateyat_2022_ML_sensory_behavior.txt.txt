@@ -1,0 +1,475 @@
+BRIEFRESEARCHREPORT
+published:09May2022
+doi:10.3389/fnmol.2022.889641
+A Machine Learning Approach in
+Autism Spectrum Disorders: From
+Sensory Processing to Behavior
+Problems
+HebaAlateyat1†,SaraCruz2†,EvaCernadas1,MaríaTubío-Fungueiriño3,4,5,
+AdrianaSampaio6,AlbertoGonzález-Villar6,AngelCarracedo3,7,8,9,
+ManuelFernández-Delgado1* andMontseFernández-Prieto3,5,8,9
+1CentroSingulardeInvestigaciónenTecnoloxíasIntelixentesdaUSC(CiTIUS),UniversidadedeSantiagodeCompostela
+(USC),SantiagodeCompostela,Spain,2ThePsychologyforPositiveDevelopmentResearchCenter,Lusíada
+University—North,Porto,Portugal,3GenomicsandBioinformaticsGroup,CentreforResearchinMolecularMedicineand
+ChronicDiseases(CiMUS),UniversidadedeSantiagodeCompostela(USC),SantiagodeCompostela,Spain,4Grupode
+MedicinaXenómica,UniversidadedeSantiagodeCompostela(USC),SantiagodeCompostela,Spain,5FundaciónInstituto
+deInvestigaciónSanitariadeSantiagodeCompostela(FIDIS),SantiagodeCompostela,Spain,6Psychological
+NeuroscienceLab,CentrodeInvestigaçãoemPsicologia,SchoolofPsychology,UniversityofMinho,CampusdeGualtar,
+Editedby:
+Braga,Portugal,7FundaciónPúblicaGalegadeMedicinaXenómica,ServicioGalegodeSaúde(SERGAS),Santiagode
+SalamSalloum-Asfar,
+Compostela,Spain,8GrupodeMedicinaXenómica,U-711,CentrodeInvestigaciónenReddeEnfermedadesRaras
+QatarBiomedicalResearch
+(CIBERER),UniversidadedeSantiagodeCompostela(USC),SantiagodeCompostela,Spain,9GrupodeGenética,Instituto
+Institute,Qatar
+deInvestigaciónSanitariadeSantiago(IDIS),SantiagodeCompostela,Spain
+Reviewedby:
+SaraCibralic,
+TheInghamInstitute,Australia Atypical sensory processing described in autism spectrum disorders (ASDs)
+SaraA.Abdulla, frequently cascade into behavioral alterations: isolation, aggression, indifference,
+anxious/depressed states, or attention problems. Predictive machine learning models
+mightrefinethestatisticalexplorationsoftheassociationsbetweenthembyfindingout
+*Correspondence:
+ManuelFernández-Delgado how these dimensions are related. This study investigates whether behavior problems
+manuel.fernandez.delgado@usc.es
+can be predicted using sensory processing abilities. Participants were 72 children and
+†Theseauthorshavecontributed adolescents(21females)diagnosedwithASD,agedbetween6and14years(M=7.83
+equallytothisworkandsharefirst years;SD=2.80years).ParentsoftheparticipantswereinvitedtoanswertheSensory
+authorship
+Profile 2 (SP2) and the Child Behavior Checklist (CBCL) questionnaires. A collection of
+Specialtysection: 26 supervised machine learning regression models of different families was developed
+Thisarticlewassubmittedto topredicttheCBCLoutcomesusingtheSP2scores.Themostreliablepredictionswere
+NeuroplasticityandDevelopment,
+for the following outcomes: total problems (using the items in the SP2 touch scale as
+asectionofthejournal
+FrontiersinMolecularNeuroscience inputs),anxiety/depression(usingavoidingquadrant),socialproblems(registration),and
+Received:04March2022 externalizing scales, revealing interesting relations between CBCL outcomes and SP2
+Accepted:06April2022
+scales. The prediction reliability on the remaining outcomes was “moderate to good”
+except somatic complaints and rule-breaking, where it was “bad to moderate.” Linear
+Citation:
+AlateyatH,CruzS,CernadasE, and ridge regression achieved the best prediction for a single outcome and globally,
+Tubío-FungueiriñoM,SampaioA, respectively, and gradient boosting machine achieved the best prediction in three
+González-VillarA,CarracedoA,
+outcomes. Results highlight the utility of several machine learning models in studying
+Fernández-DelgadoMand
+Fernández-PrietoM(2022)AMachine thepredictivevalueofsensoryprocessingimpairments(withanearlyonset)onspecific
+LearningApproachinAutism
+behavior alterations, providing evidences of relationship between sensory processing
+SpectrumDisorders:FromSensory
+ProcessingtoBehaviorProblems. impairmentsandbehaviorproblemsinASD.
+Front.Mol.Neurosci.15:889641.
+doi:10.3389/fnmol.2022.889641 Keywords:machinelearning,autismspectrumdisorders,sensoryprocessing,behaviorproblems,regression
+FrontiersinMolecularNeuroscience|www.frontiersin.org 1 May2022|Volume15|Article889641
+INTRODUCTION Tactilecontactisconsideredaprecursorforthedevelopment
+of social and communication abilities, and impaired touch
+Autism spectrum disorder (ASD) is a neurodevelopmental processing has been linked to emotional and social distress
+condition with a consistently high prevalence worldwide early in life, as it imposes limits on environmental learning
+(Chiarotti and Venerosi, 2020) that poses a serious burden opportunities (Mikkelsen et al., 2018). Moreover, evidence
+to the society and affected families. An early diagnosis of suggests that increased difficulties in touch processing are
+ASD is crucial for implementing interventional approaches on associated with behavioral impairments (e.g., difficulties in
+individuals with this disorder (Cidav et al., 2017). Multiple inhibitory control) in children and adolescents with ASD (Puts
+risk factors contribute to the ASD phenotype, including et al., 2014; Piccardi et al., 2021). In addition, altered touch
+genetic,biological,psychosocial,andenvironmentalcontributors processing was related to increased social and communication
+(Parenti et al., 2021; Deb and Bateup, 2022). This disorder is deficits (Foss-Feig et al., 2012; Miguel et al., 2017), to noncharacterizedbyimpairmentsindifferentareasofdevelopment, verbal communication impairments and repetitive behaviors
+including deficits in social interactions and communication, (Foss-Feig et al., 2012), as well as anxious/depressed states
+by restricted/repetitive behaviors, and by sensory-perceptual and repetitive/obsessive behavior (Fernández-Prieto et al.,
+alterations, which were added as an ASD diagnostic criterion 2021). Therefore, it is important to further clarify the
+(American Psychiatric Association, 2013). Impairments in relationshipbetweensensoryprocessingandbehaviorinchildren
+sensoryprocessingaredescribedasunusualinterestsinsensory and adolescents with ASD, by exploring to what extent
+aspects of the environment (e.g., visual, auditory, or tactile sensory processing is predictive of behavioral outcomes in
+stimuli) to which individuals with ASD frequently display this population. The Sensory Profile 2—SP2 (Dunn, 2014)—
+atypical responses (Tseng et al., 2011; American Psychiatric and the Child Behavior Checklist—CBCL (Achenbach and
+Association, 2013). These responses can be organized and Rescorla, 2001)—are two widely used tools to measure sensory
+classified as hyper-reactivity (tendency to respond at lower andbehavioralcompetencies,respectively.Thesequestionnaires
+intensity thresholds quicker and more intensely or longer) providestandardizedmeasuresofchild’sdevelopmentandoffer
+or hypo-reactivity (tendency to respond with “indifference,” guidanceforfutureclinicalinterventions.Inaddition,thescores
+unawareness,orslowly)tosensoryinput(Tavassolietal.,2016) of SP2 and CBCL subscales are correlated (Miguel et al.,
+that seems to be underpinned by specific neurophysiological 2017). New tools—like machine learning (ML) techniques—
+markers (see Marco et al., 2011 for a detailed review). Atypical can offer novel insights into how sensory processing and
+processingpatternshavebeenobservedinASDacrossallsensory behavior—measured by these questionnaires—are associated.
+modalities,includingvisual,auditory,olfactory,proprioceptive, Some works in the literature showed the interest of using ML
+somatosensory, or interoceptive stimulation, and multisensory in the study of ASD to analyze continuous/dimensional or
+integration,regardlessofageandsymptomsseverityinchildren categorical/qualitativevariationbetweenandwithinindividuals
+andadolescent(Ben-Sassonetal.,2009).Sensoryalterationshave (Lombardo et al., 2019). In addition, ML can offer improved
+an early onset and are one of the first signs of ASD, as early as diagnostic timing, precision, and quality, allowing clinicians
+observedinthefirstmonthsoflife(IarocciandMcDonald,2006). to provide more robust diagnosis and intervention programs
+Inconsequence,thesealterationscanimpactbehaviorandsocial (Thabtah,2019),aswellasprovidingevidenceonpossiblealtered
+functioningofchildrenandadolescentsandmaybeattherootof processes(e.g.,reactivitytosensorialstimuli)forimplementing
+socialdeficitsduringdevelopment(Thyeetal.,2018). early personalized care therapies and/or strategies. The ML
+Indeed, altered sensory responsivity in ASD cascades models provide satisfactory solutions to medical and noninto social and behavioral impairments (Thye et al., 2018). medicalapplicationsduetoitsabilitytoextractinformationand
+The relationship between hypo-responsiveness and hyper- makepredictions(BriscoeandMarín,2020).
+responsiveness to sensory stimuli and maladaptive behavior This study aims to use a wide collection of supervised
+has been documented, with atypical processing of stimuli ML algorithms (multiple linear regression, support vector
+being correlated with social, cognitive, and communicative machines, gradient boosting machine, and regression treeimpairments (Kojovic et al., 2019), and the presence of based ensembles such as cubist and random forest, among
+repetitive and restricted interests and behaviors (Foss-Feig others)toinvestigatehowsensoryprocessingpredictsbehavioral
+et al., 2012). Sensory abnormalities were also linked to problems in ASD. With these algorithms, we sought to
+isolation, reactivity to change, disinterest and indifference, examinehowSP2quadrantscores(seeking,avoiding,sensitivity,
+self-aggression, irritability, or emotional lability (Gonthier and registration) and touch processing (given the evidence
+et al., 2016). Additionally, altered sensory processing has suggesting that tactile impairments are related to the onset of
+been related to anxiety (Uljarevic ́ et al., 2016) and depressive ASD, and being the most common sensory alteration in this
+(Bitsika et al., 2016) states in children and adolescents population)arepredictiveofCBCLsubscales:anxious/depressed,
+with ASD, with a great impact on their adaptive behaviors withdrawn/depressed, somatic complaints, social problems,
+(Tomcheck and Dunn, 2007; Lane et al., 2010; Zachor and thought problems, attention problems, rule-breaking behavior,
+Curatolo,2014).Oneoftheearliestandmostcommonsensory aggressivebehavior,andthetwoempiricallyderivedinternalizing
+alterations described in ASD is related to abnormalities in and externalizing broadband scales. It is expected that hypertactile processing, for example, food texture (Mikkelsen et al., responsive and hypo-responsive sensory experiences assessed
+2018). usingtheSP2,i.e.,itemscorrespondingtoseekingandavoiding
+FrontiersinMolecularNeuroscience|www.frontiersin.org 2 May2022|Volume15|Article889641
+TABLE1|Listofthesixitemsetsusedasinputsbythemachinelearning detail, respectively. The six sets of items from SP2—touch
+regressors(touch,total,andthefourquadrantsfromtheSP2questionnaire),with processing, the four quadrants (seeking, avoiding, sensitivity,
+thenumberofitemsandtheitemsincludedineachset.
+and registration) and the total SP2 score (all the items)—
+Itemset No.items ItemsinSP2questionnaire were used as inputs of the ML models for predicting the
+following 11 outcomes of the CBCL questionnaire (scale
+Touch 11 16–26 scores): withdrawn/depressed (S1), somatic complaints (S2),
+Seeking 19 14,21,22,25,27,28,30,31,32,41,48, anxious/depressed(S3),socialproblems(S4),thoughtproblems
+49,50,51,55,56,60,82,83 (S5), attention problems (S6), rule-breaking behavior (S7),
+Avoiding 20 1,2,5,15,18,58,59,61,63,64,65,66, aggressive behavior (S8), internalizing problems (internal),
+67,68,70,71,72,74,75,81
+externalizing problems (external), and total problems (total).
+Sensitivity 19 3,4,6,7,9,13,16,19,20,44,45,46,
+Raw scores for each scale were converted to standardized T47,52,69,73,77,78,84
+scores based on Spanish standards (Unitat d’Epidemiologia i
+Registration 22 8,12,23,24,26,33,34,35,36,37,38,
+de Diagnòstic en Psicopatologia del Desenvolupament, 2016),
+39,40,53,54,57,62,76,79,80,85,86
+bounded between 0 and 100, considering age and sex of
+Total 86 1–86
+participants(6–11and12–18years,separately).Table1depicts
+CBCLoutcome the list of items included in each set. Each ML model predicts
+oneofthe11outcomesinCBCLusingoneofthesixinputsetsin
+S1 Anxious/depressed S7 Rule-Breakingbehavior SP2,givingatotalof6·11=66datasets.Theinfluenceofgender
+S2 Withdrawn/depressed S8 Aggressivebehavior (denotedasG)wasalsoinvestigated,asrecentevidence(Osório
+S3 Somaticcomplaints Internal Internalizingproblems et al., 2021) revealed that ASD females are more likely to be
+S4 Socialproblems External Externalizingproblems distressedbyenvironmentalstimuli,suchasnoise,andhavemore
+S5 Thoughtproblems Total Totalproblems difficulties with movement coordination and postural control.
+S6 Attentionproblems Therefore,eachsetwasanalyzedwithandwithoutgender,thus
+obtaining 66·2 = 132 datasets. SupplementaryFigure1 draws
+Thelowerpartliststhe11scalesfromtheCBCLquestionnaire(outcomes)tobepredicted
+bytheregressors. theboxplotsthatrepresentthedistributionsofvaluesforthe11
+outcomes. Although each outcome is a score on a scale from 1
+to 100, the values are above 30–40 for all the outcomes and, in
+quadrants, as well as touch processing, can be used to several cases, they do not reach 100. For each CBCL outcome,
+predict ASD behavioral problems, namely, anxious/depressed, a value below 60 corresponds to a normative behavior, values
+withdrawn/depressed, rule-breaking behavior and aggressive between60and70correspondtopreclinicalbehavior(i.e.,near
+behavior,aswellasininternalizingandexternalizingdomains. torequireclinicaltreatment),andvaluesabove70correspondto
+aclinicaldiagnosis.
+MATERIALS AND METHODS
+Machine Learning
+Participants
+The description of the ML regression models used to predict
+Participants were 72 children and adolescents (21 females), the CBCL outcomes automatically using the SP2 scores is
+aged between 6 and 14 years (mean = 7.83 years; SD detailed in Section Machine Learning Techniques of the
+= 2.80 years), diagnosed with ASD following the criteria SupplementaryMaterial,whoseSupplementaryTables1,2list
+established by the Diagnostic and Statistical Manual of Mental the details of these models, grouped by families. The family of
+Disorders in its revised fourth version (DSM-IV-TR) or linearandregularizedregressorsincludesimplelinearregression
+fifth version (DSM-5). Participants were part of a larger (Chambers,1992),namely,lm,lreg,lmreg,andpylm1;stochastic
+research project studying the association between phenotype gradient descent (sgd); least absolute shrinkage and selection
+and genotype characteristics in ASD. Qualified clinicians operator regression (lasso) and elasticnet (enet). Kernel and
+who were part of the research team confirmed the ASD support vector regressors include kernel ridge regression (krr);
+diagnosis for research purposes, using the Autism Diagnostic ε-support vector regression (Chang and Lin, 2011) with radial
+Interview Revised, ADI-R (Rutter et al., 2006) and the Autism basis function (RBF), svr and pysvr, and linear (lsvr) kernels;
+DiagnosticObservationSchedule,ADOS(Lordetal.,2008),both and Gaussian process regression (Rasmussen and Williams,
+describedinSectionsAutismDiagnosticInterviewRevisedand 2006), named gpr. We also used the regression tree (named
+AutismDiagnosticObservationSchedule−2,respectively,ofthe tree) and the M5 model tree (Cohen, 1995), named m5,
+SupplementaryMaterial.Allparentswhoagreedtovoluntarily implemented by the Weka library (Frank et al., 2016). The
+participate gave the written informed consent, obtained in ensemble family includes bagging (Breiman, 1996); adaboost
+accordancewiththeDeclarationofHelsinki. (Drucker, 1997); gradient boosting machine (Ridgeway, 1999),
+named gbm and pygbm; boosting of regression trees (Wang,
+Dataset Description
+2011), named bstTree; cubist (Quinlan, 1992); random forest
+The Sections Sensory Profile−2 and Child Behavior Checklist
+of the SupplementaryMaterial describe the SP2 (Dunn, 2014) 1We used several implementations of linear regression because they achieved
+and CBCL (Achenbach and Rescorla, 2001) questionnaires in differentresults.
+FrontiersinMolecularNeuroscience|www.frontiersin.org 3 May2022|Volume15|Article889641
+(Breiman, 2001), named rf and pyrf; extremely randomized predictions on a final diagnostic (normative vs. preclinical
+regression trees (extraTrees); and voting committee (vote). We andclinical).
+also used the multilayer perceptron neural network (pymlp).
+Themodelswereselectedduetotheirhighperformanceinour
+exhaustive comparison (Fernández-Delgado et al., 2019), being RESULTS
+implemented in the Python programming language with the
+Scikit-learn module (Pedregosa et al., 2011), in the R statistical Table2 summarizes the best correlation R achieved by some
+andcomputinglanguage(TheRTeam,2022),andintheOctave regressors for each CBCL outcome (in columns) and the set of
+(Eaton et al., 2022) and MATLAB (Mathworks, 2021) scientific SP2 items (input, in rows) with and without gender. Each R
+programminglanguages. valueisthecorrelationbetweenthetrueCBCLoutcomevalues
+andthevaluespredictedbytheregressorforthisoutcomeover
+theN patients,accordingtotheabovementionedleave-one-out
+Experimental Methodology approach.TheseRvaluesarenotthecorrelationsbetweenCBCL
+The classical K-fold cross-validation methodology, which splits outcomesandSP2items.Table3reportsthebestcorrelationR,
+the available dataset in training and test sets, is normally and its corresponding RMSE, MAE, and WAPE values (in %),
+used to test the performance of ML models. The performance achievedbythebestregressorforeachoutcomewithandwithout
+measurements commonly used in regression problems are the gender(G),alongsidethesetofSP2itemsthatprovidedthebest
+Pearson correlation coefficient (R), root mean squared error R.ThelastthreerowsofTable3reporttheaccuracy,sensitivity,
+(RMSE), mean absolute error (MAE), and weighted absolute andspecificityclassification.
+percentage error (WAPE), defined in Section Performance According to the Colton criteria in Section Performance
+Measurements of the SupplementaryMaterial. The reduced Measurements of the SupplementaryMaterial, the prediction
+number(N=72)ofparticipantsmightleadtopoorlysignificant (Table2) for externalization domain (external outcome, R =
+training set and unreliable predictions using the K-fold cross 0.98) is considered “very good to excellent” (labeled VGE
+validation with K = 4, 5, or 10. To avoid this drawback, we in the table), while the prediction of anxious/depressed (S1)
+used leave-one-out cross validation, that is, a particular case of and social problems (S4), with R = 0.72, is “moderate to
+K-fold for K = N. In the i-th trial, with i = 1... N, the i-th good” (MTG) but close to “very good to excellent.” The
+participantisleftfortesting,andtheremainingN-1participants predictionofwithdrawn/depressed(S2),thoughtproblems(S5),
+areusedtoselectadequatehyper-parametervaluesthatachieve attention problems (S6), aggressive behavior (S8), internalizing
+good performance (hyper-parameter tuning). The regressor is and total problems is also “moderate to good” (MTG). Finally,
+trained on a subset of the N-1 participants (training set) using the predictions of somatic complaints (S3) and rule-breaking
+agivencombinationofhyper-parametervalues.Theremaining (S7) behaviors are “bad to moderate” (BTM), and therefore
+participants (validation set) evaluate the regressor performance fairlyunreliable.
+using that combination of values. In order to avoid biasing The avoiding quadrant is the most reliable in
+causedbysplitting,theN-1participantsaresortedbyincreasing anxious/depressed (S1), aggressive behavior (S8), and
+outcome value and participants with odd (even) index are internalizing problems as shown in Table2. The registration
+assigned to thetraining (validation) set. Thus, each set roughly quadrant best predicts withdrawn/depressed (S2), social
+contains 50% of the N-1 participants with outcome values problems (S4), and internalizing (same R as avoiding). Touch
+distributedacrossthewholerange.Thetraining/validationcycle processing best predicts thought problems (S5), rule-breaking
+is repeated for the different combinations of hyper-parameter (S7, with low R = 0.44), and total problems. The seeking
+values, and the combination with the lowest RMSE on the quadrantachieveslowR=0.44insomaticcomplaints(S3)and
+validation set is selected. Finally, the regressor is trained with R = 0.51 in attention problems (S6), so it is not very related
+bothsets(trainingandvalidation,summingupN-1participants), to any of the problems. The sensitivity quadrant never gets
+using the selected combination of hyper-parameter values, and the best reliability in prediction. The influence of gender on
+testedonthei-thparticipant,whichwasdevotedtotesting.The the prediction is marginal, with very small differences (about
+tuning/testingprocessisrepeatedforeachtriali=1,...,N,and 0.02) in the best R for each outcome with and without gender,
+the performance, measured by R, RMSE, MAE, and WAPE, is althoughthisinfluencemightbeimplicitontheremainingitems
+calculatedovertheNtrials.Thesameprocessisexecutedforeach ofthequestionnaire.
+modelandCBCLoutcome. Table3 lists the best R results, extracted from Table2,
+To measure the validity of the prediction to perform a alongsidetheircorrespondingRMSE,MAE,andWAPEvalues,
+diagnosis, each CBCL outcome is thresholded (see Section best SP2 quadrant and regressor, and accuracy, sensitivity, and
+Dataset Description) and labeled as normative (preclinical or specificityofnormativevs.preclinicalandclinicalclassification.
+clinical) with values below (above) 60. The usual performance The MAE is below 10 for all the CBCL outcomes, except
+measurements are accuracy (ACC), sensitivity (Se), and withdrawn/depressed (S2) and thought problems (S5), so the
+specificity (Sp), defined in Section Performance Measurements uncertainty prediction value for most outcomes is below 20.
+of the SupplementaryMaterial. This classification problem is The outcome values range approximately between 35 and
+notintendedtoreplacetheoriginalpredictionofthecontinuous 100 (see SupplementaryFigure1), so these MAE values are
+CBCL outcome, but to estimate the impact of unreliable comparatively small. The WAPE is very low in externalizing
+FrontiersinMolecularNeuroscience|www.frontiersin.org 4 May2022|Volume15|Article889641
+TABLE2|ThebestRforeachoutcomeoverthescalesisinbold,labeledbyperformancelevelsas:BTM(badtomoderate),MTG(moderatetogood),andVGE(very
+goodtoexcellent).
+CBCLoutcome
+Itemset S1 S2 S3 S4 S5 S6 S7 S8 Internal External Total
+Touch 0.54 0.3 0.21 0.68 0.57 0.5 0.44 0.47 0.49 0.4 0.67
+MTG BTM MTG
+Seeking 0.11 0.04 0.44 0.34 0.39 0.51 0.29 0.48 0.16 0.42 0.34
+BTM MTG
+Avoiding 0.72 0.57 0.28 0.49 0.26 0.23 0.39 0.55 0.63 0.54 0.56
+MTG MTG MTG
+Sensitivity 0.43 0.36 0.2 0.51 0.41 0.4 0.35 0.36 0.43 0.37 0.47
+Registration 0.69 0.58 0.35 0.72 0.38 0.43 0.32 0.48 0.63 0.42 0.58
+Total 0.68 0.41 0.36 0.63 0.51 0.43 0.3 0.5 0.61 0.98 0.57
+VGE
+Bestcorrelation(R)betweentrueandpredictedvalueforeachCBCLoutcome(incolumns)andforeachSP2scale(touch,seeking,avoiding,sensitivity,registration,andtotal,inrows).
+TABLE3|Correlation(R),RMSE,MAE,WAPE(in%),andinputsetthatachievedthebestperformanceforeachCBCLoutcome.
+Outcome S1 S2 S3 S4 S5 S6 S7 S8 Internal External Total
+R 0.72 0.58 0.44 0.72 0.57 0.51 0.44 0.55 0.63 0.98 0.67
+RMSE 8.56 16.30 10.05 9.93 21.98 8.67 9.46 12.05 9.89 2.32 9.16
+MAE 6.39 12.44 7.71 8.05 18.15 6.6 7.42 9.12 7.79 1.07 7.07
+WAPE(%) 11.9 18.93 14.22 11.9 25.8 10.1 13.6 15.95 13.18 1.86 11.20
+Inputset Avoid Reg+G Seek Reg Touch Seek+G Touch+G Avoid+G Avoid Total Touch
+Regressor adaboost pymlp pygbm pygbm lreg pyrf extraTrees tree ridge lm pygbm
+Acc(%) 87.5 70.8 79.2 66.7 70.8 77.8 77.8 73.6 79.2 97.2 73.6
+Se(%) 56.2 77.5 41.2 82.9 68 87.7 35.7 54.2 78.6 100 78.4
+Sp(%) 81.8 72.1 58.3 66.7 87.2 84.7 41.7 61.9 71 92.3 72.5
+Besides,accuracy,sensitivity,andspecificity(in%)andbestregressorfortheclassificationintonormativerangevs.pre-clinicalandclinical.
+problems (1.86%) and below 14% for most scales except attention(S6)problems,and92.3%inexternalizing,beingclose
+withdrawn/depressed (S2), somatic complains (S3), thought toorabove70%forwithdrawn/depressed(S2),socialproblems
+problems(S5),andaggressivebehavior(S8). (S4),andinternalizingandtotalproblems.Thelowestspecificity
+Thepygbm(gradientboostingmachine)istheregressorthat values are achieved in somatic complaints (S3), rule-breaking
+achieves the best R in more (three) CBCL outcomes: somatic (S7),andaggressivebehavior(S8),whicharegloballytheworstcomplains (S3), with low R, social problems (S4) and total, performingCBCLoutcomes.
+withhigherR.LinearregressionachievesthebestRinthought Figure1 plots the observed (horizontal axis) and predicted
+(S5, regressor lreg), internalizing (ridge), and externalizing (vertical) values for externalizing (Figure1A) and social
+problems (lm, with high R). Regression trees and ensembles problems (S4, Figure1B) for all participants with the best
+providethebestpredictionforanxious/depressed(S1,adaboost); regressor(lmandpygbm,respectively),andthebestSP2inputset
+attentionproblems(S6,pyrf);rule-breaking(S7,extraTrees);and (totalandregistration,respectively).Figure1Adepictsthehigh
+aggressive behavior (S8, tree). Neural network is the best for coincidence between both values, with WAPE below 2%, while
+withdrawn/depressedbehavior(S2,pymlp). Figure1Bshowslowercoincidencevalues,withWAPEaround
+Regarding classification into normative vs. preclinical and 12%,althoughthepredictedvaluessomehowraisewiththetrue
+clinical (last three rows of Table3), accuracy is almost perfect values,providingR=0.72(qualifiedas“moderatetogood”).The
+(97.2%)inexternalizingwithlinearregression,lm.Exceptsocial CBCLvalues(bluesquares)depictedontheright(left)ofthered
+problems (S4), the accuracy is above 70% in all the outcomes, verticallineat60areparticipantswhoscoredinthepreclinical
+with values close to or above 80% for anxious/depressed (S1), andclinical(inthenormative)range.Likewise,thesquaresabove
+somatic complains (S3), attention problems (S6), rule-breaking (below) the horizontal red line at 60 are participants who are
+(S7), and internalizing. Overcoming sensitivity outcomes was the best regressors predicted in the preclinical and clinical (in
+80% in social (S4) and attention (S6) problems, and 100% in the normative) range. All the squares on the upper right and
+externalizing, being close to or above 70% in the remaining lower left areas defined by the horizontal and vertical red lines
+CBCL scales except anxious/depressed (S1), somatic complains at 60 are predicted as the right class label, and only values on
+(S3),rule-breaking(S7),andaggressivebehavior(S8).Specificity the upper-left and lower-right quadrants are predicted as the
+values were 80% in anxious/depressed (S1), thought (S5), and wrongclasslabel.Thus,thenumberofclassificationerrorsisvery
+FrontiersinMolecularNeuroscience|www.frontiersin.org 5 May2022|Volume15|Article889641
+FIGURE1|(A)Scatterplotofthetruevaluesandvaluespredictedbylm(linearregression)fortheexternalizationdomain.(B)Scatterplotofthetruevaluesandvalues
+predictedbypygbmforsocialproblems(S4).TheR,MAE,andWAPEvaluesarereportedinthetitle.
+lowinpanelA(externalizationdomain),withnofalsenegatives sensoryfunctioningwouldallowforincorporatingpersonalized
+(dotsinthelowerrightquadrant,100%sensitivity)andjusttwo andearlysensory-basedcaretherapiesforchildrenwithanASD
+false positives (upper left quadrant). In panel B, the number diagnosis, hence minimizing the affected areas of behavior, as
+of dots in the upper left and lower right quadrants is higher, muchaspossible.
+but much lower than in lower left and upper right quadrants ResultsobtainedbytheMLmethodsareconsistentwithother
+(patientswell-classified),withanaccuracyof66.7%,sotheimpact findings, suggesting an association between sensory processing
+ofunreliabilityinprediction(R=0.72)overclassificationislow and behavior problems in children and adolescents with ASD
+forthisoutcome. (Iarocci and McDonald, 2006). Patterns of sensory processing
+alterations,includingtouchprocessing,mayimplydifficultiesin
+DISCUSSION response to environmental cues and missing opportunities to
+learn from them, which is the foundation for the development
+This study investigated how sensory processing alterations of more complex processes, such as emotional regulation,
+predicted behavior problems in children and adolescents and social interactions (Kojovic et al., 2019). These difficulties
+with ASD using ML models. This technique offers a new have cascade effects in daily life activities in ASD, manifested
+potential solution to classify ASD difficulties based on different through a range of behavior problems such as hyperactivity,
+dimensions, e.g., behavior, genetics, and neuroimaging data, impulsivity, stereotyped and repetitive behaviors, as well as
+amongothers(Georgescuetal.,2019).Theseartificialintelligence emotionalandsocialdistress(Thyeetal.,2018).Itmaycontribute
+tools can be an important and useful approach to further to the emergence of anxious and depressive states, as dealing
+explainhowsensoryprocessingabnormalities(oneoftheearliest with sensory stimulation may be demanding for children and
+clinicalalterationsinASD)arepredictiveofsocial,behavior,and adolescentswithASD(Fernández-Prietoetal.,2021).
+emotionalproblemsinthispopulation. Theresultscontributetotheexistingevidencehighlightingthe
+Overall, results revealed high correlation between some true detrimental impact of altered sensory processing on behavioral
+behavioral (CBCL) scales and the values predicted by the outcomesinchildrenandadolescentswithASD(Foss-Feigetal.,
+regressors using some SP2 processing quadrants. The highest 2012;Uljarevic ́etal.,2016;Migueletal.,2017).Thesedifficulties
+correlationwasobservedfortotalproblems,anxiety/depression, interfere with their adaptive functioning (McLean et al.,
+social problems, and externalizing scales. The prediction was 2014) and should be considered in interventional approaches
+morereliableusingcertainSP2scales,revealingstrongrelations with this population. Early intervention programs focused on
+with the predicted CBCL scales: CBCL externalizing problems addressing sensory difficulties may help prevent behavioral
+and SP2 total scale score; CBCL social problems and SP2 problems, alleviate behavioral difficulties, and, consequently,
+registrationquadrant;CBCLanxiety/depressedandSP2avoiding improve adaptive functioning of children and adolescents to
+quadrant; and CBCL total problems scale with SP2 touch environmentalsituations.
+scale. With this prediction, early indicative signs of the overall This work offers multiple strengths, of which how ML
+behavioral difficulties of children with an ASD diagnosis can methods contribute to clarify the association between sensory
+be obtained from their response to sensory stimuli. Thus, processing impairments and behavioral difficulties in children
+these results can be extremely useful for clinical interventions. and adolescents with ASD is highlighted, as these results
+Considering the predicted information, early signs of altered can provide important clues for sensory-related intervention
+FrontiersinMolecularNeuroscience|www.frontiersin.org 6 May2022|Volume15|Article889641
+approacheswithinthispopulation.However,thisstudyhassome ETHICS STATEMENT
+limitations. First is the reduced number of participants. Future
+studiesshouldconsideralargersampletoconfirmtheresults.In The studies involving human participants were reviewed and
+addition,itwouldbeimportanttoreplicatethisinvestigationin approved by the Research Ethics Committee of Santiago-Lugo.
+ASDadultpopulationtoverifyifsimilaroutcomesarepresent. Written informed consent to participate in this study was
+Also,itwouldbeimportantthatfuturestudiesaddressseverity providedbytheparticipants’legalguardian/nextofkin.
+levelsofASDpresentations,consideringthehighinter-individual
+variability observed in this population. Another limitation of AUTHOR CONTRIBUTIONS
+this work refers to its cross-sectional design that does not
+allowfordeterminingcausalassociationsbetweenthevariables. HA: article writing and experimental work with machine
+Thus,futurestudiesshouldconsiderassessingsensoryprocessing learningregressors.SC:articlewriting.EC:analysisofregression
+and behavioral outcomes in a longitudinal manner to clarify results. MT-F: conceptualization, methodology, investigation,
+the causal relationship between these dimensions. Also, future and writing. AS: discussion of results in ASD context. AG-V:
+investigations should integrate brain imaging techniques to discussion of relations between sensory and behavior. AC:
+elucidate about the areas of the brain that pertain to sensory resources, writing, review, editing, and supervision. MF-D:
+processing and/or behavior that are affected, which would execution of regression models. MF-P: writing of original
+strengthenthesefindings. draft and review, visualization, and project administration.
+All authors contributed to the article and approved the
+CONCLUSION submittedversion.
+Autism spectrum disorders are associated with sensory FUNDING
+processingabnormalitiesthatoftenleadtobehavioralalterations.
+The current study investigates the relations between the SP2 ThisworkhasreceivedfinancialsupportfromtheConselleríade
+scalesandtheCBCLoutcomesinordertostudytheassociation Educación,UniversidadeeFormaciónProfesional(accreditation
+between sensory and behavior problems, using 26 machine 2019-2022 ED431G-2019/04) and the European Regional
+learningregressorsofdifferentfamilies:linearregression,kernel DevelopmentFund(ERDF),whichacknowledgestheCiTIUS—
+and support vector regression, ensembles including bagging, CentroSingulardeInvestigaciónenTecnoloxíasIntelixentesda
+adaboost, gradient boosting machine and random forest, Universidade de Santiago de Compostela as a Research Center
+regression trees, and neural networks. Using a sample of 72 oftheGalicianUniversitySystem.SCacknowledgestheCentro
+participants,thepredictedoutcomesare“fromgoodtoexcellent” de Investigação em Psicologia para o Desenvolvimento (CIPD)
+for externalization domain using all the SP2 items, and “from [The Psychology for Positive Development Research Center]
+moderate to good” for anxious/depressed and social problems (UID/PSI/04375),LusíadaUniversityNorth,Porto,supportedby
+using avoiding and registration quadrants, respectively. The national funds through the Portuguese Foundation for Science
+predictionsarealso“frommoderatetogood”fortheremaining and Technology, I.P., and the Portuguese Ministry of Science,
+outcomes except somatic complaints and rule-breaking, Technology, and Higher Education (UID/PSI/04375/2019). AS
+where the predictions are “bad to moderate.” Considering was supported by the Psychology Research Center (PSI/01662),
+the classification into normative vs. preclinical and clinical, School of Psychology, University of Minho, through the
+the accuracy reaches 97.2 and 87.5% for externalization and Foundation for Science and Technology (FCT) through the
+anxious/depressed, respectively. However, somatic complaints Portuguese State Budget (Ref.: UIDB/PSI/01662/2020). MT-F,
+andrule-breakingoutcomes,withlowpredictivereliability,still AC, and MF-P were funded by Instituto de Salud Carlos
+achieveaccuraciesnear80%,alongsidewithattentionproblems III (PI19/00809 to AC) and co-funded by European Union
+and internalization, while the remaining outcomes achieve (ERDF) A way of making Europe, and Fundación María
+accuraciesaboveornear70%. JoséJove.
+DATA AVAILABILITY STATEMENT SUPPLEMENTARY MATERIAL
+The original contributions presented in the study are included The Supplementary Material for this article can be found
+inthearticle/SupplementaryMaterials,furtherinquiriescanbe online at: https://www.frontiersin.org/articles/10.3389/fnmol.
+directedtothecorrespondingauthor. 2022.889641/full#supplementary-material
+REFERENCES
+American Psychiatric Association (2013). Diagnostic and Statistical Manual of
+MentalDisorders,5thEdn.Washington,DC:AmericanPsychiatricAssociation.
+Achenbach, T. M., and Rescorla, L. A. (2001). Manual for the ASEBA School- doi:10.1176/appi.books.9780890425596
+Age Forms & Profiles: An Integrated System of Multi-Informant Assessment. Ben-Sasson, A., Carter, A. S., and Briggs-Gowan, M. J. (2009). Sensory overBurlington,VT:UniversityofVermont;ResearchCenterforChildren,Youth, responsivityinelementaryschool:prevalenceandsocial-emotionalcorrelates.
+&Families. J.Abnorm.Child.Psychol.37,705–716.doi:10.1007/s10802-008-9295-8
+FrontiersinMolecularNeuroscience|www.frontiersin.org 7 May2022|Volume15|Article889641
+Bitsika,V.,Sharpley,C.F.,andMills,R.(2016).Aresensoryprocessingfeatures behavior. J. Autism Dev. Disord. 40, 112–122. doi: 10.1007/s10803-009-0
+associatedwithdepressivesymptomsinboyswithanASD?J.AutismDev. 840-2
+Disord.46,242–252.doi:10.1007/s10803-015-2569-4 Lombardo,M.V.,Lai,M.C.,andBaron-Cohen,S.(2019).Bigdataapproaches
+Breiman, L. (1996). Bagging predictors. Mach. Learn. 24, 123–140. todecomposingheterogeneityacrosstheautismspectrum.Mol.Psychiatry24,
+doi:10.1007/BF00058655 1435–1450.doi:10.1038/s41380-018-0321-0
+Breiman, L. (2001). Random forests. Mach. Learn. 45, 5–32. Lord,C.,Rutter,M.,DiLavore,P.C.,Risi,S.,Gotham,K.,Bishop,S.L.,etal.
+doi:10.1023/A:1010933404324 (2008).ADOS.EscaladeObservaciónParaElDiagnósticoDelAutismo.Madrid:
+Briscoe,J.,andMarín,O.(2020).Lookingatneurodevelopmentthroughabigdata TEAEditions.
+lens.Science369,1–10.doi:10.1126/science.aaz8627 Marco, E., Hinkley, L., Hill, S., and Nagarajan, S. (2011). Sensory processing
+Chambers, J. M. (1992). “Linear models,” in Statistical Models in S, eds J. M. in autism: a review of neurophysiologic findings. Pediatr. Res. 69, 48–54.
+Chambers,andT.J.Hastie(PacificGrove,CA:Wadsworth&Brooks/Cole). doi:10.1203/PDR.0b013e3182130c54
+Chang,C.C.,andLin,C.J.(2011).LIBSVM:alibraryforsupportvectormachines. Mathworks(2021).Matlabv.9.10.0.Mathworks.Availableonlineat:http://www.
+ACMT.Intel.Syst.Technol.2,1–27.doi:10.1145/1961189.1961199 mathworks.com(accessedMarch3,2022).
+Chiarotti,F.,andVenerosi,A.(2020).Epidemiologyofautismspectrumdisorders: McLean, R. L., Johnson-Harrison, A., Zimak, E., Joseph, R. M., and Morrow,
+areviewofworldwideprevalenceestimatessince2014.BrainSci.10,274–295. E.M.(2014).ExecutivefunctioninprobandswithautismwithaverageIQand
+doi:10.3390/brainsci10050274 theirunaffectedfirst-degreerelatives.J.Am.Acad.ChildAdolesc.Psychol.53,
+Cidav,Z.,Munson,J.,Estes,A.,Dawson,G.,Rogers,S.,andMandell,D.(2017). 1001–1009.doi:10.1016/j.jaac.2014.05.019
+CostoffsetassociatedwithearlystartDenvermodelforchildrenwithautism.J. Miguel,H.O.,Sampaio,A.,Martínez-Regueiro,R.,Gómez-Guerrero,L.,LópezAm.Acad.Child.Psychol.56,777–783.doi:10.1016/j.jaac.2017.06.007 Dóriga, C. G., Gómez, S., et al. (2017). Touch processing and social
+Cohen, W. (1995). “Fast effective rule induction,” in Proceedings International behavior in ASD. J. Autism Dev. Disord. 47, 2425–2433. doi: 10.1007/
+Conference Machine Learning, eds A. Prieditis and E. Russell (Tahoe s10803-017-3163-8
+City, CA: Morgan Kaufmann), 115–123. doi: 10.1016/B978-1-55860-377-6. Mikkelsen,M.,Wodka,E.L.,Mostofsky,S.H.,andPuts,N.A.J.(2018).Autism
+50023-2 spectrumdisorderinthescopeoftactileprocessing.Dev.Cogn.Neurosci.29,
+Deb,B.K.,andBateup,H.S.(2022).Modelingsomaticmutationsassociatedwith 140–150.doi:10.1016/j.dcn.2016.12.005
+neurodevelopmentaldisordersinhumanbrainorganoids.Front.Mol.Neurosci. Osório,J.M.A.,Rodríguez-Herreros,B.,Richetin,S.,Junod,V.,Romascano,D.,
+14,787243.doi:10.3389/fnmol.2021.787243 Pittet, V., et al. (2021). Sex differences in sensory processing in children
+Drucker, H. (1997). “Improving regressors using boosting techniques,” in with autism spectrum disorder. Autism Res. 14, 2412–2423. doi: 10.1002/
+Proceeding International Conference Machine Learning (San Francisco, CA: aur.2580
+MorganKaufmann),107–115. Parenti, I., Rabaneda, L. G., Schoen, H., and Novarino, G. (2021).
+Dunn, W. (2014). Sensory Profile 2 Manual. San Antonio, TX: Pearson; The Neurodevelopmental disorders: from genetics to functional
+PsychologicalCorporation. pathways. Trends Neurosci. 43, 608–621. doi: 10.1016/j.tins.2020.
+Eaton, J., Bateman, D., Hauberg, S.,and Wehbring, R.(2022).GNU Octave v. 05.004
+5.2.0Manual:AHigh-LevelInteractiveLanguageforNumericalComputations. Pedregosa,P.,Varoquaux,G.,Gramfort,A.,Michel,V.,Thirion,B.,Grisel,O.,
+Availableonlineat:http://www.octave.org(accessedMarch3,2022). etal.(2011).Scikit-learn:machinelearninginPython.J.Mach.Learn.Res.
+Fernández-Delgado,. M., Sirsat, M. S., Cernadas, E., Alawadi, S., Barro, 12, 2825–2830. Available online at: https://www.jmlr.org/papers/volume12/
+S., and Febrero-Bande, M. (2019). An extensive experimental survey of pedregosa11a/pedregosa11a.pdf
+regression methods. Neural Netw. 111, 11–34. doi: 10.1016/j.neunet.2018. Piccardi,E.S.,Begum,A.J.,Jonesm,E.J.H.,Mason,L.,Charman,T.,Johnson,
+12.010 M. H., et al. (2021). Behavioural and neural markers of tactile sensory
+Fernández-Prieto, M., Moreira, C., Cruz, S., Campos, V., Martínez- processing in infants at elevated likelihood of autism spectrum disorder
+Regueiro, R., Taboada, M., et al. (2021). Executive functioning: a and/or attention deficit hyperactivity disorder. J. Neurodev. Disord. 13, 1.
+mediator between sensory processing and behaviour in autism spectrum doi:10.1186/s11689-020-09334-1
+disorder. J. Autism Dev. Disord. 51, 2091–2103. doi: 10.1007/s10803-020-0 Puts, N. A., Wodka, E. L., Tommerdahl, M., Mostofsky, S. H., and Edden,
+4648-4 R. A. (2014). Impaired tactile processing in children with autism
+Foss-Feig,J.H.,Heacock,J.L.,andCascio,C.J.(2012).Tactileresponsiveness spectrum disorder. J. Neurophysiol. 111, 1803–1811. doi: 10.1152/
+patterns and their association with core features in autism spectrum jn.00890.2013
+disorders. Res. Autism Spectr. Disord. 6, 337–344. doi: 10.1016/j.rasd.2011. Quinlan,R.J.(1992).“Learningwithcontinuousclasses,”inProceedingAustralian
+06.007 JournalConferenceArtificalIntelligence(Singapore:WorldScientific),343–348.
+Frank,E.,Hall,M.A.,andWitten,I.H.(2016).TheWekaWorkbench.Online Rasmussen,C.,andWilliams,C.(2006).GaussianProcessesforMachineLearning.
+Appendixfor“DataMining:PracticalMachineLearningToolsandTechniques”. Cambridge,MA:MITPress.doi:10.7551/mitpress/3206.001.0001
+Burlington,MA:MorganKaufmann. Ridgeway,G.(1999).Thestateofboosting.Comp.Sci.Stat.31,172–181.
+Georgescu,A.L.,Koehler,J.C.,Weiske,J.,Vogeley,K.,Koutsouleris,N.,andFalter- Rutter, M., Le Couteur, A., and Lord, C. (2006). ADI-R: Entrevista Para el
+Wagner,C.(2019).Machinelearningtostudysocialinteractiondifficultiesin DiagnósticodelAutismo-Revisada.Madrid:TEAEditions.
+ASD.Front.Robot.AI6,132.doi:10.3389/frobt.2019.00132 Tavassoli, T., Bellesheim, K., Tommerdahl, M., Holden, J. M., Kolevzon,
+Gonthier,C.,Longuépée,L.,andBouvard,M.(2016).Sensoryprocessinginlow- A., and Buxbaum, J. D. (2016). Altered tactile processing in children
+functioning adults with autism spectrum disorder: distinct sensory profiles with autism spectrum disorder. Autism Res. 9, 616–620. doi: 10.1002/
+andtheirrelationshipswithbehavioraldysfunction.J.AutismDev.Disord.46, aur.1563
+3078–3089.doi:10.1007/s10803-016-2850-1 Thabtah, T. (2019). Machine learning in autistic spectrum disorder behavioral
+Iarocci, G., and McDonald, J. (2006). Sensory integration and the perceptual research:areviewandwaysforward.Inform.HealthSoc.Care44,278–297.
+experience of persons with autism. J. Autism Develop. Disord. 36, 77–90. doi:10.1080/17538157.2017.1399132
+doi:10.1007/s10803-005-0044-3 TheRTeam(2022).TheRProjectforStatisticalComputing.TheRTeam.Available
+Kojovic, N., Ben Hadid, L., Franchini, M., and Schaer,. M. (2019). Sensory onlineat:http://www.r-project.org(accessedMarch3,2022).
+processing issues and their association with social difficulties in children Thye, M. D., Bednarz, H. M., Herringshaw, A. J., Sartin, E.
+with autism spectrum disorders. J. Clin. Med. 8, 1508. doi: 10.3390/ B., and Kana, R. K. (2018). The impact of atypical sensory
+jcm8101508 processing on social impairments in autism spectrum disorder.
+Lane, A. E., Young, R. L., Baker, A. E., and Angley, M. T. (2010). Dev. Cogn. Neurosci. 29, 151–167. doi: 10.1016/j.dcn.2017.
+Sensory processing subtypes in autism: association with adaptive 04.010
+FrontiersinMolecularNeuroscience|www.frontiersin.org 8 May2022|Volume15|Article889641
+Tomcheck,S.D.,andDunn,W.(2007).Sensoryprocessinginchildrenwithand ConflictofInterest:Theauthorsdeclarethattheresearchwasconductedinthe
+withoutautism:acomparativestudyusingtheshortsensoryprofile.Am.J. absenceofanycommercialorfinancialrelationshipsthatcouldbeconstruedasa
+Occup.Ther.61,190–200.doi:10.5014/ajot.61.2.190 potentialconflictofinterest.
+Tseng,M.H.,Fu,C.P.,Cermak,S.,Lu,L.,andShieh,J.Y.(2011).Emotional
+and behavioral problems in preschool children with autism: relationship
+Publisher’sNote:Allclaimsexpressedinthisarticlearesolelythoseoftheauthors
+with sensory processing dysfunction. Res. Autism Spect. Dis. 5, 1441–1450.
+anddonotnecessarilyrepresentthoseoftheiraffiliatedorganizations,orthoseof
+doi:10.1016/j.rasd.2011.02.004
+thepublisher,theeditorsandthereviewers.Anyproductthatmaybeevaluatedin
+Uljarevic ́,M.,Lane,A.,Kelly,A.,andLeekam,S.(2016).Sensorysubtypesand
+anxiety in older children and adolescents with autism spectrum disorder. thisarticle,orclaimthatmaybemadebyitsmanufacturer,isnotguaranteedor
+AutismRes.9,1073–1078.doi:10.1002/aur.1602 endorsedbythepublisher.
+Unitatd’EpidemiologiaideDiagnòsticenPsicopatologiadelDesenvolupament
+(2016).NormsofAchenbach’sCBCL6-18FormsinSpanishpopulation.Available Copyright © 2022 Alateyat, Cruz, Cernadas, Tubío-Fungueiriño, Sampaio,
+onlineat:http://www.ued.uab.es(accessedMarch3,2022). González-Villar,Carracedo,Fernández-DelgadoandFernández-Prieto.Thisisan
+Wang, Z. (2011). HingeBoost: ROC-based boost for classification and variable open-accessarticledistributedunderthetermsoftheCreativeCommonsAttribution
+selection.Int.J.Biostat.7,1–30.doi:10.2202/1557-4679.1304 License(CCBY).Theuse,distributionorreproductioninotherforumsispermitted,
+Zachor,D.A.,andCuratolo,P.(2014).ParticipantsofItalian-Israeliconsensus providedtheoriginalauthor(s)andthecopyrightowner(s)arecreditedandthatthe
+conference.Recommendationsforearlydiagnosisandinterventioninautism originalpublicationinthisjournaliscited,inaccordancewithacceptedacademic
+spectrumdisorders:anItalian-Israeliconsensusconference.Eur.J.Paediatr. practice.Nouse,distributionorreproductionispermittedwhichdoesnotcomply
+Neurol.18,107–118.doi:10.1016/j.ejpn.2013.09.002 withtheseterms.
+FrontiersinMolecularNeuroscience|www.frontiersin.org 9 May2022|Volume15|Article889641

@@ -1,0 +1,708 @@
+1445633
+research-article2026 AUT0010.1177/13623613261445633AutismKnott et al.
+Original Article
+Capturing Phenotypic Heterogeneity 2026, Vol. 30(7) 1829 –1843
+© The Author(s) 2026
+in Differentiated Sensory Processing
+Article reuse guidelines:
+Profiles: Non-Syndromic Autism sagepub.com/journals-permissions
+httpDs:O//dIo: i1.o0r.g1/1107.711/1737/61233626316312362161444455663333
+journals.sagepub.com/home/aut
+and Fragile X Syndrome
+Chandler E. Knott1,2 , Jane E. Roberts1, and Elizabeth A. Will1
+Abstract
+Proficient sensory processing affords adaptive responses required for daily functioning. Sensory processing differences
+are common across neurodevelopmental disabilities (NDDs), including autism and fragile X syndrome (FXS), and, in
+some cases, associated with challenging behaviors. Although sensory processing differences are common in both autism
+and FXS, little is known about possible variation as a function of genetic etiology, or autism classification. This study
+characterized sensory processing features and examined associations between these features and challenging behavior
+in 102 male participants—non-syndromic autism (n = 37), FXS-only (n = 15), FXS + ASD (n = 20), and neurotypical (NT)
+children (n = 30). Autistic children demonstrated the highest levels of sensory processing differences; however, nuanced
+group differences were also identified. The autistic groups (autism and FXS + ASD) were similar on hypo-responsivity
+and sensory seeking, and the FXS groups (FXS-only and FXS + ASD) were similar on hyper-responsivity and sensory
+seeking. Within-group associations between sensory differences and challenging behavior were relatively similar across
+groups. Findings have implications for potential etiological mechanisms of sensory processing differences and associated
+functional consequences. Implications for diagnostic specificity and intervention are discussed.
+Lay Abstract
+Sensory processing differences are common in neurodevelopmental disabilities such as autism and fragile X syndrome
+(FXS). Sensory differences include extreme sensitivity to sensory experiences (hyper-responsivity), decreased sensitivity
+to sensory experiences (hypo-responsivity), and seeking out sensory experiences to an unexpected degree (sensory
+seeking). While more is known about sensory differences and challenging behaviors in autism, less is known about
+these patterns in children with FXS. This study examined the profiles of sensory processing differences and patterns
+of association between types of sensory response and challenging behavior in males between 24 and 69 months of age
+with FXS with and without co-occurring autism compared with young autistic males. Participant’s parents filled out
+questionnaires about sensory responses and challenging behaviors. Results showed that sensory hyper-responsivity is
+likely part of the broader behavioral profile of FXS, whereas hypo-responsivity is more indicative of autism. In addition,
+results demonstrated comparable associations between types of atypical sensory processing and ratings of challenging
+behaviors across groups. These findings contribute to our understanding of the similarities and differences between
+autism and FXS and have important implications for targeted assessment and intervention practices.
+Keywords
+co-occurring autism and intellectual disability, fragile X syndrome, sensory processing, challenging behavior
+1University of South Carolina, Columbia, USA Corresponding Author:
+2University of North Carolina, Chapel Hill, USA Elizabeth A. Will, Department of Communication Sciences and
+Disorders, Arnold School of Public Health, University of South
+Carolina, 915 Greene Street, Columbia, SC 29208, USA.
+Email: willea@mailbox.sc.edu
+1830 Autism 30(7)
+Introduction et al., 2006; Ben-Sasson et al., 2008; Rogers et al., 2003;
+Watling et al., 2001). Although sensory hypo-responsivity is
+Sensory processing, a primary function of the nervous sysrobustly associated with the core features of autism, patterns
+tem, involves the integration of input from the senses and
+of hyper-responsivity and sensory seeking are also evident
+proprioception (Ayres, 1972; Miller et al., 2007). Proficient
+(Feldman et al., 2020; Sinclair et al., 2017). For example, a
+sensory processing affords adaptive responses and envirecent meta-analysis highlights hyper-responsivity as a parronmental interactions that are necessary for daily functicularly salient feature differentiating autism from other
+tioning. Sensory processing differences, often characterized
+non-developmental disability clinical groups (Ben-Sasson
+as hyper-responsivity—over-responsivity to sensory input,
+et al., 2019). Sensory processing features are not mutually
+hypo-responsivity—lack of responsiveness to sensory
+exclusive, and many children with autism display marked
+input, and sensory seeking—seeking out stimuli to an
+differences across multiple features, frequently in co-occurexcessive degree (Baranek, 1999), stem from difficulties
+ring hypo- and hyper-responsivity (Baker et al., 2008;
+with gating sensory input, challenges with proprioception,
+Baranek et al., 2006; Hilton et al., 2007; Lane et al., 2010;
+or difficulty discriminating across modalities of sensory
+Liss et al., 2006).
+input (Ayres & Robbins, 1979; Miller et al., 2007). Sensory
+While sensory processing differences are common in
+processing differences can present across various modaliautism regardless of cognitive ability, differences may
+ties (e.g., auditory, tactile, visual), lead to challenges with
+impact autistic individuals with co-occurring ID to a
+adaptive functioning (Ayres & Robbins, 1979), and are
+greater extent. For example, Ausderau et al. (2016) found
+linked to challenging behavior in some populations (Baker
+that 2- to 12-year-old autistic children with lower cogniet al., 2008; Lane et al., 2010; Will et al., 2019). While a
+tive ability were significantly more likely to show comrange of sensory processing reactivity is expected in neubined hypo-responsivity and sensory seeking compared
+rotypical development (Baranek et al., 2014; He et al.,
+with autistic children who had higher cognitive ability. In
+2023; Little et al., 2017), neurodevelopmental disabilities
+contrast, other studies have concluded that cognitive abil(NDDs), such as autism, are partially characterized by perity or the presence of co-occurring ID has little impact on
+vasive sensory processing differences that manifest as
+sensory processing in autism (Green et al., 2016; O’Donnell
+observable affective reactivity to sensory stimuli (Baranek,
+et al., 2012; Rogers et al., 2003). Thus, the role of cogni2002; Ben-Sasson et al., 2007; He et al., 2023; Lane et al.,
+tive ability and co-occurring ID in sensory processing in
+2012). The extent and nature of sensory processing diffiautism remains unclear.
+culties in autism have been well established (Ashburner
+et al., 2008; Gourley et al., 2013; MacLennan et al., 2022;
+O’Donnell et al., 2012); however, less is known about pat- Fragile X Syndrome
+terns of sensory processing in other NDDs such as fragile
+FXS, a rare X-linked condition caused by a mutation in the
+X syndrome (FXS). Differentiating profiles of affective
+FMR1 gene, affects approximately 1:7,000 males and
+sensory reactivity and processing differences across NDDs
+1:11,000 females (Hunter et al., 2014). A notable degree of
+can contribute to increased precision in distinguishing
+phenotypic overlap exists between FXS and autism
+behavioral phenotypes within intellectual disability (ID)
+(Abbeduto et al., 2014; Roberts et al., 2018; see also Hall
+and elucidate potentially different mechanistic pathways
+et al., 2010) and estimates place rates of co-occurring
+to similar outcomes (Ausderau et al., 2016; He et al.,
+2023). autism spectrum disorder (ASD) in FXS between 20% and
+75% (Abbeduto et al., 2019; Kaufmann et al., 2017; Klusek
+et al., 2016; Roberts et al., 2020). The co-occurrence of
+Sensory Processing in Non-Syndromic Autism
+ASD in FXS unequivocally leads to compounded negative
+Sensory processing differences are common in autism, with outcomes including lower cognitive and adaptive skills
+prevalence estimates ranging from 69% to 95%, (Baranek and lower quality of life relative to those with FXS without
+et al., 2006; MacLennan et al., 2022; Schaaf & Nightlinger, ASD (Abbeduto et al., 2014; Bailey et al., 2008; Roberts
+2007; Tomchek & Dunn, 2007) and are considered a core et al., 2020). Delineating the shared and unique phenotypic
+aspect of the autistic phenotype (DSM-5; American features within FXS versus FXS + ASD, as well as
+Psychiatric Association, 2013). Delineating sensory process- between FXS and non-syndromic autism, can help refine
+ing profiles in autism can identify points of phenotypic varia- differential evaluation and diagnosis and identify optimal
+tion and help inform etiology, prognosis, assessment, and support strategies for mitigating compounded negative
+intervention (Ausderau et al., 2016; Baranek et al., 2006; outcomes for individuals with FXS + ASD. Given their
+Lane et al., 2014). Existing evidence suggests that autistic prominence and implications for behavioral outcomes,
+children display significantly higher rates of sensory-related delineating sensory processing features may be particureactivity and processing differences compared with children larly useful in achieving better phenotypic differentiation
+with other NDDs, particularly hypo-responsivity (Baranek across non-syndromic autism, FXS, and FXS + ASD.
+Knott et al. 1831
+Sensory Processing in FXS. Sensory processing differences autistic children. In addition, prior research shows a strong
+in FXS appear at rates similar to autism and higher than predictive association between global sensory dysregulaboth neurotypical (NT) children and children with other tion and the presence of general challenging behaviors in
+NDDs (McIntosh et al., 1999; Rogers et al., 2003). Spe- autistic children (Rossow et al., 2021), with over 50% of
+cifically, sensory differences affect an estimated 90% of the variance in challenging behavior explained by sensory
+children with FXS, emerge early in life, and remain preva- processing differences (Lane et al., 2010). These trends
+lent into adulthood (Baranek et al., 2008; Hagerman & evidently persist regardless of etiology. Specifically,
+Hagerman, 2002). Sensory processing differences are well Gourley and colleagues (2013) found that 59% of children
+established across both caregiver reports (Baranek, 2002; receiving outpatient mental health services for emotional
+Rogers et al., 2003) and direct observation measures and behavioral disturbances showed higher rates of sen(Baranek et al., 2008), in preschool-aged children with sory processing differences than neurotypical norms.
+FXS, with hyper-responsivity of salience. In fact, sensory Furthermore, increased sensory processing differences
+hyper-responsivity appears more common in FXS com- significantly correlated with elevated scores on the
+pared with other genetic conditions, including Angelman Externalizing, Internalizing, and Total Behavior Problems
+and Cornelia de Lange syndromes (Heald et al., 2020), domains of the Child Behavior Checklist (CBCL). These
+suggesting that hyper-responsivity may be specific to the findings suggest that elevated sensory processing differFXS phenotype. ences and challenging behavior co-occur, and that the
+Prior research has demonstrated a correspondence functional consequences of sensory processing differences
+between the degree of sensory differences and degree of extend beyond autism.
+autistic feature presentation in children with FXS (Kolacz The role of specific domains of affective sensory reacet al., 2018; Rogers et al., 2003), suggesting these differ- tivity and processing differences in the manifestation of
+ences are more prominent for children with FXS + ASD discrete challenging behaviors (e.g., internalizing and
+(Bailey et al., 1998). The extent to which the greater degree externalizing behavior) is poorly understood. However,
+of ID observed in children with FXS + ASD affects the some evidence indicates that specific features of sensory
+type and degree of sensory differences remains unclear, processing differences—hyper-, hypo-, or seeking—difand findings are mixed (Baranek et al., 2005; Rogers et al., ferentially impact challenging behaviors for autistic chil2003). For example, some evidence suggests that lower dren (Green & Ben-Sasson, 2010; Rossow et al., 2021,
+cognitive ability exacerbates both sensory differences and 2023). For example, increased sensory hyper-responsivity
+autistic feature expression in FXS (Kolacz et al., 2018; significantly relates to internalizing behavior, particularly
+Rogers et al., 2003), whereas other evidence indicates that anxiety (Ben-Sasson et al., 2008; Feldman et al., 2020;
+links between sensory differences and autistic feature Green et al., 2012; MacLennan et al., 2021; Mazurek et al.,
+expression in FXS are independent of cognitive ability 2013; Rossow et al., 2021), whereas hypo-responsivity is
+(Baranek et al., 2005). While sensory differences are linked to globally challenging behavior (Ausderau et al.,
+clearly linked to autistic feature expression in FXS, varia- 2016; Baker et al., 2008) in autistic children. While these
+tion in profiles of sensory processing and the associated findings provide emerging evidence for differential impact
+function impact across non-syndromic autism, FXS, and of specific sensory processing features and challenging
+FXS + ASD remains unclear. behavior in autism, these associations remain unexamined
+in FXS. Furthermore, the added impact of co-occurring ID
+on the relationship between sensory processing differences
+Behavioral Outcomes Associated With Sensory
+and behavior outcomes in autism remains unclear. Given
+Processing Differences
+the extensive phenotypic overlap between autism and
+Children with clinically elevated sensory processing dif- FXS, and the evidence suggesting increased sensory proferences demonstrate a wide array of behavioral chal- cessing differences in the FXS + ASD phenotype (Bailey
+lenges, including internalizing and externalizing behaviors et al., 1998), understanding the differential effects of sen(Mangeot et al., 2001; Marcham & Tavassoli, 2024; sory processing features on behavior for children with
+Rossow et al., 2021, 2023). Globally elevated sensory dif- FXS versus FXS + ASD is critically important.
+ferences are strongly associated with a variety of challenging behavior outcomes, including higher levels of
+Present Study
+behavioral and emotional problems for autistic children
+(Baker et al., 2008; Lane et al., 2010; Marcham & The present study aimed to determine whether profiles of
+Tavassoli, 2024; McCormick et al., 2016). For example, sensory processing differences vary as a function of ASD
+Baker et al. (2008) found significant associations between diagnostic status or genetic etiology (i.e., FXS) in young
+sensory processing differences and parent-reported child males with non-syndromic autism or FXS and evaluate
+anxiety, social relating, communication disturbances, self- profiles of sensory processing differences relative to NT
+absorption, and antisocial behaviors in a group of young children. We applied the “Optimal Engagement Band”
+1832 Autism 30(7)
+conceptual model of sensory processing (Baranek et al., standardized Early Learning Composite (ELC) derived Table 1. Participant Characteristics.
+2001), thereby focusing on broad features of sensory pro- from all domains except Gross Motor, estimating overall
+Autism FXS-only FXS + ASD
+cessing (i.e., hypo-, hyper-, and seeking) rather than spe- developmental level. We derived a nonverbal mental age
+(n = 37) (n = 15) (n = 20) NT (n = 30)
+cific modalities (e.g., auditory, visual). We also investigated (NVMA) equivalent by averaging the Visual Reception
+within-group patterns of association between sensory pro- and Fine Motor Age Equivalent scores. Variable M SD M SD M SD M SD Group comparisons Cohen’s d
+cessing features and challenging behavior to determine
+Chronological 45.30 7.12 45.60 15.46 50.20 13.09 47.82 11.98 Autism vs. FXS + ASD 0.47
+variation across groups. Considering the elevated preva- Sensory Processing. The Sensory Experiences Questionage (months) Autism vs. FXS-only 0.02
+lence of sensory processing differences and challenging naire, version 2.1 (SEQ 2.1; Baranek, 1999) is a 43-item
+Autism vs. NT 0.26
+behavior in children with autism or FXS, examining the caregiver questionnaire for children with autism and other
+FXS + ASD vs. FXS-only 0.32
+association between sensory processing differences and developmental disabilities ages 6 months through 6 years
+FXS + ASD vs. NT 0.19
+challenging behaviors may shed light on the functional old. The SEQ examines sensory processing features across FXS-only vs. NT 0.16
+impact of these challenges in children with FXS with and response patterns (hyper-responsiveness, hypo-respon- Nonverbal 28.73 9.79 28.27 7.63 19.90 6.25 46.71 10.22 Autism vs. FXS + ASD 1.08
+without ASD, and potentially inform targeted assessment siveness, and sensory seeking) and modalities (auditory, mental age Autism vs. FXS-only 0.05
+and intervention. tactile, visual, vestibular/proprioceptive, and gustatory/ (months) Autism vs. NT 1.79
+olfactory). Features are rated on a 5-point scale of “almost FXS + ASD vs. FXS-only 1.20
+never (1)” to “almost always (5).” Scores include a total FXS + ASD vs. NT 3.17
+Method
+raw score, and mean scores for response patterns, modali- FXS-only vs. NT 2.04
+Participants ties, and (social/nonsocial) context. Mean scores for neu- Hyper- 2.41 0.40 1.80 0.46 2.16 0.65 1.74 0.44 Autism vs. FXS + ASD 0.46
+rotypical norms for hyper-responsivity, hypo-responsivity, responsivity Autism vs. FXS-only 1.42
+Participants were drawn from a larger prospective longitu- and sensory seeking are 1.72, 1.45, and 2.29 respectively, Autism vs. NT 1.59
+dinal study focused on early development in FXS at the with higher mean scores indicating more sensory differ- FXS + ASD vs. FXS-only 0.64
+University of South Carolina. Participants included males ences (Baranek, 1999). The overall internal consistency of FXS + ASD vs. NT 0.76
+with non-syndromic autism (n = 37), FXS (n = 35), and NT FXS-only vs. NT 0.13
+the SEQ is 0.80 (Baranek et al., 2006) and the test–retest
+development (n = 30) between 24 and 69 months of age. reliability is 0.92 (Little et al., 2011). We used mean Hypo- 2.27 0.61 1.61 0.52 2.26 0.66 1.47 0.41 Autism vs. FXS + ASD 0.02
+Given known sex differences in the rate of occurrence and response pattern (hyper-, hypo-, seeking) scores. responsivity Autism vs. FXS-only 1.17
+degree of symptom expression for both FXS and autism Autism vs. NT 1.54
+(Rinehart et al., 2011), females were excluded. The FXS Challenging Behavior. The Child Behavior Checklist FXS + ASD vs. FXS-only 1.09
+group included children with co-occurring autism (CBCL/1.5–5; Achenbach & Rescorla, 2000), a widely FXS + ASD vs. NT 1.44
+FXS-only vs. NT 0.30
+(FXS + ASD; n = 20) and without co-occurring autism used 99-item parent rating scale, assesses internalizing and
+Sensory 2.61 0.68 2.12 0.43 2.60 0.64 1.77 0.47 Autism vs. FXS + ASD 0.02
+(FXS-only; n = 15). Autistic participants in the non-syn- externalizing symptoms in children ages 18 months
+seeking Autism vs. FXS-only 0.86
+dromic autism group had no known genetic condition or through 5 years. Items are scored using a 3-point LikertAutism vs. NT 1.44
+family history of FXS, and diagnostic status was con- type scale of “not true (0),” “somewhat or sometimes true
+FXS + ASD vs. FXS-only 0.88
+firmed at study enrollment via diagnostic report and clini- (1),” or “very true (2).” Internal consistency of the CBCL
+FXS + ASD vs. NT 1.48
+cal best estimate (CBE) procedures. Genetic report verified ranges from 0.72 to 0.91 and test–retest reliability ranges FXS-only vs. NT 0.78
+positive FXS diagnosis (i.e., >200 CGG repeats on the from 0.79 to 0.90 (Achenbach & Rescorla, 2001). The Internalizing 17.57 9.54 9.67 6.73 15.40 6.02 4.50 3.42 Autism vs. FXS + ASD 0.27
+FMR1 gene) and presence/absence of co-occurring autism Internalizing domain includes somatic, anxious/depressed, behavior Autism vs. FXS-only 0.95
+spectrum disorder (ASD) diagnosis was determined via withdrawn, and emotionally reactive behavior subdo- Autism vs. NT 1.82
+CBE (see below). Participants in the NT group had no mains. The Externalizing domain includes aggression and FXS + ASD vs. FXS-only 0.27
+known genetic conditions, no family history of autism or attention problems subdomains. We used Internalizing and FXS + ASD vs. NT 2.22
+developmental delays, were born full-term with no medi- Externalizing raw scores in analyses. FXS-only vs. NT 0.97
+cal complications, and did not meet diagnostic criteria for Externalizing 20.49 10.91 15.40 9.33 20.40 7.77 10.83 7.53 Autism vs. FXS + ASD 0.01
+ASD as confirmed through CBE. Overall, most partici- ASD Diagnostic Status. The larger study included the behavior Autism vs. FXS-only 0.50
+pants were White (81%) and Not Hispanic/Latino (96%). Autism Diagnostic Observation Schedule, Second Edi- Autism vs. NT 1.03
+Table 1 depicts participant characteristics and descriptive tion (ADOS-2; Lord et al., 2012), a semi-structured FXS + ASD vs. FXS-only 0.58
+statistics. direct observation assessment of autistic features, and FXS + ASD vs. NT 1.25
+the Autism Diagnostic Interview–Revised (ADI-R; FXS-only vs. NT 0.54
+Rutter et al., 2003), a semi-structured caregiver interMeasures Note. M = mean, SD = standard deviation, Nonverbal Mental Age equivalent was derived from the Mullen Scales of Early Learning (MSEL); the Sensory
+view assessing core features associated with autism, Experiences Questionnaire, version 2.1 (SEQ 2.1) was used to measure Sensory Processing; the Child Behavior Checklist (CBCL 1.5-5) was used to
+Cognitive Ability. The Mullen Scales of Early Learning administered by highly trained research staff and measure Challenging Behavior.
+(MSEL; Mullen, 1995) is a standardized developmental included in CBE procedures (see below).
+assessment designed for children from birth through
+68 months of age comprised of five subscales: Gross
+Procedures
+Motor, Fine Motor, Visual Reception, Receptive Language, and Expressive Language. Each subscale yields Procedures were approved by the Institutional Review
+raw and standardized scores (M = 50, SD = 10), with a Board at the University of South Carolina and caregivers
+Knott et al. 1833
+conceptual model of sensory processing (Baranek et al., Table 1. Participant Characteristics.
+2001), thereby focusing on broad features of sensory proAutism FXS-only FXS + ASD
+cessing (i.e., hypo-, hyper-, and seeking) rather than spe(n = 37) (n = 15) (n = 20) NT (n = 30)
+cific modalities (e.g., auditory, visual). We also investigated
+within-group patterns of association between sensory pro- Variable M SD M SD M SD M SD Group comparisons Cohen’s d
+variation across groups. Considering the elevated prevaage (months) Autism vs. FXS-only 0.02
+lence of sensory processing differences and challenging
+behavior in children with autism or FXS, examining the
+association between sensory processing differences and
+challenging behaviors may shed light on the functional FXS-only vs. NT 0.16
+impact of these challenges in children with FXS with and Nonverbal 28.73 9.79 28.27 7.63 19.90 6.25 46.71 10.22 Autism vs. FXS + ASD 1.08
+without ASD, and potentially inform targeted assessment mental age Autism vs. FXS-only 0.05
+and intervention. (months) Autism vs. NT 1.79
+FXS + ASD vs. FXS-only 1.20
+FXS + ASD vs. NT 3.17
+FXS-only vs. NT 2.04
+Participants Hyper- 2.41 0.40 1.80 0.46 2.16 0.65 1.74 0.44 Autism vs. FXS + ASD 0.46
+responsivity Autism vs. FXS-only 1.42
+Participants were drawn from a larger prospective longitu- Autism vs. NT 1.59
+dinal study focused on early development in FXS at the FXS + ASD vs. FXS-only 0.64
+University of South Carolina. Participants included males FXS + ASD vs. NT 0.76
+development (n = 30) between 24 and 69 months of age. Hypo- 2.27 0.61 1.61 0.52 2.26 0.66 1.47 0.41 Autism vs. FXS + ASD 0.02
+Given known sex differences in the rate of occurrence and responsivity Autism vs. FXS-only 1.17
+(Rinehart et al., 2011), females were excluded. The FXS FXS + ASD vs. FXS-only 1.09
+group included children with co-occurring autism FXS + ASD vs. NT 1.44
+(FXS + ASD; n = 20) and without co-occurring autism
+(FXS-only; n = 15). Autistic participants in the non-synseeking Autism vs. FXS-only 0.86
+dromic autism group had no known genetic condition or
+Autism vs. NT 1.44
+family history of FXS, and diagnostic status was conFXS + ASD vs. FXS-only 0.88
+firmed at study enrollment via diagnostic report and cliniFXS + ASD vs. NT 1.48
+cal best estimate (CBE) procedures. Genetic report verified
+FXS-only vs. NT 0.78
+positive FXS diagnosis (i.e., >200 CGG repeats on the
+Internalizing 17.57 9.54 9.67 6.73 15.40 6.02 4.50 3.42 Autism vs. FXS + ASD 0.27
+FMR1 gene) and presence/absence of co-occurring autism behavior Autism vs. FXS-only 0.95
+spectrum disorder (ASD) diagnosis was determined via Autism vs. NT 1.82
+CBE (see below). Participants in the NT group had no FXS + ASD vs. FXS-only 0.27
+known genetic conditions, no family history of autism or FXS + ASD vs. NT 2.22
+developmental delays, were born full-term with no medi- FXS-only vs. NT 0.97
+ASD as confirmed through CBE. Overall, most partici- behavior Autism vs. FXS-only 0.50
+pants were White (81%) and Not Hispanic/Latino (96%). Autism vs. NT 1.03
+Table 1 depicts participant characteristics and descriptive FXS + ASD vs. FXS-only 0.58
+FXS + ASD vs. NT 1.25
+statistics.
+FXS-only vs. NT 0.54
+Measures Note. M = mean, SD = standard deviation, Nonverbal Mental Age equivalent was derived from the Mullen Scales of Early Learning (MSEL); the Sensory
+Experiences Questionnaire, version 2.1 (SEQ 2.1) was used to measure Sensory Processing; the Child Behavior Checklist (CBCL 1.5-5) was used to
+Cognitive Ability. The Mullen Scales of Early Learning measure Challenging Behavior.
+(MSEL; Mullen, 1995) is a standardized developmental
+provided written consent prior to participation. Participants preference. For the larger study, trained research staff
+were recruited through local and national organizations, administered standardized developmental assessments,
+Motor, Fine Motor, Visual Reception, Receptive Lanparent support groups, and the local community. behavioral assessments of temperament, and gold-stanguage, and Expressive Language. Each subscale yields
+Assessments were conducted in participants’ homes or at dard autism diagnostic measures. Caregivers completed
+raw and standardized scores (M = 50, SD = 10), with a
+the University of South Carolina, based on family survey questionnaires, including the SEQ and CBCL.
+1834 Autism 30(7)
+Table 2. Sensory Processing Profiles.
+Hyper-responsivity Hypo-responsivity Sensory seeking
+b SE (b) p b SE (b) p b SE (b) p
+Intercept 2.14 0.26 <.001 2.21 0.29 <.001 2.35 0.32 <.001
+Autism 0.52 0.15 <.001 0.52 0.17 .003 0.61 0.18 .001
+FXS + ASD 0.19 0.19 .319 0.36 0.22 .109 0.50 0.24 .040
+FXS-Only –0.09 0.17 .597 –0.15 0.20 .455 0.12 0.22 .595
+NVMA –0.01 0.01 .106 –0.02 0.01 .010 –0.01 0.01 .056
+Note. Models are estimated with the neurotypical (NT) group as the reference group; NVMA = nonverbal mental age derived from the MSEL.
+CBE. Two independently research reliable ADOS-2 exam- reference groups and re-estimating each model. Bivariate
+iners, and a licensed psychologist and certified ADOS-2 correlations were tested to determine variation of withintrainer with expertise in autism diagnostics completed full group patterns of association between sensory features
+case reviews involving the evaluation of scores on gold- (i.e., hyper-, hypo-, and seeking) and challenging (i.e.,
+standard autism diagnostic measures (i.e., ADOS and internalizing, externalizing) behavior.
+ADI-R), review of (at minimum) 15 min of video from
+ADOS-2 administrations, and evaluation of developmenResults
+tal and functional abilities to determine DSM-5 ASD diagnostic status. For complex cases, the full ADOS-2 video Sensory Processing Profiles
+was reviewed and all information discussed until the CBE Figure 1. Sensory profiles.
+Regression model results are shown in Table 2 and
+team reached diagnostic consensus. Although we did not
+Figure 1.
+employ formal participatory research methods, our work
+was informed by ongoing, reciprocal relationships with
+Hyper-Responsivity. Group differences in hyper-responsivfamilies, who are routinely invited to share their experiity were identified between the autistic, NT, FXS-only, and
+ences and perspectives on research priorities and gaps. In
+developing the aims and methods for this grant, we con- FXS + ASD groups, controlling for NVMA. Specifically,
+sulted informally with three parents of young children with the autistic group was predicted to score 0.52 mean points
+FXS, who provided observations and recommendations higher than the NT (b = 0.52; p < .001), 0.62 mean points
+regarding early indicators and later consequences of anxi- higher than the FXS-only, (b = 0.62; p < .001), and 0.32
+ety. These consultations helped shape the conceptualiza- mean points higher than the FXS + ASD (b = 0.32; p = .02)
+tion of the research questions. groups. In addition, the FXS + ASD group was predicted
+to score 0.43 points higher than the NT group and 0.36
+points higher than the FXS-only group; however, these
+Data Analysis
+effects lost significance when accounting for NVMA
+Analyses were completed using R software (R Core Team, (b = 0.19; p = .319; b = 0.29; p = .08, respectively).
+2018). Descriptive statistics were computed for each group
+(see Table 1). Groups were not statistically similar on Hypo-Responsivity. Results showed group differences in
+chronological age, so bivariate correlations tested whether hypo-responsivity between the autistic, NT, and FXS-only
+age significantly associated with any primary variables. groups, and the FXS + ASD and FXS-only groups, conNo significant correlations were identified, thereby exclud- trolling for NVMA. Specifically, the autistic group showed
+ing age as a potential covariate. Correlations between higher predicted scores than the NT group (b = 0.52;
+NVMA and sensory domain scores also tested NVMA as a p < .001) and the FXS-only group (b = 0.67; p < .001)
+potential covariate. Because NVMA was only significantly covarying for NVMA. The FXS + ASD group showed
+correlated with sensory seeking in the autistic (r = −.37, higher predicted scores than the FXS-only group (b = 0.51;
+p = .024) and FXS + ASD groups (r = −.51, p = .21) and p < .001), covarying for NVMA. The FXS + ASD group
+hypo-responsivity in the non-syndromic autism group initially showed significantly higher predicted scores than
+(r = −.49, p = .002), regression models were tested with and the NT group (b = 0.79; p < .05) until accounting for
+without NVMA included and retained it in all final NVMA (b = 0.36; p = .10).
+models.
+A series of multiple regression models were estimated Sensory Seeking. Results revealed significant differences in
+to test group differences in sensory response domains, sensory seeking between the autistic, FXS + ASD, NT,
+controlling for NVMA. The NT group was coded as the and FXS-only groups, controlling for NVMA. Specifireference group, and simple slopes recovered by switching cally, the autistic group showed 0.61 higher predicted
+Knott et al. 1835
+reference groups and re-estimating each model. Bivariate
+correlations were tested to determine variation of withingroup patterns of association between sensory features
+(i.e., hyper-, hypo-, and seeking) and challenging (i.e.,
+internalizing, externalizing) behavior.
+Results
+Figure 1. Sensory profiles.
+scores (b = 0.61; p < .001), and the FXS + ASD group FXS-Only. Within the FXS-only group, hyper-responsivity
+Hyper-Responsivity. Group differences in hyper-responsiv- showed 0.50 (b = 0.50; p = .040) higher predicted scores was significantly correlated with internalizing behavior
+ity were identified between the autistic, NT, FXS-only, and than the NT group, respectively. In addition, the autistic (r = .66, p = .007), hypo-responsivity was significantly corFXS + ASD groups, controlling for NVMA. Specifically, group showed significantly higher predicted scores than related with internalizing (r = .59, p = .021) and externalizthe autistic group was predicted to score 0.52 mean points the FXS-only group (b = 0.50; p = .010) accounting for ing behavior (r = .75, p = .001), yet no significant
+higher than the NT (b = 0.52; p < .001), 0.62 mean points NVMA. The FXS + ASD group showed higher predicted associations between sensory seeking and challenging
+higher than the FXS-only, (b = 0.62; p < .001), and 0.32 scores than the FXS-only group, yet (despite moderate- behavior emerged.
+mean points higher than the FXS + ASD (b = 0.32; p = .02) large effect size d = 0.78) these were no longer significant
+groups. In addition, the FXS + ASD group was predicted when accounting for NVMA (b = 0.38; p = .06). NT. Within the NT group, hyper-responsivity was signifito score 0.43 points higher than the NT group and 0.36 cantly associated with internalizing (r = .44, p = .015) and
+points higher than the FXS-only group; however, these externalizing behavior (r = .56, p = .001), and hypo-responeffects lost significance when accounting for NVMA Correlates of Challenging Behavior sivity significantly correlated with externalizing behavior
+(b = 0.19; p = .319; b = 0.29; p = .08, respectively). (r = .41, p = .026), as did sensory seeking (r = .38, p = .040).
+Results from within-group correlations between sensory
+processing features and challenging behavior are shown in
+Hypo-Responsivity. Results showed group differences in Table 3 and Figure 2. Discussion
+hypo-responsivity between the autistic, NT, and FXS-only
+groups, and the FXS + ASD and FXS-only groups, con- Autism. Within the autistic group, hyper-responsivity was Summary of Findings
+trolling for NVMA. Specifically, the autistic group showed
+significantly correlated with both internalizing (r = .58, Affective sensory reactivity and processing differences are
+higher predicted scores than the NT group (b = 0.52;
+p < .001) and externalizing behavior (r = .45, p = .005), common features of different NDDs, highly associated
+p < .001) and the FXS-only group (b = 0.67; p < .001)
+hypo-responsivity was significantly correlated with inter- with autism, and are linked to challenging behavior for
+covarying for NVMA. The FXS + ASD group showed
+nalizing behavior (r = .51, p = .001), yet no significant children with certain NDDs. Detailing variation in sensory
+higher predicted scores than the FXS-only group (b = 0.51;
+associations between sensory seeking and challenging processing features across distinct NDDs (e.g., autism and
+p < .001), covarying for NVMA. The FXS + ASD group
+behavior domains emerged. FXS), as well as within subgroups of specific etiologies
+initially showed significantly higher predicted scores than
+(e.g., FXS + ASD versus FXS-only), and understanding
+the NT group (b = 0.79; p < .05) until accounting for
+FXS + ASD. No significant associations between any sen- associations between profile differences and challenging
+NVMA (b = 0.36; p = .10).
+sory processing and challenging behavior domains behaviors (or not) across groups provides critical evidence
+emerged within the FXS + ASD group; however, associa- for improved differential assessment and diagnosis and
+Sensory Seeking. Results revealed significant differences in
+tions between hyper-responsivity and internalizing behav- targeted support. We aimed to characterize sensory prosensory seeking between the autistic, FXS + ASD, NT,
+ior (r = .38, p = .094) and sensory seeking and internalizing cessing profiles and examine the association between proand FXS-only groups, controlling for NVMA. Specifibehavior (r = .34, p = .148) were moderate. file features and challenging behavior across four
+cally, the autistic group showed 0.61 higher predicted
+1836 Autism 30(7)
+Table 3. Sensory Correlates of Challenging Behavior.
+2 Hypo-responsivity 0.46** __
+3 Sensory seeking 0.41* .051** __
+4 Internalizing 0.58** 0.51** 0.29 __
+5 Externalizing 0.45** 0.29 0.22 0.64** __
+FXS-only
+2 Hypo-responsivity 0.55* __
+3 Sensory seeking 0.29 0.32 __
+4 Internalizing 0.66** 0.59* 0.43 __
+5 Externalizing 0.42 0.75** 0.36 0.71** __
+FXS + ASD
+2 Hypo-responsivity .49* __
+3 Sensory seeking 0.77** 0.42 __
+4 Internalizing 0.38 0.17 0.34 __
+5 Externalizing 0.12 –0.08 0.07 0.30 __
+NT
+2 Hypo-responsivity 0.59** __
+3 Sensory seeking 0.37* 0.39* __
+4 Internalizing 0.44* 0.15 0.17 __
+5 Externalizing 0.56** 0.407* 0.38* 0.73** __
+*p < .05; **p < .01.
+groups—non-syndromic autism, FXS-only, FXS + ASD, evidence identifying elevated rates of sensory processing
+and NT children. Findings revealed consistent sensory differences in autistic children compared with children
+processing differences in some groups, with nuanced dif- with other NDDs (Baranek et al., 2006; Ben-Sasson et al.,
+ferences in others, and identified linkages to challenging 2008; Rogers et al., 2003; Watling et al., 2001). In contrast
+behavior that slightly varied across groups. Findings high- to prior studies (McIntosh et al., 1999; Rogers et al., 2003),
+light the functional impact of sensory processing differ- however, we did not detect statistically significant differences across neurodevelopmental and neurotypical ences in sensory processing between children with FXScontexts. only and NT children, which may have implications for
+understanding the FXS phenotype.
+Hyper-Responsivity. We found similar levels of hyperOverall, autistic children demonstrated the highest levels responsivity for children with FXS irrespective of coof sensory processing differences, whereas children with occurring ASD and elevated levels for autistic children
+FXS-only and NT children demonstrated the lowest levels without an identified genetic etiology versus children with
+of sensory processing differences. These findings indicate FXS with and without ASD. These findings suggest that,
+that autistic children consistently experience sensory pro- although hyper-responsivity emerges as a prominent feacessing differences across multiple features to a greater ture in FXS, it may in fact be a key differentiating marker
+extent than children with FXS and are aligned with prior of unique underlying etiologies of autism (i.e., a syndromic
+.roivaheb
+gnignellahc
+dna
+seliforp
+yrosneS
+.2
+erugiF
+Knott et al. 1837
+groups—non-syndromic autism, FXS-only, FXS + ASD,
+and NT children. Findings revealed consistent sensory
+processing differences in some groups, with nuanced differences in others, and identified linkages to challenging
+behavior that slightly varied across groups. Findings highlight the functional impact of sensory processing differences across neurodevelopmental and neurotypical
+contexts.
+Overall, autistic children demonstrated the highest levels
+of sensory processing differences, whereas children with
+FXS-only and NT children demonstrated the lowest levels
+of sensory processing differences. These findings indicate
+that autistic children consistently experience sensory processing differences across multiple features to a greater
+extent than children with FXS and are aligned with prior
+1838 Autism 30(7)
+etiology of autism such as FXS, vs. a non-syndromic etiol- understanding of differential diagnosis of ASD within
+ogy). Our findings further support existing evidence sug- FXS and may contribute to increased diagnostic precision.
+gesting that hyper-responsivity is salient in autism Diagnostic determination of ASD in FXS is challenging
+(Ben-Sasson et al., 2019). given the high degree of phenotypic overlap (Abbeduto
+et al., 2014, 2019; Hall et al., 2010). Because sensory proHypo-Responsivity. Hypo-responsivity has long been asso- cessing differences are included in the diagnostic criteria
+ciated with broader autistic feature expression, and prior for ASD (APA, 2013), nuanced sensory processing differresearch suggests that reduced responding to environmen- ences between children with FXS + ASD versus FXS-only
+tal stimuli may play a foundational role in the development inform diagnostic specificity. Our findings preliminarily
+of autism (Simon et al., 2017). We found that children with support the utility of phenotyping sensory processing difnon-syndromic autism and those with FXS + ASD showed ferences for increased diagnostic precision of ASD in FXS
+significantly elevated levels of hypo-responsivity com- and provide evidence that children with FXS + ASD expepared with children with FXS-only. Similarities in hypo- rience unique sensory processing differences, especially
+responsivity between autistic groups (i.e., autism and compared with children with FXS-only.
+FXS + ASD) and within-etiology differences (i.e., Interestingly, we found similarities between children
+FXS + ASD vs. FXS-Only) highlight sensory hypo- with FXS-only and NT children, somewhat contrary to
+responsivity as a potential autism-specific marker across prior evidence suggesting that children with FXS experidistinct underlying etiologies (i.e., syndromic vs. non-syn- ence greater sensory processing differences than neurodromic) of autism. Because FXS is typically characterized typical children. Our systematic differentiation of
+by hyper-arousal and sensory hyper-sensitivity (Heald within-group heterogeneity in FXS by discerning
+et al., 2020; Rogers et al., 2003), patterns of hypo-respon- FXS + ASD from FXS-only likely accounts for discrepansivity may prove especially useful in differential identifi- cies with previous findings. The lack of significant differcation of ASD in children with FXS. Our findings expand ences between these groups within our study indicates that
+previous work highlighting the high prevalence of hypo- the presence of co-occurring ASD may drive sensory proresponsivity in autism to children with FXS + ASD and cessing differences in FXS identified in prior research.
+provide evidence that hypo-responsivity may serve as an This explanation is consistent with evidence that the severimportant hallmark of autism, regardless of etiology (i.e., ity of sensory processing differences in FXS corresponds
+syndromic and non-syndromic). with the degree of autistic features (Kolacz et al., 2018).
+Our findings extend this evidence by identifying important
+Sensory Seeking. The FXS + ASD and FXS-only groups nuanced differences across NDDs, underscoring key areas
+did not significantly differ on sensory seeking, suggesting of phenotypic distinction in the context of autism versus
+that, unlike hyper-responsivity and hypo-responsivity, it ID alone.
+may not differentiate ASD in FXS. However, like hyporesponsivity, elevated seeking was identified in the autism
+Effects on Challenging Behavior
+and FXS + ASD groups relative to NT children, suggesting that sensory seeking corresponds with autism regard- Despite varying levels of sensory processing differences
+less of etiology. Similarities in sensory seeking across across groups, we substantiated associations between mulautistic groups may go hand-in-hand with hypo-respon- tiple sensory processing features and aspects of challengsivity. Foundational theoretical models of sensory pro- ing behavior across both neurodevelopmental and
+cessing depict sensory seeking behaviors as the neurotypical contexts. Although our findings revealed relmanifestation of hypo-responsivity to sensory input atively comparable patterns of association between sen(Dunn, 1999), indicating that elevated levels in one aspect sory features and internalizing and externalizing behaviors
+of sensory processing would correspond with elevated across groups, nuanced differences also emerged.
+levels in the other. Similar patterns of elevated differences
+in these specific sensory processing features in the autistic Autism. In the autistic group, sensory hyper-responsivity
+and FXS + ASD groups in the present study provide addi- was associated with internalizing and externalizing behavtional evidence for the co-occurrence of these sensory fea- ior, and sensory hypo-responsivity was associated with
+tures in autistic children. Furthermore, hypo-responsivity internalizing behavior. These associations are largely conmay instead manifest as sensory seeking in the FXS-only sistent with prior research in autism showing links between
+group, explaining the lack of difference in sensory seek- hyper-responsivity and internalizing behavior (Ben-Sasson
+ing behavior between FXS groups, despite identified dif- et al., 2008; Feldman et al., 2020; Green & Ben-Sasson,
+ferences in hypo-responsivity. 2010; MacLennan et al., 2021; Mazurek et al., 2013;
+Rossow et al., 2021). Present study findings extend our curOverall Sensory Processing Implications. These novel and rent understanding of associations between hyper-responnuanced findings have critical implications for an increased sivity and challenging behavior by substantiating the
+Knott et al. 1839
+association between this sensory processing feature and behavior emerged for this group alone. Along with assoexternalizing behavior in autistic children. Similarly, our ciations between hyper-responsivity, hypo-responsivity,
+findings linking hypo-responsivity and challenging behav- and internalizing and externalizing behavior, these associior are consistent with existing evidence (Ausderau et al., ations suggest that, as previously stated, features of sen2016; Baker et al., 2008; Marcham et al., 2023), while also sory processing evidently impact these behavioral
+providing preliminary evidence that hypo-responsivity outcomes even for NT children. This supports the notion
+may also relate to internalizing behavior in autistic chil- of a continuum of sensory processing features in all children. Together, results suggest that autistic children demon- dren and underscores the potential impact of sensory prostrate high levels of sensory differences that have cessing differences, even in the absence of a
+implications for behavioral outcomes. neurodevelopmental disability.
+FXS + ASD. Interestingly, no significant associations Implications for Sensory Seeking in Children with NDDs. The
+between sensory processing features and challenging lack of association between sensory seeking and challengbehavior were identified for children with FXS + ASD. ing behavior across the neurodevelopmental groups was
+Despite some similarities in the profiles of sensory pro- somewhat surprising given existing evidence. One imporcessing differences, these features did not correspond with tant consideration that may explain this inconsistent findchallenging behavior as they did in autistic children. The ing is that children in each of the NDD groups—autism,
+lack of significant associations in the FXS + ASD group FXS + ASD, and FXS-only—also had co-occurring ID.
+suggests that sensory processing differences may impact Children with co-occurring ID or high support needs are
+phenotypic features other than challenging behavior, such not well represented in existing autism research; accordas the expression of restricted and repetitive behaviors ingly, the lack of functional consequences identified for
+(RRBs). In addition, the lack of associations identified, unexpected sensory seeking behavior may reflect cognicoupled with the patterns of association found in the autis- tive differences in children included in our study compared
+tic group, suggests that these patterns may be specific to with prior studies. Prior evidence shows that children who
+non-syndromic etiologies of autism. experience elevated sensory seeking behavior require
+greater support with their communication skills and exhibit
+FXS-Only. Although children with FXS-only showed more RRBs (Lane et al., 2010; Tomchek et al., 2015; Watlower levels of sensory processing differences than the son et al., 2011); thus, sensory seeking may indeed impact
+other NDD groups, significant associations between functional outcomes other than challenging behavior for
+hyper-responsivity and were identified. Similar patterns children with NDDs (Boyd et al., 2010; Wolff et al., 2019).
+emerged between hypo-responsivity and internalizing and Children with patterns of under-responsive or sensory
+externalizing behavior between the FXS-only and NT seeking behaviors are thought to require greater stimulagroups. These findings suggest that, in addition to some- tion to regulate and effective process information, which
+what similar features of sensory processing differences, could manifest as RRBs (Baker et al., 2008). Thus, the senchildren with FXS-only and NT children are similar in sory seeking differences specifically identified for autistic
+how these features affect other aspects of behavior. children and children with FXS + ASD relative to NT chilAlthough children in these groups were reported to have dren may alternatively contribute to elevated RRBs, charfewer sensory processing differences than autistic chil- acteristic to both ASD and FXS, and a core diagnostic
+dren or children with FXS + ASD, findings indicate that feature of ASD (APA, 2013). While RRBs can indeed
+they still experience related functional consequences that manifest as challenging behavior, broadband behavior
+may require additional supports. These findings may have indices reflecting internalizing and externalizing behavior
+implications for within-syndrome specific targeted sup- specifically may not effectively capture or adequately catports for children with FXS. That is, certain sensory pro- egorize the RRBs characterizing autism and FXS. Future
+cessing differences may prove useful in targeting research is needed to better elucidate the nature of sensory
+challenging behaviors for children with FXS + ASD, seeking behavior and its functional consequences for chilwhereas other specific targets may warrant consideration dren with NDDs, especially those with non-syndromic
+for addressing these behaviors in children with FXS-only. autism and FXS + ASD.
+Our findings on these associations for children with FXS- Collectively, present study findings suggest that eleonly provide new insight into within-syndrome variation vated sensory processing differences have a considerable
+and behavioral effects of sensory processing differences impact on various aspects of challenging behavior across
+in children with FXS. both neurodevelopmental and neurotypical developmental
+contexts, and, consequently, also have critical implications
+NT. Interestingly, hyper-responsivity was associated with for both individual and family functioning. For example,
+externalizing behavior for the NT group, and a unique caregiver stress is one potential area that may be negaassociation between sensory seeking and externalizing tively impacted by sensory processing differences and
+1840 Autism 30(7)
+associated challenging behavior. The negative effects of anxiety, aggression) was beyond the scope of our study,
+child challenging behavior on parent stress are well estab- but considering these fine-grained details in the associalished, and parents of children with NDDs unequivocally tion between sensory processing differences and challengexperience elevated stress relative to parents of neurotypi- ing behavior may yield additional insight into specific
+cal children (Nieto et al., 2017). Thus, sensory processing features of sensory processing differences and their associdifferences experienced by children with NDDs may have ated consequences for children with NDDs.
+downstream effects on parent stress and well-being within
+the broader family system via increased rates of challengSummary and Conclusions
+ing behavior. Targeted interventions addressing challenging behavior, and in turn, parental stress, could benefit To our knowledge, the present study is the first to characfrom incorporating strategies to mitigate challenges with terize features of sensory processing differences and
+sensory processing in children with and without NDDs. identify their functional impact on domains of challengMothers of children with FXS may particularly benefit ing behavior across young children with autism, FXSfrom such efforts given not only their increased vulnerabil- only, and FXS + ASD compared with NT children. Our
+ity to parenting stress but also their added genetic vulner- findings provide additional insight into nuanced differability as carriers to challenges with their own mental ences in sensory processing features and their links to
+health (Bailey et al., 2008; Fielding-Gebhardt et al., 2020). challenging behavior across both neurodevelopmental
+and neurotypical contexts. Results underscore the utility
+of considering specific features of affective sensory reacLimitations and Future Directions
+tivity rather than global sensory processing differences
+Our study is among the first to examine the associations and provide evidence for considering targeted assessbetween sensory profiles and challenging behavior and ment and intervention approaches, particularly in the difhow they may differ between young children with non- ferential diagnosis and targeted support of co-occurring
+syndromic autism, FXS-only, FXS + ASD, and NT devel- ASD in FXS. Collectively, our findings contribute eviopment. Given the exclusion of females and the relatively dence on the similarities and differences between autism
+small sample size, particularly for the two FXS groups, the and FXS, which is critical for advancing our understandgeneralizability of findings must be considered. Examining ing of the phenotypic boundaries between non-syndromic
+additional sources of within-syndrome variability (i.e., sex autism and FXS.
+effects) is an important next step. In addition, the measures
+of sensory processing and challenging behavior are based Acknowledgments
+on parent-report, reflecting their own perceptions of their We would like to thank all the families that participated in this
+child’s behavior, which may be affected by additional vul- research.
+nerabilities such as stress and mental health. Accordingly,
+an even stronger association between sensory processing ORCID iDs
+differences and challenging behavior may exist but require
+Chandler E. Knott https://orcid.org/0000-0002-5001-3059
+alternative measures, such as direct observation of both
+Elizabeth A. Will https://orcid.org/0000-0002-4152-1166
+sensory processing and behavioral symptoms. Similarly,
+future work should consider exploring how other RRBs
+Author Contributions
+(e.g., instance on sameness; repetitive motor movements)
+Chandler E. Knott: Conceptualization; Data curation; Formal
+contribute to the links between features of sensory proanalysis; Visualization; Writing – original draft.
+cessing and challenging behaviors. Findings are also
+Jane E. Roberts: Funding acquisition; Project administration;
+somewhat limited by the cross-sectional nature of the
+Supervision; Writing – review & editing.
+study. While our results provide useful insight on concurElizabeth A. Will: Conceptualization; Formal analysis;
+rent associations between sensory processing differences Investigation; Methodology; Project administration; Supervision;
+and challenging behavior, longitudinal research could Visualization; Writing – original draft; Writing – review &
+offer greater insight into the progression of the association editing.
+between sensory processing and challenging behavior in
+children with autism, FXS-only, and FXS + ASD com- Funding
+pared with NT children throughout early development.
+The authors disclosed receipt of the following financial support
+Finally, examining isolated sensory modalities (e.g., audi- for the research, authorship, and/or publication of this article:
+tory, visual, tactile, gustatory/olfactory, vestibular/proprio- This work was supported by the National Institutes of Health
+ceptive), contexts (e.g., social vs. nonsocial), or specific through the following awards: K99HD105980, R00HD105980
+aspects of internalizing/externalizing behavior (e.g., (PI: Will); R01MH90194, R01MH107573 (PI: Roberts).
+Knott et al. 1841
+Declaration of Conflicting Interests 9–12 months of age. Journal of autism and developmental
+disorders, 35(5), 645–656.
+The authors declared no potential conflicts of interest with
+Baranek, G. T., David, F. J., Poe, M. D., Stone, W. L., &
+respect to the research, authorship, and/or publication of this
+Watson, L. R. (2006). Sensory Experiences Questionnaire:
+article.
+Discriminating sensory features in young children with
+autism, developmental delays, and typical development.
+References
+Journal of Child Psychology and Psychiatry, 47(6), 591–601.
+Abbeduto, L., McDuffie, A., & Thurman, A. J. (2014). The frag- Baranek, G. T., Little, L. M., Parham, L. D., Ausderau, K. K.,
+ile X syndrome–autism comorbidity: What do we really Sabatos-DeVito, M. G., & Volkmar, F. (2014). Sensory feaknow? Frontiers in Genetics, 5, Article 355. tures in autism spectrum disorders. Handbook of autism and
+Abbeduto, L., Thurman, A. J., McDuffie, A., Klusek, J., Feigles, pervasive developmental disorders, 1, 378–408.
+R. T., Ted Brown, W., & Roberts, J. E. (2019). ASD comor- Baranek, G. T., Reinhartsen, D., & Wannamaker, S. (2001). Play:
+bidity in fragile X syndrome: Symptom profile and predic- Engaging children with autism. Sensorimotor Interventions
+tors of symptom severity in adolescent and young adult in Autism, 311–351.
+males. Journal of Autism and Developmental Disorders, Baranek, G. T., Roberts, J. E., David, F. J., Sideris, J., Mirrett,
+49(3), 960–977. P. L., Hatton, D. D., & Bailey, D. B. (2008). Developmental
+Achenbach, T. M., & Rescorla, L. A. (2001). Child behavior trajectories and correlates of sensory processing in young
+checklist for ages 6-18 (pp. 6–1). University of Vermont. boys with fragile X syndrome. Physical & Occupational
+Achenbach, T. M., & Rescorla, L. A. (2000). Manual for the Therapy in Pediatrics, 28(1), 79–98.
+ASEBA preschool forms and profiles (Vol. 30). University Ben-Sasson, A., Cermak, S. A., Orsmond, G. I., Tager-Flusberg,
+of Vermont, Research center for children, youth, & families. H., Kadlec, M. B., & Carter, A. S. (2008). Sensory clusters
+American Psychiatric Association. (2013). Diagnostic and sta- of toddlers with autism spectrum disorders: Differences
+tistical manual of mental disorders (5th ed.). https://doi. in affective symptoms. Journal of Child Psychology and
+org/10.1176/appi.books.9780890425596 Psychiatry, 49(8), 817–825.
+Ashburner, J., Ziviani, J., & Rodger, S. (2008). Sensory process- Ben-Sasson, A., Cermak, S. A., Orsmond, G. I., Tager-Flusberg,
+ing and classroom emotional, behavioral, and educational H., Carter, A. S., Kadlec, M. B., & Dunn, W. (2007). Extreme
+outcomes in children with autism spectrum disorder. The sensory modulation behaviors in toddlers with autism specAmerican Journal of Occupational Therapy, 62(5), 564–573. trum disorders. The American Journal of Occupational
+Ausderau, K. K., Sideris, J., Little, L. M., Furlong, M., Bulluck, Therapy, 61(5), 584–592.
+J. C., & Baranek, G. T. (2016). Sensory subtypes and associ- Ben-Sasson, A., Gal, E., Fluss, R., Katz-Zetler, N., & Cermak, S.
+ated outcomes in children with autism spectrum disorders. A. (2019). Update of a meta-analysis of sensory symptoms
+Autism Research, 9(12), 1316–1327. in ASD: A new decade of research. Journal of Autism and
+Ayres, A. J. (1972). Sensory integration and learning disorders. Developmental Disorders, 49(12), 4974–4996. https://doi.
+Western Pyschological Services. org/10.1007/s10803-019-04180-0
+Ayres, A. J., & Robbins, J. (1979). Sensory integration and the Boyd, B. A., Baranek, G. T., Sideris, J., Poe, M. D., Watson,
+child. Western Pyschological Services. L. R., Patten, E., & Miller, H. (2010). Sensory features and
+Bailey, D. B., Mesibov, G. B., Hatton, D. D., Clark, R. D., repetitive behaviors in children with autism and developRoberts, J. E., & Mayhew, L. (1998). Autistic behavior in mental delays. Autism Research, 3(2), 78–87.
+young boys with fragile X syndrome. Journal of Autism and Dunn, W. (1999). Sensory profile: User’s manual. The
+Developmental Disorders, 28(6), 499–508. Psychological Corporation.
+Bailey, D. B., Jr., Sideris, J., Roberts, J., & Hatton, D. (2008). Feldman, J. I., Cassidy, M., Liu, Y., Kirby, A. V., Wallace, M.
+Child and genetic variables associated with maternal adap- T., & Woynaroski, T. G. (2020). Relations between sensory
+tation to fragile X syndrome: A multidimensional analysis. responsiveness and features of autism in children. Brain
+American Journal of Medical Genetics Part A, 146(6), 720– Sciences, 10(11), Article 775.
+729. Fielding-Gebhardt, H., Warren, S. F., & Brady, N. C. (2020).
+Baker, A. E., Lane, A., Angley, M. T., & Young, R. L. (2008). Developmental trajectory of communication repair in chilThe relationship between sensory processing patterns and dren with fragile X syndrome. Autism & Developmental
+behavioural responsiveness in autistic disorder: A pilot Language Impairments, 5, Article 909014.
+study. Journal of Autism and Developmental Disorders, Gourley, L., Wind, C., Henninger, E. M., & Chinitz, S. (2013).
+38(5), 867–875. Sensory processing difficulties, behavioral problems, and
+Baranek, G. T. (1999). Autism during infancy: A retrospective parental stress in a clinical population of young children.
+video analysis of sensory-motor and social behaviors at Journal of Child and Family Studies, 22(7), 912–921.
+9–12 months of age. Journal of Autism and Developmental Green, D., Chandler, S., Charman, T., Simonoff, E., & Baird, G.
+Disorders, 29(3), 213–224. (2016). Brief report: DSM-5 sensory behaviours in children
+Baranek, G. T. (2002). Efficacy of sensory and motor inter- with and without an autism spectrum disorder. Journal of
+ventions for children with autism. Journal of Autism and Autism and Developmental Disorders, 46(11), 3597–3606.
+Developmental Disorders, 32(5), 397–422. Green, S. A., & Ben-Sasson, A. (2010). Anxiety disorders and
+Baranek, G. T., Danko, C. D., Skinner, M. L., Hatton, D. B. J. D. sensory over-responsivity in children with autism spectrum
+D., Roberts, J. E., & Mirrett, P. L. (2005). Video analysis of disorders: Is there a causal relationship? Journal of Autism
+sensory-motor features in infants with fragile X syndrome at and Developmental Disorders, 40(12), 1495–1504.
+1842 Autism 30(7)
+Hagerman, R. J., & Hagerman, P. J. (Eds.). (2002). Fragile X syn- Lord, C., Rutter, M., DiLavore, P. C., Risi, S., Gotham, K., &
+drome: Diagnosis, treatment, and research. Taylor & Francis. Bishop, S. L. (2012). Autism diagnostic observation schedHall, S. S., Lightbody, A. A., Hirt, M., Rezvani, A., & Reiss, ule (2nd ed., pp. 474–478). Western Psychological Services.
+A. L. (2010). Autism in fragile X syndrome: A category MacLennan, K., O’Brien, S., & Tavassoli, T. (2022). In our own
+mistake? Journal of the American Academy of Child & words: The complex sensory experiences of autistic adults.
+Adolescent Psychiatry, 49(9), 921–933. Journal of Autism and Developmental Disorders, 52(7),
+He, J. L., Williams, Z. J., Harris, A., Powell, H., Schaaf, R., 3061–3075.
+Tavassoli, T., & Puts, N. A. (2023). A working taxonomy MacLennan, K., Rossow, T., & Tavassoli, T. (2021). The relafor describing the sensory differences of autism. Molecular tionship between sensory reactivity, intolerance of uncerAutism, 14(1), Article 15. tainty and anxiety subtypes in preschool-age autistic
+Heald, M., Adams, D., & Oliver, C. (2020). Profiles of atypi- children. Autism, 25(8), 2305–2316.
+cal sensory processing in Angelman, Cornelia de Lange Mangeot, S. D., Miller, L. J., McIntosh, D. N., McGrath-Clarke,
+and Fragile X syndromes. Journal of Intellectual Disability J., Simon, J., Hagerman, R. J., & Goldson, E. (2001).
+Research, 64(2), 117–130. Sensory modulation dysfunction in children with attentionHilton, C., Graver, K., & LaVesser, P. (2007). Relationship deficit–hyperactivity disorder. Developmental Medicine and
+between social competence and sensory processing in Child Neurology, 43(6), 399–406.
+children with high functioning autism spectrum disorders. Mazurek, M. O., Vasa, R. A., Kalb, L. G., Kanne, S. M.,
+Research in Autism Spectrum Disorders, 1(2), 164–173. Rosenberg, D., Keefer, A., & Lowery, L. A. (2013). Anxiety,
+Hunter, J., Rivero-Arias, O., Angelov, A., Kim, E., Fotheringham, sensory over-responsivity, and gastrointestinal problems
+I., & Leal, J. (2014). Epidemiology of fragile X syndrome: in children with autism spectrum disorders. Journal of
+A systematic review and meta-analysis. American Journal of Abnormal Child Psychology, 41(1), 165–176.
+Medical Genetics Part A, 164(7), 1648–1658. McCormick, C., Hepburn, S., Young, G. S., & Rogers, S. J.
+Kaufmann, W. E., Kidd, S. A., Andrews, H. F., Budimirovic, (2016). Sensory symptoms in children with autism spectrum
+D. B., Esler, A., Haas-Givler, B., & Berry-Kravis, E. disorder, other developmental disorders and typical develop(2017). Autism spectrum disorder in fragile X syndrome: ment: A longitudinal study. Autism, 20(5), 572–579.
+Cooccurring conditions and current treatment. Pediatrics, McIntosh, D. N., Miller, L. J., Shyu, V., & Hagerman, R.
+139(Supplement_3), S194–S206. J. (1999). Sensory-modulation disruption, electroderKlusek, J., McGrath, S. E., Abbeduto, L., & Roberts, J. E. (2016). mal responses, and functional behaviors. Developmental
+Pragmatic language features of mothers with the FMR1 pre- Medicine and Child Neurology, 41(9), 608–615.
+mutation are associated with the language outcomes of ado- Miller, L. J., Anzalone, M. E., Lane, S. J., Cermak, S. A., & Osten,
+lescents and young adults with fragile X syndrome. Journal E. T. (2007). Concept evolution in sensory integration: A
+of Speech, Language, and Hearing Research, 59(1), 49–61. proposed nosology for diagnosis. The American Journal of
+Kolacz, J., Raspa, M., Heilman, K. J., & Porges, S. W. (2018). Occupational Therapy: Official Publication of the American
+Evaluating sensory processing in fragile X syndrome: Occupational Therapy Association, 61(2), 135–140. https://
+Psychometric analysis of the brain body center sensory doi.org/10.5014/ajot.61.2.135
+scales (BBCSS). Journal of Autism and Developmental Mullen, E. M. (1995). Mullen scales of early learning (pp.
+Disorders, 48(6), 2187–2202. 58–64). AGS.
+Lane, A. E., Molloy, C. A., & Bishop, S. L. (2014). Classification Nieto, C., Lopez, B., & Gandia, H. (2017). Relationships between
+of children with autism spectrum disorder by sensory sub- atypical sensory processing patterns, maladaptive behaviour
+type: A case for sensory-based phenotypes. Autism Research, and maternal stress in Spanish children with autism spec7(3), 322–333. trum disorder. Journal of Intellectual Disability Research,
+Lane, A. E., Young, R. L., Baker, A. E., & Angley, M. T. (2010). 61(12), 1140–1150.
+Sensory processing subtypes in autism: Association with O’Donnell, S., Deitz, J., Kartin, D., Nalty, T., & Dawson, G.
+adaptive behavior. Journal of Autism and Developmental (2012). Sensory processing, problem behavior, adaptive
+Disorders, 40(1), 112–122. behavior, and cognition in preschool children with autism
+Lane, S. J., Reynolds, S., & Dumenci, L. (2012). Sensory over- spectrum disorders. The American Journal of Occupational
+responsivity and anxiety in typically developing children Therapy, 66(5), 586–594.
+and children with autism and attention deficit hyperactivity R Core Team. (2018). R: A language and environment for stadisorder: Cause or coexistence? The American Journal of tistical computing. R Foundation for Statistical Computing.
+Occupational Therapy, 66(5), 595–603. https://www.R-project.org/
+Liss, M., Saulnier, C., Fein, D., & Kinsbourne, M. (2006). Rinehart, N. J., Cornish, K. M., & Tonge, B. J. (2011). Gender
+Sensory and attention abnormalities in autistic spectrum dis- differences in neurodevelopmental disorders: Autism and
+orders. Autism, 10(2), 155–172. fragile X syndrome. Biological Basis of Sex Differences in
+Little, L. M., Dean, E., Tomchek, S. D., & Dunn, W. (2017). Psychopharmacology, 8, 209–229.
+Classifying sensory profiles of children in the general popu- Roberts, J. E., Bradshaw, J., Will, E., Hogan, A. L., McQuillin,
+lation. Child: Care, Health and Development, 43(1), 81–88. S., & Hills, K. (2020). Emergence and rate of autism in fraghttps://doi.org/10.1111/cch.12391 ile X syndrome across the first years of life. Development
+Little, L. M., Freuler, A. C., Houser, M. B., Guckian, L., Carbine, and Psychopathology, 32(4), 1335–1352.
+K., David, F. J., & Baranek, G. T. (2011). Psychometric Roberts, J. E., Ezell, J. E., Fairchild, A. J., Klusek, J., Thurman,
+validation of the sensory experiences questionnaire. The A. J., McDuffie, A., & Abbeduto, L. (2018). Biobehavioral
+American Journal of Occupational Therapy, 65(2), 207–210. composite of social aspects of anxiety in young adults
+Knott et al. 1843
+with fragile X syndrome contrasted to autism spectrum models. Neuroscience & Biobehavioral Reviews, 76,
+disorder. American Journal of Medical Genetics Part B: 235–253.
+Neuropsychiatric Genetics, 177(7), 665–675. Tomchek, S. D., & Dunn, W. (2007). Sensory processing in chilRogers, S. J., Hepburn, S., & Wehner, E. (2003). Parent reports dren with and without autism: A comparative study using the
+of sensory symptoms in toddlers with autism and those short sensory profile. The American Journal of Occupational
+with other developmental disorders. Journal of Autism and Therapy, 61(2), 190–200.
+Developmental Disorders, 33(6), 631–642. Tomchek, S. D., Little, L. M., & Dunn, W. (2015). Sensory patRossow, T., MacLennan, K., & Tavassoli, T. (2021). The rela- tern contributions to developmental performance in children
+tionship between sensory reactivity differences and mental with autism spectrum disorder. The American Journal of
+health symptoms in preschool-age autistic children. Autism Occupational Therapy, 69(5), Article 6905185040.
+Research, 14(8), 1645–1657. Watling, R. L., Deitz, J., & White, O. (2001). Comparison of
+Rossow, T., MacLennan, K., & Tavassoli, T. (2023). The predictive sensory profile scores of young children with and withrelationship between sensory reactivity and depressive symp- out autism spectrum disorders. The American Journal of
+toms in young autistic children with few to no words. Journal Occupational Therapy, 55(4), 416–423.
+of Autism and Developmental Disorders, 53(6), 2384–2394. Watson, L. R., Patten, E., Baranek, G. T., Poe, M., Boyd, B. A.,
+Rutter, M., Le Couteur, A., & Lord, C. (2003). ADI-R: Freuler, A., & Lorenzi, J. (2011). Differential associations
+Autism Diagnostic Interview-Revised (ADI-R). Western between sensory response patterns and language, social, and
+Psychological Services. communication measures in children with autism or other
+Schaaf, R. C., & Nightlinger, K. M. (2007). Occupational therapy developmental disabilities. Journal of Speech, Language,
+using a sensory integrative approach: A case study of effec- and Hearing Research, 54, 1562–1576.
+tiveness. The American Journal of Occupational Therapy, Will, E. A., Daunhauer, L. A., Fidler, D. J., Raitano Lee, N.,
+61(2), 239–246. Rosenberg, C. R., & Hepburn, S. L. (2019). Sensory proSimon, D. M., Damiano, C. R., Woynaroski, T. G., Ibañez, L. cessing and maladaptive behavior: Profiles within the Down
+V., Murias, M., Stone, W. L., & Cascio, C. J. (2017). Neural syndrome phenotype. Physical & Occupational Therapy in
+correlates of sensory hyporesponsiveness in toddlers at high Pediatrics, 39(5), 461–476.
+risk for autism spectrum disorder. Journal of Autism and Wolff, J. J., Dimian, A. F., Botteron, K. N., Dager, S. R., Elison,
+Developmental Disorders, 47(9), 2710–2722. J. T., Estes, A. M., & Gu, H. (2019). A longitudinal study
+Sinclair, D., Oranje, B., Razak, K. A., Siegel, S. J., & Schmid, of parent-reported sensory responsiveness in toddlers at-risk
+S. (2017). Sensory processing in autism spectrum disor- for autism. Journal of Child Psychology and Psychiatry,
+ders and Fragile X syndrome: From the clinic to animal 60(3), 314–324.

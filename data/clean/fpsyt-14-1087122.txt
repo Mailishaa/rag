@@ -1,0 +1,687 @@
+TYPE Hypothesis and Theory
+PUBLISHED 15 May 2023
+DOI 10.3389/fpsyt.2023.1087122
+Why do children with autism
+spectrum disorder have abnormal
+OPEN ACCESS
+EDITED BY visual perception?
+Miao Cao,
+Fudan University, China
+REVIEWED BY Rongyi Zhou 1, Xinyue Xie 1, Jiaojiao Wang 2, Bingxiang Ma 1* and
+Dongdong Qin,
+Yunnan University of Chinese Medicine, China Xin Hao 3
+Giulia Purpura,
+University of Milano Bicocca, Italy 1 Department of Pediatrics, The First Affiliated Hospital of Henan University of Chinese Medicine,
+Zhengzhou, China, 2 Henan Provincial People's Hospital, Henan Institute of Ophthalmology, Zhengzhou,
+*CORRESPONDENCE
+China, 3 Renmin University of China, Beijing, China
+Bingxiang Ma
+mbx1963@126.com
+SPECIALTY SECTION Autism spectrum disorder (ASD) is associated with severe impairment in social
+This article was submitted to
+functioning. Visual information processing provides nonverbal cues that support
+Autism,
+a section of the journal social interactions. ASD children exhibit abnormalities in visual orientation,
+Frontiers in Psychiatry continuous visual exploration, and visual–spatial perception, causing social
+RECEIVED 02 November 2022 dysfunction, and mechanisms underlying these abnormalities remain unclear.
+ACCEPTED 28 March 2023 Transmission of visual information depends on the retina-lateral geniculate
+nucleus–visual cortex pathway. In ASD, developmental abnormalities occur in
+CITATION rapid expansion of the visual cortex surface area with constant thickness during
+Zhou R, Xie X, Wang J, Ma B and Hao X (2023)
+Why do children with autism spectrum disorder early life, causing abnormal transmission of the peak of the visual evoked potential
+have abnormal visual perception? (P100). We hypothesized that abnormal visual perception in ASD are related to the
+Front. Psychiatry 14:1087122.
+abnormal visual information transmission and abnormal development of visual
+doi: 10.3389/fpsyt.2023.1087122
+cortex in early life, what’s more, explored the mechanisms of abnormal visual
+COPYRIGHT symptoms to provide suggestions for future research.
+© 2023 Zhou, Xie, Wang, Ma and Hao. This is
+an open-access article distributed under the
+terms of the Creative Commons Attribution
+KEYWORDS
+License (CC BY). The use, distribution or
+reproduction in other forums is permitted, autism spectrum disorder, abnormal visual perception, visual cortex neurodevelopment,
+provided the original author(s) and the retina-lateral geniculate nucleus-visual cortex pathway, review and hypotheses
+copyright owner(s) are credited and that the
+original publication in this journal is cited, in
+accordance with accepted academic practice.
+No use, distribution or reproduction is
+permitted which does not comply with these
+terms.
+Introduction
+Autism spectrum disorder (ASD) is a lifelong neuro developmental disorder occurring in
+early childhood and is characterized by difficulties in communication and social interaction,
+restricted interests, repetitive behaviors, and sensory issues (1). Since firstly reported by Leo
+Kanner in 1943, it has evolved from a rare disease to a more common pediatric neuropsychiatric
+disease and has been of great concern to the global medical community (2, 3). The prevalence
+of ASD is estimated to have continued to increase, it has evolved from a narrowly defined, rare
+childhood disorder to a widely publicized, advocated, and researched long-term disorder that
+is considered fairly common and quite heterogeneous (4). The global prevalence of ASD was
+estimated to be approximately 1% in 2014 (2, 5), with a more recent review estimating the
+prevalence to be 1.5% in developed countries (6). ASD varies from mild to severe and
+dramatically affects personal and family quality of life. ASD represents a substantial economic
+burden, mainly due to the provision of support to adults who cannot function independently,
+and also involves higher health-care and school costs and loss of income for caregivers (7). It is
+not only a medical problem but also a significant social problem requiring greater attention that
+needs to be addressed medically.
+Frontiers in Psychiatry 01 frontiersin.org
+Symptoms of abnormal visual
+Clinically, studies have reported that individuals with ASD not
+perception in ASD
+only display clinically impaired social interaction and behavior but
+also show significant differences in sensory and perceptual process
+functions (8), which was similar to Sensory Processing Disorders The sensory system is primarily responsible for the acquisition
+(SPD) (9). As a matter of fact, according to DSM-5, ASD is and processing of information from the external environmental and
+characterized by impaired social communication, restricted interests includes the visual, auditory, olfactory, and tactile systems (29). Visual
+and repetitive behaviors, including the atypical sensory issues (10). information accounts for a large proportion of all external information
+SPD are a group of dysfunctions in modulating, organizing and using obtained by organisms. Moreover, visual information is one of the
+information from several sensory environment adaptation (11, 12). most important channels for higher animals to obtain environmental
+SPD can impact self-regulation, influencing behavior, daily-life information (30, 31). The visual information is processed by the
+activities, learning and neuropsychomotor development (13). nervous system and are eventually translated to higher-order social
+Although SPD can be present also as isolated clinical conditions from responses for organisms to respond appropriately to the environment.
+early infancy to preschool age, their association with specific Many symptoms of abnormal visual information processing exist in
+neurodevelopmental disorders is frequent. Particularly, the sensory children with ASD, including aimless visual exploration of a new
+processing dysfunction associated with specific social communicative environment (32); lack of visual fixation for meaningful social stimuli
+deficits supports the ASD diagnosis (9, 10). Prospective studies have and difficulty diverting or disengaging vision (33); appear to read
+revealed that the diagnostic symptoms of ASD emerge during the jumper, the opposite direction of writing, up and down stairs space
+latter part of the first and second year of life (14, 15). Differences in sense abnormal visual space perception abnormality (34, 35). These
+other developmental domains that are not necessarily specific to ASD, abnormalities in visual acquisition are not conducive to normal social
+however, are detectable in the first year of life, including motor skills and cognitive performance (36). Combined with these abnormal
+(16), attention to faces and social scenes, response to name, visual manifestations, children with ASD commonly exhibit abnormalities
+reception and visual orienting. Early in the second year of life, regarding visual orientation (37), continuous visual exploration (38),
+differences in language skills, and disengagement of visual attention and visual–spatial perception (35).
+(17) are also evident (18). Early diagnosis and intervention in ASD are
+advocated globally; Abnormal visual perception are listed as the
+Abnormal visual orientation
+primary symptom of “five no” behavioral markers in early clinical
+practice of ASD with strong evidence (19, 20). Individuals with autism
+have been characterized as “seeing the trees, but not the forest”: Children with ASD lack or reduce visual fixation to meaningful
+attuned to details of the perceptual world at the expense of the global social stimuli and have difficulty diverting or disengaging their vision
+percept they compose (21). Researchers reported that patients with (39). This is believed to be a possible aberration of visual orientation.
+ASD exhibited impaired ability to integrate socially relevant Visual orientation includes the involvement, diversion and
+audiovisual information, and this contributes to the higher-order disengagement of visual stimuli (40), which is defined as the process
+social and cognitive deficits in ASD (22). Abnormal visual perceptions in which an individual disengages from a stimulus that has received
+appear early in children with ASD. Children who are finally diagnosed visual attention, transfers attention from the previous stimulus, and
+with ASD had only half the visual fixation time of healthy children at then pays visual attention to the new stimulus (41). Numerous studies
+24 months (23). Abnormal visual perception are considered important have demonstrated that patients with ASD are deficient in visual
+factors for early diagnosis of ASD, associated with social and cognitive orientation (42). Bryson et al. (42) explored differences in visual
+impairments (24), and common in children with ASD (25). In attention shift and disengagement between infants at high risk for
+summary, the main manifestations of abnormal visual perception in ASD (whose siblings were diagnosed with ASD) and typically
+ASD are visual avoidance, visual exploration, and visual–spatial developing (no family history of ASD) infants. The results revealed
+disorientation (26). Children with ASD begin to display the lack of or that high-risk infants with ASD had longer latency in visual attentional
+reduced visual fixation at an early age. Successful integration of visual disengagement tasks and exhibited significant attentional
+inputs is crucial for both basic perceptual functions and higher-order disengagement difficulties, and when the stimulus was in the left
+processes related to social cognition (27, 28). Although there were a visual field, these infants had significantly longer attentional
+few studies and reports on abnormal visual perception in ASD, the disengagement latency. When the stimulus presented in the right
+mechanism remains unclear. Commonly, transmission of visual visual field, the difference between the groups was not significant. The
+information depends on the retina-lateral geniculate nucleus (LGN)– researchers believe that the left and right visual field asymmetry of
+visual cortex pathway. This process involves signal transmission, attentional disengagement may be caused by functional deficit of the
+neurotransmitter release, visual information integration between right hemisphere in individuals with ASD. Experiments with older
+retina, LGN, and visual cortex. The presence of abnormal visual children also confirmed that children with ASD responded longer in
+perception in ASD children is easy to be widely recorded in clinic, and disengagement tasks and had deficits in visual attention
+the evidence is conclusive (19, 20). We hypotheses that whether this disengagement, which leads to the detachment and transfer difficulty
+may lead to abnormal transmission of visual information in retina- of local and global visual attention (43). Abnormal visual orientation
+LGN-visual cortex pathway and determine the occurrence of in children with ASD have long been identified and studied. In 1943,
+abnormal visual perception symptoms of ASD? In this study, the main Kanner summarized the visual characteristics of children with ASD
+manifestations and underlying mechanisms of abnormal visual as “they cannot perceive the whole unless they really pay attention to
+perception in ASD were reviewed. We formulated a hypothesis to all the components of a thing.” (44). In the process of visual processing,
+provide guidance for the early diagnosis and research of ASD. normal people tend to find the connections among the components
+Frontiers in Psychiatry 02 frontiersin.org
+of visual objects in order to understand their overall meaning. Kanner all the time, and show increased visual interest in geometric figures,
+and others (44, 45) have argued that people with ASD lack this holistic numbers, colors, and other objects (55). The advantage of visual search
+processing ability and tend to prioritize local features of stimuli. At in individuals with ASD was first proposed by Plaisted, O’Riordan,
+present, there are two theories of “weak central coherence” and and Baron-Cohen in 1998. Their study revealed that ASD has a higher
+“enhanced perceptual functioning” for global and local abnormal accuracy rate when discriminating responses to unfamiliar objects
+visual orientation with ASD. The weak central coherence mentioned (56). Subsequent research indicated that patients with ASD have the
+that individuals with ASD is not an intrinsic defect in overall advantage of visual exploration, whether in the visual search test (57),
+processing, but the result of local or detailed processing advantages. response conflict test (58) or hidden figure task test (59). Patients with
+Weak central coherence is not a cognitive defect, but a cognitive style. ASD displayed a stronger desire for visual exploration and response
+The theory could explain both some of the genius skills of people with speed than healthy individuals. Some scholars purport that as a
+ASD and some of their cognitive deficits. The weak central coherence common symptom of abnormal visual perception in ASD patients,
+theory suggests that abnormal global and local visual processing is continuous visual exploration may be caused by the abnormal ability
+related to abnormal neural connections (46). enhanced perceptual of visual information integration in ASD patients (60). Patients with
+functioning theory proposed by Mottron and Burack (47) suggests ASD have difficulty combining pieces of information, so they are more
+that local processing advantages of ASD stem from lower perceptual likely to distinguish between objects by exploring local features. Other
+processing. People with ASD have more advantages in information scholars believe that the occurrence of this symptom is related to the
+processing at the lower perceptual level than at the higher cognitive narrow or excessive focusing range of patients with ASD (61).
+level, which will strengthen the memory of surface features of visual Although a large number of studies have demonstrated that the
+or auditory information, and thus affect the overall processing of symptoms of sustained visual exploration are related to the activation
+information. This difference in cognitive processing between ASD and of the right superior parietal cortex, frontal operculum and occipital
+normal subjects is not a cognitive style, but is determined by their lobes (62), the causes and mechanisms of visual exploration symptoms
+abnormal brain structure. remain unclear and require further exploration.
+Visual orientation defects in patients with ASD are characterized
+by prolonged response time to achieve the transfer and separation of
+Abnormal visual–spatial perception
+stimuli (17, 48), and it is even visually difficult to detach from the
+stimuli that have been noticed (43). Compared with the ability of
+visual transfer, the degree of impairment of visual attention Children with ASD often show off-line reading, writing
+disengagement ability in patients with ASD are more obvious (49). backwards, writing out of bounds, abnormal spatial sense of objects,
+This often leads to patients persistently paying visual attention to one poor memory and other issues, which are considered to
+object, neglecting to collect other visual information and displaying be associated with of visual–spatial perception abnormalities (63).
+symptoms of abnormal eye contact. The processing of visual Visual–spatial perception is the most dependent sensory function
+orientation information is closely related to the prefrontal cortex, in human learning activities. Human beings transform visual–
+however, there is still academic controversy regarding the processing spatial perceptual information into visual–spatial working memory
+of visual–spatial working memory and visual orientation in different through the nervous system, and realize the temporary storage and
+subregions of the prefrontal cortex. Some scholars believe that the processing of the visual perceptual information such as the color
+ventral prefrontal cortex (VPFC) and the dorsolateral prefrontal and shape of objects and spatial perception information of the
+cortex (DLPFC) have double separation in the working memory object’s spatial location, which ensures visual–spatial orientation
+processing of visual objects and visual orientation information, and ability (64). Moreover, an individual’s ability to recognize faces and
+the VPFC is responsible for the working memory processing of visual expressions is closely related to visual–spatial perception (65). In
+objects, while the DLPFC is mainly responsible for the working short-term memory, the high-precision storage of face feature
+memory processing of spatial information (50). However, some information is crucial for the effective understanding, management
+studies also believe that the VPFC is responsible for the information and expression of emotions (66). Inadequate ability of patients with
+retention of objects and spaces, while the DLPFC may be more ASD to store short-term and high-precision face information is
+involved in the monitoring and manipulation of information (51). considered an important reason for the abnormal visual
+Defects in visual orientation appear within 12 months and continue communication in patients with ASD (67).
+into adulthood (52). Visual orientation is associated with the frontal
+and parietal lobes, but the exact mechanism is unclear (53).
+Visual information transmission and
+retina–LGN–visual cortex pathway
+Abnormal visual exploration
+Abnormal visual perception including abnormal visual
+Visual search is a complex cognitive process, which mainly orientation, continuous visual exploration, and abnormal visual–
+comprises three stages, identifying and processing the basic spatial perception are common in patients with ASD, and these
+characteristics of stimuli (such as color and orientation); paying symptoms are confusing to clinicians and parents of children with
+attention to the planning and execution of assignments, and focusing ASD. Although experts have explored its pathogenesis from the
+processing on stimuli characteristics. Children with ASD often show perspectives of psychology (68), abnormal brain function (69), and
+symptoms of persistent and purposeless visual exploration of the abnormal neurotransmission (70); unfortunately, the pathogenesis of
+strange environment (54). They appear to be looking for something abnormal visual symptoms in ASD remains unclear.
+Frontiers in Psychiatry 03 frontiersin.org
+In the latest diagnostic criteria, ASD is defined as a formation (84); therefore, research on the function of the visual
+neurodevelopmental disorder, which results in the system is mainly focused on these areas. Electrical activity is the most
+neurodevelopmental status of ASD receiving greater attention and important information transmission carrier of the nervous system.
+research (71). Brain overgrowth in ASD has been widely documented, The object can be seen because the reflected light of the object passes
+a more recent large-scale study has provided additional evidence for through the cornea, pupil, lens, vitreous of the eye and finally focuses
+brain volume overgrowth between 12 and 24 months, and linked the on the retina to complete the light-electric signal conversion (85). The
+rate of change in total brain volume during the second year of life to converted electrical signal passes are transmitted from the ganglion
+the severity of ASD-related social deficits (72). Importantly, research cells in the retina to the LGN in the brain, where they eventually reach
+showed that cortical volume into cortical thickness and surface area the visual cortex for processing and integration to enable vision (86,
+to reveal that faster rates of cortical surface area growth from 6 to 87). There is an obvious association between abnormal visual
+12 months of age precedes brain overgrowth in the second year of life perception and the retina–LGN–visual cortex neural circuits.
+in infants who later developed ASD. The rate of surface area expansion The retina is the first station for receiving visual information and
+from 6 to 12 months was also correlated with total brain volume at the only source of visual information in higher animals (88). The
+24 months of age. These findings directly support the hypothesis retina is divided into 10 anatomical layers from the outer layer to the
+generated from prior work that cortical hyper-expansion drives brain inner layer. The outermost layer is the pigment epithelium and the
+overgrowth in ASD (72). Brain overgrowth does not occur at birth, inner layer is the inner boundary layer (89). Different layers are
+but in the latter part of the first year of life (73, 74); A more recent composed of neurons with varying functions. Photoreceptor cells are
+study demonstrated both accelerated rates of total cortical surface area responsible for photoelectric conversion of stimulated light into a
+expansion, and regionalized expansion in areas in the occipital, hyperpolarization potential on the cell membrane, and subsequently
+temporal, and frontal lobes in infants who later went on to develop transmitting the synapse signals to bipolar cells. The signals are
+ASD, with robust rates of expansion notable in the visual cortex (75). processed by the bipolar cells and relayed to the ganglion cells through
+The severity of social deficits in ASD was associated with the rate of the synapses. The ganglion cells encode the visual information
+change in total brain volume in the second year of life (76). The visual processed by the retina into nerve impulses and then transmit it to the
+cortex is the high nerve center of visual information processing and brain (85). This transmission process is regulated and processed by
+integration, and there is evidence that the overproduction of neurons both horizontal and amacrine cells, and finally the different elements
+alters neural connectivity, thereby affecting the function and behavior of visual information, such as brightness, color, motion speed and
+of the circuits (77). In patients with ASD, prolonged latency and direction are transmitted to retinal ganglion cells, which are the last
+decreased amplitude of P100 waves in visual evoked potentials have station of visual information in the retina (85, 90). The retinal ganglion
+been widely recorded (78, 79). Brain activation and functional cells process and integrate the information and then transmit the
+connectivity were investigated in high functioning autism using electrical signals to the relay cells in the genu outside the lower brain
+functional magnetic resonance imaging in an n-back working region. Although the function of the retina is extremely complex, the
+memory task involving photographic face stimuli. The autism group basic function of the retina is photoelectric signal conversion of visual
+showed reliably lower activation in the inferior left prefrontal area. information and simple processing of different elements of visual
+Which suggest that the neural circuitry of the brain for face processing information, such as color and brightness, and ensuring that the
+in autism may be analyzing the features of the face more as objects and information is transmitted to the LGN via ganglion cells in a
+less in terms of their human significance. The functional connectivity hierarchical manner (91). The visual color preference in children with
+results revealed that the abnormal fusiform activation was embedded autism may result from the abnormal processing of visual elements in
+in a larger context of smaller and less synchronized networks, the retina.
+particularly indicating lower functional connectivity with frontal areas The LGN is located on either side of the thalamus and is one of
+(80). In general, the transmission of visual information is mainly many sensory relay nuclei in the thalamus (92). Anatomically, the LGN
+through the retina–LGN–visual cortex pathway (81). The abnormal is the first to sixth layer from bottom to top. Various types of lateral
+development of the visual cortex in the early stage of ASD suggests geniculate cells are distributed in different layers, receiving input from
+that there may be abnormalities in the transmission of visual different subtypes of retinal ganglion cells, and then transmitting this
+information from retinal ganglion cells to the visual cortex. Whether information to the visual cortex (93). The projection of retinal ganglion
+abnormal visual information transmission from the retina to the cells to various layers of the lateral geniculate is regular (94, 95). Each
+visual cortex contributes to the formation of abnormal visual layer of the lateral geniculate forms a certain retinal projection
+perception in ASD needs to be explored. relationship with the corresponding half of the retina in the
+contralateral field of vision, that is, when the adjacent areas of the retina
+are projected to the lateral geniculate, they are also adjacent or
+Relationship and evidences of
+overlapping. This is important because spatial location information can
+abnormal development of visual
+be retained in the process of visual information transmission (96–98).
+cortex and retinal–LGN–visual cortex
+Is the abnormal visual–spatial perception and visual orientation in
+neural circuits with abnormal visual
+children with autism related to the disorder of the layering of retinal
+perception
+ganglion cells’ visual information to the LGN? In addition, the LGN is
+considered as a transfer station for visual information. On the one
+The acquisition of visual information mainly occurs in the retina hand, it receives information from retinal ganglion cells and transmits
+(82), and further processing of information occurs in the retina, the it to the visual cortex and, on the other hand, receives feedback
+LGN and the visual cortex (83). The retinal–LGN–visual cortex loop information from the visual cortex and regulates the electrical activity
+is the main method of visual information transmission and vision of visual neurons through neurotransmitters to achieve a balanced
+Frontiers in Psychiatry 04 frontiersin.org
+effect in visual information processing (99, 100). The balance of later, are less activated and increase more in volume (115–117) while
+excitatory and inhibitory transmitters plays a fundamental role in the others find an earlier dorsal stream maturational pattern, occurring at
+normal function of all levels of cells in the retina and LGN and the 4–5 (118) and 6 years old (119). Parallel development and maturation
+normal transmission of visual information (101, 102). An imbalance of both streams occur at somewhat similar times in macaques aged
+between excitatory/inhibitory neurotransmission has been posited as a from around 1 month to 2 years (120). By comparison, human visual
+central characteristic of the neurobiology of autism (103). Distinct maturation appears to occur from 3 to 12 years. Several factors are at
+changes in the neurochemical composition, functional architecture and play here. For example, the maturation of visual spatial acuity depends
+signaling fidelity of early visual cortex are observed in autism. The on the maturation of the photoreceptor outer segments (121), eyeball
+excitatory-inhibitory imbalance hypothesis postulates dysregulation of axial length (affecting photoreceptor spacing, hence angular subtense),
+the gamma-aminobutyric acid (GABA) and glutamate (Glu) as well as cortical development and maturation including the processes
+neurotransmitter systems as a common underlying deficit in individuals of myelination (122). It is reasonable to speculate that the development
+with autism spectrum disorders (104). Specifically, magnetic resonance of visual cortex hierarchy is overexpanded in children with ASD and
+spectroscopy (MRS) is a noninvasive imaging technique that generates could potentially lead to abnormal visual information processing.
+a frequency spectrum by exploiting the nuclear magnetic resonance
+properties of hydrogen atoms. Metabolites can be identified by the
+Hypothesis of the correlation among
+position of their signal peak. MRS detect implicated that GABA has
+ASD abnormal visual perception and
+influence in visual suppression deficits in autism. Researches showed
+abnormal visual information
+that the level of one, gamma-aminobutyric acid, in the visual cortex was
+transmission and abnormal
+directly related to search abilities in children with ASD (105). ASD
+development of visual cortex in early
+exhibited elevated levels of the inhibitory neurotransmitter GABA in
+life
+the left dorsolateral prefrontal cortex (106). These findings support the
+theory of an imbalance between excitatory and inhibitory equilibrium
+in patients with autism spectrum disorders. The visual system includes the entire system from the retina to the
+The visual cortex is the senior center of the visual information LGN of the thalamus to the cerebral cortex. Therefore, all matters
+processing and mainly refers to the part of the cerebral cortex that is regarding visual information are related to the visual system (123).
+primarily responsible for processing visual information. It is located The retina is the core component of the visual function of the eye, and
+in the occipital lobe at the back of the brain, including the primary it is responsible for converting the optical signals of the visual world
+visual cortex [also known as the striate cortex or visual first area (V1)] into electrical signals to the brain. The ganglion cells in the retina can
+and grain outside surface (such as the second, third, fourth, and fifth collect and transmit the light intensity and color information (124,
+visual areas, V2, V3, V4, V5) (107), and the primary visual cortex 125). More importantly, ganglionic cells can sensitively detect spatial
+receives information from the LGN, which is then transmitted via V2 light and dark contrast and color contrast through the centraland V3 to V4, V5, and higher brain regions. The orderly layering of peripheral concentric circle against the visual receptive field (126,
+cells is a common structural feature in the retina, LGN, and visual 127), which forms the physical basis of shape vision (128). Face
+cortex (108). Many cells with the same characteristics are arranged recognition abnormality is one of the most typical features of ASD
+spatially in the visual cortex according to certain rules. This functional with abnormal visual perception and difficulties in social
+structure of the cortex, namely the functional construction of the communication (129–131). It is mainly manifested in avoidance of
+cortex, presents a columnar distribution along different levels of the sight, long reaction time of face recognition, and low accuracy of face
+cortex, such as directional, azimuthal, ocular dominant, spatial recognition (132, 133). These problems cause patients with ASD to
+frequency, and color columns (109–111). The formation of this be unable to correctly and quickly understand and judge the
+structure plays an important role in the processing of sensory expressions or emotions of others, which seriously hinders their
+information in the cortex. The function of the visual cortex is complex, participation in normal social interaction activities (134). The face has
+and the specific form of processing and integration of visual rich visual contrast information; studies have shown that the lack of
+information by the visual cortex has not been elucidated. We have visual attention to the face in children with ASD may be related to the
+observed a clear phenomenon of rapid development of the visual abnormal processing of facial light–dark contrast and color contrast
+cortex area while constant thickness in early development of children information (135–137). In addition, when the brain processes visual
+with ASD (72, 75). Nassi and Callaway (112) clearly laid out the information, it is not a single brain area that performs functional
+projections of the major retinal ganglion cell (RGC) types, with their activities, and multiple brain areas are involved in this process.
+photoreceptoral sources as well as termination patterns in the lateral Fusiform gyrus (FFG) is a specific area of the brain’s higher visual
+geniculate nucleus (LGN) and their projections into primary visual cortex for face recognition, which is more sensitive to face stimuli
+cortex (V1) and onwards into the dorsal and ventral cortical streams. (138). Kleinhans et al. (139) found that when children with ASD were
+In a disruption to conventional views suggesting that LGN-V1 dealing with face stimuli, the activation of the FFG was reduced. A
+connections drive development of both cortical streams it now large number of retrospective studies has confirmed that face
+appears that the dorsal stream with its MT projections precedes recognition dysfunction is common in ASD patients, manifested as
+development of the ventral stream. Marmoset studies demonstrate lack of attention to human faces, abnormal understanding of facial
+that Dorsal stream associated areas were also found to emerge expressions, and abnormal face processing strategies (130). The
+significantly earlier than ventral stream areas (113, 114).The functional abnormal connection of BA17 to bilateral FFG reconfirmed that
+development of each stream has shown a somewhat variable pattern children with ASD may experience face recognition impairment due
+in both human and non-human species. Some argue that when to insufficient FFG activation when processing face-related
+compared to the ventral stream, dorsal stream related areas mature visual information.
+Frontiers in Psychiatry 05 frontiersin.org
+We previously proposed that children with ASD have abnormal receptors, to affect the strength of visual function (143). As early as
+visual–spatial perception. In visual information transmission, the level 2001, Hussman (144) proposed the theory of neurotransmitter
+correspondence between the retina and the LGN is the key to imbalance in ASD and found that the imbalance of excitatory Glu
+preservation of visual–spatial position information. The abnormal neurotransmitter and inhibitory Gabaergic neurotransmitter system
+visual–spatial perception information is related to visual information was closely related to the incidence of ASD. As an ion channel
+and the disorder transmission level. At the same time, the visual cortex inhibitor, Bumetanide can restore the excitatory GABA in the
+also affects visual orientation and visual–spatial perception functions, immature or damaged brain to inhibitory effect by inhibiting the
+as well as final processing of color and contrast information (140). A influx of chloride ions, so that it can be used in the treatment of ASD
+distinctive feature of most primary visual cortex cells is that they have (145, 146). Studies have shown that the down-regulation of the
+strong orientation selectivity, creating the final sense of direction and expression of excitatory nerve cell receptors in the visual cortex is
+space (141, 142). The LGN serves as a transfer station for visual closely related to weakened visual function (147, 148). Hence, it is
+information transmission, which is responsible for the two-way feasible to speculate that the increase of excitatory transmitters in the
+communication of information between the retina and the visual visual system and the appearance of visual exploration symptoms, as
+cortex and maintains the balance of information transmission. The well as the increase of inhibitory transmitters may be related to the
+signal transmission between cores in the brain is mainly conducted in decrease in visual fixation and the weakened visual orientation in
+the form of chemical signal transmission. The regulator of the LGN ASD. The hypotheses is presented in Figure 1.
+depends on the dynamic balance of the visual cortex and retinal Vision should be considered a prerequisite for neurodevelopment
+excitatory and inhibitory neurotransmitters, such as glutamate, as a whole, for the evolution of motor abilities and learning, for a childs
+gamma aminobutyric acid and cholinergic transmitters and their neuropsychological and psychic development, and for his emotional
+FIGURE 1
+The potential pathogenesis of abnormal visual perception in ASD children with ASD have abnormal visual perception as visual avoidance, visual
+exploration, and visual–spatial disorientation, which are listed as the “five no” behavioral markers in early clinical practice with strong evidence. ASD is
+defined as a neurodevelopmental disorder, studies have found that children with ASD have rapid development of the visual cortex between the ages of
+1–2 years, as evidenced by rapid expansion of cortical area and slow changes in thickness. Is this related to the rapid expansion of the visual cortex?
+The transmission of visual information is accomplished following the sequence of retina-LGN-visual cortex, the balance of corresponding signaling
+between the layers is the key to the preservation of visual–spatial location information. Is the abnormality of visual–spatial perceptual information
+related to the disturbance of the level of visual information transmission? The FFG of visual cortex is the core area of face and facial expression
+recognition. There are functional abnormalities in this area in ASD children. Is this the cause of abnormal face recognition in ASD children? There is a
+transmitter balance between excitement and inhibition in the transmission of visual information. Studies have shown that there is an imbalance in
+children with ASD. Is there a relationship between the enhancement and weakening of excitatory transmitters and the symptoms of continuous visual
+exploration? In the visual cortex, there is the transmission of ventral flow and dorsal flow signals when processing visual information. The ventral
+pathway is good at shape perception, the dorsal pathway is good at spatial position perception, and most ASD children are good at shape perception
+while visual–spatial perception is abnormal. Is there a correlation between them?
+Frontiers in Psychiatry 06 frontiersin.org
+Author contributions
+and affective growth (149). Vision is necessary from the beginning of
+life to create a relationship with caregivers through eye-contact, to
+develop preverbal communication, to structure cognitive, motor, RZ drafted the manuscript. BM offered professional guidance to
+affective, and social intentionality and reciprocity (150, 151). Visual the paper. JW provides guidance on ophthalmology. XX participated
+inputs is crucial for both basic perceptual functions and higher-order in drawing picture, article and reference revision, and put forward
+processes related to social cognition. Decades of brain imaging research important ideas for article revision. XH contributed to opinion offer
+on the neural underpinnings of ASD strongly suggest that autism is not to the paper. All authors contributed to the article and approved the
+a strictly localized brain disorder, but rather a disorder involving submitted version.
+multiple disordered brain connectivity functional neural networks
+(152, 153). Based on the clinical symptoms of abnormal vision
+Funding
+perception in children with ASD and the abnormal development of the
+visual cortex, we speculate that the occurrence of abnormal visual
+symptoms are related to the abnormal visual information transmission This research was funded by National Natural Science Foundation
+and abnormal development of visual cortex in early life. Exploring the of China Youth Fund (82104928) and General Program of China
+mechanism of abnormal visual perception in children with ASD will Postdoctoral Fund (No. 2021M701123).
+not only help to solve the core symptoms of ASD, but also greatly help
+to improve the social adaptability of children with ASD. At the same
+Acknowledgments
+time, this research will be beneficial to improve the development level
+of all children with visual impairment (149). At present, the evidence
+of abnormal visual cortex development in children with ASD before We thanks to Editage Company for providing language
+2 years of age has been fully found, but the mechanism of its influence editing services.
+on visual information transmission has not been proposed and
+elucidated. This provides a new research direction for us to explore the
+Conflict of interest
+mechanism of abnormal visual symptoms in ASD, and it is hoped that
+this hypothesis will be explored in the future. Abnormal visual
+perception in ASD This line of research indicating the benefits of The authors declare that the research was conducted in the
+developmental facilitation for children with sensory disorders. Further absence of any commercial or financial relationships that could
+welldesigned and larger experimental studies are needed to strengthen be construed as a potential conflict of interest.
+the generalizability of the findings and their use in early interventions
+for children with neurodevelopmental disability.
+Publisher’s note
+Data availability statement
+All claims expressed in this article are solely those of the authors
+and do not necessarily represent those of their affiliated organizations,
+The original contributions presented in the study are included in or those of the publisher, the editors and the reviewers. Any product
+the article/supplementary material, further inquiries can be directed that may be evaluated in this article, or claim that may be made by its
+to the corresponding author. manufacturer, is not guaranteed or endorsed by the publisher.
+References
+1. Zhou RY, Ma BX, Wang JJ. Difficulties in the diagnosis and treatment of children 9. American Psychiatric Association. Diagnostic and statistical manual of mental
+with autism spectrum disorder in China. J Autism Dev Disord. (2022) 52:959–61. doi: disorders: Dsm-5. Washington, DC: American Psychiatric Association (2013).
+10.1007/s10803-021-04997-8
+10. Purpura G, Cerroni F, Carotenuto M, Nacinovich R, Tagliabue L. Behavioural
+2. Lai MC, Lombardo MV, Baron-Cohen S. Autism. Lancet. (2014) 383:896–910. doi: differences in sensorimotor profiles: a comparison of preschool-aged children with
+10.1016/s0140-6736(13)61539-1 sensory processing disorder and autism spectrum disorders. Children. (2022) 9:408. doi:
+10.3390/children9030408
+3. Zeidan J, Fombonne E, Scorah J, Ibrahim A, Durkin MS, Saxena S, et al. Global
+prevalence of autism: a systematic review update. Autism Res. (2022) 15:778–90. doi: 11. Miller LJ, Anzalone ME, Lane SJ, Cermak SA, Osten ET. Concept evolution in
+10.1002/aur.2696 sensory integration: a proposed nosology for diagnosis. Am J Occup Ther. (2007)
+61:135–40. doi: 10.5014/ajot.61.2.135
+4. Lord C, Elsabbagh M, Baird G, Veenstra-Vanderweele J. Autism spectrum disorder.
+Lancet. (2018) 392:508–20. doi: 10.1016/s0140-6736(18)31129-2 12. May-Benson TA, Koomar JA, Teasdale A. Incidence of pre-, peri-, and post-natal
+birth and developmental problems of children with sensory processing disorder and
+5. Baxter AJ, Brugha TS, Erskine HE, Scheurer RW, Vos T, Scott JG. The epidemiology children with autism spectrum disorder. Front Integr Neurosci. (2009) 3:31. doi: 10.3389/
+and global burden of autism spectrum disorders. Psychol Med. (2015) 45:601–13. doi: neuro.07.031.2009
+10.1017/s003329171400172x
+13. Ryckman J, Hilton C, Rogers C, Pineda R. Sensory processing disorder in preterm
+6. Lyall K, Croen L, Daniels J, Fallin MD, Ladd-Acosta C, Lee BK, et al. The changing infants during early childhood and relationships to early neurobehavior. Early Hum Dev.
+epidemiology of autism spectrum disorders. Annu Rev Public Health. (2017) 38:81–102. (2017) 113:18–22. doi: 10.1016/j.earlhumdev.2017.07.012
+doi: 10.1146/annurev-publhealth-031816-044318
+14. Ozonoff S, Iosif AM, Baguio F, Cook IC, Hill MM, Hutman T, et al. A prospective
+7. Lavelle TA, Weinstein MC, Newhouse JP, Munir K, Kuhlthau KA, Prosser LA. study of the emergence of early behavioral signs of autism. J Am Acad Child Adolesc
+Economic burden of childhood autism spectrum disorders. Pediatrics. (2014) Psychiatry. (2010) 49:e1-2:256–66. doi: 10.1016/j.jaac.2009.11.009
+133:e520–9. doi: 10.1542/peds.2013-0763
+15. Elison JT, Wolff JJ, Reznick JS, Botteron KN, Estes AM, Gu H, et al. Repetitive
+8. Robertson CE, Baron-Cohen S. Sensory perception in autism. Nat Rev Neurosci. behavior in 12-month-olds later classified with autism spectrum disorder. J Am Acad
+(2017) 18:671–84. doi: 10.1038/nrn.2017.112 Child Adolesc Psychiatry. (2014) 53:1216–24. doi: 10.1016/j.jaac.2014.08.004
+Frontiers in Psychiatry 07 frontiersin.org
+16. Iverson JM, Shic F, Wall CA, Chawarska K, Curtin S, Estes A, et al. Early motor 41. Takamura Y, Fujii S, Ohmatsu S, Morioka S, Kawashima N. Pathological structure
+abilities in infants at heightened versus low risk for Asd: a baby siblings research of visuospatial neglect: a comprehensive multivariate analysis of spatial and non-spatial
+consortium (Bsrc) study. J Abnorm Psychol. (2019) 128:69–80. doi: 10.1037/abn0000390 aspects. iScience. (2021) 24:102316. doi: 10.1016/j.isci.2021.102316
+17. Elsabbagh M, Fernandes J, Webb SJ, Dawson G, Charman T, Johnson MH. 42. Bryson S, Garon N, McMullen T, Brian J, Zwaigenbaum L, Armstrong V, et al.
+Disengagement of visual attention in infancy is associated with emerging autism in Impaired disengagement of attention and its relationship to emotional distress in infants
+toddlerhood. Biol Psychiatry. (2013) 74:189–94. doi: 10.1016/j.biopsych.2012.11.030 at high-risk for autism Spectrum disorder. J Clin Exp Neuropsychol. (2018) 40:487–501.
+doi: 10.1080/13803395.2017.1372368
+18. Braukmann R, Lloyd-Fox S, Blasi A, Johnson MH, Bekkering H, Buitelaar JK, et al.
+Diminished socially selective neural processing in 5-month-old infants at high familial 43. Landry R, Bryson SE. Impaired disengagement of attention in young children with
+risk of autism. Eur J Neurosci. (2018) 47:720–8. doi: 10.1111/ejn.13751 autism. J Child Psychol Psychiatry. (2004) 45:1115–22. doi:
+10.1111/j.1469-7610.2004.00304.x
+19. Zwaigenbaum L, Bauman ML, Stone WL, Yirmiya N, Estes A, Hansen RL, et al.
+Early identification of autism Spectrum disorder: recommendations for practice and 44. Kanner L. Autistic disturbances of affective contact. Nervous Child. (1943)
+research. Pediatrics. (2015) 136:S10–40. doi: 10.1542/peds.2014-3667C 2:217–50.
+20. Tsang LPM, How CH, Yeleswarapu SP, Wong CM. Autism Spectrum disorder: 45. Brown SM, Bebko JM. Generalization, overselectivity, and discrimination in the
+early identification and Management in Primary Care. Singap Med J. (2019) 60:324–8. autism phenotype: a review. Res Autism Spectr Disord. (2012) 6:733–40. doi: 10.1016/j.
+doi: 10.11622/smedj.2019070 rasd.2011.10.012
+21. Shah A, Frith U. An islet of ability in autistic children: a research note. J Child 46. White S, O’Reilly H, Frith U. Big heads, small details and autism. Neuropsychologia.
+Psychol Psychiatry. (1983) 24:613–20. doi: 10.1111/j.1469-7610.1983.tb00137.x (2009) 47:1274–81. doi: 10.1016/j.neuropsychologia.2009.01.012
+22. Brandwein AB, Foxe JJ, Butler JS, Russo NN, Altschuler TS, Gomes H, et al. The 47. Mottron L, Dawson M, Soulières I, Hubert B, Burack J. Enhanced perceptual
+development of multisensory integration in high-functioning autism: high-density functioning in autism: an update, and eight principles of autistic perception. J Autism
+electrical mapping and psychophysical measures reveal impairments in the processing Dev Disord. (2006) 36:27–43. doi: 10.1007/s10803-005-0040-7
+of audiovisual inputs. Cereb Cortex. (2013) 23:1329–41. doi: 10.1093/cercor/bhs109
+48. Kawakubo Y, Kasai K, Okazaki S, Hosokawa-Kakurai M, Watanabe K, Kuwabara
+23. Jones W, Klin A. Attention to eyes is present but in decline in 2-6-month-old H, et al. Electrophysiological abnormalities of spatial attention in adults with autism
+infants later diagnosed with autism. Nature. (2013) 504:427–31. doi: 10.1038/ during the gap overlap task. Clin Neurophysiol. (2007) 118:1464–71. doi: 10.1016/j.
+nature12715 clinph.2007.04.015
+24. Noda H, Tokunaga A, Imamura A, Tanaka G, Iwanaga R. Visual attention affects 49. Fischer J, Koldewyn K, Jiang YV, Kanwisher N. Unimpaired attentional
+late somatosensory processing in autism Spectrum disorder. Int J Neurosci. (2022) disengagement and social orienting in children with autism. Clin Psychol Sci. (2014)
+132:874–80. doi: 10.1080/00207454.2020.1849186 2:214–23. doi: 10.1177/2167702613496242
+25. O'Hearn K, Velanova K, Lynn A, Wright C, Hallquist M, Minshew N, et al. 50. Wilson FA, Scalaidhe SP, Goldman-Rakic PS. Dissociation of object and spatial
+Abnormalities in brain systems supporting individuation and enumeration in autism. processing domains in primate prefrontal cortex. Science (New York, NY). (1993)
+Autism Res. (2016) 9:82–96. doi: 10.1002/aur.1498 260:1955–8. doi: 10.1126/science.8316836
+26. Apicella F, Costanzo V, Purpura G. Are early visual behavior impairments involved 51. D'Esposito M, Postle BR, Ballard D, Lease J. Maintenance versus manipulation of
+in the onset of autism spectrum disorders? Insights for early diagnosis and intervention. information held in working memory: an event-related Fmri study. Brain Cogn. (1999)
+Eur J Pediatr. (2020) 179:225–34. doi: 10.1007/s00431-019-03562-x 41:66–86. doi: 10.1006/brcg.1999.1096
+27. Brandwein AB, Foxe JJ, Russo NN, Altschuler TS, Gomes H, Molholm S. The 52. Sacrey LA, Armstrong VL, Bryson SE, Zwaigenbaum L. Impairments to visual
+development of audiovisual multisensory integration across childhood and early disengagement in autism spectrum disorder: a review of experimental studies from
+adolescence: a high-density electrical mapping study. Cereb Cortex. (2011) 21:1042–55. infancy to adulthood. Neurosci Biobehav Rev. (2014) 47:559–77. doi: 10.1016/j.
+doi: 10.1093/cercor/bhq170 neubiorev.2014.10.011
+28. Hillock AR, Powers AR, Wallace MT. Binding of sights and sounds: age-related 53. Vossel S, Weidner R, Moos K, Fink GR. Individual attentional selection capacities
+changes in multisensory temporal processing. Neuropsychologia. (2011) 49:461–7. doi: are reflected in interhemispheric connectivity of the parietal cortex. NeuroImage. (2016)
+10.1016/j.neuropsychologia.2010.11.041 129:148–58. doi: 10.1016/j.neuroimage.2016.01.054
+29. Muller CL, Anacker AMJ, Veenstra-VanderWeele J. The serotonin system in 54. Kawa R, Pisula E. Locomotor activity, object exploration and space preference in
+autism Spectrum disorder: from biomarker to animal models. Neuroscience. (2016) children with autism and down syndrome. Acta Neurobiol Exp. (2010) 70:131–40.
+321:24–41. doi: 10.1016/j.neuroscience.2015.11.010
+55. Booth RDL, Happé FGE. Evidence of reduced global processing in autism
+30. Ebaid D, Crewther SG. Visual information processing in young and older adults. spectrum disorder. J Autism Dev Disord. (2018) 48:1397–408. doi: 10.1007/
+Front Aging Neurosci. (2019) 11:116. doi: 10.3389/fnagi.2019.00116 s10803-016-2724-6
+31. Funabiki Y, Shiwa T. Weakness of visual working memory in autism. Autism Res. 56. Plaisted K, O'Riordan M, Baron-Cohen S. Enhanced discrimination of novel,
+(2018) 11:1245–52. doi: 10.1002/aur.1981 highly similar stimuli by adults with autism during a perceptual learning task. J Child
+32. Manyakov NV, Bangerter A, Chatterjee M, Mason L, Ness S, Lewin D, et al. Visual Psychol Psychiatry. (1998) 39:765–75. doi: 10.1111/1469-7610.00375
+exploration in autism spectrum disorder: exploring age differences and dynamic features 57. Joseph RM, Keehn B, Connolly C, Wolfe JM, Horowitz TS. Why is visual search
+using recurrence quantification analysis. Autism Res. (2018) 11:1554–66. doi: 10.1002/ superior in autism spectrum disorder? Dev Sci. (2009) 12:1083–96. doi:
+aur.2021 10.1111/j.1467-7687.2009.00855.x
+33. Shirama A, Kanai C, Kato N, Kashino M. Ocular fixation abnormality in patients 58. Remington A, Swettenham J, Campbell R, Coleman M. Selective attention and
+with autism spectrum disorder. J Autism Dev Disord. (2016) 46:1613–22. doi: 10.1007/ perceptual load in autism spectrum disorder. Psychol Sci. (2009) 20:1388–93. doi:
+s10803-015-2688-y 10.1111/j.1467-9280.2009.02454.x
+34. Wainwright JA, Bryson SE. Visual-spatial orienting in autism. J Autism Dev Disord.
+59. Nilsson Jobs E, Falck-Ytter T, Bölte S. Local and global visual processing in 3-year(1996) 26:423–38. doi: 10.1007/bf02172827
+olds with and without autism. J Autism Dev Disord. (2018) 48:2249–57. doi: 10.1007/
+35. Goldberg MC, Mostow AJ, Vecera SP, Larson JC, Mostofsky SH, Mahone EM, et al. s10803-018-3470-8
+Evidence for impairments in using static line drawings of eye gaze cues to orient visual60. Wong CH, Gau SS, Chou TL. Neural correlates of association strength and
+spatial attention in children with high functioning autism. J Autism Dev Disord. (2008)
+categorical relatedness in youths with autism spectrum disorder. Autism Res. (2019)
+38:1405–13. doi: 10.1007/s10803-007-0506-x
+12:1484–94. doi: 10.1002/aur.2184
+36. Lindly OJ, Chan J, Fenning RM, Farmer JG, Neumeyer AM, Wang P, et al. Vision
+61. Oldehinkel M, Mennes M, Marquand A, Charman T, Tillmann J, Ecker C, et al.
+care among school-aged children with autism spectrum disorder in North America:
+Altered connectivity between cerebellum, visual, and sensory-motor networks in autism
+findings from the autism treatment network registry call-Back study. Autism. (2021)
+spectrum disorder: results from the Eu-aims longitudinal European autism project. Biol
+25:840–53. doi: 10.1177/1362361320942091
+Psychiatry Cogn Neurosci Neuroimaging. (2019) 4:260–70. doi: 10.1016/j.
+37. Landry O, Parker A. A meta-analysis of visual orienting in autism. Front Hum bpsc.2018.11.010
+Neurosci. (2013) 7:833. doi: 10.3389/fnhum.2013.00833
+62. Keehn B, Shih P, Brenner LA, Townsend J, Müller RA. Functional connectivity for
+38. Heaton TJ, Freeth M. Reduced visual exploration when viewing photographic an "island of sparing" in autism spectrum disorder: an Fmri study of visual search. Hum
+scenes in individuals with autism spectrum disorder. J Abnorm Psychol. (2016) Brain Mapp. (2013) 34:2524–37. doi: 10.1002/hbm.22084
+125:399–411. doi: 10.1037/abn0000145
+63. Barendse EM, Schreuder LJ, Thoonen G, Hendriks MPH, Kessels RPC, Backes
+39. Kleberg JL, Thorup E, Falck-Ytter T. Reduced visual disengagement but intact WH, et al. Working memory network alterations in high-functioning adolescents with
+phasic alerting in young children with autism. Autism Res. (2017) 10:539–45. doi: an autism spectrum disorder. Psychiatry Clin Neurosci. (2018) 72:73–83. doi: 10.1111/
+10.1002/aur.1675 pcn.12602
+40. Kuehn SM, Jolicoeur P. Impact of quality of the image, orientation, and similarity 64. Carmo JC, Souza C, Gonçalves F, Pinho S, Filipe CN, Lachmann T. Effects of
+of the stimuli on visual search for faces. Perception. (1994) 23:95–122. doi: 10.1068/ categorical representation on visuospatial working memory in autism spectrum
+p230095 disorder. J Clin Exp Neuropsychol. (2017) 39:131–41. doi: 10.1080/13803395.2016.1207754
+Frontiers in Psychiatry 08 frontiersin.org
+65. Williams DL, Goldstein G, Minshew NJ. Impaired memory for faces and social 90. Müller B, Peichl L. Horizontal cells in the cone-dominated tree shrew retina:
+scenes in autism: clinical implications of memory dysfunction. Arch Clin Neuropsychol. morphology, photoreceptor contacts, and topographical distribution. J Neurosci. (1993)
+(2005) 20:1–15. doi: 10.1016/j.acn.2002.08.001 13:3628–46. doi: 10.1523/jneurosci.13-08-03628.1993
+66. Bankó EM, Gál V, Vidnyánszky Z. Flawless visual short-term memory for facial 91. Prasad S, Galetta SL. Anatomy and physiology of the afferent visual system. Handb
+emotional expressions. J Vis. (2009) 9:12.1–12.1213. doi: 10.1167/9.1.12 Clin Neurol. (2011) 102:3–19. doi: 10.1016/b978-0-444-52903-9.00007-8
+67. O'Hearn K, Schroer E, Minshew N, Luna B. Lack of developmental improvement 92. Bragg EM, Fairless EA, Liu S, Briggs F. Morphology of visual sector thalamic
+on a face memory task during adolescence in autism. Neuropsychologia. (2010) reticular neurons in the macaque monkey suggests retinotopically specialized, parallel
+48:3955–60. doi: 10.1016/j.neuropsychologia.2010.08.024 stream-mixed input to the lateral geniculate nucleus. J Comp Neurol. (2017) 525:1273–90.
+doi: 10.1002/cne.24134
+68. McAfoose J, Baune BT. Exploring visual-spatial working memory: a critical review
+of concepts and models. Neuropsychol Rev. (2009) 19:130–42. doi: 10.1007/ 93. Ichida JM, Mavity-Hudson JA, Casagrande VA. Distinct patterns of
+s11065-008-9063-0 corticogeniculate feedback to different layers of the lateral geniculate nucleus. Eye Brain.
+(2014) 2014:57–73. doi: 10.2147/eb.S64281
+69. Schmitt LM, Cook EH, Sweeney JA, Mosconi MW. Saccadic eye movement
+abnormalities in autism spectrum disorder indicate dysfunctions in cerebellum and 94. Leventhal AG. Morphology and distribution of retinal ganglion cells projecting to
+brainstem. Mol Autism. (2014) 5:47. doi: 10.1186/2040-2392-5-47 different layers of the dorsal lateral geniculate nucleus in normal and siamese cats. J
+Neurosci. (1982) 2:1024–42. doi: 10.1523/jneurosci.02-08-01024.1982
+70. Robertson CE, Ratai EM, Kanwisher N. Reduced gabaergic action in the autistic
+brain. Curr Biol. (2016) 26:80–5. doi: 10.1016/j.cub.2015.11.019 95. Martersteck EM, Hirokawa KE, Evarts M, Bernard A, Duan X, Li Y, et al. Diverse
+central projection patterns of retinal ganglion cells. Cell Rep. (2017) 18:2058–72. doi:
+71. Doernberg E, Hollander E. Neurodevelopmental disorders (Asd and Adhd):
+10.1016/j.celrep.2017.01.075
+Dsm-5, Icd-10, and Icd-11. CNS Spectr. (2016) 21:295–9. doi: 10.1017/
+s1092852916000262 96. Funke K, Wörgötter F. On the significance of temporally structured activity in the
+dorsal lateral geniculate nucleus (Lgn). Prog Neurobiol. (1997) 53:67–119. doi: 10.1016/
+72. Hazlett HC, Gu H, Munsell BC, Kim SH, Styner M, Wolff JJ, et al. Early brain
+s0301-0082(97)00032-4
+development in infants at high risk for autism spectrum disorder. Nature. (2017)
+542:348–51. doi: 10.1038/nature21369 97. Govindaiah G, Venkitaramani DV, Chaki S, Cox CL. Spatially distinct actions of
+metabotropic glutamate receptor activation in dorsal lateral geniculate nucleus. J
+73. Hazlett HC, Poe M, Gerig G, Smith RG, Provenzale J, Ross A, et al. Magnetic
+Neurophysiol. (2012) 107:1157–63. doi: 10.1152/jn.00401.2011
+resonance imaging and head circumference study of brain size in autism: birth through
+age 2 years. Arch Gen Psychiatry. (2005) 62:1366–76. doi: 10.1001/archpsyc.62.12.1366 98. Power BD, Leamey CA, Mitrofanis J. Evidence for a visual subsector within the
+Zona Incerta. Vis Neurosci. (2001) 18:179–86. doi: 10.1017/s0952523801182027
+74. Girault JB, Piven J. The neurodevelopment of autism from infancy through
+toddlerhood. Neuroimaging Clin N Am. (2020) 30:97–114. doi: 10.1016/j.nic. 99. Born G, Schmidt M. A reciprocal connection between the ventral lateral geniculate
+2019.09.009 nucleus and the pretectal nuclear complex and the superior colliculus: an in vitro
+characterization in the rat. Vis Neurosci. (2008) 25:39–51. doi: 10.1017/
+75. Ohta H, Nordahl CW, Iosif AM, Lee A, Rogers S, Amaral DG. Increased surface
+s0952523808080048
+area, but not cortical thickness, in a subset of young boys with autism spectrum disorder.
+Autism Res. (2016) 9:232–48. doi: 10.1002/aur.1520 100. Jeczmien-Lazur JS, Orlowska-Feuer P, Smyk MK, Lewandowski MH. Modulation
+of spontaneous and light-induced activity in the rat dorsal lateral geniculate nucleus by
+76. Landa RJ, Gross AL, Stuart EA, Faherty A. Developmental trajectories in children
+general brain state alterations under urethane anesthesia. Neuroscience. (2019)
+with and without autism spectrum disorders: the first 3 years. Child Dev. (2013)
+413:279–93. doi: 10.1016/j.neuroscience.2019.06.017
+84:429–42. doi: 10.1111/j.1467-8624.2012.01870.x
+101. Pycock CJ. Retinal neurotransmission. Surv Ophthalmol. (1985) 29:355–65. doi:
+77. Jao Keehn RJ, Pueschel EB, Gao Y, Jahedi A, Alemu K, Carper R, et al.
+10.1016/0039-6257(85)90111-0
+Underconnectivity between visual and salience networks and links with sensory
+abnormalities in autism spectrum disorders. J Am Acad Child Adolesc Psychiatry. (2021) 102. El-Tabbal M, Niekisch H, Henschke JU, Budinger E, Frischknecht R, Deliano M,
+60:274–85. doi: 10.1016/j.jaac.2020.02.007 et al. The extracellular matrix regulates cortical layer dynamics and cross-columnar
+frequency integration in the auditory cortex. Commun Biol. (2021) 4:322. doi: 10.1038/
+78. Shuffrey LC, Levinson L, Becerra A, Pak G, Moya Sepulveda D, Montgomery AK,
+s42003-021-01837-4
+et al. Visually evoked response differences to contrast and motion in children with
+autism spectrum disorder. Brain Sci. (2018) 8:160. doi: 10.3390/brainsci8090160 103. Rubenstein JL, Merzenich MM. Model of autism: increased ratio of excitation/
+inhibition in key neural systems. Genes Brain Behav. (2003) 2:255–67. doi:
+79. Yamasaki T, Maekawa T, Fujita T, Tobimatsu S. Connectopathy in autism spectrum
+10.1034/j.1601-183x.2003.00037.x
+disorders: a review of evidence from visual evoked potentials and diffusion magnetic
+resonance imaging. Front Neurosci. (2017) 11:627. doi: 10.3389/fnins.2017.00627 104. Tebartz van Elst L, Maier S, Fangmeier T, Endres D, Mueller GT, Nickel K, et al.
+Disturbed cingulate glutamate metabolism in adults with high-functioning autism
+80. Koshino H, Kana RK, Keller TA, Cherkassky VL, Minshew NJ, Just MA. Fmri
+spectrum disorder: evidence in support of the excitatory/inhibitory imbalance
+investigation of working memory for faces in autism: visual coding and
+hypothesis. Mol Psychiatry. (2014) 19:1314–25. doi: 10.1038/mp.2014.62
+underconnectivity with frontal areas. Cereb Cortex. (2008) 18:289–300. doi: 10.1093/
+cercor/bhm054 105. Edmondson DA, Xia P, McNally Keehn R, Dydak U, Keehn B. A magnetic
+resonance spectroscopy study of superior visual search abilities in children with autism
+81. Fisher TG, Alitto HJ, Usrey WM. Retinal and nonretinal contributions to
+spectrum disorder. Autism Res. (2020) 13:550–62. doi: 10.1002/aur.2258
+extraclassical surround suppression in the lateral geniculate nucleus. J Neurosci. (2017)
+37:226–35. doi: 10.1523/jneurosci.1577-16.2016 106. Maier S, Düppers AL, Runge K, Dacko M, Lange T, Fangmeier T, et al. Increased
+prefrontal Gaba concentrations in adults with autism spectrum disorders. Autism Res.
+82. Masland RH. The neuronal organization of the retina. Neuron. (2012) 76:266–80.
+(2022) 15:1222–36. doi: 10.1002/aur.2740
+doi: 10.1016/j.neuron.2012.10.002
+107. Wandell BA, Dumoulin SO, Brewer AA. Visual field maps in human cortex.
+83. Shivdasani MN, Fallon JB, Luu CD, Cicione R, Allen PJ, Morley JW, et al. Visual
+Neuron. (2007) 56:366–83. doi: 10.1016/j.neuron.2007.10.012
+cortex responses to single- and simultaneous multiple-electrode stimulation of the
+retina: implications for retinal prostheses. Invest Ophthalmol Vis Sci. (2012) 53:6291–300. 108. Beazley LD. Pattern formation in the retinal ganglion cell layer and visual brain
+doi: 10.1167/iovs.12-9434 centres. Aust N Z J Ophthalmol. (1985) 13:93–102. doi: 10.1111/j.1442-9071.1985.
+tb00410.x
+84. Zimny R, Grottel K, Kotecki A. Evidence for cerebellar efferents to the ventral
+lateral geniculate nucleus and the lateral terminal nucleus of the accessory optic system 109. Dow BM. Orientation and color columns in monkey visual cortex. Cereb Cortex.
+in the rabbit. A morphological study with comments on the organizational features of (2002) 12:1005–15. doi: 10.1093/cercor/12.10.1005
+visuo-oculomotor-trunco-cerebellar loops. J Hirnforsch. (1986) 27:159–212.
+110. Kaschube M, Wolf F, Puhlmann M, Rathjen S, Schmidt KF, Geisel T, et al. The
+85. Grossniklaus HE, Geisert EE, Nickerson JM. Introduction to the retina. Prog Mol pattern of ocular dominance columns in cat primary visual cortex: intra- and
+Biol Transl Sci. (2015) 134:383–96. doi: 10.1016/bs.pmbts.2015.06.001 interindividual variability of column spacing and its dependence on genetic background.
+Eur J Neurosci. (2003) 18:3251–66. doi: 10.1111/j.1460-9568.2003.02979.x
+86. Fernandez DC, Fogerson PM, Lazzerini Ospri L, Thomsen MB, Layne RM, Severin
+D, et al. Light affects mood and learning through distinct retina-brain pathways. Cells. 111. Nasr S, Tootell RBH. Visual field biases for near and far stimuli in disparity
+(2018) 175:71–84.e18. doi: 10.1016/j.cell.2018.08.004 selective columns in human visual cortex. NeuroImage. (2018) 168:358–65. doi:
+10.1016/j.neuroimage.2016.09.012
+87. Ungewiss J, Breuninger T, Milenkovic I, Ebenhoch R, Schiefer U. Structure and
+function of the visual pathway. Ophthalmologe. (2020) 117:1062–7. doi: 10.1007/ 112. Nassi JJ, Callaway EM. Parallel processing strategies of the primate visual system.
+s00347-020-01069-7 Nat Rev Neurosci. (2009) 10:360–72. doi: 10.1038/nrn2619
+88. Schiller PH. Parallel information processing channels created in the retina. Proc 113. Warner CE, Kwan WC, Bourne JA. The early maturation of visual cortical area
+Natl Acad Sci U S A. (2010) 107:17087–94. doi: 10.1073/pnas.1011782107 Mt is dependent on input from the retinorecipient medial portion of the inferior
+Pulvinar. J Neurosci. (2012) 32:17073–85. doi: 10.1523/jneurosci.3269-12.2012
+89. Terao N, Inatomi A, Maeda T. Anatomical evidence for the overlapped distribution
+of ipsilaterally and contralaterally projecting ganglion cells to the lateral geniculate 114. Mundinano IC, Kwan WC, Bourne JA. Mapping the mosaic sequence of primate
+nucleus in the cat retina: a morphologic study with fluorescent tracers. Invest Ophthalmol visual cortical development. Front Neuroanat. (2015) 9:132. doi: 10.3389/
+Vis Sci. (1982) 23:796–8. fnana.2015.00132
+Frontiers in Psychiatry 09 frontiersin.org
+115. Klaver P, Lichtensteiger J, Bucher K, Dietrich T, Loenneker T, Martin E. Dorsal 135. Yi L, Fan Y, Quinn PC, Feng C, Huang D, Li J, et al. Abnormality in face scanning
+stream development in motion and structure-from-motion perception. NeuroImage. by children with autism spectrum disorder is limited to the eye region: evidence from
+(2008) 39:1815–23. doi: 10.1016/j.neuroimage.2007.11.009 multi-method analyses of eye tracking data. J Vis. (2013) 13:5. doi: 10.1167/13.10.5
+116. Loenneker T, Klaver P, Bucher K, Lichtensteiger J, Imfeld A, Martin E. 136. Palumbo L, Macinska ST, Jellema T. The role of pattern extrapolation in the
+Microstructural development: organizational differences of the fiber architecture perception of dynamic facial expressions in autism spectrum disorder. Front Psychol.
+between children and adults in dorsal and ventral visual streams. Hum Brain Mapp. (2018) 9:1918. doi: 10.3389/fpsyg.2018.01918
+(2011) 32:935–46. doi: 10.1002/hbm.21080
+137. Trontel HG, Duffield TC, Bigler ED, Froehlich A, Prigge MB, Nielsen JA, et al.
+117. Smith IT, Townsend LB, Huh R, Zhu H, Smith SL. Stream-dependent development Fusiform correlates of facial memory in autism. Behav Sci. (2013) 3:348–71. doi:
+of higher visual cortical areas. Nat Neurosci. (2017) 20:200–8. doi: 10.1038/nn.4469 10.3390/bs3030348
+118. James KH, Kersey AJ. Dorsal stream function in the young child: an Fmri 138. Sun D, Zhang Y. The functional specialization and collaboration of the bilateral
+investigation of visually guided action. Dev Sci. (2018) 21:e12546. doi: 10.1111/desc.12546 fusiform face areas. Adv Psychol Sci. (2016) 24:510–6. doi: 10.3724/sp.j.1042.2016.00510
+119. Ciesielski KTR, Stern ME, Diamond A, Khan S, Busa EA, Goldsmith TE, et al. 139. Kleinhans NM, Richards T, Johnson LC, Weaver KE, Greenson J, Dawson G, et al.
+Maturational changes in human dorsal and ventral visual networks. Cereb Cortex. (2019) Fmri evidence of neural abnormalities in the subcortical face processing system in Asd.
+29:5131–49. doi: 10.1093/cercor/bhz053 NeuroImage. (2011) 54:697–704. doi: 10.1016/j.neuroimage.2010.07.037
+120. Van Grootel TJ, Meeson A, Munk MHJ, Kourtzi Z, Movshon JA, Logothetis NK, 140. Hubel DH, Livingstone MS. Color and contrast sensitivity in the lateral geniculate
+et al. Development of visual cortical function in infant macaques: a bold Fmri study. body and primary visual cortex of the macaque monkey. J Neurosci. (1990) 10:2223–37.
+PLoS One. (2017) 12:e0187942. doi: 10.1371/journal.pone.0187942 doi: 10.1523/jneurosci.10-07-02223.1990
+121. Hendrickson A, Possin D, Vajzovic L, Toth CA. Histologic development of the 141. Priebe NJ. Mechanisms of orientation selectivity in the primary visual cortex.
+human fovea from midgestation to maturity. Am J Ophthalmol. (2012) 154:767–78.e2. Ann Rev Vis Sci. (2016) 2:85–107. doi: 10.1146/annurev-vision-111815-114456
+doi: 10.1016/j.ajo.2012.05.007
+142. Garg AK, Li P, Rashid MS, Callaway EM. Color and orientation are jointly coded
+122. Spiteri S, Crewther D. Neural mechanisms of visual motion anomalies in autism: and spatially organized in primate primary visual cortex. Science (New York, NY). (2019)
+a two-decade update and novel aetiology. Front Neurosci. (2021) 15:756841. doi: 364:1275–9. doi: 10.1126/science.aaw5868
+10.3389/fnins.2021.756841
+143. Montero VM, Wright LS, Siegel F. Increased glutamate, Gaba and glutamine in
+123. Seabrook TA, Burbridge TJ, Crair MC, Huberman AD. Architecture, function, lateral geniculate nucleus but not in medial geniculate nucleus caused by visual attention
+and assembly of the mouse visual system. Annu Rev Neurosci. (2017) 40:499–538. doi: to novelty. Brain Res. (2001) 916:152–8. doi: 10.1016/s0006-8993(01)02886-4
+10.1146/annurev-neuro-071714-033842
+144. Hussman JP. Suppressed gabaergic inhibition as a common factor in suspected
+124. Rozenblit F, Gollisch T. What the salamander eye has been telling the vision etiologies of autism. J Autism Dev Disord. (2001) 31:247–8. doi: 10.1023/a:1010715619091
+scientist's brain. Semin Cell Dev Biol. (2020) 106:61–71. doi: 10.1016/j.semcdb.2020.04.010
+145. Lemonnier E, Ben-Ari Y. The diuretic Bumetanide decreases autistic behaviour
+125. Xiang M, Zhou H, Nathans J. Molecular biology of retinal ganglion cells. Proc in five infants treated during 3 months with no side effects. Acta Paediatr. (2010)
+Natl Acad Sci U S A. (1996) 93:596–601. doi: 10.1073/pnas.93.2.596 99:1885–8. doi: 10.1111/j.1651-2227.2010.01933.x
+126. Watson AB. A formula for human retinal ganglion cell receptive field density as 146. James BJ, Gales MA, Gales BJ. Bumetanide for autism Spectrum disorder in
+a function of visual field location. J Vis. (2014) 14:15. doi: 10.1167/14.7.15 children: a review of randomized controlled trials. Ann Pharmacother. (2019) 53:537–44.
+127. Katz ML, Viney TJ, Nikolic K. Receptive field vectors of genetically-identified doi: 10.1177/1060028018817304
+retinal ganglion cells reveal cell-type-dependent visual functions. PLoS One. (2016) 147. Zhao H, Mao X, Zhu C, Zou X, Peng F, Yang W, et al. Gabaergic system
+11:e0147738. doi: 10.1371/journal.pone.0147738 dysfunction in autism spectrum disorders. Front Cell Dev Biol. (2021) 9:781327. doi:
+128. Braun A, Sweeny TD. Anisotropic visual awareness of shapes. Vis Res. (2019) 10.3389/fcell.2021.781327
+156:17–27. doi: 10.1016/j.visres.2019.01.002 148. Gonçalves J, Violante IR, Sereno J, Leitão RA, Cai Y, Abrunhosa A, et al. Testing
+129. Valdizan JR, Zarazaga-Andía I, Abril-Villalba B, Sans-Capdevila O, Méndez- the excitation/inhibition imbalance hypothesis in a mouse model of the autism spectrum
+García M. Face recognition in autism. Rev Neurol. (2003) 36:1186–9. disorder: in vivo neurospectroscopy and molecular evidence for regional phenotypes.
+Mol Autism. (2017) 8:47. doi: 10.1186/s13229-017-0166-4
+130. Weigelt S, Koldewyn K, Kanwisher N. Face identity recognition in autism
+Spectrum disorders: a review of behavioral studies. Neurosci Biobehav Rev. (2012) 149. Purpura G, Tinelli F. The development of vision between nature and nurture:
+36:1060–84. doi: 10.1016/j.neubiorev.2011.12.008 clinical implications from visual neuroscience. Childs Nerv Syst. (2020) 36:911–7. doi:
+10.1007/s00381-020-04554-1
+131. Lewis GJ, Shakeshaft NG, Plomin R. Face identity recognition and the social
+difficulties component of the autism-like phenotype: evidence for phenotypic and 150. Sugita Y. Innate face processing. Curr Opin Neurobiol. (2009) 19:39–44. doi:
+genetic links. J Autism Dev Disord. (2018) 48:2758–65. doi: 10.1007/s10803-018-3539-4 10.1016/j.conb.2009.03.001
+132. Madipakkam AR, Rothkirch M, Dziobek I, Sterzer P. Unconscious avoidance of 151. Simion F, Leo I, Turati C, Valenza E, Dalla BB. How face specialization emerges
+eye contact in autism spectrum disorder. Sci Rep. (2017) 7:13378. doi: 10.1038/ in the first months of life. Prog Brain Res. (2007) 164:169–85. doi: 10.1016/
+s41598-017-13945-5 s0079-6123(07)64009-6
+133. Kuno-Fujita A, Iwabuchi T, Wakusawa K, Ito H, Suzuki K, Shigetomi A, et al. 152. Schipul SE, Keller TA, Just MA. Inter-regional brain communication and its
+Sensory processing patterns and fusiform activity during face processing in autism disturbance in autism. Front Syst Neurosci. (2011) 5:10. doi: 10.3389/fnsys.2011.00010
+spectrum disorder. Autism Res. (2020) 13:741–50. doi: 10.1002/aur.2283
+153. Courchesne E, Redcay E, Morgan JT, Kennedy DP. Autism at the beginning:
+134. Meaux E, Gillet P, Bonnet-Brilhault F, Barthélémy C, Batty M. Atypical perception microstructural and growth abnormalities underlying the cognitive and behavioral
+processing and facial emotion disorder in autism. L'Encephale. (2011) 37:371–8. doi: phenotype of autism. Dev Psychopathol. (2005) 17:577–97. doi: 10.1017/
+10.1016/j.encep.2010.10.005 s0954579405050285
+Frontiers in Psychiatry 10 frontiersin.org

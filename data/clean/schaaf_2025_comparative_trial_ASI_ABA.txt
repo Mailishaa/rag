@@ -1,0 +1,760 @@
+Autism Research
+RESEARCH ARTICLE
+A Comparative Trial of Occupational Therapy Using
+Ayres Sensory Integration and Applied Behavior Analysis
+Interventions for Autistic Children
+Roseann C. Schaaf1,2,3 | Elizabeth M. Ridgway4,5 | Emily A. Jones6 | Rachel L. Dumont1 | John Foxe7 |
+Tim Conly5,8 | Catherine Sancimino9 | Misung Yi10 | Zoe Mailloux11,12 | Joanne M. Hunt13 | Leon Kirschner14 |
+Ben E. Leiby15 | Sophie Molholm16,17,18
+1Jefferson Autism Center of Excellence, Thomas Jefferson University, Philadelphia, Pennsylvania, USA | 2Farber Institute for Neurosciences, Thomas
+Jefferson University, Philadelphia, Pennsylvania, USA | 3Collaborative in Ayres Sensory Integration, Redondo Beach, California, USA | 4Albert Einstein
+College of Medicine, Bronx, New York, USA | 5Rose F. Kennedy Children's Evaluation and Rehabilitation Center, Bronx, New York, USA | 6Department
+of Psychology, Queens College, Queens, New York, USA | 7University of Rochester School of Medicine and Dentistry, Rochester, New York,
+USA | 8Scottsdale Unified School District, New York, USA | 9Icahn School of Medicine, Mount Sinai, Department of Psychiatry, Seaver Autism Cener,
+New York, New York, USA | 10Department of Statistics and Data Science, College of Software and Convergence, Dankook University, Suji- gu, Gyunggi- do,
+Korea | 11Collaborative Leadership in Ayres Sensory Integration, Redondo Beach, California, USA | 12Department of Occupational, Thomas Jefferson
+University, Philadelphia, Pennsylvania, USA | 13Occupational Therapy, Children's Specialized Hospital, Union, New Jersey, USA | 14Occupational
+Therapy, Touro College, Manhattan, New York, USA | 15Division of Biostatistics and Bioinformatics, Department of Pharmacology, Physiology, and Cancer
+Biology, Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, Pennsylvania, USA | 16The Cognitive Neurophysiology Laboratory,
+Department of Pediatrics, Albert Einstein College of Medicine, Bronx, New York, USA | 17Department of Pediatrics, Albert Einstein College of Medicine,
+Bronx, New York, USA | 18Department of Neurosciences, Albert Einstein College of Medicine, Bronx, New York, USA
+Correspondence: Roseann C. Schaaf (roseann.schaaf@jefferson.edu)
+Received: 10 January 2025 | Revised: 31 May 2025 | Accepted: 10 June 2025
+Funding: This grant was funded by The National Institute of Child Health and Human Development of the NIH R01 HD082814 Sensory Integration
+Therapy in Autism: Mechanisms and Effectiveness. Participant recruitment and phenotyping at the Albert Einstein College of Medicine was supported
+in part by the Human Clinical Phenotyping Core of the Rose F. Kennedy IDDRC, supported by a center grant from the Eunice Kennedy Shriver National
+Institute of Child Health and Human Development (P50 HD105352 to S.M.). Work at the collaborating site at University of Rochester is supported through a
+center grant from the Eunice Kennedy Shriver National Institute of Child Health and Human Development (P50 HD103536 to J.F.).
+Keywords: applied behavior analysis | autism | autistic | autistic children | Ayres Sensory Integration | occupational therapy
+ABSTRACT
+Many autistic children demonstrate sensory integration differences that impact their participation in daily living activities and tasks.
+Occupational Therapy using Ayres Sensory Integration (OT- ASI) is an evidence- based intervention for autistic children that addresses
+the sensory integrative factors impacting daily living skills and participation in a variety of tasks and activities. Applied Behavior
+Analysis (ABA) is the recommended evidence- based practice for autism to improve a range of developmental domains. This study
+compared Occupational Therapy using Ayres Sensory Integration, Applied Behavior Analysis, and no treatment on daily living skills
+and individualized goals for autistic children who also show sensory differences. A parallel arm comparative effectiveness trial design
+with participants randomized equally to OT- ASI, ABA, or no treatment. Intervention consisted of 30 one- hour sessions. Significant
+gains in individualized goals, measured by Goal Attainment Scaling, were found in both treatment arms over the no treatment group.
+Both the OT- ASI and the ABA groups improved in daily living skills measured on the Pediatric Evaluation of Disabilities Inventory;
+although the improvements over the no treatment group were not significant. Both OT- ASI and ABA improved individualized goals
+and daily living skills at comparable levels. These findings are discussed in light of their implications for intervention.
+Trial Registration: NCT02536365
+© 2025 International Society for Autism Research and Wiley Periodicals LLC.
+2120 Autism Research, 2025; 18:2120–2134
+https://doi.org/10.1002/aur.70099
+experiences that lead to adaptive behaviors. The methodology
+Summary of OT- ASI helps the autistic individual make use of sensory and
+motor information and use it adaptively, which enables building a
+• This study compares two interventions for autistic chilcapacity for greater adaptive behavior.
+dren who also show sensory differences: Occupational
+Therapy using Ayres Sensory Integration (OT- ASI)
+OT- ASI is a theoretically driven intervention that is based on the
+and Applied Behavior Analysis (ABA), focusing on
+their impact on daily living skills and individualized principles of neuroplasticity, developmental science, and occupagoals. tional therapy, espousing that individually tailored sensorimotor
+experiences, contextualized in play, at the “just- right” challenge,
+• OT- ASI targets sensory integration differences to
+can improve sensory integration and subsequently adaptive skills
+improve participation in daily activities, while ABA
+needed for participation in activities and tasks (Ayres 1979; Bundy
+changes environmental variables to support participaand Lane 2020; Schaaf and Mailloux 2015). OT- ASI is designed
+tion in daily activities.
+to specifically address the underlying sensory and sensory- motor
+• Both interventions improved individualized goals and
+differences that impact function and participation.
+daily living skills.
+Although OT- ASI is now recognized as an evidence- based approach for autistic children (Schoen et al. 2019; Steinbrenner
+1 | Introduction et al. 2020), behavioral interventions (applied behavior analysis [ABA]) have long been recommended and recognized as the
+Autism Spectrum Disorder (ASD) is one of the most commonly gold standard in evidence- based intervention for autism (e.g.,
+occurring neurodevelopmental disorders, affecting approxi- Department of Health and Human Services 2000; National Autism
+mately 1 in 36 children (Shaw et al. 2025; CDC 2023). As a life- Center 2009, 2015; Odom et al. 2010; Trembath et al. 2023; Wong
+long condition, many autistic persons have trouble functioning et al. 2015). Behavioral interventions are based on the principles
+in daily living activities and tasks, which are important for of operant learning and include several individual, evidence- based
+independent living (Ben- Sasson et al. 2019). Considering the practices (e.g., discrete trial teaching, differential reinforcement,
+estimated lifetime cost of raising an autistic child at 1.4 to 3.2 self- management, functional communication teaching; Hume
+million dollars (Buescher et al. 2014), the impact of this condi- et al. 2021). Interventions focus directly on behaviors by systemtion on families and society is significant. Interventions targeting atically altering environmental variables (antecedents and conparticipation in daily activities and tasks can improve indepen- sequences) to improve socially significant behaviors. Numerous
+dence and, potentially, decrease dependence in later life (LaRue studies demonstrate the positive impact of behaviorally based
+et al. 2016). Hence, there is a need for evidence- based treatments interventions on daily living skills, as well as social, communithat target daily living skills to potentially improve independence cation, and play/leisure skills (e.g., Adelson et al. 2024; Gerow
+throughout life. et al. 2021) and positive parent attitudes toward behaviorally
+based interventions (e.g., Dillenburger et al. 2004; McPhilemy and
+An estimated 80% of autistic persons have differences processing Dillenburger 2013). Intervention builds on children's strengths to
+and integrating sensory information (Ben- Sasson et al. 2019), and support learning the skills necessary for participation in socially
+these are important factors impacting functional skills, partic- significant behaviors such as daily living activities. Intervention
+ipation in daily living activities, and independence (Brandwein focuses on modifying the environment by, for example, introducet al. 2013; Foxe et al. 2015; Goin- Kochel et al. 2009; Russo ing specific prompts (assistance) and reinforcers to help children
+et al. 2013; Schaaf et al. 2014; Skaletski et al. 2024). These include successfully engage in daily living skills. As a result, children gain
+hypo- or hyper- reactivity to sensation and unusual sensory inter- greater independence (Donaldson et al. 2017).
+ests (APA 2013), as well as poor sensory perception, sensory integration, and sensorimotor skills (Mandell et al. 2005; Robertson While both OT- ASI and ABA interventions have evidence
+and Baron- Cohen 2017). Intervention for these sensory differences demonstrating positive outcomes in daily living skills, individis often included as part of occupational therapy intervention, as ual goals, and participation in activities and tasks, these two
+highly requested and valued treatments by parents and caregivers approaches utilize distinctly different theoretical models and
+(IACC 2012; Shepherd et al. 2018; Reichow et al. 2018; Zimmer proposed mechanisms of action. Whereas OT- ASI targets develand Desch 2012). Several studies have shown that autistic chil- opmental neuroplasticity to enhance sensory functions needed
+dren with sensory differences benefit from a specific intervention, as a foundation for many developmental skills and abilities,
+Occupational Therapy using Ayres Sensory Integration (OT- ASI; ABA focuses on changing environmental variables to support
+Omairi et al. 2022; Pfeiffer et al. 2011; Schaaf et al. 2014; Whiting learning behaviors involved in daily living activities.
+et al. 2023), designed to target the sensory motor factors that impact participation in daily living skills. Schaaf et al. (2014) showed Given that intervention for sensory differences is a frequently rethat children who were randomized to 30 sessions of OT- ASI made quested intervention by caregivers of autistic children, and that
+significant gains in individual goals related to daily living and ABA is the recommended evidence- based practice for autistic
+other functional skills, and improved independence in self- care children, rigorous examination of each evidence- based interand socialization in comparison to no treatment. This finding has vention is important to determine their effectiveness. To date,
+been replicated by Omairi et al. (2022). OT- ASI aims to improve no rigorous studies comparing the evidence- based approaches of
+sensory- perceptual, motor, and self- regulation abilities, which OT- ASI and ABA have been published. Though different in thewill in turn support participation in daily activities and tasks. oretical models, both interventions now take a neurodiversityThe focus in OT- ASI is to engage the child in playful, sensory- rich affirming approach including building on strengths and special
+Autism Research, 2025 2121
+TABLE 1 | Measures utilized to characterize the sample.
+Measure Purpose Time Data Examiner
+Characterization and eligibility measures
+ADOS- 2 Autism diagnosis Eligibility, post Total score Research- certified psychologist
+WASI- II Gen cognitive index Baseline Index score Psychologist
+SIPT Multisensory integration and praxis Baseline Z score Certified, blinded evaluators
+SPM Sensory reactivity Baseline, post Factor scores Caregiver
+Abbreviations: ADOS2: Autism Diagnostic Observation Scales- 2; SIPT: The Sensory Integration and Praxis Tests; SPM: Sensory Processing Measure; WASI II:
+Wechsler Abbreviated Scale of Intelligence, Second Edition.
+interests, understanding differences and needs for support, and (SPM; Parham and Ecker 2007) at baseline; nonverbal IQ of 65
+centering client values in choosing goals (e.g., Mathur et al. 2024; or above (indexed by performance on the Wechsler Abbreviated
+Patten et al. 2024; Rodriguez et al. 2023). Scale of Intelligence–Second Edition (WASI- II; Wechsler 2011))
+at baseline (a few exceptions were made, for five individuals
+Understanding the ways in which these two different ap- who appeared capable of complying with the assessments); reproaches may or may not improve daily living skills for autis- ceiving less than 12 h/week of behavioral, speech, or related
+tic children who also show sensory differences is an important therapies inside or outside of school. Following an initial screeninterdisciplinary collaboration to improve intervention services, ing, participants were assessed by a team of research- certified
+options, and outcomes for autistic individuals and their fami- psychologists and occupational therapists to confirm eligibility
+lies. Thus, the objective of this study was to conduct a rigorous and to establish baseline characteristics. These characterizaeffectiveness trial of OT- ASI in comparison to ABA and no treat- tion measures are shown in Table 1, which details the purpose
+ment; and to examine the outcomes of each for autistic children of each assessment, when it was administered (e.g., baseline
+with sensory differences. We chose to focus largely on daily liv- and/or post intervention), data yielded, and the examiner. All
+ing skills outcomes (such as dressing, eating, bathing, toileting, testers were trained to competence in the assessment tools and
+socialization and other daily routines) and individualized goals procedures. Prior to study initiation, independent evaluators
+addressing these because the development of daily living skills completed reliability checks. Autism diagnosis was confirmed
+may be particularly challenging, reflects family priorities (Clark using the Autism Diagnosis Observation Schedule (ADOS- 2;
+and Adams 2020), and impacts lifelong outcomes (e.g., Smith Lord et al. 2012), childhood history, and clinical impression of
+et al. 2012). Daily living skills have also been shown in random- a licensed clinician with extensive experience in the evaluaized trials to be responsive to the interventions we are study- tion and diagnosis of autistic children. During screening, and
+ing (Hume et al. 2021; Omairi et al. 2022; Schaaf et al. 2014; subsequently during the consenting process, the study coordiSteinbrenner et al. 2020). nator reviewed study procedures and discussed with the parents or guardians their ability and willingness to participate in
+the study.
+2 | Methods
+2.1 | Trial Design 2.2.1 | Participant Recruitment
+This study used a parallel arm design with participants random- A multipronged approach was taken that included inviting famiized equally to OT- ASI, ABA, or no treatment (NT). This study lies from existing databases to be screened for participation; diswas prospectively reviewed and approved by the Albert Einstein tribution of recruitment materials at clinical centers, attendance
+College of Medicine Ethics Board; and prospectively registered and recruitment at local community resource fairs; and distriwith Clinic alTri als.g ov. The full trial protocol can be accessed bution of study information to individuals with autism through
+here. We followed CONSORT guidelines for reporting on trials the Simons Foundation Research Match service (sfari.o rg/r esou
+of non- pharmaceutical interventions (Boutron et al. 2017). rce/r esear ch-m atch/ ), which allows approved researchers to recontact participants from Simons Foundation Autism Research
+(SFARI) cohorts.
+2.2 | Participants
+Participants were recruited without regard to sex, race, or eth- 2.2.2 | Study Sites
+nicity from an intercity, racially, and socioeconomically diverse
+area of the Bronx, New York, U.S. Eligibility criteria were as The majority of participants received assessments and intervenfollows: between the ages of 6.0 and 9.0 years of age at study tion at the primary study site located in the Bronx, New York;
+entry; confirmed diagnosis of autism spectrum disorder (see however, a second study site in Toms River, New Jersey, was inibelow); met the criteria for having sensory differences (as in- tiated during the COVID pandemic to better meet our planned
+dexed by performance on the Sensory Integration and Praxis number for enrollment. Both study sites were comparable in
+Test—SIPT (Ayres 1989)) and the Sensory Processing Measure terms of space, equipment, and therapist training.
+2122 Autism Research, 2025
+FIGURE 1 | CONSORT 2010 flow diagram. *Unable to commit to intervention frequency and dosage.
+2.3 | Procedures of the intervention over a 10–15- week period, with the approximate dosage of 2–3 sessions per week. All participants, includAs shown in Figure 1, following assessment for eligibility, ing those randomized to the NT group, were contacted weekly to
+participants were randomized to either OT- ASI, ABA, or NT. assure participation in other therapies was not initiated during
+Randomization procedures are described below. Participants the study period. Following the treatment period, participants
+randomized to OT- ASI or ABA received 30 one- hour sessions completed post- treatment follow-u p testing.
+Autism Research, 2025 2123
+The original planned sample size for the study was based on and helping parents grade or adapt home activities so they met
+having sufficient power to detect meaningful group differences the child's level of functioning and need. For ABA, parents
+on the PEDI- CAT Daily Living Skills from baseline to post- were in the therapy room or nearby to observe and participate
+treatment. We aimed for sample sizes of 60 participants in each during sessions. Parents participated in an educational session
+treatment arm, which would yield 80% power to detect differ- for approximately 15 min per week, during which the therapist
+ences between any pair of arms, equivalent to a moderate effect focused on helping the parent learn to implement the strategies
+size of 0.60, at the alpha = 0.0167 level. Allowing approximately used during therapy sessions. Therapists described the interven10% attrition over the course of the trial, the goal was to random- tion procedures, modeled, and helped the parent practice with
+ize 200 participants (approximately 1/3 to each arm). Difficulties their child while providing additional feedback so parents could
+in recruitment and loss of participants due to the COVID- 19 provide support at home.
+pandemic (Berruti et al. 2022) forced reductions in the targeted
+sample size to 45 per arm in April 2020, which would provide
+80% power for detecting effect sizes of 0.69; and then a further 2.7 | Interventionists
+reduction in April 2021, with the final sample being approximately 25 per arm, which provided 80% power to detect effect The OT- ASI interventionists were occupational therapists
+sizes of 0.94. trained at the master level with advanced- practice certification
+in Ayres Sensory Integration. Training on the study protocol
+was provided by the study principal investigator (RS) who has
+2.4 | Randomization expertise in this intervention. Following the training, interventionists conducted mock treatment sessions that were reviewed
+Subjects were randomized using the minimization method of and rated by author RS using the Ayres Sensory Integration
+Pocock and Simon (1975) to balance arms across strata defined Fidelity Measure (ASIFM; Parham et al. 2011). Adherence to
+by non- verbal IQ (high vs. low), sensory severity (high vs. low), the OT- ASI intervention during the trial was assessed by indeand severity of ASD (high vs. low). The study statistician used pendent evaluators who viewed and rated 20% of the videotaped
+the Stata function RCT_MINIM to implement the minimization intervention sessions using the ASIFM. A rating of 80 or above
+algorithm (Ryan 2021). is considered acceptable. ABA interventionists were trained by
+author (E.J.) and had completed or were completing graduatelevel education in behavior analysis. Most of the interventionists
+2.5 | Blinding had already obtained certification in the field as Board Certified
+Behavior Analysts.
+All outcome measures were collected by independent evaluators who were blind to the randomization assignment and
+treatment condition of the participants. Although the inde- 2.8 | Interventions
+pendent evaluator who interviewed caregivers to complete the
+GAS was blind to treatment conditions, the caregivers who Occupational Therapy using Ayres Sensory Integration (OTprovided the GAS rating were not blinded to the child's treat- ASI) followed the manualized, evidence- based application of
+ment condition. this intervention as described by Schaaf and Mailloux (2015).
+OT- ASI directly addresses the sensory and motor factors that
+are hypothesized to underlie the child's difficulties perform2.6 | Dosage ing activities and tasks. The active ingredients of the intervention are “individually tailored, sensory motor activities,
+The study aimed to provide an intervention dosage of 3 one- hour contextualized in play at the just right challenge.” (Schaaf
+sessions per week for a total of 30 sessions over 12 weeks; how- and Mailloux 2015). OT- ASI uses “the Data Driven Decision
+ever, we found that most families required more than 12 weeks Making Process” (DDDM) to guide intervention (Schaaf 2015).
+to complete 30 sessions. The numbers of participants who com- This process for OT- ASI begins with identification of the
+pleted at least 29 of the 30 sessions in OT- ASI and ABA treat- child's strengths and participation challenges and identificament arms were 24 and 20, respectively. For those, the average tion of specific goals for intervention in collaboration with
+durations of sessions were 17.7 weeks in OT- ASI (M = 19.88; the parents. Next, a detailed assessment is conducted to deSD = 16.76) and 20.24 weeks in ABA (M = 20.24; SD = 12.52). termine the sensory or motor factors that may be influencing
+Moreover, the average session per week attendance was 2.01 the identified participation challenges and goals. To identify
+times in OT- ASI (m = 2.01; SD: 0.72) and 1.82 times in ABA these, the data from the Sensory Integration and Praxis Tests
+(m = 1.82; SD: 0.69). (Ayres 1989) and the Sensory Processing Measure (Parham
+and Ecker 2007) as well as systematic clinical observations
+Parent education was included in both interventions. For OT- of posture, balance and motor coordination are used. These
+ASI, parents or caregivers were present during the sessions, assessment data are synthesized using the ASI Assessment
+and therapists were encouraged to discuss the treatment with Interpretation Guide (Schaaf and Mailloux 2015) and specific
+the families and take advantage of teachable moments during hypotheses are generated linking the participation challenges
+intervention. This included helping the parents understand the to the assessment data. These hypotheses detail the sensory
+sensory and motor factors that may have been impacting their motor factors believed to be impacting the child's functional
+child's function and participation, providing suggestions for en- skills and participation in daily living activities. Individually
+riched sensory- motor opportunities during their daily routines, tailored sensory- motor activities are designed to address these
+2124 Autism Research, 2025
+TABLE 2 | Comparison of OT- ASI and behavioral intervention.
+Description OT- ASI ABA
+Format 1:1 playful, active 1:1 didactic session
+Setting Large room with opportunities for large Average size room with table and chair,
+body movements and tactile, vestibular, materials relevant to specific functional
+and proprioceptive sensations skills, games and play activities
+Intensity/duration 1- h sessions; three times per week 1- h sessions; three times per week
+Approach Playful Supportive environment created to practice skills
+Therapists and child develop therapeutic alliance
+Skill building Foundational sensory- motor skills are facilitated Specific skills related to individualized
+goals are taught
+Target Functional skills that generalize to Functional skills in context
+other contexts and provide a foundation
+for participation in other activities
+Active ingredients Active, individually tailored Environmental supports tailored to individual goals
+sensory motor activities Multiple opportunities to practice skills in
+context with prompting and reinforcement
+factors during the intervention. Of note, the intervention challenging behaviors impacted engagement in functional
+follows the principles of OT- ASI in that the child is actively skills, therapists examined the function of that challenging beengaged, treatment activities are tailored to the child's level havior and developed an intervention to increase engagement
+and contextualized in play at the just right challenge. For this and functional skills. Data on the child's performance were
+study, the intervention was conducted in a large gym equipped collected throughout sessions to examine the child's response
+with mats, a variety of suspended swings, large balls, a climb- to intervention and allow for adjustments to procedures to iming wall, carpeted barrels, large inner tubes and foam blocks prove the child's performance. The intervention was conducted
+with opportunities for active, guided, sensory motor play. The in a distraction- free room with materials relevant to each goal. A
+therapist facilitates the child's ability to participate in the sen- comparison of OT- ASI and ABA is shown in Table 2.
+sory motor experiences in adaptive ways to improve sensory
+perception, moderate sensory hyper or hypo- reactivity, and
+improve sensory integration as a foundation for adaptive skills 2.9 | Fidelity to Treatment
+and behaviors utilizing the mechanism of action of neuroplasticity, where the nervous system's ability to organize and adapt Fidelity was measured for each intervention, using a computerto sensory motor experiences leads changes in function and generated random selection of 20% of the sessions for rating. For
+behavior. OT- ASI, the ASI Fidelity Measure (Parham et al. 2011) was used.
+This measure is a validated and reliable measure of OT- ASI and
+ABA is based on principles of learning such as reinforcement is described in more detail below in the measurement section.
+(Cooper et al. 2019). Intervention is individualized, based upon Fidelity to OT- ASI was achieved by review and rating of 20%
+the identified needs for a given child, assessment of environ- of the treatment sessions. Two independent fidelity raters were
+mental variables impacting that child's performance of specific utilized. Each was trained to competence on the ASI Fidelity
+functional skills, and the child's existing strengths and abilities. Measure and completed inter- rater reliability testing prior to
+During the initial treatment sessions, therapists evaluated the the initiation of the study. Reliability was high (> 0.90). Fidelity
+child's participation in identified goals, strengths and needs, and to ABA was measured by examining 20% of video recordings
+environmental variables (antecedents and consequences) re- of sessions by two independent raters trained in ABA and who
+lated to supporting achieving parent identified goals. Therapists completed inter- rater reliability testing prior to the initiation of
+also sought additional information from caregivers as necessary the study. Raters evaluated sessions for presentation of opporand collaborated with caregivers to identify desirable ways to tunities to address each goal, planned intervention strategies
+modify the environment and introduce specific teaching strat- (including instructions, prompts, and consequences), and multiegies (e.g., prompting, reinforcement) to teach specific skills re- ple opportunities as appropriate (e.g., time allowed for only one
+lated to the identified goals. Individual goals were broken down opportunity for showering, but multiple opportunities could be
+into specific behaviors to teach the skills (e.g., the broad goal provided to practice tying shoes).
+of dressing independently might be broken down into steps related to orienting a shirt, putting arms through the arm holes
+in the shirt, and pulling the shirt over one's head). Therapists 2.10 | Outcome Measures
+presented multiple opportunities each session for the child to
+practice skills. Reinforcers were individualized for each child The primary outcomes were changes in daily living skills from
+and often included play activities throughout sessions. If severe baseline to post- treatment. We used two measures of daily
+Autism Research, 2025 2125
+TABLE 3 | Outcome measures utilized in the study.
+Primary outcome measures
+Assessment Area assessed Time period Type of score Rater
+PEDI- CAT Daily Living Level of functioning Baseline, post Standard T score Parent—computer
+Score in daily activities adaptive test
+questionnaire
+AMPS Level of functioning Baseline, post Z score Trained blinded
+Process and Motor Score in daily activities evaluators
+Secondary outcome measures
+RBS-R Stereotypic, self- Baseline, post Total score Parent questionnaire
+injurious behavior
+Goal Attainment Scale T- score Post only Level of attainment Trained, blinded evaluators
+on individual goals
+at post intervention
+Abbreviations: AMPS: The Assessment of Motor and Process Skills; PEDI- CAT: The Pediatric Evaluation of Disability Inventory- Computer Adaptive Test; RBS- R:
+Repetitive Behavior Scale- Revised.
+living skills: the Pediatric Evaluation of Disability Inventory- results reflect the amount of observable increased physical efComputer Adaptive Test (PEDI- CAT Daily subscale) and the fort, decreased efficiency, safety risk, as well as the need for asAMPS Process and Motor scores. Secondary outcomes in- sistance in the ADL tasks being performed.
+cluded measurement of change in individual goals using Goal
+Attainment Scaling and change in repetitive behaviors using the The Repetitive Behavior Scale- Revised (RBS- R; Bodfish
+Repetitive Behavior Scale- Revised. Table 3 provides an overview et al. 2000) is a 43- item parent rating scale that measures the
+of the primary and secondary outcome measures. presence and severity of six types of repetitive behaviors: rituals/
+sameness (12 items), self- injurious behavior (8 items), stereotypic
+The PEDI- CAT provides a valid and reliable assessment of the behavior (9 items), compulsive behavior (6 items), and restricted
+child's ability to perform daily living skills for ages 0–20 years interests (3 items). The RBS- R yields an overall Total Score and
+old (Coster et al. 2016; Haley et al. 2011; Schutte et al. 2019). By six Subscale Scores, and has demonstrated reliability, stability,
+using Item Response Theory and Rasch statistical models, the and validity in large autism samples (Hooker et al. 2019; Lam
+computerized adaptive version provides an accurate and precise and Aman 2007).
+assessment of daily living skills while increasing efficiency and
+reducing response burden. Caregivers rate their child's perfor- Goal Attainment Scaling (GAS) is a standardized means to capmance using a four- point Likert scale as “unable,” “hard,” “a lit- ture the diversity of meaningful, functional outcomes (Kiresuk
+tle hard” or “easy” considering their child's performance while and Sherman 1968; Ruble et al. 2012). GAS was used to measure
+using usual supports. Scaled score (T- scores) and normative change in individualized goals. It provides a systematic prostandard scores (age percentiles) are calculated for each domain. cess for the identification of goals that are specifically relevant
+T- scores between 30 and 70 (±2 standard deviations) are within to individuals and their families and has been shown to be a
+the expected range while scores below 30 indicate significantly promising outcome measure in ASD (Ruble et al. 2012). GAS
+decreased functional ability. The PEDI- CAT shows excellent re- has been used extensively for outcome measurement (Mailloux
+liability for all domain scores (Kramer et al. 2016); strong conver- et al. 2007; Ruble et al. 2012) and is shown to be a valid and religent validity (r = 0.85 with PedsQL- CP) and construct validity, as able method for the measurement of progress on individualized
+well as test–retest reliability (ICC—0.96–0.99) (Shore et al. 2019). goals for children with ASD (King et al. 2000; Ruble et al. 2012).
+For example, Ruble et al. (2012) report good reliability when obThe Assessment of Motor and Process Skills (AMPS; Fisher and jectives are clearly measurable, finding an average intra- class
+Jones 2012) is an observation- based, standardized performance correlation between 2 study samples of 0.98 (CI 0.74–0.99) for
+assessment of daily living skills. It has been standardized on measurability, 0.96 (CI 0.74–0.99) for equidistance, and 0.77 (CI
+more than 150,000 persons, ages 2–99 years of age, internation- 0.65–0.99) for difficulty. We followed the recommended pracally and cross- culturally. Performance is evaluated on 16 motor tices for GAS, including using a template to assure goals are
+and 20 process skill items. Each task is scored using a 4- point standardized and systematic, and we also conducted a technical
+ordinal scale, from markedly deficient (score = 1) to competent check to assess the qualities and methodological soundness of
+performance (score = 4). The AMPS uses many- faceted Rasch the goals, and T scores were calculated (Kiresuk et al. 2014).
+analyses to convert raw scores into a logit score for motor skills
+(motor skills logit score range: −3 to 4) and a logit score for process skills (process skills logit score range: −4 to 3). AMPS logits 2.11 | Statistical Methods
+are equal interval units of measurement indicating units of ADL
+ability. Rasch analysis of the AMPS score considers the level Baseline characteristics were summarized by randomization asof task challenge and difference in item difficulty. The AMPS signment using descriptive statistics. Average scores at baseline
+2126 Autism Research, 2025
+TABLE 4 | Baseline demographics and characteristics by treatment assignment.
+Sensory integration Applied behavior
+therapy analysis No treatment
+N % N % N %
+Age 7.06 (1.08) 32.23 7.22 (1.07) 32.23 6.88 (1.14) 33.33
+Sex
+Male 30 90.91% 24 72.73% 31 93.94%
+Female 3 9.09% 9 27.27% 2 6.06%
+Race
+White 10 30.30% 6 18.18% 13 39.39%
+Black or African American 7 21.21% 11 33.33% 6 18.18%
+Asian 2 6.06% . . 6 18.18%
+Hawaiian or Pacific Islander 1 3.03% . . 1 3.03%
+Multiple Races 4 12.12% 9 27.27% 5 15.15%
+Unknown or refused to answer 9 27.27% 7 21.21% 2 6.06%
+Ethnicity
+Hispanic or Latino 18 54.55% 21 63.64% 18 54.55%
+Non- Hispanic or Latino 12 36.36% 9 27.27% 13 39.39%
+Unknown or refused to answer 3 9.09% 3 9.09% 2 6.06%
+Sensory severity score
+Less severe 10 30.30% 10 30.30% 10 30.30%
+Severe 23 69.70% 23 69.70% 23 69.70%
+Autism severity score
+Low 13 39.39% 15 45.45% 14 42.42%
+High 20 60.61% 18 54.55% 19 57.58%
+IQ severity score
+Low 15 45.45% 15 45.45% 16 48.48%
+High 18 54.55% 18 54.55% 17 51.52%
+PEDI- CAT Daily activities T score 33 31.09 (9.37) 33 31.76 (9.22) 33 34.52 (9.55)
+AMPS Process Z score 33 −2.14 (0.92) 32 −2.34 (0.90) 33 −2.43 (0.84)
+AMPS Motor Z score 33 −1.58 (0.85) 32 −1.55 (1.09) 33 −1.77 (0.85)
+RBS- R total score 32 31.84 (19.45) 31 33.94 (20.21) 33 25.12 (16.89)
+Number of other current therapies 33 4.03 (1.65) 33 4.12 (1.69) 33 3.64 (2.42)
+at baseline
+differed negligibly for the groups as shown in Table 4. The pri- the further apart they are in time. Within this model, we estimated
+mary statistical approach was to model each outcome using mixed the average change from baseline to post for each arm along with
+effects linear regression. Fixed effects included treatment random- a 95% confidence interval. To evaluate the hypothesis of differenization assignment, measurement time, randomization by mea- tial treatment effects on change in outcomes, we first tested for
+surement time interaction, the stratification variables (IQ, sensory evidence of any group differences in the change from baseline to
+severity, and autism severity), and amount of other treatment. We post treatment (a 2° of freedom test) using an appropriately specitreated time as a categorical variable to allow for estimation of fied linear contrast. If this was significant (p < 0.05) then we perthe change from baseline. A first order autoregressive correlation formed all pairwise comparisons to determine which treatments
+structure was assumed to account for correlation among repeated were most effective. Pairwise comparisons were performed at the
+measures, allowing for decreasing correlation among measures alpha = 0.0167 level. To protect the overall type- I error rate for the
+Autism Research, 2025 2127
+TABLE 5 | Group comparisons of change in primary and secondary outcomes.
+Mean Model- estimated Changesa from Baseline to Post 1 (95% CI)
+p value for any
+Outcome OT- ASI n = 33 ABA n = 33 NT n = 33 difference
+PEDI- CAT Daily activities 3.011 (0.174, 5.849) 2.961 (−0.047, 5.970) 0.751 (−2.171, 3.673) 0.467
+T score
+AMPS process Z score −0.106 (−0.439, 0.227) −0.071 (−0.416, 0.549) 0.215 (−0.119, 0.549) 0.343
+AMPS motor Z score 0.173 (−0.260, 0.606) −0.242 (−0.688, 0.205) 0.468 (0.036, 0.900) 0.081
+RBS-R −3.684 (−8.796, 1.429) −10.325 (−15.889, −4.763) −1.927 (−6.850, 2.997) 0.072
+GAS parent rating scorea 56.990 (52.295, 61.684) 58.619 (53.472, 63.765) 46.1942 (41.467, 50.921) 0.001
+aMean GAS scores. GAS scores are measures of goal attainment at Post 1 with a mean of 50 representing expected attainment and higher scores representing greater
+attainment.
+functional skills hypothesis, we used a sequential gatekeeping Treatment arms were comparable on age, with the mean age
+strategy (Maurer et al. 1995). First, we tested for differences in the for the OT- ASI group at 7.06 years (1.08), ABA at 7.22 (1.07) and
+change in parent- reported outcome (PEDI Daily living score) at NT at 6.88 (1.14). There were more males than females in all
+the alpha = 0.05 level. If we rejected the null hypothesis of no dif- treatment arms, and although there were more females in the
+ference in change after treatment, then we planned to test for dif- ABA group, a sensitivity analysis shows that this did not imferences in the change in the objective measure of functional skills pact outcome. Regarding race, the highest reported groups were
+(AMPS Process Score), again at the alpha = 0.05 level. Finally, if white (30% in OT- ASI, 18% in ABA and 40% in NT) and Black or
+both the PEDI Daily Living and AMPS Process showed significant African American (21% in OT- ASI, 33% in ABA and 18% in NT).
+differences, we planned to test for differences in AMPS Motor. Study arms were also comparable on autism severity, sensory
+Thus, to conclude that any treatment was effective in improving severity, and IQ severity.
+outcomes, it needed to, at minimum, show significant improvement in the parent- reported measure. Table 5 details summaries of results of analysis of outcome
+measures by treatment group post 1. For the evaluation of inTo evaluate the potential change in repetitive behaviors, we tervention effects on daily activities and tasks, we considered
+compared the difference in scores from pre to post intervention the PEDI- CAT daily activities T score and AMPS process and
+on the parent- reported RBS- R score. motor z scores. Estimated PEDI- CAT daily activities T scores
+increased from baseline to post substantially in the treatment
+Goal Attainment Scaling T scores were analyzed with the same groups but had little change in the NT group. Mean modelmixed effects approach. Although no formal hypothesis tests estimated PEDI- CAT daily activities t score change was 3.01
+were performed for secondary outcomes, p values are reported (95% CI = 0.174, 5.849) for OT- ASI, 2.96 (95% CI = −0.047, 5.970)
+as a descriptive measure of the level of evidence for differences for ABA, and 0.75 (95% CI = −2.171, 3.673) for NT groups, reamong groups. spectively. Although there was a significant improvement in
+the PEDI- CAT in the ASI group, when we tested for significant
+An intention- to- treat analysis was performed whereby all avail- differences among the three arms with respect to the change in
+able data from all randomized participants were included in the outcome, the p value of the corresponding test was 0.467, indiprimary analysis of each outcome using randomized treatment cating insufficient evidence to reject the null hypothesis of no
+assignment, regardless of the amount of treatment received. difference among groups.
+Missing data were not imputed. The mixed effects approach
+used for the longitudinally measured outcomes yields unbiased Since we did not reject the null hypothesis for the first outcome,
+estimates of treatment effects under the assumption that data the subsequent analyses of the AMPS, the other primary outare missing at random. Sensitivity analyses were performed come measures, are descriptive only. Interestingly, the estimated
+using only data from participants who completed baseline and mean change in the AMPS process z scores from baseline to post
+post- 1 evaluations. Additional sensitivity analyses were per- showed a negligible decrease in the treatment groups (OT- ASI:
+formed adjusting for sex. −0.106, 95% CI: (−0.439, 0.227); ABA: −0.071, 95% CI: (−0.416,
+0.549)), while NT showed a slight, but significant increase (NT:
+0.215, 95% CI: (−0.119, 0.54)). For the AMPS motor z score, the
+3 | Results OT- ASI and NT groups demonstrated an increase on measures
+from baseline to post (OT- ASI: 0.173, 95% CI: (−0.260, 0.606);
+As shown in Figure 1, we screened 190 children for eligibility to NT: 0.468, 95% CI: (0.036, 0.900)) while the ABA group showed
+participate in the trial from February 2016 through March 2022. a decrease of 0.242 (95% CI: (−0.688, 0.205)).
+Among these, 99 were found eligible, consented to participate
+in the study, and were randomized. Table 4 shows descriptive Among secondary outcomes, Goal Attainment Scaling
+statistics of the sample by randomization assignment. Of note, (GAS) data showed gains for both treatment groups in mean56% of the sample identified as Hispanic or Latino, and 24% of estimated GAS at post intervention that was significantly difthe sample identified as Black. ferent from the NT groups (p < 0.001). GAS is a measure of
+2128 Autism Research, 2025
+change and parents are asked if goals developed at baseline Regarding the primary outcome of daily living skills using the
+were achieved at post treatment. The GAS itself is not mea- PEDI CAT, both OT- ASI and ABA had larger estimated improvesured at baseline. Thus, the analysis considers the mean score ments in daily living skills compared to the NT group; although
+at post intervention with values over 50 representing greater differences among groups were not statistically significant, only
+than anticipated improvements. Both OT- ASI and ABA showed OT- ASI showed a significant change from baseline. This findgreater model- estimated means at post intervention. The mean ing suggests that both interventions may be useful to improve
+T score at post for the OT- ASI group was 56.99 (95% CI 52.295, daily living skills, but further research is needed to validate this
+61.684) showing a mean 10.80 increase compared to NT (mean assumption.
+at post = 46.2; 95% CI 4.285, 17.306). For the ABA group, the
+mean T score at post was 58.6 (CI (53.472, 63.765) showing Both treatment groups also showed substantial achievement of
+a 12.42 increase compared to NT; ABA- NT 95% CI = 5.590, goals as measured by the post GAS at about an equal level; the
+19.25). The difference in model- estimated mean GAS between changes noted on this measure were significantly greater than
+OT- ASI and ABA was somewhat trivial and non- significant for the NT group, showing that both treatment groups improved
+showing that the level of goal attainment was similar between individualized goals. This is interesting given that OT- ASI and
+the treatment groups. Given that the mean T score for both ABA utilize different theoretical models and target differing
+treatment groups was greater than 50, these changes repre- mechanisms of action. OT- ASI's theoretical underpinnings are
+sent clinically meaningful change (Krasny- Pacini et al. 2016; rooted in developmental science and neuroscience. This interSteenbeek et al. 2007). vention is believed to work via mechanisms of neuroplasticity
+whereby change in the nervous system's ability to process and
+RBS- R scores decreased the most in the ABA group (mean integrate sensation impacts behavior and function (Ayres 1979;
+change of 10.33, 95% CI: (−15.889, −4.763)) followed by OT- ASI Lane et al. 2019; Schaaf and Mailloux 2015). OT- ASI utilizes
+(mean change of −3.684, 95% CI: (−8.796, 1.429)) and NT (mean a playful approach and provides therapeutic activities that are
+change of −1.927, 95% CI (−6.850, 2.997)). Fidelity ratings for the child- driven, active, and playful, and are, therefore, naturally
+OT- ASI intervention averaged 95 (range: 86–100) Fidelity for the engaging for the child. Children typically enjoy OT- ASI, and
+ABA intervention averaged 98 (range: 83–100). parents often comment on the value and impact on their child's
+daily life (Randell et al. 2022; McQuiddy et al. 2024). Sessions are
+Regarding any differences in those who completed the baseline engaging for children with play activities and breaks while therand Post 1 evaluations in comparison to those who only com- apists support practice of individual goals. Intervention builds
+pleted baseline, there were no substantially differences with on children's strengths and is individualized, with therapists
+respect to any baseline characteristics except for sex with com- modifying activities and introducing strategies (e.g., prompts) to
+pleters being 84% male and non- completers being 95% male. support participation in specific learning goals. Both approaches
+Results for sensitivity analyses did not differ substantially from foster collaboration with the child. OT- ASI fosters a joyful, colthe primary, intention- to- treat analysis. Adjustment for sex laborative spirit, building a trusting relationship through play
+yielded mean model- estimated PEDI- CAT daily activities t score to support the child's willingness to try activities and tasks that
+changes of 3.028 (95% CI = 0.189, 5.866) for OT- ASI, 2.997 (95% may be challenging but therapeutic. ABA builds a positive relaCI = −0.015, 6.008) for ABA, and 0.754 (95% CI = −2.169, 3.677) tionship before and throughout intervention by engaging with
+for NT groups. When the analysis was restricted to those with the child in activities related to their interests and preferred enbaseline and Post 1 data, the mean model- estimated PEDI- CAT joyable activities; developing rapport is critical for learning and
+daily activities t score changes were 3.245 (95% CI = 0.381, 6.109) child engagement, leading to improved outcomes.
+for OT- ASI, 2.361 (95% CI = −0.688, 5.410) for ABA, and 0.556
+(95% CI = −2.384, 3.496) for NT groups. Given that both interventions had positive outcomes above the
+NT group, and the goal of both intervention approaches is to
+help children and families function optimally, one plausible con4 | Discussion clusion is that both or either intervention can be useful or could
+be used together in a complementary way. Ideally, the choice of
+This study was designed to compare the outcome of occupational an intervention approach would be based on child characteristherapy using ASI, to behavioral intervention and no treatment, tics (e.g., sensory differences, severity of challenging behavior)
+for autistic children with sensory differences, aged 5–9 years. and the family's needs and perspectives, the desired outcomes,
+The primary outcomes targeted were daily living skills, which and how they best are able to access and benefit from a specific
+were measured using standardized measures including the approach. These are important directions for future research as
+PEDI- CAT and the AMPS. In addition, we used GAS to measure we move toward increasing collaboration across disciplines and
+change in individual goals, and the RBS- R to measure change in a more precision approach to intervention for autism.
+repetitive behaviors as secondary outcome measures. Given that
+both OT- ASI and ABA are evidence- based interventions that Of note, the ABA group improved on the RBS- R, whereas the
+are frequently implemented but rooted in different theoretical OT- ASI group did not. This is consistent with the extensive evmodels and utilize distinctive mechanisms of action, a compari- idence to support the positive effects that ABA has on reducing
+son of their outcomes has potentially important implications for dangerous challenging behavior and promoting positive beguiding intervention for autistic children. Thus, it is important haviors (Layman et al. 2024). Some items on the RBS- R (e.g.,
+to clarify the potential value of each evidence- based approach “body rocking”) may be part of the autistic individual's identity
+to help families make informed decisions about intervention and have positive impacts on well- being (e.g., soothing; Kapp
+approaches. et al. 2019). These would not be considered problematic at all
+Autism Research, 2025 2129
+or certainly on the less severe side of a continuum of severity (Pan and Fisher 1994) because it complemented the parent(Jessel and Sturmey 2025) and would not necessarily be targeted report measures of daily living skills, namely the PEDI CAT and
+in intervention. However, other items on the RBS- R (e.g., “hits the GAS (Schaaf et al. 2021). The AMPS has robust psychometself”) reflect behaviors that are more concerning or severe, con- rics; although they are largely based on adults with neurologsidering multiple factors such as magnitude and risk of harm. ical conditions and only a small normative data set on autism
+In these situations, behaviorally based intervention is often a is available (Fisher and Bernspång 2007; Dickerson et al. 2024).
+crucial tool. Interestingly, the AMPS did not detect substantial changes in
+the treatment groups in this study. Given that the AMPS is based
+Regarding dosage, in the current study the intervention dosage on a one- time assessment of two daily activities that are chois a relatively short- term intervention consisting of 30 one- hour sen based on typical activities in the child's life (that may not
+sessions over 12–15 weeks. This dosage was based on prior stud- be related to the individualized goals identified by parents and
+ies of OT- ASI (Omairi et al. 2022; Schaaf et al. 2014). Our find- addressed through the interventions in this study) and evaluings show that daily living skills and individualized goals are ated in a simulated environment (e.g., making a sandwich is
+responsive to both of these interventions over a short duration observed in the kitchen of the evaluation center), the child's perand intensity. Whether a different dosage or different dosages formance may have been impacted by the child's unfamiliarity
+for different skill areas would have different effects remains a with the task environment. Further, the child's behavior and
+question for future research. Of note, even this dosage proved a self- regulation at the moment of assessment may have impacted
+difficult commitment for many families. As shown in Figure 1, performance. Clearly, further exploration of the utility of the
+50 participants dropped out of the study during the enrollment AMPS as a measure of change in daily living skills for autistic
+phase mainly because they were unable to commit to the on- children is needed.
+site intervention dosage. For those who enrolled and were allocated, most needed at least 15 weeks (rather than 12) to complete Finally, it is interesting to note that GAS was a sensitive marker
+the intervention sessions due to illness in the child or family, of improvements in both treatment groups (see Table 5). The
+childcare needs, doctors' visits, and transportation issues. This GAS is the only measure directly related to the parent- identified
+speaks to the challenges of intensive, in- person interventions goals addressed during the intervention. For OT- ASI, as seen
+and underscores the need to consider potential solutions for in other studies (Schaaf et al. 2014; Omairi et al. 2022; Randell
+adequate dosage. Delivering intervention in the school, home, et al. 2022), parent- reported improvement occurred without speor community, or the provision of therapy closer to, or in the cific task training on the goal. This is an important distinction
+participants' homes may all help to alleviate some of these ob- between the two interventions. Other observational measures,
+stacles. Telehealth may provide another option. Both OT- ASI specifically of the individualized goals identified by parents
+and ABA have been provided through telehealth. Schaaf and and addressed through intervention, examined both pre- and
+colleagues (Schiano et al. 2024) created a telehealth adaptation post- intervention, and based upon observation of specific skills
+of OT- ASI and tested its feasibility, finding that it is acceptable involved in the completion of the daily living activity goal, by
+to families and therapists and feasible to deliver. Recent reviews evaluators blind to the treatment group, will be helpful in fu(e.g., Ferguson et al. 2019; Tomlinson et al. 2018) demonstrated ture research examining interventions. Also of interest is that
+positive outcomes from telehealth- provided behaviorally based in the current study, 57% of the goals targeted daily living skills,
+interventions; a recent study specifically focused on telehealth and the others mainly addressed communication, social, and
+intervention and daily living skills (e.g., Gerow et al. 2021). play goals. Whether the two interventions show similar or differential effects on different types of goal outcomes remains for
+In addition, researchers and practitioners need to be attuned to future research.
+the needs of ethnically, racially, and socioeconomically diverse
+groups to create service delivery models to best serve them. In summary, this study is one of the first to compare OT- ASI to
+Studies of facilitators and barriers to access interventions such ABA and NT for autistic children who also show sensory difas OT- ASI and ABA clearly indicate the need for improving cul- ferences. Findings show that both OT- ASI and ABA improve
+tural sensitivity and humility, providing culturally responsive individualized goals as measured by GAS. Further, both intercare, and addressing practical challenges to access interven- ventions show a trend toward improvements in daily living skills
+tions (e.g., Dumont et al. 2025; Stahmer et al. 2019). Cultural on the PEDI- CAT, with the pre- post change for OT- ASI reaching
+adaptations of behaviorally based interventions show positive significance. These findings shed new light on the focus, intenoutcomes (e.g., Sivaraman and Fahmie 2020). Future studies sity, and approach to intervention for autistic children who show
+considering these factors and including stakeholders from the sensory differences and are experiencing challenges in daily
+studied groups will ensure that appropriate considerations are living skills. We encourage future research reflecting collaborataken into account when designing trials. This also highlights tions across different disciplines and approaches to intervention
+the need to increase accessibility for participation in clinical tri- that will continue to improve intervention options and outcomes
+als to a more diverse segment of the population and assure that for children and families.
+interventions for all conditions are available in equitable and
+accessible ways.
+5 | Limitations
+The use of performance- based measures of daily living
+skills in combination with parent/caregiver report measures This study was interrupted by the COVID- 19 pandemic, which
+was a strength of this study. We chose the AMPS as a direct, impacted recruitment, retention, sample size, attendance, and
+performance- based observational measure of daily living skills measurement of follow-u p (Berruti et al. 2022). Thus, we were
+2130 Autism Research, 2025
+not able to achieve the anticipated sample size for which we individuals who supported the study: Maya Madzharova, Juliana Bates,
+were powered to detect differences. Further, we were not able to Alaina Berruti, John Eboli, Donna Kelly, Susann Smith Roley, Elke
+VanHooydonk.
+obtain sufficient follow-u p data and thus are unable to speak to
+the sustainability of the findings. In addition, we planned to collect EEG data from all participants at pre- and post- assessment Disclosure
+points to test for neurophysiological changes in sensory and mul- R.C.S. and Z.M. are affiliated with the Collaborative in Ayres Sensory
+tisensory processing as a function of treatment. However, the Integration and are authors of the manualized protocol used in
+number of outcome measures proved to be overly burdensome this study.
+for some participants and their caregivers. To lessen this burden,
+we decided to stop routine collection of the EEG data (which Conflicts of Interest
+was feasible since it was a secondary outcome measure in this
+The authors declare no conflicts of interest.
+study). Difficulty among participants tolerating this measure,
+combined with the COVID lockdown (which prevented us from
+Data Availability Statement
+collecting EEG data from a significant number of participants),
+meant that we had pre- and post- recordings from fewer than half The data that support the findings of this study are openly available in
+of the study participants, preventing any reasonable analysis of National Database for Autism Research at https://n dar.n ih.g ov/.
+the data as a function of treatment group (Beker et al. 2021). This
+reduced study number limits the generalizability of the findings.
+References
+Further, it is possible that the outcomes of this study were im- Adelson, R. P., M. Ciobanu, A. Garikipati, et al. 2024. “Family- Centric
+Applied Behavior Analysis Facilitates Improved Treatment Utilization
+pacted by the COVID- 19 pandemic. The pandemic disrupted evand Outcomes.” Journal of Clinical Medicine 13, no. 8: 2409. https:// doi.
+eryday life and may have led to increased stress in the household
+org/1 0.3 390/j cm130 82409.
+due to job loss, reduced social networks, increased food insecuAmerican Psychiatric Association. 2013. Diagnostic and Statistical
+rity, transition to remote schooling, and so forth. In addition to
+Manual of Mental Disorder. 5th ed. Aerican Psychiatric Association.
+the added stress levels that may have been brought on by the
+https://d oi.o rg/1 0.1 176/a ppi.b ooks.9 78089 0425596.
+pandemic, study procedures had to be adapted to accommodate
+government- mandated restrictions on in- person contact. These Ayres, A. J. 1979. Sensory Integration and the Child. Western
+Psychological Services.
+accommodations are described in detail in Notes from an epicenter: navigating behavioral clinical trials on autism spectrum Ayres, A. J. 1989. The Sensory Integration and Praxis Tests (SIPT).
+disorder amid the COVID- 19 pandemic in the Bronx (Berruti Western Psychological Services.
+et al. 2022) and included performing interviews remotely that Beker, S., J. J. Foxe, J. Venticinque, et al. 2021. “Looking for Consistency
+were previously performed in person, having families fill out in an Uncertain World: Test- Retest Reliability of Neurophysiological
+questionnaires remotely, and postponing some assessments and Behavioral Readouts in Autism.” Journal of Neurodevelopmental
+Disorders 13, no. 1 (September): 43.
+until in- person visits could be performed. Unfortunately, the
+study sample size is not large enough to interrogate how out- Ben- Sasson, A., E. Gal, R. Fluss, N. Katz- Zetler, and S. A. Cermak.
+comes may have differed for participants that completed the 2019. “Update of a Meta- Analysis of Sensory Symptoms in ASD: A New
+study prior to the pandemic versus those whose participation Decade of Research.” Journal of Autism and Developmental Disorders
+49: 4974–4996.
+overlapped with the pandemic shutdown. Due to the relatively
+small sample sizes, small treatment effects, lack of overall sta- Berruti, A. S., R. C. Schaaf, E. A. Jones, et al. 2022. “Notes From an
+tistical significance for the primary outcome, and potential for Epicenter: Navigating Behavioral Clinical Trials on Autism Spectrum
+Disorder Amid the COVID- 19 Pandemic in the Bronx.” Trials 23, no. 1:
+confounding of session and length of treatment with study par691. https:// doi. org/ 10. 1186/ s1306 3- 022- 06635 - 9.
+ticipation during the pandemic, we elected not to explore a detailed analysis of the pandemic's impact on the results. We plan Bodfish, J. W., F. J. Symons, D. E. Parker, and M. H. Lewis. 2000.
+“Repetitive Behavior Scale–Revised (RBS- R) [Database Record].” APA
+to address this in future analyses that investigate the variability
+PsycTests. https:// doi. org/ 10. 1037/ t1733 8- 000.
+in sessions and timing, and how these factors may have affected
+outcomes. Boutron, I., D. G. Altman, D. Moher, K. F. Schulz, P. Ravaud, and
+CONSORT NPT Group. 2017. “CONSORT Statement for Randomized
+Trials of Nonpharmacologic Treatments: A 2017 Update and a
+CONSORT Extension for Nonpharmacologic Trial Abstracts.” Annals of
+Acknowledgments Internal Medicine 167, no. 1: 40–47. https:// doi. org/ 10. 7326/ M17- 0046.
+This grant was funded by The National Institute of Child Health and Brandwein, A. B., J. J. Foxe, J. S. Butler, et al. 2013. “The Development
+Human Development of the NIH R01 HD082814 Sensory Integration of Multisensory Integration in High- Functioning Autism: High- Density
+Therapy in Autism: Mechanisms and Effectiveness. “Participant re- Electrical Mapping and Psychophysical Measures Reveal Impairments
+cruitment and phenotyping at the Albert Einstein College of Medicine in the Processing of Audiovisual Inputs.” Cerebral Cortex 23, no. 6:
+was supported in part by the Human Clinical Phenotyping Core of 1329–1341. https:// doi. org/ 10. 1093/ cercor/ bhs109.
+the Rose F. Kennedy IDDRC, supported by a center grant from the
+Buescher, A. V., Z. Cidav, M. Knapp, and D. S. Mandell. 2014. “Costs
+Eunice Kennedy Shriver National Institute of Child Health and Human
+of Autism Spectrum Disorders in the United Kingdom and the United
+Development (P50 HD105352 to S.M.). Work at the collaborating site at
+States.” JAMA Pediatrics 168, no. 8: 721–728. https:// doi. org/ 10. 1001/
+University of Rochester is supported through a center grant from the
+jamape diatr ics.2 014.2 10.
+Development (P50 HD103536 to J.F.).” We would like to thank the Bundy, A. C., and S. J. Lane. 2020. Sensory Integration: Theory and
+children and families who participated in the study and the following Practice. 3rd ed. FA Davis.
+Autism Research, 2025 2131
+Centers for Disease Control and Prevention [CDC]. 2023. “Data and Using Confirmatory Factor Analysis in Children With Autism.” Autism
+Statistics on Autism Spectrum Disorder. Autism Spectrum Disorder.” Research 12, no. 9: 1399–1410. https:// doi. org/ 10. 1002/ aur. 2159.
+https://w ww.c dc.g ov/n cbddd/a utism/d ata.h tml.
+Hume, K., J. R. Steinbrenner, S. L. Odom, et al. 2021. “Evidence- Based
+Clark, M., and D. Adams. 2020. “Listening to Parents to Understand Practices for Children, Youth, and Young Adults With Autism: Third
+Their Priorities for Autism Research.” PLoS One 15, no. 8: e0237376. Generation Review.” Journal of Autism and Developmental Disorders 51:
+https:// doi. org/ 10. 1371/ journ al. pone. 0237376. 4013–4032. https:// doi. org/ 10. 1007/ s1080 3- 020- 04844 - 2.
+Cooper, J. O., T. E. Heron, and W. L. Heward. 2019. Applied Behavior Interagency Autism Coordinating Committee (IACC). 2012. “IACC
+Analysis. 3rd ed. Pearson. Strategic Plan for Autism Spectrum Disorder (ASD) Research—2012
+Update.” http://i acc.h hs.g ov/s trate gic-p lan/2 012/i ndex.s html.
+Coster, W. J., J. M. Kramer, F. Tian, et al. 2016. “Evaluating the
+Appropriateness of a New Computer- Administered Measure of Adaptive Jessel, J., and P. Sturmey. 2025. “Problem Behavior: Overview and
+Function for Children and Youth With Autism Spectrum Disorders.” Contemporary Issues.” A Practical Guide to Functional Assessment and
+Autism 20, no. 1: 14–25. https:// doi. org/ 10. 1177/ 13623 61314 564473. Treatment for Severe Problem Behavior: 3–20. https:// doi. org/ 10. 1016/
+B978- 0- 443- 21769 - 2. 00014 - 7.
+Department of Health and Human Services. 2000. “Report to Congress
+on Autism Activities Under the Children's Health Act of 2000 (Fiscal Kapp, S. K., R. Steward, L. Crane, et al. 2019. “‘People Should Be
+Year 2001).” Interagency Autism Coordinating Committee. Allowed to do What They Like’: Autisticadults’ Views and Experiences
+of Stimming.” Autism 23, no. 7: 1782–1792.
+Dickerson, A. E., Q. Wu, H. Houston, T. Cassidy, and S. Touchinsky.
+2024. “Establishing the Predictive Validity of the Assessment of Motor King, G. A., J. McDougall, R. J. Palisano, J. Gritzan, and M. A. Tucker.
+and Process Skills for Driving Performance Outcomes.” American 2000. “Goal Attainment Scaling: Its Use in Evaluating Pediatric
+Journal of Occupational Therapy 78, no. 5: 7805205040. Therapy Programs.” Physical & Occupational Therapy in Pediatrics 19,
+no. 2: 31–52. https:// doi. org/ 10. 1080/ J006v 19n02_ 03.
+Dillenburger, K., M. Keenan, S. Gallagher, and M. McElhinney. 2004.
+“Parent Education and Home- Based Behaviour Analytic Intervention: Kiresuk, T. J., and R. E. Sherman. 1968. “Goal Attainment Scaling: A
+An Examination of Parents' Perceptions of Outcome.” Journal of General Method for Evaluating Comprehensive Community Mental
+Intellectual & Developmental Disability 29, no. 2: 119–130. Health Programs.” Community Mental Health Journal 4, no. 6: 443–453.
+https:// doi. org/ 10. 1007/ BF015 30764 .
+Donaldson, A. L., K. Krejcha, and A. McMillin. 2017. “A StrengthsBased Approach to Autism: Neurodiversity and Partnering With the Kiresuk, T. J., A. Smith, and J. E. Cardillo, eds. 2014. Goal Attainment
+Autism Community.” Perspectives of the ASHA Special Interest Groups Scaling: Applications, Theory, and Measurement. Psychology Press.
+2, no. 1: 56–68.
+Kramer, J. M., K. Liljenquist, and W. J. Coster. 2016. “Validity,
+Dumont, R. L., L. Rios- Vega, A. Barrett, et al. 2025. “Culturally Reliability, and Usability of the Pediatric Evaluation of Disability
+Adapting an Occupational Therapy Intervention for Black American Inventory- Computer Adaptive Test for Autism Spectrum Disorders.”
+Autistic Communities.” American Journal of Occupational Therapy 79: Developmental Medicine and Child Neurology 58, no. 3: 255–261. https://
+7902180140. doi. org/ 10. 1111/ dmcn. 12837 .
+Ferguson, J., E. A. Craig, and K. Dounavi. 2019. “Telehealth as a Model Krasny- Pacini, A., J. Evans, M. M. Sohlberg, and M. Chevignard. 2016.
+for Providing Behaviour Analytic Interventions to Individuals With “Proposed Criteria for Appraising Goal Attainment Scales Used as
+Autism Spectrum Disorder: A Systematic Review.” Journal of Autism Outcome Measures in Rehabilitation Research.” Archives of Physical
+and Developmental Disorders 49: 582–616. https:// doi. org/ 10. 1007/ s1080 Medicine and Rehabilitation 97, no. 1: 157–170. https:// doi. org/ 10. 1016/j.
+3- 018- 3724- 5. apmr. 2015. 08. 424.
+Fisher, A. G., and B. Bernspång. 2007. “Response to: A Critique of the Lam, K. S., and M. G. Aman. 2007. “The Repetitive Behavior ScaleAssessment of Motor and Process Skills (AMPS) in Mental Health Revised: Independent Validation in Individuals With Autism Spectrum
+Practice.” Mental Health Occupational Therapy 12: 10–11. Disorders.” Journal of Autism and Developmental Disorders 37, no. 5:
+855–866. https:// doi. org/ 10. 1007/ s1080 3- 006- 0213- z.
+Fisher, A. G., and B. K. Jones. 2012. Assessment of Motor and Process
+Skills. 7th ed. Three Star Press. Lane, S. J., Z. Mailloux, S. Schoen, et al. 2019. “Neural Foundations of
+Ayres Sensory Integration.” Brain Sciences 9, no. 7: 153.
+Foxe, J. J., S. Molholm, V. A. Del Bene, et al. 2015. “Severe Multisensory
+Speech Integration Deficits in High- Functioning School- Aged Children LaRue, R. H., C. J. Manente, E. Dashow, and K. N. Sloman. 2016.
+With Autism Spectrum Disorder (ASD) and Their Resolution During “Functional Skills.” In Handbook of Evidence- Based Practices in
+Early Adolescence.” Cerebral Cortex 25, no. 2: 298–312. https:// doi. org/ Intellectual and Developmental Disabilities: Evidence- Based Practices in
+10. 1093/ cercor/ bht213. Behavioral Health, edited by N. Singh, 229–239. Springer. https:// doi.
+org/ 10. 1007/ 978- 3- 319- 26583 - 4_ 9.
+Gerow, S., S. Radhakrishnan, J. Akers, K. McGinnis, and R. Swensson.
+2021. “Telehealth Parent Coaching to Improve Daily Living Skills for Layman, L. N., B. A. Dufrene, M. M. Ackley, et al. 2024. “InterviewChildren With ASD.” Journal of Applied Behavior Analysis 54, no. 2: Informed Synthesized Contingency Analyses on Challenging Problem
+566–581. Behavior: A Single- Case Meta- Analysis.” Review Journal of Autism and
+Developmental Disorders 11: 640–658. https:// doi. org/ 10. 1007/ s4048 9Goin- Kochel, R. P., V. H. Mackintosh, and B. J. Myers. 2009. “Parental
+023- 00357 - 7.
+Reports on the Efficacy of Treatments and Therapies for Their
+Children With Autism Spectrum Disorders.” Research in Autism Lord, C., M. Rutter, P. DiLavore, S. Risi, K. Gotham, and S. Bishop.
+Spectrum Disorders 3, no. 2: 528–537. https://d oi.o rg/1 0.1 016/j.r asd. 2012. Autism Diagnostic Observation Schedule–2nd Edition (ADOS- 2).
+2008.1 1.0 01. Western Psychological Corporation.
+Haley, S. M., W. J. Coster, H. M. Dumas, et al. 2011. “Accuracy and Mailloux, Z., T. A. May- Benson, C. A. Summers, et al. 2007. “Goal
+Precision of the Pediatric Evaluation of Disability Inventory Computer- Attainment Scaling as a Measure of Meaningful Outcomes for Children
+Adaptive Tests (PEDI- CAT).” Developmental Medicine and Child With Sensory Integration Disorders.” American Journal of Occupational
+Neurology 53, no. 12: 1100–1106. https:// doi. org/ 10. 1111/j. 1469- 8749. Therapy 61, no. 2: 254–259. https://d oi.o rg/1 0.5 014/a jot.6 1.2.2 54.
+2011. 04107. x.
+Mandell, D. S., M. M. Novak, and S. Levy. 2005. “Frequency and
+Hooker, J. L., D. Dow, L. Morgan, C. Schatschneider, and A. M. Wetherby. Correlates of Treatment Use Among a Community Sample of Children
+2019. “Psychometric Analysis of the Repetitive Behavior Scale- Revised With Autism.” San Diego, CA.
+2132 Autism Research, 2025
+Mathur, S. K., E. Renz, and J. Tarbox. 2024. “Affirming Neurodiversity Rodriguez, K. A., J. Tarbox, and C. Tarbox. 2023. “Compassion in
+Within Applied Behavior Analysis.” Behavior Analysis in Practice 17: Autism Services: A Preliminary Framework for Applied Behavior
+471–485. https:// doi. org/ 10. 1007/ s4061 7- 024- 00907 - 3. Analysis.” Behavior Analysis in Practice 15, no. 4: 1034–1046.
+Maurer, W., L. Hothorn, and W. Lehmacher. 1995. “Multiple Ruble, L., J. H. McGrew, and M. D. Toland. 2012. “Goal Attainment
+Comparisons in Drug Clinical Trials and Preclinical Assays: A- Priori Scaling as an Outcome Measure in Randomized Controlled Trials
+Ordered Hypotheses.” In Biometrics in the Pharmaceutical Industry, ed- of Psychosocial Interventions in Autism.” Journal of Autism and
+ited by J. Vollmar, 3–18. Fischer Verlag. Developmental Disorders 42: 1974–1983. https:// doi. org/ 10. 1007/ s1080
+3- 012- 1446- 7.
+McPhilemy, C., and K. Dillenburger. 2013. “Parents' Experiences of
+Applied Behaviour Analysis (ABA)- Based Interventions for Children Russo, N., J. J. Foxe, A. B. Brandwein, T. S. Altschuler, H. Gomes,
+Diagnosed With Autistic Spectrum Disorder.” British Journal of Special and S. Molholm. 2013. “Multisensory Processing in Children With
+Education 40, no. 4: 154–161. Autism: High- Density Electrical Mapping of Auditory- Somatosensory
+Integration.” Autism Research 3, no. 5: 253–267. https:// doi. org/ 10. 1002/
+McQuiddy, V. A., M. Ingram, M. Vines, S. Teeters, A. Ramstetter, and
+aur. 152.
+S. Strain- Riggs. 2024. “Long- Term Impact of an Occupational Therapy
+Intervention for Children With Challenges in Sensory Processing and Ryan, P. 2021. “RCT_MINIM: Stata Model to Assign Treatments to
+Integration.” American Journal of Occupational Therapy 78, no. 4: Subjects in a Controlled Trial [Computer Software].” https:// ideas.
+7804185060. https://d oi.o rg/1 0.5 014/a jot.2 024.0 50449. repec.o rg/c/b oc/b ocode/s 45702 9.h tml.
+National Autism Center. 2009. “National Standards Report, Phase 1.” Schaaf, R. C. 2015. “Creating Evidence for Practice Using Data Driven
+https:// natio nalau tismc enter. org/ natio nal- stand ards/ . Decision Making.” American Journal of Occupational Therapy 69, no.
+2: 1–6.
+National Autism Center. 2015. “National Standards Report, Phase 2.”
+https:// natio nalau tismc enter. org/ natio nal- stand ards/ . Schaaf, R. C., T. Benevides, Z. Mailloux, et al. 2014. “An Intervention
+for Sensory Difficulties in Children With Autism: A Randomized Trial.”
+Odom, S. L., B. A. Boyd, L. J. Hall, and K. Hume. 2010. “Evaluation
+Journal of Autism and Developmental Disorders 44: 1493–1506. https://
+of Comprehensive Treatment Models for Individuals With Autism
+doi. org/ 10. 1007/ s1080 3- 013- 1983- 8.
+Spectrum Disorders.” Journal of Autism and Developmental Disorders
+40, no. 4: 425–436. https:// doi. org/ 10. 1007/ s1080 3- 009- 0825- 1. Schaaf, R. C., A. Carroll, E. C. Waskie, R. L. Dumont, and E. Ridgway.
+2021. “Choosing Performance- Based Outcome Measures of Daily
+Omairi, C., Z. Mailloux, S. A. Antoniuk, and R. Schaaf. 2022.
+Living Skills and Socialization for Clinical Trials in Autistic Children.”
+“Occupational Therapy Using Ayres Sensory Integration: A Randomized
+American Journal of Occupational Therapy 75: 7506205060. https:// doi.
+Controlled Trial in Brazil.” American Journal of Occupational Therapy
+org/1 0.5 014/a jot.2 021.0 44602.
+76, no. 4: 7604205160. https:// doi. org/ 10. 5014/ ajot. 2022. 048249.
+Pan, A.- W., and A. G. Fisher. 1994. “The Assessment of Motor and Schaaf, R. C., and Z. Mailloux. 2015. Clinician's Guide for Implementing
+Process Skills of Persons With Psychiatric Disorders.” American Journal Ayres Sensory Integration: Promoting Participation for Children With
+of Occupational Therapy 48, no. 9: 775–780. https:// doi. org/ 10. 5014/ ajot. Autism. AOTA Press.
+48.9. 775. Schiano, N., T. Sivori, R. Dumont, et al. 2024. “Ayres Sensory Integration
+Parham, L. D., and C. Ecker. 2007. Sensory Processing Measure (SPM). Intervention for Autistic Children: A Telehealth Adaptation.” American
+Western Psychological Services. Journal of Occupational Therapy 78, no. 4: 7804345010.
+Parham, L. D., S. Smith Roley, T. A. May- Benson, et al. 2011. Schoen, S. A., S. J. Lane, Z. Mailloux, et al. 2019. “A Systematic Review
+“Development of a Fidelity Measure for Research on the Effectiveness of Ayres Sensory Integration Intervention for Children With Autism.”
+of the Ayres Sensory Integration Intervention.” American Journal of Autism Research 12, no. 1: 6–19. https:// doi. org/ 10. 1002/ aur. 2046.
+Occupational Therapy 65, no. 2: 133–142. https:// doi. org/ 10. 5014/ ajot.
+Schutte, C., M. Devlin, W. Richardson, J. Hill, and L. Hewitson. 2019.
+2011. 000745.
+“Criterion- Related Validity of the PDDBI: Comparison With the ADOSPatten, K. K., K. Murthi, D. D. Onwumere, E. C. Skaletski, L. M. Little, 2.” Research in Autism Spectrum Disorders 64: 94–100.
+and S. D. Tomchek. 2024. “Occupational Therapy Practice Guidelines for
+Shaw, K. A., S. Williams, M. E. Patrick, et al. 2025. “Prevalence and Early
+Autistic People Across the Lifespan.” American Journal of Occupational
+Identification of Autism Spectrum Disorder Among Children Aged 4 and
+Therapy 78, no. 3: 7803397010.
+8 Years—Autism and Developmental Disabilities Monitoring Network,
+Pfeiffer, B. A., K. Koenig, M. Kinnealey, M. Sheppard, and L. Henderson. 16 Sites, United States, 2022.” MMWR Surveillance Summaries 74, no.
+2011. “Effectiveness of Sensory Integration Interventions in Children SS- 2: 1–22. https:// doi. org/ 10. 15585/ mmwr. ss7402a.
+With Autism Spectrum Disorders: A Pilot Study.” American Journal
+Shepherd, D., R. Csako, J. Landon, S. Goedeke, and K. Ty. 2018.
+of Occupational Therapy 65, no. 1: 76–85. https:// doi. org/ 10. 5014/ ajot.
+“Documenting and Understanding Parent's Intervention Choices for
+2011. 09205 .
+Their Child With Autism Spectrum Disorder.” Journal of Autism and
+Pocock, S. J., and R. Simon. 1975. “Sequential Treatment Assignment Developmental Disorders 48: 988–1001. https:// doi. org/ 10. 1007/ s1080
+With Balancing for Prognostic Factors in the Controlled Clinical Trial.” 3- 017- 3395- 7.
+Biometrics 31, no. 1: 103–115.
+Shore, B. J., B. G. Allar, P. E. Miller, T. H. Matheney, B. D. Snyder, and
+Randell, E., M. Wright, S. Milosevic, et al. 2022. “Sensory Integration M. Fragala- Pinkham. 2019. “Measuring the Reliability and Construct
+Therapy for Children With Autism and Sensory Processing Difficulties: Validity of the Pediatric Evaluation of Disability Inventory–Computer
+The SenITA RCT.” Health Technology Assessment 26, no. 29: 1–172. Adaptive Test (PEDI- CAT) in Children With Cerebral Palsy.” Archives
+https:// doi. org/ 10. 3310/ TQGE0020. of Physical Medicine and Rehabilitation 100, no. 1: 45–51. https:// doi.
+org/ 10. 1016/j. apmr. 2018. 07. 427.
+Reichow, B., K. Hume, E. E. Barton, and B. A. Boyd. 2018. “Early
+Intensive Behavioral Intervention (EIBI) for Young Children With Sivaraman, M., and T. A. Fahmie. 2020. “A Systematic Review
+Autism Spectrum Disorders (ASD).” Cochrane Database of Systematic of Cultural Adaptations in the Global Application of ABA- Based
+Reviews 5, no. 5: CD009260. https:// doi. org/ 10. 1002/ 14651 858. CD009 Telehealth Services.” Journal of Applied Behavior Analysis 53, no. 4:
+260. pub3. 1838–1855.
+Robertson, C. E., and S. Baron- Cohen. 2017. “Sensory Perception in Skaletski, E. C., K. Barry, E. Dennis, et al. 2024. “Sensorimotor Features
+Autism.” Nature Reviews Neuroscience 18, no. 11: 671–684. and Daily Living Skills in Autistic Children With and Without ADHD.”
+Autism Research, 2025 2133
+Journal of Autism and Developmental Disorders 55: 1088–1100. https://
+doi. org/ 10. 1007/ s1080 3- 024- 06256 - y.
+Smith, L. E., M. J. Maenner, and M. M. Seltzer. 2012. “Developmental
+Trajectories in Adolescents and Adults With Autism: The Case of Daily
+Living Skills.” Journal of the American Academy of Child & Adolescent
+Psychiatry 51, no. 6: 622–631.
+Stahmer, A. C., S. Vejnoska, S. Iadarola, et al. 2019. “Caregiver Voices:
+Cross- Cultural Input on Improving Access to Autism Services.” Journal
+of Racial and Ethnic Health Disparities 6: 752–773. https:// doi. org/ 10.
+1007/s 40615 -0 19-0 0575- y .
+Steenbeek, D., M. Ketelaar, K. Galama, and J. W. Gorter. 2007. “Goal
+Attainment Scaling in Paediatric Rehabilitation: A Critical Review of
+the Literature.” Developmental Medicine and Child Neurology 49, no. 7:
+550–556. https:// doi. org/ 10. 1111/j. 1469- 8749. 2007. 00550. x.
+Steinbrenner, J. R., K. Hume, S. L. Odom, et al. 2020. “Evidence- Based
+Practices for Children, Youth, and Young Adults With Autism.” In The
+University of North Carolina at Chapel Hill. National Clearinghouse on
+Autism Evidence and Practice Review Team.
+Tomlinson, S. R. L., N. Gore, and P. McGill. 2018. “Training Individuals
+to Implement Applied Behavior Analytic Procedures via Telehealth: A
+Systematic Review of the Literature.” Journal of Behavioral Education
+27, no. 2: 172–222.
+Trembath, D., K. Varcin, H. Waddington, et al. 2023. “NonPharmacological Interventions for Autistic Children: An Umbrella
+Review.” Autism: The International Journal of Research and Practice 27,
+no. 2: 275–295. https:// doi. org/ 10. 1177/ 13623 61322 1119368.
+Wechsler, D. 2011. WASI- II: Wechsler Abbreviated Scale of Intelligence.
+2nd ed. Pearson.
+Whiting, C. C., S. A. Schoen, and L. Niemeyer. 2023. “A Sensory
+Integration Intervention in the School Setting to Support Performance
+and Participation: A Multiple- Baseline Study.” American Journal of
+Occupational Therapy 77, no. 2: 7702205060. https:// doi. org/ 10. 5014/
+ajot.2 023.0 50135.
+Wong, C., S. L. Odom, K. A. Hume, et al. 2015. “Evidence- Based
+Practices for Children, Youth, and Young Adults With Autism
+Spectrum Disorder: A Comprehensive Review.” Journal of Autism and
+Developmental Disorders 45, no. 7: 1951–1966. https:// doi. org/ 10. 1007/
+s1080 3- 014- 2351- z.
+Zimmer, M., and L. Desch. 2012. “Sensory Integration Therapies for
+Children With Developmental and Behavioral Disorders.” Pediatrics
+129, no. 6: 1186–1189. https:// doi. org/ 10. 1542/ peds. 2012- 0876.
+Supporting Information
+Additional supporting information can be found online in the
+Supporting Information section. Table S1: CONSORT 2010 checklist
+of information to include when reporting a clinical trial (adapted from
+http:// www. conso rt- state ment. org/ ).
+2134 Autism Research, 2025

@@ -1,0 +1,166 @@
+QIT Press - International Journal of Occupational Therapy (QITP-IJOT)
+Journal ID: 0003-8392
+Volume 5, Issue 1, January - June 2025, pp. 1-6
+Assessing the Impact of Sensory-Based Occupational Therapy
+Interventions on Behavioral and Learning Outcomes in Children
+Diagnosed with Autism Spectrum Disorder
+Patricia Susan,
+Pediatric Occupational Therapist, France.
+Published on: 18th Mar 2025
+Citation: Susan, P. (2025). Assessing the impact of sensory-based occupational therapy
+interventions on behavioral and learning outcomes in children diagnosed with autism
+spectrum disorder. QIT Press - International Journal of Occupational Therapy (QITPIJOT), 5(1), 1–6.
+Full Text: https://qitpress.com/articles/QITP-IJOT/VOLUME_5_ISSUE_1/QITP-IJOT_05_01_001.pdf
+Abstract
+Children with Autism Spectrum Disorder (ASD) often experience sensory processing
+difficulties that interfere with learning and behavioral regulation. Sensory-based
+occupational therapy (OT) interventions have been increasingly utilized to support
+these challenges, aiming to improve self-regulation, engagement, and functional
+outcomes. This paper evaluates the efficacy of such interventions in children with
+ASD, considering developments up to 2023. Drawing from empirical studies and metaanalyses prior to 2023, the study contextualizes the role of sensory integration
+approaches within pediatric occupational therapy and offers insights into their
+behavioral and educational impact. This review also presents a conceptual framework
+of sensory processing intervention and proposes recommendations for clinical practice
+and future research.
+Keywords: Autism Spectrum Disorder, Occupational Therapy, Sensory Integration,
+Behavioral Outcomes, Learning, Pediatric Interventions.
+1. INTRODUCTION
+Autism Spectrum Disorder (ASD) encompasses a range of neurodevelopmental conditions
+characterized by deficits in social communication and restricted, repetitive behaviors. One of the
+most commonly reported challenges among children with ASD is sensory processing dysfunction—
+manifesting as hyper- or hypo-reactivity to sensory stimuli. These sensory irregularities can
+negatively influence behavioral regulation, academic engagement, and functional independence.
+https://qitpress.com/journals/QITP-IJOT 1
+Occupational therapy (OT), particularly sensory-based interventions grounded in sensory
+integration (SI) theory, has emerged as a cornerstone of treatment for children with ASD. These
+interventions aim to support children in modulating their sensory responses to enhance adaptive
+behavior and learning capacity. As research into ASD interventions has grown, it has become
+increasingly important to assess the empirical basis for sensory-based OT and its impact on
+developmental outcomes in affected children.
+2. LITERATURE REVIEW
+Occupational therapy interventions targeting sensory modulation in children with ASD are deeply
+rooted in the work of A. Jean Ayres (1972), who developed Sensory Integration Theory. According
+to Ayres, children with difficulties in processing and integrating sensory input may display
+challenges in behavior and learning due to impaired neurological integration. Since the 2000s,
+multiple studies have built upon this theory, evaluating the clinical effectiveness of sensory-based
+OT in ASD populations.
+A systematic review by Case-Smith et al. (2015) highlighted that sensory integration therapy showed
+moderate effectiveness in improving goal-directed behavior and attention in children with ASD.
+Another meta-analysis by Schoen et al. (2011) found significant changes in sensory modulation and
+adaptive behavior post-intervention. However, variability in intervention protocols and outcome
+measures often limited generalizability. Pfeiffer et al. (2011) conducted a randomized controlled trial
+(RCT) that demonstrated improved functional behavior in children receiving sensory integration
+therapy compared to a fine motor-based OT control group, reinforcing the value of sensory-informed
+treatment models.
+Despite promising findings, critics have questioned the empirical rigor of sensory-based OT, citing
+methodological inconsistencies across studies. Watling and Hauer (2015) emphasized the need for
+well-designed, high-powered RCTs that isolate the sensory component of interventions. These pre2023 studies collectively point to a cautiously optimistic stance—sensory-based OT shows potential
+in improving behavior and learning, yet requires stronger evidence and standardization.
+3. METHODOLOGY AND CONCEPTUAL FRAMEWORK
+This conceptual study adopts a mixed-methods synthesis approach, integrating prior empirical
+findings with theoretical models to assess the role of sensory-based OT in ASD treatment. The
+framework focuses on evaluating sensory processing patterns and linking them to functional
+behavior and learning.
+Inclusion criteria for studies analyzed include interventions based on Ayres Sensory Integration®
+principles, targeting children aged 3–12 years diagnosed with ASD, with standardized outcome
+measures. Exclusion criteria include case studies lacking peer review or lacking clear sensory-based
+components.
+2
+Conceptual Framework Diagram
+Below is a simplified conceptual diagram that maps sensory-based OT to behavioral and learning
+outcomes in ASD.
+Figure 1. Conceptual Framework for Sensory-Based OT in ASD
+4. Key Interventions and Therapeutic Approaches
+Sensory-based OT encompasses a range of strategies tailored to each child's sensory profile. Core
+techniques include proprioceptive input (e.g., deep pressure, weighted vests), vestibular activities
+(e.g., swings, balance boards), and tactile experiences (e.g., textured materials). These are embedded
+within play-based sessions and administered by trained occupational therapists.
+Programs such as the Ayres Sensory Integration® model, the ALERT Program for Self-Regulation,
+and Zones of Regulation are widely employed in clinical and school settings. The aim is to enable
+children to achieve an optimal level of arousal and attention conducive to learning. In addition to
+direct interventions, therapists often train parents and educators to implement sensory diets and
+environmental modifications.
+3
+Table 1. Common Sensory-Based OT Techniques and Target Outcomes
+Intervention Type Example Activities Target Outcome
+Weighted vests, wall Calm arousal, increase body
+Proprioceptive Input
+pushes awareness
+Vestibular Stimulation Swinging, rocking chairs Attention, spatial orientation
+Tactile Desensitization Sand play, textured toys Reduce tactile defensiveness
+Visual/Auditory Noise-canceling
+Decrease sensory overload
+Filtering headphones
+5. BEHAVIORAL AND LEARNING OUTCOMES
+Behavioral improvements following sensory-based OT have been documented in areas such as
+reduced self-injurious behavior, decreased tantrums, and increased engagement in daily activities.
+These outcomes are often measured using tools like the Sensory Processing Measure (SPM) or the
+Aberrant Behavior Checklist (ABC).
+Learning outcomes are more indirect but manifest through increased task persistence, better
+classroom participation, and enhanced communication. Teachers often report that children receiving
+sensory-based OT show improved transitions between tasks and greater attention spans.
+Moreover, sensory integration therapy may create a regulatory foundation that supports the
+acquisition of executive function and social-emotional learning. However, it's essential to note that
+these outcomes vary widely across individuals and depend on intervention fidelity, dosage, and
+setting.
+6. LIMITATIONS AND FUTURE DIRECTIONS
+One of the main limitations of the current literature is heterogeneity in intervention protocols and
+outcome measures. Without standardized delivery methods and longitudinal data, it is challenging
+to assess long-term efficacy. Furthermore, most studies fail to control for co-interventions such as
+behavioral therapy or speech-language therapy, making attribution difficult.
+Moving forward, research should prioritize large-scale RCTs with standardized sensory-based
+protocols and measurable, functional outcomes. There is also a growing need to integrate
+neurophysiological data, such as EEG or fMRI, to objectively quantify sensory processing changes.
+Culturally responsive adaptations of therapy for diverse populations remain underexplored, as does
+caregiver burden in maintaining home-based sensory routines.
+4
+7. CONCLUSION
+Sensory-based occupational therapy represents a promising avenue for enhancing behavioral and
+learning outcomes in children with ASD. While existing literature supports its effectiveness,
+particularly in modulating sensory-related behaviors, stronger evidence is needed to standardize and
+optimize intervention protocols. As of 2023, the field stands at the intersection of theory, practice,
+and innovation—with a clear path for further empirical exploration and clinical refinement.
+REFERENCES
+(1) Baranek, Grace T. "Efficacy of Sensory and Motor Interventions for Children with Autism."
+Journal of Autism and Developmental Disorders, vol. 32, no. 5, 2002, pp. 397–422.
+(2) Case-Smith, Jane, Laura L. Weaver, and Mary A. Fristad. "A Systematic Review of Sensory
+Processing Interventions for Children with Autism Spectrum Disorders." Autism, vol. 19,
+no. 2, 2015, pp. 133–148.
+(3) Schaaf, Roseann C., and Zoe Mailloux. "Clinician’s Guide for Implementing Ayres Sensory
+Integration: Promoting Participation for Children with Autism." American Journal of
+Occupational Therapy, vol. 69, no. 5, 2015, pp. 1–10.
+(4) Pfeiffer, Beth, et al. "Effectiveness of Sensory Integration Interventions in Children with
+Autism Spectrum Disorders: A Pilot Study." American Journal of Occupational Therapy,
+vol. 65, no. 1, 2011, pp. 76–85.
+(5) Schaaf, Roseann C., et al. "An Intervention for Sensory Difficulties in Children with Autism:
+A Randomized Trial." Journal of Autism and Developmental Disorders, vol. 44, no. 7, 2014,
+pp. 1493–1506.
+(6) Watling, Renee, and Shelley Hauer. "Effectiveness of Ayres Sensory Integration and
+Sensory-Based Interventions for People with Autism Spectrum Disorder: A Systematic
+Review." American Journal of Occupational Therapy, vol. 69, no. 5, 2015, pp. 1–12.
+(7) Schoen, Sarah A., et al. "A Systematic Review of Ayres Sensory Integration Intervention for
+Children with Autism." Autism Research and Treatment, vol. 2011, 2011, pp. 1–11.
+(8) Bundy, Anita C., Shelly J. Lane, and Elizabeth A. Murray. Sensory Integration: Theory and
+Practice. 2nd ed., F.A. Davis, 2002.
+5
+(9) May-Benson, Theresa A., and Patricia K. Cermak. "Development of an Assessment Tool
+Based on Ayres Sensory Integration: A Pilot Study." American Journal of Occupational
+Therapy, vol. 61, no. 1, 2007, pp. 20–30.
+(10) Koenig, Kathleen P., and Grace T. Rudney. "Performance Challenges for Children and
+Adolescents with Difficulties in Sensory Processing and Integration." American Journal of
+Occupational Therapy, vol. 64, no. 3, 2010, pp. 430–437.
+(11) Miller, Lucy J., et al. "Sensory Modulation Disorder: A Case Study of the Diagnosis and
+Intervention." Occupational Therapy in Mental Health, vol. 21, no. 1, 2005, pp. 71–89.
+(12) Tomchek, Scott D., and Winnie Dunn. "Sensory Processing in Children with and without
+Autism: A Comparative Study Using the Short Sensory Profile." American Journal of
+Occupational Therapy, vol. 61, no. 2, 2007, pp. 190–200.
+(13) Miller, Lucy J., Sarah A. Anzalone, Sharon Lane, Susan Cermak, and Elizabeth Kohn.
+"Concept Evolution in Sensory Integration: A Proposed Nosology for Diagnosis." American
+Journal of Occupational Therapy, vol. 61, no. 2, 2007, pp. 135–140.
+(14) Iwanaga, Rie, et al. "Pilot Study: Efficacy of Sensory Integration Therapy for Japanese
+Children with Developmental Disorders." Occupational Therapy International, vol. 21, no.
+1, 2014, pp. 4–11.
+(15) Bar-Shalita, Tamar, et al. "The Participation of Children with and without Sensory
+Modulation Dysfunction in Daily Activities." Developmental Medicine & Child Neurology,
+vol. 50, no. 10, 2008, pp. 739–746.
+6

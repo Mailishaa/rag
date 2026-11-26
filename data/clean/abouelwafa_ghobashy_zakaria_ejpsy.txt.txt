@@ -1,0 +1,475 @@
+14 Originalarticle
+Short sensory profile and its relation with repetitive behavior
+and anxiety symptoms in children with autistic spectrum
+disorder
+Heba E. Abou El Wafa, Soha A. El Latif Ghobashy, Amira K. Zakaria
+DepartmentofPsychiatry,Alexandria Background
+University,Alexandria,Egypt Sensoryprocessingabnormalitieshavebeenreportedin42%–88%ofchildrenwith
+CorrespondencetoHebaE.AbouElWafa, autism. Atypical sensory features are thought to result from aberrant sensory
+MD,DepartmentofPsychiatry,Alexandria processing, and may be evident across all sensory modalities, including
+University,Alexandria,Egypt. auditory, tactile, vestibular, oral, olfactory, movement, and visual domains.
+Tel:01018455515;fax:033594830;
+Several studies have shown a high prevalence of anxiety in autistic children,
+E-mail:heba_essam3@yahoo.com
+although they have difficulties expressing their emotions. In this study, the
+Received:11April2021 relation between abnormal sensory profile, repetitive behavior, and anxiety
+Revised:2May2021
+symptomsin childrenwithautism spectrumdisorder(ASD)willbe elucidated.
+Accepted:24May2021
+Published:26February2022 Results
+Thosewiththedefinitedifferenceinshortsensoryprofile(SSP)represented63.3%
+EgyptianJournalofPsychiatry2022,
+ofthecases.AsfortheSSPdomains,Under-responsiveness/Seekssensationwas
+43:14–22
+thedomainwiththehighestpercentageofthosewiththedefinitedifference(65%)
+followed by Auditory sensitivity (46.7%) and then Low energy (40%), whereas
+Visual/Auditory sensitivity was the domain with least cases showing definite
+difference(11.7%).
+Sensoryabnormalityismoreevidentinolderchildren.Autismseverityisrelatedto
+theseverityofthesensoryabnormality.ThetotalscoreofSSPshowedasignificant
+correlationwiththetotalRepetitiveBehaviorScale-Revisedscore.AnxietyScale
+forChildrenwithAutismSpectrumDisorder−ParentVersionshowedasignificant
+correlationwiththetotal scoreof SSP.
+Conclusion
+SensoryprocessingabnormalitiesarecommonamongchildrenwithASDanditis
+related to the severity of ASD, repetitive behaviors, and anxiety symptoms.
+Therefore, using these scales for individualization of the characteristics of
+sensory profile and their behavioral response and anxiety symptoms in basic
+assessment and follow-up is recommended, as well as promoting changes in
+therapeuticinterventionthroughthepossibilityofchoosinganddesigningthemost
+appropriate interventionbasedon the individualizedprofile ofthe patients.
+Keywords:
+anxiety,autism,repetitivebehavior,sensoryprocessing,shortsensoryprofile
+EgyptJPsychiatr43:14–22
+©2022EgyptianJournalofPsychiatry
+1110-1105
+affection of the tactile and taste/smell sensitivity, the
+Background
+auditory filtering and the sensory seeking (Tomchek
+Autism spectrum disorder (ASD) is a
+and Dunn, 2007; Brock et al., 2012) (Watling et al.,
+neurodevelopmental disorder characterized by social
+2001).
+interaction impairment, repetitive behavior, and
+sensory abnormalities (Geschwind, 2009; Silver and
+Repetitive and restricted behaviors (RRB) represent a
+Rapin, 2012).
+common problem in ASD, where they constitute the
+second dimension of diagnostic criteria (Matuschek
+TheclinicalphenotypeofASDcanpresentinavariety
+et al., 2016).
+ofcombinationsthatcanrangefromanonverbalchild
+withmentalretardationtothosewhopossessasuperior
+Children with autism have difficulties in
+intelligencequotient(IQ)with inadequatesocialskills
+communicating their emotions; however, several
+(Gadad et al., 2013; Masi et al., 2017).
+Atypical sensory features that have been reported in Thisisanopenaccessjournal,andarticlesaredistributedundertheterms
+42%–88%ofchildrenwiththedisorderarethoughtto of the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+License,whichallowsotherstoremix,tweak,andbuilduponthework
+result from aberrant sensory processing, and may be
+non-commercially, as long as appropriate credit is given and the new
+evident across all sensory modalities, with specific creationsarelicensedundertheidenticalterms.
+©2022EgyptianJournalofPsychiatry|PublishedbyWoltersKluwer-Medknow DOI:10.4103/ejpsy.ejpsy_15_21
+Shortsensoryprofileinautism AbouElWafaetal. 15
+studies have shown a high prevalence of anxiety in (6) AnxietyScaleforChildrenwithAutismSpectrum
+thoseparticipants. Amongthe functionshypothesized Disorder (ASC-ASD) Arabic − Parent Version
+forRRB,theyare thoughtto becoping strategiesthat (Rodgerset al., 2016).
+allow autistic participants to avoid or reduce the high (7) Childhood Autism Rating Scale (CARS-2): the
+level of anxiety resulting from being overwhelmed by standardized Arabic edition for an established
+thesurroundingenvironment(vanSteenseletal.,2011; assessment for ASD among Arabic-speaking
+Gaye Ambler et al., 2015). children (Akoury-Diraniet al., 2013).
+A high rate of sensory processing difficulties exists in
+children with ASD who have more sensory-related Results
+behavioral symptoms than typically developing Short sensoryprofile(SSP) aspects
+controls. Classification of sensory processing Thetotalscoremeanwas135.9±18.76(i.e.,intherange
+difficulties has been proposed by the of definite sensory impairment). Those with “Definite
+Interdisciplinary Council on Developmental and difference” in sensory processing represented 63.3% of
+Learning Disorders (ICDL Work Groups, 2005).
+thecases,23.3%werehavinga“Probabledifference,”and
+ICDL proposed that it can be classified into: (a) 13.3%hada “Typicalperformance.”
+sensory over-responsivity; (b) sensory underresponsivity; and (c) sensory seeking (Burns et al., As for the domains, Figure 1 shows that Under2017). responsiveness/Seeks sensation was the domain with
+the highest percentage of those with the definite
+The relation between abnormal sensory profile, difference in 40 cases (65%) followed by Auditory
+repetitive behavior, and anxiety symptoms in filtering domain in 28 cases (46.7%) and then Low
+children with ASD remains to be elucidated. energy in 24 cases (40%), Taste/smell sensitivity in 20
+Therefore, we set this study to clarify such relation cases (33.3%), Tactile sensitivity in 19 cases (31.7%),
+in Egyptian children with ASD. whereas Visual sensitivity was the domain with least
+casesshowingthedefinitedifferencein7cases(11.7%).
+Method Repetitive BehaviorScale-Revised(RBS-R)
+Across-sectionalsurveydesignwasusedonaselected For the RBS-R, the total score for the cases showed a
+sampleof60childrenwithASDrecruitedfromChild meanof32.62±18.80.Allthecasesshowedatleastone
+and Adolescent Psychiatry Clinic at El-Hadara form of repetitive behavior at the time of assessment.
+University Hospital and Mamoura Psychiatric
+Hospital over a period of one and a half year Anxiety Scale for Children with Autism Spectrum
+from 2018 to 2019. Ethical approval from the Disorder Arabic − Parent Version (ASC-ASD-P)
+institutional ethics committee and verbal consent
+from parents and/or caregivers of all the ParentversionoftheASC-ASDscoreshadameanof
+participants were obtained. 15.62. Only 30% of the studied sample showed
+significant anxiety scores (score ≥20) (Table 1).
+All cases were subjected to the following:
+Theageofthechildatthetimeofassessmentshoweda
+(1) History taking. significant negative correlation with SSP score
+(2) Full psychiatric interview using the Kiddie (P=0.015) and significant positive correlations with
+Schedule for Affective Disorders and both of RBS-R (P<0.001) and ASC-ASD-P
+Schizophrenia-Present and Lifetime Version (P=0.014) scores. Thus, with increasing age, the
+2013 (Advanced Center for Intervention and severity of the sensory abnormality, repetitive
+Services Research ACISR, 2016). behavior, and anxiety symptoms increase (Table 2).
+(3) Thorough clinical examination with emphasis on
+neurological examination. There was a statistically significant difference between
+(4) Shortsensoryprofile(SSP),astandardizedparent
+thetwogroupsaccordingtoSSPscore(P=0.032),where
+questionnairethatmeasureschildren’sresponsesto the severe group had significantly lower scores, that
+sensory events in everyday life (McIntoshet al., is, the definite difference insensoryprocessing.
+1999).
+(5) The Repetitive Behavior Scale-Revised (RBS-R) There isa significant negative correlationbetween the
+(Lam and Aman, 2007).
+totalscoreofSSPandCARS2(Pvalue=0.001),total
+16 EgyptianJournalofPsychiatry,Vol.43No.1,January-April2022
+Figure1
+DemonstratestheSSPScoreinchildrenwithautism.Thetotalscoremeanwas135.9±18.76(i.eintherangeofdefinitesensoryimpairment).
+Thosewith“Definitedifference”insensoryprocessingrepresented63.3%ofthecases,23.3%werehavinga“Probabledifference”,and13.3%
+hada“Typicalperformance”.Asforthedomains,thefigureshowsthatUnderresponsiveness/SeeksSensationwasthedomainwithhighest
+percentageofthosewithdefinitedifference40cases(65%)followedbyAuditoryFilteringdomain28cases(46.7%)andthenLowEnergy24
+cases(40%),Taste/smellsensitivity20cases(33.3%),TactileSensitivity19cases(31.7%),whileVisualsensitivitywasthedomainwithleast
+casesshowingdefinitedifference7(11.7%).
+Table1 Correlationbetweenageandpsychometricdata(n=60)
+CARS-2 SSPtotal RBS-Rtotal ASC-ASD-P
+Childageatassessment
+r −0.026 −0.312* 0.468* 0.317*
+P 0.846 0.015* <0.001* 0.014*
+ASC-ASD-P,AnxietyScaleforChildrenwithAutismSpectrumDisorder−ParentVersion;CARS2,ChildhoodAutismRatingScale,second
+edition;RBS-R,RepetitiveBehaviorScale-Revised;SSP,shortsensoryprofile.
+Table2 TherelationbetweenseverityofASDandtheotherpsychometricdata(n=60)
+CARS TestofSig. P
+Mildtomoderate(<36)(n=36) Severe(≥36)(n=24)
+TotalSSPscore
+Min.–Max. 65.0–180.0 109.0–153.0 t=2.194* 0.032*
+Median 140.1±20.93 129.5±12.93
+Anxietyscore
+Min.–Max. 1.0–42.0 1.0–27.0 U=448.500 0.803
+Median 13.0 16.0
+RBS-Rtotal
+Min.–Max. 1.0–89.0 11.0–71.0 U=557.000 0.059
+Mean±SD 25.0 31.50
+ASD,autismspectrumdisorder;CARS,ChildhoodAutismRatingScale;RBS-R,RepetitiveBehaviorScale-Revised;SSP,shortsensory
+profile.
+RBS-R (P value <0.001), and ASC-ASD-P Anxiety Also, Table 3 shows that there was a statistically
+score (P value <0.001). Thus, the more severe ASD significant positive correlation between RBS-R and
+had a lower SSP score denoting a more definite ASC-ASD-P score (P value <0.001) (Table 4).
+difference in sensory processing. This also denotes
+that, with the severity of sensory impairment (lower A multivariate regression analysis that included all
+SSP score), the repetitive behavior and anxiety parameters with significant univariate correlations
+symptoms are more frequent. showed that sensory impairment (lower SSP score)
+Shortsensoryprofileinautism AbouElWafaetal. 17
+was mostly associated with the severity of ASD etal.,1999)RBS-R,andASC-ASD-P(Rodgersetal.,
+(CARS-2 score) (Table 5). 2016). The severity of the disorder was measured by
+CARS2 (Akoury-Dirani et al., 2013).
+The higher RBS-R was associated with the higher
+anxiety score ASC-ASD-P (P<0.001) and older age Sensory processingandautism severity
+(P=0.012) (Table 6). Although the measurement instruments used to
+evaluate the severity of the disorder have been quite
+varied among previous studies, most of them found
+As for the ASC-ASD-P score, the most significant
+correlation was that with the RBS-R (P<0.001). thatseverityisdirectlyrelatedtothedegreeofsensory
+impairments (Henshall, 2008). Studies have reported
+associations between overall autism severity and the
+Discussion presenceofmoresensoryproblems(Ben-Sasson etal.,
+Thepurposeofthepresentstudywastoinvestigatethe 2008). Using the CARS as a measure of autism
+relation between sensory characteristics, repetitive severity, Kern et al. (2006) found that total sensory
+behavior, and anxiety symptoms on a sample of 60 profile scores correlated with autism severity in
+childrenwithASDmeasuredwiththeSSP(McIntosh children with autism (Watson et al., 2011). Our
+Table3 Correlationsbetweenpsychometricdata(n=60)
+CARS2 SSP RBS-R
+SSP
+r −0.421*
+P 0.001*
+RBS-R
+r 0.263* −0.600*
+P 0.043* <0.001*
+ASC-ASD-P
+r 0.005 −0.555* 0.644*
+P 0.970 <0.001* <0.001*
+Table4 UnivariateandmultivariateanalysisfortheparametersaffectingtotalSSPscore(n=60)
+TotalSSPscore Univariate Multivariate#
+Age −0.312* 0.015* −0.437(−3.496–2.622) 0.770
+Residence(urban=0,rural=1) −0.255* 0.049* −4.706(−19.911–10.498) 0.528
+Socioeconomicstatus 0.315* 0.014* 6.471(−3.316–16.258) 0.185
+CARS-2 −0.421* 0.001* −0.981(−1.800−−0.162) 0.021*
+ASC-ASD-Pscore −0.555* <0.001* −0.550(−1.187–0.086) 0.087
+RBS-Rtotal −0.600* <0.001* −0.090(−0.486–0.307) 0.644
+ASC-ASD-P,AnxietyScaleforChildrenwithAutismSpectrumDisorder−ParentVersion;B,standardizedcoefficients;CARS2,Childhood
+AutismRatingScale,secondedition;CI,confidenceinterval;RBS-R,RepetitiveBehaviorScale-Revised;SSP,shortsensoryprofile.#All
+variableswithP<0.05wereincludedinthemultivariate.*StatisticallysignificantatP≤0.05.
+Table5 UnivariateandmultivariateanalysisfortheparametersaffectingtotalRBS-Rscore(n=60)
+RBS-Rtotal Univariate Multivariate#
+Age 0.468* <0.001* 2.482(0.568–4.396) 0.012*
+CARS-2 0.263* 0.043* 0.538(−0.021–1.097) 0.059
+SSPscore −0.600* <0.001* −0.102(−0.601−0.396) 0.682
+ASC-ASD-Pscore 0.644* <0.001* 0.970(0.494–1.446) <0.001*
+18 EgyptianJournalofPsychiatry,Vol.43No.1,January-April2022
+Table6 UnivariateandmultivariateanalysisfortheparametersaffectingASC-ASD-Pscore(n=60)
+ASC-ASD-Pscore Univariate Multivariate#
+Age 0.322* 0.012* 0.083(−1.009–1.174) 0.880
+SSPscore −0.555* <0.001* −0.002(−0.290–0.286) 0.988
+RBStotal 0.644* <0.001* 0.273(0.133–0.413) <0.001*
+ASC-ASD-P,AnxietyScaleforChildrenwithAutismSpectrumDisorder−ParentVersion;B,standardizedcoefficients;CI,confidence
+interval;RBS,RepetitiveBehaviorScale;SSP,shortsensoryprofile.#AllvariableswithP<0.05wereincludedinthemultivariate.
+*StatisticallysignificantatP≤0.05.
+study results came in concordance with previous ones, Sensory profiledistribution
+where the sensory profile showed a significantly lower In the current study, the SSP showed that Underscore in the severe group (P=0.032). responsiveness/Seeks sensation was the domain with
+This is clarified in the effect of sensory processing on difference (65%) followed by Auditory filtering
+core autism symptoms. In a matter of fact, in domain (46.7%), and then Low energy (40%),
+confirmation of the importance of the role played by Taste/smell sensitivity (33.3%), and Tactile
+the sensory aspects even in the diagnosis, the fifth sensitivity (31.7%), whereas Visual/Auditory
+edition of the DSM, among the criteria for ASD, sensitivity was the domain with least cases showing
+includes atypical sensory behaviors, thus introducing definite difference (11.7%).
+the “hyper- or hypo-reactivity to sensory input or
+unusual interest in sensory aspects of environment” It agrees with the sensory processing sections of the
+(American Psychiatric Association APA, 2013). This SSP done by Tomchek and Dunn (2007)
+role of sensory processing has been investigated in demonstrating that the highest reported definite
+scarce yet elaborative studies on the neurobiological differences in the ASD group included Underbases of sensory processing in ASD using functional responsiveness/Seeks sensation (86.1%), Auditory
+MRI and electrophysiological and behavioral data filtering (77.6%), Tactile sensitivity (60.9%), and
+(Gomot et al., 2002). It was also explained by Dunn Taste/smell sensitivity (54.1%).
+(1997) in his proposed sensory processing model that
+was similar to another proposal by ICDL workgroups ThesefindingsareincontrasttotheErmerandDunn
+in 2005 (Greenspan and Wieder, 2008). (1998) study where a low incidence of behaviors was
+reported within the sensory seeking. The difference
+Results of SSP from the current study showed that between our results and this study could be attributed
+those with “Definite difference” in sensory processing to different age groups as the patterns of the sensory
+represented 63.3% of the cases, 23.3% were having a abnormalitiesinchildrenwithautismarepervasiveand
+“Probable difference,” and 13.3% had a “Typical multimodal and may change across age (Rogers and
+performance.” Notably, when probable and definite Ozonoff, 2006).
+difference classifications were summed as an
+indicator of some degree of sensory processing Similar to our study, a study, examining the different
+differences, 86.6% of the sample of children with typesofsensory-processingissueswiththeSSP,found
+ASD was rated as having some degree of difference that children with ASD consistently showed more
+in sensory processing based on the SSP total score. sensory atypicality compared with typically developed
+(TD) group across all modalities. However, the
+These results coincided with many previous research strongest group differences were noted in the
+works that reported sensory processing abnormalities Under-responsiveness/Seeks sensation and Auditoryin 42%–88% of children with autism disorder. In a filtering sections (Kojovic et al., 2019). Watling et al.
+study with similar results, overall SSP results showed (2001)reportedaffectionofallsensorymodalitieswith
+that most participants in this sample (82%) exhibited specificaffectionofthetactileandtaste/smellsensitivity,
+some degree of sensory processing difficulty (Baker theauditory filtering, and the sensoryseeking.
+etal.,2007).Itisassumedthatatypicalsensoryfeatures
+arethoughttoresultfromaberrantsensoryprocessing, In addition, other previous studies reported that
+andmaybeevidentacrossallsensoryspectrum(Brock more than 98% of the ASD sample had significant
+et al., 2012). differences in the Under-responsiveness/Seeks
+Shortsensoryprofileinautism AbouElWafaetal. 19
+Sensation section (Kern et al., 2006). Analysis of Furthermore, a significant, positive association was
+section items indicated that the sample appeared to found between the total repetitive behaviors scores
+seeksensoryinputfrommultiplesensorysystems(e.g., and overall sensory problems, and this relationship
+auditory, vestibular, tactile, proprioception). The remained significant after controlling for IQ. This
+sensory processing findings noted in this study was in studies by Boyd et al. (2009), Gabriels et al.
+reflect a pattern of dysfunctional sensory modulation; (2013), and Chen et al. (2008).
+thatis,childrenwithASDdemonstratedifficultywith
+filteringandchangingtosensorystimulitodevelopan It was hypothesized in literature that sensory
+adaptive response. Sensory modulation has been problems are related to the stereotypic or repetitive
+defined as the capacity to regulate and organize the behaviors displayed by children with ASD, and
+degree, intensity, and nature of responses to sensory that the stereotypic behaviors reflect the child’s
+input in a graded and adaptive manner. This supports attempt tolowerarousal (self-calm)orincrease arousal
+findingsofpreviousresearchinthisdomain(Tomchek (sensory-seeking)(Henshall,2008;PosarandVisconti,
+and Dunn, 2007). 2018).
+In view of these evidence, the specificity of sensory In other words, it was proposed that repetitive
+problems in the population with autism usually does behaviors might function as a soothing or
+nottakeintoconsiderationthefactthatseveralstudies stimulating mechanism for children with sensory
+havefoundthatindividualswithautismtendedtoshow dysfunction and this explains their relation with the
+amixedtypeofsensoryresponsiveness;inotherwords, severityofthesensoryabnormality(Jussilaetal.,2020).
+an individual would show atypical scores across all
+sensory profile quadrants, that is, sensory hyper-, As for the relation between repetitive behaviors and
+hypo-sensitivity, seeking, and avoidance (Baranek severityofthedisorder,RBS-Rscorewassignificantly
+et al., 2006). It was hypothesized in previous related to CARS-2 score in our study. It coincides
+research that, like repetitive behaviors, it is the with many other studies investigating repetitive
+frequency of sensory impairment rather than the behaviors in children with ASD. This may reflect
+systematic form that distinguishes individuals with sound psychometric characteristics of both scales
+autism from both typically developed individuals and where their results about frequency and severity of a
+́
+other clinical groups (Uljarevic, 2013). core feature of ASD correlated (Lam and Aman,
+2007).
+Sensory processingandrepetitivebehaviors
+Inthepresentstudy,totalSSPandRBS-Rscoreshad Repetitive behaviorandanxiety
+a significant negative correlation, where repetitive In previous studies, RRBs have been related to the
+and restricted behaviors are more severe in those presence of anxiety in individuals with ASD (Scahill
+with severe sensory dysfunction. These results are et al., 2015).
+consistent with previous research describing the cooccurrenceofrepetitivebehaviorsandsensoryresponse In a previous study, 58% of children with severe
+abnormalitiesintheASDpopulation(Uljarevic,2013). restricted/repetitive behavior at enrollment had
+elevated anxiety symptoms by age 11, compared with
+Di Renzo et al. (2017) studied the relation between 41% of those with moderate, and 20% of those
+sensory characteristics and repetitive behaviors using with mild restricted/repetitive behavior, respectively.
+the same scales used in our studies on a sample of 50 Moderate and severe restricted/repetitive behavior
+preschoolers and their results were similar to ours. were both associated with increased odds of elevated
+anxiety(moderateaOR:2.5[1.2−5.3];severeaOR:3.2
+Several other studies have addressed the relationship [1.4−7.5]). They proposed that restricted/repetitive
+betweensensoryproblemsandrepetitivebehaviors.For behavior severity at the time of ASD diagnosis
+example, Boyd et al. (2009) used RBS-R and Sensory indicates risk for future anxiety symptoms (Uljarevic ́ ,
+Questionnaire to examine repetitive behaviors and 2013).
+sensory processing in 61 children with high
+functioning autism (HFA) aged 6–17 years with 64 In cross-sectional samples, scores on anxiety measures
+typically developing children. Not surprisingly, and scores on repetitive behavior measures show
+children with HFA had more repetitive behaviors low-to-moderate correlations (i.e., r=0.15–0.45). In
+and sensory problems than individuals in the TD other studies, this association appeared stronger
+group (Uljarevic ́ , 2013). (Scahill et al., 2015).
+20 EgyptianJournalofPsychiatry,Vol.43No.1,January-April2022
+In our study, results showed a strong positive supporting the notion of the varied manifestations of
+correlation between anxiety and repetitive behavior anxiety in ASD.
+(r=0.644 and P value<0.001).
+Lecavalier et al. (2014) systematically reviewed 10
+Thiscouldbeexplainedbythehypothesisproposedin anxiety measures for use in clinical trials in ASD
+literaturethatRRBsarethoughttobecopingstrategies and concluded that using measures developed for use
+that allow autistic participants to avoid or reduce the with typically developing children “may be less than
+highlevelofanxietyresultingfrombeingoverwhelmed satisfactory”withchildrenwithASD.Thiswasathird
+by the surrounding environment (van Steensel et al., explanationtothecontradictoryandverywiderangeof
+2011). anxiety level in individuals with ASD reported in
+literature. What explains our results where only 30%
+AnxietyinASD anditsrelationwithsensory hadsignificantanxietysymptomsisthatweusedascale
+processing that was adapted to be used for children with ASD,
+In the present study, 30% of the cases had significant makingthemeasurementmorespecific.Yetitwasnot
+anxiety symptoms based on ASC-ASD-P scores. that satisfactory with younger nonverbal children
+Anxiety is a common co-occurring symptom in (Rodgers et al., 2016).
+ASD. Studies report that between 22% and 84% of
+children are reported by parents to experience As for the relation with sensory abnormality in our
+impairing anxiety (White et al., 2009). study, the ASC-ASD-P score was significantly
+correlated with the SSP score (P<0.001). This was in
+In a meta-analysis, the prevalence of anxiety disorders agreementwithmanystudiesthatreportedthatanxiety
+(conceptualized as persistently elevated anxiety inASDappearstobeassociatedwithsensoryprocessing
+symptoms leading to significant distress or abnormalities(Greenand Ben-Sasson,2010).
+impairment) was estimated at 40% in ASD by
+middle childhood (van Steensel et al., 2011). To sum up, the causes of anxiety in ASD could be
+explained by having problems in understanding of
+The extent to which anxiety disorder estimates in emotional states and intentions of others, together
+children with ASD are biased by the inconsistent with over-reaction and inability to block-out
+differentiation of anxiety and ASD symptoms is insignificant environmental sensory stimuli, so that
+unclear (Ginsburg et al., 2011). individuals with autism might experience their world
+as highly unpredictable, making even the most simple
+This wide range could be explained by more than one situations and events uncertain and difficult (Magiati
+factor. First, the fact that participants with ASD et al., 2017).
+have difficulties in communicating their emotional
+states; however, several studies have shown a high
+prevalence of anxiety in those participants (Szatmari Conclusion
+et al., 2006). We concluded from our study that sensory processing
+is common among children with ASD and is more
+Second,asevidenced throughthestudyofKernsetal. evident in older ones. Furthermore, it is significantly
+(2014) who examined anxiety presentations in young relatedtotheseverityofASD,repetitivebehaviors,and
+people with ASD and concluded that there was anxietysymptoms.Theuseofsensoryprofileasatrait
+evidence for varied manifestations of anxiety in marker for autism is recommended as well as using
+ASD. In their sample, 17% of children presented these scales for individualization of the characteristics
+with “traditional” anxiety, 15% presented with of sensory profile and the behavioral response and
+anxiety altered in its presentation by its interaction anxiety symptoms in basic assessment and follow-up.
+with ASD-related characteristics, and 31% presented Finally, we promote changes in therapeutic
+with a combined profile (Kerns et al., 2014). intervention through the possibility of choosing and
+designing the most appropriate intervention based on
+White et al. (2015) examined the metric and latent the individualized profile of the child.
+factor equivalence of the Multidimensional Anxiety
+Scale for Children across three groups: young people Aknoweldgements
+withananxietydisorder,youngpeoplewithASD,and The authors would like to express gratitude to the
+a healthy control group, and concluded that the factor whole staff of Alexandria University Clinic for being
+structure was different in the ASD group, further cooperative with the research team.
+Shortsensoryprofileinautism AbouElWafaetal. 21
+Ethicsapprovalandconsenttoparticipate
+Ben-Sasson A, Cermak S, Orsmond G, Tager-Flusberg H, Kadlec MB,
+A verbal consent (as this is more preferred by our Carter A (2008).Sensoryclusters of toddlerswithautism spectrum disorders: differences in affective symptoms. J Child Psychol Psychiatry
+community and this was approved by the ethical
+49:817–825.
+committee) to participate in the study was obtained
+BoydBA,McBeeM,HoltzclawT,BaranekGT,BodfishJW(2009).Relationfrom parents of all children as well as approval of the shipsamongrepetitivebehaviors,sensoryfeatures,andexecutivefunctions
+inhighfunctioningautism.ResAutismSpectrDis3:959–966.doi:10.1016/j.
+current research from ethical committee of lexandria
+rasd.2009.05.003
+University (reference number is not applicable). BrockM,FreulerA,BaranekG,WatsonL,PoeM,SabatinoDiCriscioA(2012).
+Temperamentandsensoryfeaturesofchildrenwithautism.JAutismDev
+Disord42:2271–2284.
+Consentfor publications
+BurnsCO,DixonDR,NovackM,GranpeeshehD(2017).Asystematicreview
+All authors are accepting publications. ofassessmentsforsensoryprocessingabnormalitiesinautismspectrum
+disorder.RevJAutismDevDisord4:209–224.
+ChenYH,RodgersJ,McConachieH(2008).RestrictedandrepetitivebehavAvailability ofdataandmaterials
+iours,sensoryprocessingandcognitivestyleinchildrenwithautismspecAll data were accessible by the internet as shown in trumdisorders.JAutismDevDisord39:635–642.
+details of references section. DiRenzoM,BianchidiCastelbiancoF,VanadiaE,PetrilloM,RacinaroL,Rea
+M(2017).Sensoryprocessingandrepetitivebehaviorsinclinicalassessmentofpreschoolchildrenwithautismspectrumdisorder.JChildAdolesc
+Funding Behav5:342.
+This study was not funded by any organizations nor DunnW(1997).Theimpactofsensoryprocessingabilitiesonthedailylivesof
+youngchildrenandtheirfamilies:Aconceptualmodel.InfantsYoungChild
+individuals. 9:23–35.
+ErmerJ,DunnW(1998).Thesensoryprofile:adiscriminantanalysisofchildren
+withandwithoutdisabilities.AmJOccupTher52:283–290.
+Authorscontributions
+GabrielsRL,AgnewJA,PanZ,HoltaKD,ReynoldsaA,LaudenslagerbML
+HA revised the work and she attributed to the (2013).BiolPsychol9:262–268.
+conception of this work and interpretation of data. GadadB,HewitsonL,YoungK,GermanD(2013).Neuropathologyandanimal
+models of autism: genetic and environmental factors. Autism Res Treat
+SG played an important role in the conception of this
+2013:731935.
+work and study design also in interpretation of data.
+Gaye Ambler P, Eidels A, Gregory C (2015). Anxiety and aggression in
+AZ played a major role in the acquisition of data and adolescentswithautismspectrumdisordersattendingmainstreamschools.
+ResAutismSpectrDisord18:97–109.
+drafted the work. All authors have read and approved
+GeschwindDH(2009).Advancesinautism.AnnuRevMed60:367–380.
+the manuscript. GinsburgG,KendallP,SakolskyD,ComptonS,PiacentiniJ,AlbanoA,etal.
+(2011). Remission after acute treatment in children and adolescents with
+anxietydisorders:findingsfromtheCAMS.JConsultClinPsychol79:806–813.
+Financialsupport andsponsorship
+GomotM,GiardMH,AdrienJL,BarthélémyC,BruneauN(2002).HypersenNil.
+sitivitytoacousticchangeinchildrenwithautism:electrophysiologicalevidenceofleftfrontalcortexdysfunctioning.Psychophysiology39:577–584.
+Conflictsofinterest GreenSA,Ben-SassonA(2010).Anxietydisordersandsensoryover-responsivityinchildrenwithautismspectrumdisorders:isthereacausalrelationThere are no conflicts of interest.
+ship?JAutismDevDisord40:1495–1504.
+GreenspanS,WiederS(2008).Diagnosticclassificationininfancyandearly
+Abbreviations: ASC-ASD-P, Anxiety scale for childhood.In:TasmanA,KayJ,LiebermanJeditors.Psychiatry.3rded.
+USA:WileyOnlineLibrary.679–688.
+children with autism spectrum disorder – parent
+Henshall C (2008). Unusual sensory experiences in people on the autism
+version; ASD, Autism Spectrum Disorder; CARS2, spectrum.PhDThesis.UniversityofWarwickpublicationservice.
+ChildhoodAutismRatingScale,secondedition;RBS- ICDL(2005).Diagnosticmanualforinfancyandearlychildhood.Bethesda:
+ICDL.
+R,RepetitiveBehaviorScale-Revised;RRB,Repetitive
+Jussila K, Mattila ML, Moilanen I, Ebeling H, Joskitt L, Kielinen M (2020).
+and restricted behaviors; SSP, Short Sensory Profile; Sensory abnormality and quantitative autism traits in children with and
+withoutautismspectrumdisorderinanepidemiologicalpopulation.JAutism
+TD, Typically Developing.
+DevDisord50:180–188.
+KernJ,TrivediM,GarverC,GrannemannB,AndrewsA,SavlaJ,etal.(2006).The
+patternofsensoryprocessingabnormalitiesinautism.Autism10:480–494.
+References KernsC,KendallP,BerryL,SoudersM,FranklinM,SchultzR,etal.(2014).
+AdvancedCenterforInterventionandServicesResearch(ACISR)(2016).K- TraditionalandatypicalpresentationsofanxietyinyouthwithautismspecSADS-PLDSM-5.ChildandAdolescentResearchandEducation(CARE) trumdisorder.JAutismDevDisord44:2851–2861.
+Program,YaleUniversity. KojovicN,BenHadidL,FranchiniM,SchaerM(2019).Sensoryprocessing
+Akoury-DiraniL,AlameddineM,SalamounM(2013).ValidationoftheLeb- issuesandtheirassociationwithsocialdifficultiesinchildrenwithautism
+anese Childhood Autism Rating Scale-Second Edition-Standard Version. spectrumdisorders.JClinMed8:E1508.
+ResAutismSpectrDisord7:1097–1103.
+LamKS,AmanMG(2007).Therepetitivebehaviorscale-revised:independent
+American Psychiatric Association (APA) (2013). Diagnostic and statistical validationinindividualswithautismspectrumdisorders.JAutismDevDisord
+manualofmentaldisorders(DSM).5thed.Washington:APA. 37:855–866.
+BakerA,LaneA,AngleyM,YoungR(2007).Therelationshipbetweensensory LecavalierL,WoodJ,HalladayA,JonesN,AmanM,CookE,etal.(2014).
+processingpatternsandbehaviouralresponsivenessinautisticdisorder:a Measuringanxietyasatreatmentendpointinyouthwithautismspectrum
+pilotstudy.JAutismDevDisord38:867–875. disorder.JAutismDevDisord44:1128–1143.
+Baranek GT, David FJ, Poe MD, Stone WL, Watson LR (2006). Sensory MagiatiI,LerhJW,HollocksMJ,UljarevicM,RodgersJ,McConachieH,etal.
+ExperiencesQuestionnaire:Discriminatingsensoryfeaturesinyoungchil- (2017). The measurement properties of the Spence Children’s Anxiety
+drenwithautism,developmentaldelays,andtypicaldevelopment.JChild Scale–ParentVersioninalargeinternationalpooledsampleofyoungpeople
+PsycholPsychiatryAlliedDiscip47:591–601. withautismspectrumdisorder.AutismRes10:1629–1652.
+22 EgyptianJournalofPsychiatry,Vol.43No.1,January-April2022
+MasiA,DeMayoMM,GlozierN,GuastellaAJ(2017).Anoverviewofautism TomchekSD,DunnW(2007).Sensoryprocessinginchildrenwithandwithout
+spectrum disorder, heterogeneity and treatment options. Neurosci Bull autism:acomparativestudyusingtheshortsensoryprofile.AmJOccupTher
+NeurosciBull33:183–193. 61:190–200.
+MatuschekT,JaegerS,StadelmannS,DöllingK,GrunewaldM,WeisS,etal. UljarevicM(2013).Instrumentsformeasuringrepetitivebehaviours.JChemInf
+(2016).ImplementingtheK-SADS-PLasastandarddiagnostictool:effects Model53:1689–1699.
+onclinicaldiagnoses.PsychiatryRes236:119–124. UljarevićM(2013).Repetitivebehaviours,anxietyandsensoryproblemsin
+McIntoshDN,MillerLJ,ShyuV,DunnV(1999).Overviewoftheshortsensory childrenwithautismandcorrelatesofanxietyintheirparents.PhDThesis.
+profile (SSP). In: Dunn W editor. The sensory profile. San Antonio, TX: CardiffUniversity:Cardiff,Wales.
+PsychologicalCorporation.59–74.
+vanSteenselFJA,BögelsSM,PerrinS(2011).Anxietydisordersinchildren
+Posar A, Visconti P (2018). Sensory abnormalities in children with autism andadolescentswithautisticspectrumdisorders:ameta-analysis.ClinChild
+spectrumdisorder.JPediatr(RioJ)94:342–350. FamPsycholRev14:302–317
+RodgersJ,WighamS,McConachieH,FreestonM,HoneyE,ParrJR(2016). WatlingR,DeitzJ,WhiteO(2001).Comparisonofsensoryprofilescoresof
+DevelopmentoftheAnxietyScaleforChildrenwithAutismSpectrumDisor- youngchildrenwithandwithoutautismspectrumdisorders.AmJOccupTher
+der(ASC-ASD).AutismRes9:1205–1215. 55:416–423.
+Rogers S, Ozonoff S (2006). Annotation: what do we know about sensory WatsonL,PattenE,BaranekG,PoeM,BoydB,FreulerA,etal.(2011).
+dysfunctioninautism?Acriticalreviewoftheempiricalevidence.JChild Differential associations between sensory response patterns and
+PsycholPsychiatry46:1255–1268. language, social, and communication measures in children with autism
+ScahillL,AmanMG,LecavalierL,HalladayAK,BishopSL,BodfishJW,etal. or other developmental disabilities. J Speech Lang Hear Res 54:1562–
+(2015).Measuringrepetitivebehaviorsasatreatmentendpointinyouthwith 1576.
+autismspectrumdisorder.Autism19:38–52.
+White S, Oswald D, Ollendick T, Scahill L (2009). Anxiety in children
+SilverWG,RapinI(2012).Neurobiologicalbasisofautism.PediatrClinNorth andadolescentswithautismspectrumdisorders.ClinPsycholRev29:216–
+Am59:45–61. 229.
+SzatmariP,GeorgiadesS,BrysonS,ZwaigenbaumL,RobertsW,MahoneyW,et WhiteS,LernerM,McLeodB,WoodJ,GinsburgG,KernsC,etal.(2015).
+al.(2006).Investigatingthestructureoftherestricted,repetitivebehavioursand Anxietyinyouthwithandwithoutautismspectrumdisorder:examinationof
+interestsdomainofautism.JChildPsycholPsychiatryAlliedDiscip47:582–590. factorialequivalence.BehavTher46:40–53.

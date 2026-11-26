@@ -1,0 +1,511 @@
+Journal of
+Clinical Medicine
+Article
+Sensory Profiles in School-Aged Children with Autism
+Spectrum Disorder: A Descriptive Study Using the Sensory
+Processing Measure-2 (SPM-2)
+AntonioNarzisi1,*,† ,MaddalenaFabbri-Destro2,†,GiuliaCrifaci2,StefanoScatigna1,FedericaMaugeri3,
+StefanoBerloffa1,PamelaFantozzi1 ,AdrianaPrato3,RosyMuccio1,ElenaValente1,ValentinaViglione1,
+EdoardoPecchini1,SusannaPelagatti4 ,RenataRizzo3,5,AnnaritaMilone1,RitaBarone3 andGabrieleMasi1
+1 DepartmentofChildPsychiatryandPsychopharmacology,IRCCSStellaMarisFoundation,56128Pisa,Italy;
+stefano.scatigna@studenti.unipi.it(S.S.);stefano.berloffa@fsm.unipi.it(S.B.);
+pamela.fantozzi@fsm.unipi.it(P.F.);rosymuccio@yahoo.com(R.M.);elena.valente@fsm.unipi.it(E.V.);
+valentina.viglione@fsm.unipi.it(V.V.);edoardo.pecchini@gmail.com(E.P.);
+annarita.milone@fsm.unipi.it(A.M.);gabriele.masi@fsm.unipi.it(G.M.)
+2 InstituteofNeuroscience,NationalResearchCouncil(CNR),43125Parma,Italy;
+maddalena.fabbridestro@in.cnr.it(M.F.-D.);crifaci.giulia@in.cnr.it(G.C.)
+3 ChildNeurologyandPsychiatrySection,DepartmentofClinicalandExperimentalMedicine,Universityof
+Catania,95124Catania,Italy;fmaugeri@unict.it(F.M.);aprato@unict.it(A.P.);rrizzo@unict.it(R.R.);
+rbarone@unict.it(R.B.)
+4 DepartmentofComputerScience,UniversityofPisa,LargoPontecorvo3,56127Pisa,Italy;
+susanna@di.unipi.it
+5 ResearchUnitofRareDiseasesandNeurodevelopmentalDisorders,OasiResearchInstitute-IRCCS,
+(cid:1)(cid:2)(cid:3)(cid:1)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:1) 94018Troina,Italy
+(cid:1)(cid:2)(cid:3)(cid:4)(cid:5)(cid:6)(cid:7) * Correspondence:antonio.narzisi@fsm.unipi.it
+† Theseauthorscontributedequallytothiswork.
+Citation:Narzisi,A.;Fabbri-Destro,
+M.;Crifaci,G.;Scatigna,S.;Maugeri,
+Abstract: Background: SensoryreactivityisconsideredoneofthediagnosticcriteriaforAutism
+F.;Berloffa,S.;Fantozzi,P.;Prato,A.;
+SpectrumDisorders(ASD)andhasbeenassociatedwithpoorerfunctionaloutcomes,behavioral
+Muccio,R.;Valente,E.;etal.Sensory
+ProfilesinSchool-AgedChildren difficulties,andautismseverityacrossthelifespan.Thecharacterizationofthesensoryprocessingin
+withAutismSpectrumDisorder:A ASDhasthusbecomecrucialtoidentifythesensoryandmotorfeaturesinfluencingthedevelopment
+DescriptiveStudyUsingtheSensory ofpersonalautonomy.Objectives:Thepresentstudyhastwoaims:(1)tocomparethesensoryproProcessingMeasure-2(SPM-2).J. cessingbetweenschool-agedchildrenwithASDandtypicallydevelopingpeers(TD);(2)toevaluate
+Clin.Med.2022,11,1668. https:// whether,withintheASDsample,thecognitivelevelandreportedsensorysymptomsexplainthe
+doi.org/10.3390/jcm11061668
+scoresexhibitedattheSensoryProcessingMeasure(SPM-2).Methods:TheSPM-2testwasadminisAcademicEditor:NuriB.Farber teredtotheparentsof105childrenwithASDand70TD.TheASDgroupwasfurthersubdividedinto
+twogroups,namelyhighandlowfunctioningbasedontheircognitivelevel(HighFunctioning(HF),
+Received:31January2022
+IQ>80;LowFunctioning(LF),IQ<80).Results:ASDchildrenexhibitedhigherscoresthroughout
+Accepted:15March2022
+theSPM-2totalscoreanditsmultiplesubscales. WithinASD,whileHFandLFchildrendidnot
+Published:17March2022
+differintermsoftheSPM-2totalscore,asignificantdifferencewasfoundforthehearing,social
+Publisher’sNote:MDPIstaysneutral participation,andbalanceandmotionsubscales.Conclusions:Asidefromclassicalknowledgethat
+withregardtojurisdictionalclaimsin
+theASDpopulationsuffersfromsensoryprocessingdisorders,werevealedthatdifferentsensorypatpublishedmapsandinstitutionalaffilternsareassociatedwithhighorlowcognitivefunctioning.Beyonditsneurobiologicalinterest,such
+iations.
+knowledgemaybeoffundamentalimportanceforindividualizingpsychoeducationalinterventions
+inpreschool-andschool-agedchildrenandlaterdevelopmentalstages.
+Keywords:AutismSpectrumDisorders;sensoryprofile;children;SensoryProcessingMeasure
+Copyright: © 2022 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditionsoftheCreativeCommons 1. Introduction
+Attribution(CCBY)license(https:// ThepresenceofunusualsensoryfeaturesinchildrenwithAutismSpectrumDisorders
+creativecommons.org/licenses/by/ (ASD)hasbeenconsistentlyreportedalreadysinceKanner’searlydescriptions[1], but
+4.0/).
+J.Clin.Med.2022,11,1668.https://doi.org/10.3390/jcm11061668 https://www.mdpi.com/journal/jcm
+J.Clin.Med.2022,11,1668 2of10
+historicallytheywerethoughttorepresentsecondaryconsequencesofdifferencesinsocial–
+cognitiveprocessing[2].Inthelasttwodecades,severalstudieshaveindicatedthatatypical
+sensoryexperienceoccursinasmanyas90%ofautisticindividuals[3–5],withaprevalence
+in the typically developing population estimated between 5% and 16% [6,7]. Sensory
+reactivity is nowadays considered one of the diagnostic criteria for ASD and has been
+associatedwithpoorerfunctionaloutcomes,behavioraldifficulties,andautismseverity
+acrossthelifespan. ThecharacterizationofsensoryprocessinginchildrenwithASDhas
+thusbecomecrucialtoidentifythesensoryandmotorfeaturesinfluencingthedevelopment
+ofpersonalautonomy.
+AccordingtoMillerandcolleagues[8],atypicalresponsestosensoryinputscanbe
+classifiedintothreemajorpatterns,namelysensoryover-responsivity(SOR),sensoryunderresponsivity(SUR),andsensationseeking. ConcerningASDchildren,clinicalstudies[9,10],
+autobiographicalnarratives[11–13], andparents’reports[14,15]convergeinindicating
+difficultiesinregulatingandorganizingthetypeandintensityofbehavioralreactivityto
+sensoryinputsfromtheenvironment. ChildrenwithASDoftenshowtheco-existenceof
+morethanonesensorypattern[16,17],withthehighestprevalenceofSUR,followedby
+SOR and sensation seeking [7]. These notions led in 2013 to the inclusion of both SOR
+andSURamongtheDSM-5diagnosticcriteriaforASD(AmericanPsychiatricAssociation
+2013)[18],whilesensationseekingwasalreadyincludedinDSM-IVwithintherubricof
+unusualsensoryinterests[19].
+ThemanifestationsofsensoryabnormalitiesinindividualswithASDmayinvolvedifferentsensorymodalities.Atypicalityinauditoryprocessingconstitutesthemostfrequently
+reportedsensorydifficultyinbothhyper-sensitivity[4,20,21]andhypo-responsivenessto
+auditorystimuli[22–25]. Ofnote,thelatter(e.g.,decreasedresponsetoname)isdescribed
+asanearlyindexofdiscriminationbetweentypicallydevelopingchildrenandchildren
+withASD.Consideringthevisualinputprocessing,avoidingeyecontactandinappropriate
+useofreferentialgazehavebeenwidelydescribedasearlyfeaturesofsocialdeficitinASD
+andassociatedwithaninternalmechanismofself-regulationthatwouldcompensatefor
+difficultiesinmodulatingvisualinputs[14,23,26]. Finally,hyper-responsivenesstotactile
+inputshasalsobeendescribed[9,11,27]. Insomeautobiographicalaccounts,beingtouched
+is associated with an intense sensation that can be overwhelming and disorienting [9].
+Grandin[11],forexample,statedthatcertainclothingfabricscouldmakeherextremely
+anxious,distracted,andrestless. ASDchildrenwithtactilehypersensitivitymanifestrigid
+behaviors, repetitiveverbalizations, andvisualstereotypes[27]. Giventhewidespread
+impactondailylifeactivities,varioussensory-basedinterventionshavebeendevelopedto
+restrainthedifficulties[28],provingeffectiveinreducingsympatheticresponses.
+Sincethispicture,sometheoreticalaccountssuggestedthattheatypicalattentional
+control classically associated with ASD could be the byproduct of a malfunction in the
+processingofsensoryinputs[29,30]. Inthissamevein,otherauthors[15,31–33]proposed
+thatearlyissuesinsensoryprocessing,detectablebyreportsorparents’interviews,could
+contributetorefiningandpossiblyanticipatingthediagnosis.
+Apointofintereststillunder-investigatedistherelationshipbetweensensoryalterationsandcognitivelevelindevelopmentalage,especiallyinchildrenwithASD.Aviable
+waytotacklethisissueistomatchgroupsaccordingtotheirmentalage,whichcorrelates
+with the individual cognitive performance. For instance, Baranek and coworkers [34]
+foundthatcognitiveabilitiescorrelatewiththeseverityofsensoryalterations,evenifother
+studies[35]failedtoreplicatethesameresults.Overall,thepaucityofstudiesmatchingparticipantsaccordingtotheircognitivelevels,thedifferentmethodsusedforthismatching,
+andinconsistentresultsadvocateformoreresearchusingsuchadesign.
+Startingfromthesepremises,thepresentstudyaimstodescribethesensoryprocessing
+patternsinschool-agedchildrenwithASD.TheSensoryProcessingMeasure(SPM-2)test
+wasadministeredtotheparentsof105childrenwithASDand70typicallydevelopingpeers.
+TheSPM-2isanorm-referencedmeasureoffunctioncoveringmultiplesensorymodalities,
+including the visual, auditory, tactile, proprioceptive (body awareness), and vestibular
+J.Clin.Med.2022,11,1668 3of10
+(balanceandmotion)sensorysystems,aswellaspraxisandsocialparticipation. Wefirst
+comparedthescoresofthetwogroupstoverifytheprevalenceofsensoryabnormalities
+inchildrenwithASD.Subsequently,weinvestigatedtheroleofcognitivelevel(high-and
+low-functioning)andexplicitlyreportedsensorysymptomsinexplainingthescoresatthe
+SPM-2. Isolatingthespecificsensoryfeaturescorrelatedwiththecognitivelevelwould
+ultimatelybringinsightsintothecausesandconsequencesofsensoryalterationsinASD,
+potentiallyenrichingthediagnosticandtherapeuticprocedureswithamorecomprehensive
+viewoftheneurobiologyofautism.
+2. MaterialsandMethods
+2.1. Participants
+Onehundredandseventy-fivechildrenwereincludedinthestudy. Thesamplewas
+composedof105children(17f,88m)thathadreceivedadiagnosisofAutismSpectrum
+Disorders(ASD)(meanage=9.3years;SD=2.0),and70(33f,37m)typicallydeveloping
+children (TD) (mean age = 8.8 years; SD = 2.0). Participants with ASD were recruited
+attheDepartmentofChildPsychiatryandPsychopharmacologyofIRCCSStellaMaris
+andtheDepartmentofClinicalandExperimentalMedicineoftheUniversityofCatania
+duringtheperiodJanuary2021–July2021. TDchildrenwererecruitedinprimaryschools
+inTarantoaschildrenmatchingtheASDgroupintermsofage. Parentswereadministered
+abriefquestionnairerelativetotheiroverallhealthconditionandclinicalhistory. Children
+withahistoryofneurologicalorpsychiatricdisorderswerenotenrolled,aswellasthose
+whoseteachersexpressedconcernsabouttheirdevelopment. Clinicalanddemographic
+informationaboutthetwogroupsissummarizedinTable1.
+Table1.Clinicalanddemographicfeaturesofparticipants.
+N Age Gender ADOS-2 IQ
+TD 70 8.8±2.0 33f;37m
+ASD 105 9.3±2.0 17f;88m 5.8±1.7 88.4±25.5
+HF 66 9.4±2.1 7f;59m 5.4±1.5 105.1±14.7
+LF 39 8.9±1.7 10f;29m 6.6±1.9 60.4±10.4
+For the ASD population, inclusion criteria were: (a) diagnosis of autism spectrum
+disorderaccordingtoDSM-5criteria[18]andconfirmedusingalgorithmcutoffsonthe
+ADOS-2 [36]; (b) age 6–12 years; (c) lack of comorbidities according to their medical
+records. Exclusioncriteriaconsistedof(a)presenceorhistoryofanyotheraxisImental
+disorder;or(b)historyoftraumaticbraininjuryoranyotherneurologicaldisorderintheir
+medicalrecord.
+AllsubjectswerenativeItalianspeakers. Informedwrittenconsentwasobtainedfrom
+theparentsofallparticipants. ThestudywasapprovedbythePediatricEthicsCommittee
+oftheTuscanyRegion(Approvalnumber: ACCESS144/21)andwasconductedaccording
+toboththeethicalstandardsoftheDeclarationofHelsinkiandtheItalianAssociationof
+Psychology(AIP).
+2.2. Procedures
+TheworkflowofthestudyproceduresisdepictedinFigure1.ChildrenwithASDwere
+evaluatedusingclinicaltests(ADOS-2andWISC-IV).TheADOS-2[36]isasemi-structured,
+standardized assessment of communication, social interaction, play, and restricted and
+repetitivebehaviors. Itprovidesahighlyaccuratepictureofcurrentsymptoms,unaffected
+bylanguage. TheWISC-IV[37]isascaleforassessingcognitiveability,whichmeasures
+verbal comprehension, perceptual reasoning, working memory, and processing speed.
+According to their WISC scores, children with ASD were subdivided into two groups,
+namelyhigh(HF,IQ>80)andlow(LF,IQ<80)functioning.
+J. Clin. Med. 2022, 11, x FOR PEER REVIEW 4 of 10
+symptoms, unaffected by language. The WISC-IV [37] is a scale for assessing cognitive
+ability, which measures verbal comprehension, perceptual reasoning, working memory,
+J.Clin.Med.2022,11,1668 4of10
+and processing speed. According to their WISC scores, children with ASD were subdivided into two groups, namely high (HF, IQ > 80) and low (LF, IQ < 80) functioning.
+Figure 1. Workflow of the study. Boxes refer to the procedures performed by experimenters. Solid
+Figure1.Workflowofthestudy.Boxesrefertotheproceduresperformedbyexperimenters.Solid
+arrows indicate the connection between boxes; the dashed arrows connect the box where an input
+arrowsindicatetheconnectionbetweenboxes;thedashedarrowsconnecttheboxwhereaninputis
+is generated with the box where that input is used.
+generatedwiththeboxwherethatinputisused.
+In addition, parents of all participants were interviewed using the Sensory Processing
+Inaddition,parentsofallparticipantswereinterviewedusingtheSensoryProcessing
+Measure (SPM-2) [38]. It requires just 15 to 20 min. The Home Form (adopted for this
+study) yields eight parallel standard scores: social participation, vision, hearing, touch,
+study)yieldseightparallelstandardscores: socialparticipation, vision, hearing, touch,
+body awareness (proprioception), balance and motion (vestibular function), planning and
+bodyawareness(proprioception),balanceandmotion(vestibularfunction),planningand
+iiddeeaass ((pprraaxxiiss)),, aanndd ttoottaall sseennssoorryys syysstteemmss.. RRaatteerrss ooff tthhee SSPPMM mmuusstt oobbsseerrvvee tthhee cchhiilldd iinn tthhee
+eennvviirroonnmmeennttb beeiinnggr raatteeddf foorr aatt lleeaasstt oonnee mmoonntthh,, bbuutt tthhee cchhiilldd ddooeess nnoott nneeeedd ttoo bbee pprreesseenntt..
+22..33.. DDaattaa AAnnaallyyssiiss
+TThhee ddaattaa aannaallyyssiiss ccoommpprriisseedd ttwwoo mmaaiinn ssttaaggeess.. WWee aapppplliieedd aann AANNCCOOVVAA ttoo ccoommppaarree
+tthhee SSPPMM ttoottaall ssccoorree aanndd ssuubb--ssccoorreess bbeettwweeeenn AASSDD aanndd TTDD ssaammpplleess iinn tthhee fifirrsstt oonnee.. TToo tthhiiss
+aaiimm,,w weec coonnssiiddeerreeddt thhees sccoorreesso offS SPPMMa asst thhee ddeeppeennddeennttv vaarriiaabbllee aanndd tthhee ddiiaaggnnoossiiss ((AASSDD oorr
+nnoott)) aass tthheec caateteggoorriiccaall ininddeeppeennddeenntt vvaarriiaabbllee.. TThhee ssuubbjjeeccttss’’ ggeennddeerr wwaass aallssoo iinncclluuddeedd aass aa
+ccaatteeggoorriiccaall ffaaccttoorr,,a annddt thheea aggeea assa ac coovvaarriiaattee.. IInn tthhiiss wwaayy,,w weet teesstteeddt thheem maaiinna annddi inntteerraaccttiinngg
+eeffffeeccttss ooff ddiiaaggnnoossiiss aafftteerr ccoonnttrroolllliinngg ffoorr tthhee ppoossssiibbllee eeffffeeccttss ooff aaggee aanndd ggeennddeer rvvaariraiabbleles.s .
+TThhees seeccoonndds sttaaggeea aiimmeedda att rreevveeaalliinnggw whheetthheerrt thheec cooggnniittiivveel leevveello off cchhiillddrreennw wiitthh AASSDD
+aaffffeeccttss tthhee SSPPMM ssccoorreess,, aafftteerr aaccccoouunnttiinngg ffoorr tthhee ffaacctt tthhaatt bbootthh ggrroouuppss iinncclluuddee aa mmiixxttuurree ooff
+cchhiillddrreenn pprreesseennttiinngg sseennssoorryy ssyymmppttoommss aanndd cchhiillddrreenn nnoott rreeppoorrttiinngg sseennssoorryy aabbnnoorrmmaalliittiieess..
+TTooa accccoouunntt ffoorr tthheessee ffaaccttoorrss, ,wwee apapplpielide dana nANACNOCVOAV Aconcosindseidrienrgin tghet hSePMSP tMotatlo stcaolrsec aonred
+asnudb-ssucobr-secso arse sdaepsednedpeenntd veanrtiavbalreisa,b alensd, athned ftuhnecftuionncitniogn (iHnFg a(HndF LanF)d aLnFd) saynmdpstyommpst (opmres(spernets eonrt noortn) oats) caastecagtoergicoarli cianldinepdeenpdenendte nvtarviaarbilaebsl.e Ws.eW aelsaols aodaddedde dthteh AeADDOOS-S2- 2scsocroerse sasa sa
+acovariate. Thisanalysisaimedtoevaluatethemainandinteractingeffectsoffunctioning
+covariate. This analysis aimed to evaluate the main and interacting effects of functioning
+andsymptomsvariablesonthescoresofSPMafteradjustingforthepossibleeffectsof
+and symptoms variables on the scores of SPM after adjusting for the possible effects of
+ADOS-2scores. Thesignificancethresholdwassetat5%, andinthecaseofsignificant
+ADOS-2 scores. The significance threshold was set at 5%, and in the case of significant
+effects,post-hocanalysiswasBonferroni-correctedtoaccountformultiplecomparisons.
+effects, post-hoc analysis was Bonferroni-corrected to account for multiple comparisons.
+3. Results
+The contrast between groups indicated that ASD children typically exhibit higher
+SPMscores,suggestingworsesensoryprocessing,praxis,andsocialparticipationindaily
+activities. Afteradjustingfortheageoftheparticipants,ASDchildrenpresentedlarger
+J. Clin. Med. 2022, 11, x FOR PEER REVIEW 5 of 10
+J.Clin.Med.2022,11,1668 5of10
+SPM scores, suggesting worse sensory processing, praxis, and social participation in daily
+activities. After adjusting for the age of the participants, ASD children presented larger
+and highly significant scores compared to TD for all the SPM subscales (F (1170) > 19, all
+andhighlysignificantscorescomparedtoTDforalltheSPMsubscales(F(1170)>19,all
+p < 0.001, see Figure 2). No significant effect of gender or age was found for any scores.
+p<0.001,seeFigure2). Nosignificanteffectofgenderoragewasfoundforanyscores.
+These results indThiceasteer tehsualtt sthine dsiecnatseotrhya pttrhoecesesnsisnogry isp raoltceersesidn gini sAaSltDer ecdhiilndAreSnD rcehlailtdivreen troe lTaDtiv etoTD
+peers. Such a dipffeeerresn. Sceu cdhoaesd inffoetr ednecpeednode sonno tthdee paegned oof nththee paagretiocfipthaenptsa rotric tihpea ngtesnodrethr ebgiaesn derbias
+intrinsic to any iAntSrDin/sTicDto coanmypAaSrDis/oTnDs. comparisons.
+Figure 2. SPM-2 subscale and total score for TD (grey) and ASD (blue) groups. Bars indicate the
+Figure2. SPM-2subscaleandtotalscoreforTD(grey)andASD(blue)groups. Barsindicatethe
+standard deviations; asterisks indicate the statistical significance.
+standarddeviations;asterisksindicatethestatisticalsignificance.
+Examining the SEPxaMm itnoitnagl sthcoerSeP wMitthotianl tshcoer AewSDith ginrotuhpe,A tShDe pgrroeusepn,cthee opf rseesnensoceryo fssyemnspo-rysymptoms significantly impacts the SPM (F (1100) = 177.6, p < 0.001), with children lacking
+toms significantly impacts the SPM (F (1100) = 177.6, p < 0.001), with children lacking sensensoryabnormalitiespresentinganSPMtotalscoreofapproximately22pointslower. On
+sory abnormalities presenting an SPM total score of approximately 22 points lower. On
+thecontrary,noeffectemergedforthefunctioningfactor,withHFandLFcharacterized
+the contrary, no effect emerged for the functioning factor, with HF and LF characterized
+byverysimilarscores(F(1100)=0.32,p=0.57). Nofunctioningxsymptomsinteraction
+by very similar scores (F (1100) = 0.32, p = 0.57). No functioning x symptoms interaction
+wasfound(F(1100)=0.47,p=0.49). Inaddition,nosignificanteffectoftheADOS-2scores
+was found (F (1100) = 0.47, p = 0.49). In addition, no significant effect of the ADOS-2 scores
+wasfound.
+was found. While this picture is true at the global level, one could wonder whether the same
+While this ppaicttteurrne aips ptlriuese tahtr othuge hgoluotbtahle lemvuellt,i polnees ucbosucladle wsoofnSdPeMr ,weahcehthreeflre tchtien gsaamspee pciafitc-domain.
+tern applies throFuorgthhoisurt etahseo nm,tuhletispalme esuanbaslcyasliessw oafs SaPpMpl,i eedatcoht hreefsleecvteinngS PaM spsuebcisfciacl edso(mseaeiTna. ble2).
+For this reason, the same analysis was applied to the seven SPM subscales (see Table 2).
+Table2.ContrastbetweenLFandHFattheSPM-2subscalesandtotalscore.*p<0.05.
+Table 2. Contrast between LF and HF at the SPM-2L sFubscales and tHotFal score. * pS <y m0.p0t5o . m s Functioning
+SocialParticipation 74.1±8.5 71.3±9.9 p=0.002* p=0.05*
+LF HF Symptoms Functioning
+Vision 63.6±13.3 67±14.7 p<0.001* p=0.75
+Social Participati
+H
+on
+ea r ing
+74.1 ± 8.5
+68.
+7
+1±.3
+1
+±
+2. 1
+9.9
+67.4
+p± =
+0
+3
+.
+6
+02 *
+p<0.0
+p
+0 1
+=
+*
+0.05 *
+p=0.02*
+Vision Touch 63.6 ± 13.3 60.617± ±1 21.42.7 66.p6 ±< 01.3001 * p<0.00p1 =* 0.75 p=0.10
+BodyAwareness 62±12.9 69.1±13.3 p<0.001* p=0.14
+Hearing 68.7 ± 12.1 67.4 ± 13.6 p < 0.001 * p = 0.02 *
+BalanceandMotion 63.3±12.2 69.6±11.6 p<0.001* p=0.01*
+Touch Planningand6I0d.e1a s± 12.2 766.26±.68 ±.4 13 73.7p± < 101..0801 * p=0.00p2 =* 0.10 p=0.16
+Body Awareness Tota6l2 ± 12.9 6679±.11 1±. 813.3 73p± <1 20..2001 * p<0.00p1 =* 0.14 p=0.66
+Balance and Motion 63.3 ± 12.2 69.6 ± 11.6 p < 0.001 * p = 0.01 *
+Planning and Ideas N otsurp7ri6s.i2n g±l y8,.4a llsubsc7a3l.e7s ±p r1e1s.e8n tedapsi =g n0i.fi0c0a2n *t maineffpe c=t 0o.f1s6y mptoms(all
+p < 0.002), confirming that children lacking sensory abnormalities have lower scores at
+Total 67 ± 11.8 73 ± 12.2 p < 0.001 * p = 0.66
+alltheSPMsubscales. Nofunctioningxsymptomsinteractionwasfoundatanyofthe
+subscales(allp>0.2),andthesameappliestothesystematiclackofsignificanteffectsof
+Not surprisingly, all subscales presented a significant main effect of symptoms (all p
+theADOS-2. Overall,theseresultssuggestthattheADOS-2scoresandthecognitivelevel
+< 0.002), confirmofinAgS Dthacht icldhrilednr,eonft elancckoinngsi dseernesdoarys saebvneorirtmy ianlditeiexse sh,advoen lootwinetre rsaccotrwesi tahtt halel sensory
+the SPM subscapleros.c eNssoi nfgunincdtieoxnedinbgy xS PsyMm. ptoms interaction was found at any of the subscales (all p > 0.2), anAdl etshses tsaabmlees taaptisptlicieasl ptoat ttehren seymsetregmedatriecl altaivcke tooft hseigmnaifiinceafnfet cetfoffefcutsn cotifo tnhineg .Social
+ADOS-2. Overaplla, rtthiceipseat rioensu(Flt(s1 1s0u0g)g=e3s.t8 3th,pat= t0h.0e5 A)aDndOhSe-a2r isncgor(Fes(1 a1n00d) t=h4e. 9c3o,gpn=i0ti.v02e) lsecvoerels opfr esented
+J.Clin.Med.2022,11,1668 6of10
+asignificantmaineffectoffunctioning,withthescoresofLFchildrenexceedingthoseof
+HFchildrenbyaroundfivepoints. Althoughthefunctioningeffectappearsmilderthanthe
+symptomseffect,itwassignificantforbothsubscales. Nomaineffectoffunctioningwas
+foundforthevision,touch,bodyawareness,andplanningandideassubscales. Finally,an
+unexpectedfindingemergedforthebalanceandmotionsubscale(F(1100)=6.76,p=0.01).
+Indeed,areversedpatterncharacterizedthemaineffectoffunctioning,withHFchildren
+presentinghigherscores.
+4. Discussion
+The present study described the sensory processing abnormalities in school-aged
+childrenwithASDcomparedwithtypicallydevelopingpeers.Inlinewiththevastavailable
+literature[2,19],childrenwithASDexhibitedastrongprevalenceofsensoryalterationsnot
+onlyintheSPM-2totalscoresbutalsointhemultiplesubscales,eachaddressingspecific
+sensory modalities. While these results were largely expected, at the same time, they
+indicatethatoursamplecanbeconsideredrepresentativeofchildrenwithASDingeneral.
+ThemajoraimofthestudywastodisentanglewithintheASDsamplewhetherthe
+cognitivelevelandthepresenceofsensorysymptomsexplainthescoresexhibitedatthe
+SPM-2. Tothisend,wenotedwhethereachchild’smedicalrecordincludedornotthepresenceofsensorydisturbancesandlabeledeachparticipantashighorlowfunctioning(HF
+orLF)accordingtotheirIQ.Notsurprisingly,alltheSPM-2scorespresentedasignificant
+maineffectrelatedtothepresenceofsensorysymptoms. Inotherwords,childrensuffering
+fromsensoryalterationshadworsescoresattheSPM-2. Evenifsuchafindingmayseem
+trivial,modelingthepresenceofsymptomswithinthefactorialdesignisextremelyrelevant
+asitallowsustoisolateitsrelatedvariancefromthosespecifictothecognitivefactorand
+theinteractionbetweenthem.
+Noneofthetestedscoresshowedasignificantfunctioningxsymptomsinteraction,
+suggestingalimitedinterplaybetweenthetwovariables.Moreheterogeneousisthepattern
+offindingsthatemergesfromthemaineffectofcognitivefunctioning. Indeed,whileHF
+andLFchildrendidnotdifferintheSPM-2totalscores,asignificantmaineffectwasfound
+fordifferentsubscales,namelyhearing,socialparticipation,andbalanceandmotion.
+Concerning the acoustic domain, children with ASD show delayed evoked neural
+responses to auditory tones compared with TD [39,40], and this latency predicts their
+symptomseverity[41]. Beingobservedinresponsetobothpuretonesandcomplexstimuli
+(suchasspeech)[40],thehypothesiswasadvancedthatthisdifferencemightprecipitate
+higher-orderautisticdifficultiesincommunication[42,43]. ComparingHFandLF,previous
+studies report better auditory capacities in HF [44], who can even surpass non-autistic
+youngadultsintermsofunexpectedandexpectedsounddetection[45].Onthecontrary,the
+auditoryprocessinginLFcouldbecompromisedbyasensoryoverload,inturninterfering
+withsocialcommunication.
+Here,itisimportanttoremarkthat—alongwithvision—auditionisacornerstoneof
+socialinteractionduringearlylife. Atthesametime,ininfantswithASD,atypicalsensory
+development precedes the emergence of social-communicative symptoms [46], leading
+authorstopostulatethatsensoryimpairmentmightbecausaltothesocialimpairmentin
+ASD(theso-called“Sensory-first”accounts[47–49]),oratleastthatthetwomightinteract
+closely[2].
+Consideringtheabovereasoning,itmakessensethatasignificanteffectoffunctioning
+wasfoundinthesocialparticipationsubscale,stillpresentingbetterscoresforHF.Indeed,
+thisfunctionmightbesecondarilyhinderedbyprimarysensoryimpairmentssuchasthe
+visualandauditoryones. Inaddition,thebetterscoreforHFmightresultasaconsequence
+of the camouflage effect described in subjects with a cognitive level near the normal
+range[49]. Thecamouflageeffectreferstotheuseofstrategies(e.g.,reducingrepetitive
+behavior,“stimming”,orresponsestosensoryover-stimulation)tomaskautisticfeatures,
+mimickingorperformingneurotypicalpeers’behaviorduringsocialinteraction. Using
+J.Clin.Med.2022,11,1668 7of10
+thesestrategies,anindividualwithASDforceshimselftoengageinvisualcontactorother
+non-verbalcommunicationskills[50,51].
+Insummary,thehearingandsocialparticipationsubscalesreturnedacoherentpicture
+in which autistic children have primary sensory deficits whose severity might, in turn,
+affecttheirsocialskills.
+Anoppositeresultconcernedthesignificantmaineffectoffunctioningatthebalance
+andmotionsubscale,inwhichHFappearedmoreimpairedthanLFchildren. HFchildren
+areoftenclumsy,slower,andlessfluent,withimpairedgrossmotorskills[52–54]. Inthe
+attempt to connect the sensory profile with motor functioning, we must consider that
+sensoryinformationformsthebuildingblocksforhigher-ordercognitivefunctions[55].
+Thus,analteredsensoryprofilecouldleadtoimpairmentsinhighermotorfunctions,such
+asmovementideationandmotorplanning[56]. Inparticular,thebalancedomainisstrictly
+relatedtovestibularprocessing. Vestibularissuesareunder-reportedinchildrenwithASD,
+lessinvestigatedthanothersensoryabnormalities[57,58],andnotconsideredtobeeither
+primaryorspecifictoautism[59]. Thepaucityofliteratureonthethemeandthemarginal
+statisticaleffectreportedinourstudyadvocateforadditionalfutureinvestigation,andone
+shouldbeawarethatthisaspectmaybeanimportantingredientfortheclinicalpictureof
+childrenwithASD.
+The result that HF are more impaired than LF in the balance and motion subscale
+must be taken with caution. Its counterintuitive nature requires further confirmations,
+possiblycombiningmultipleobservationsandmeasurements. Ontheotherside,wecannot
+ruleoutthatsomesensoryfingerprintsrelatedtolow-levelmotorfeaturesmightbemore
+compromisedintheHFphenotype,strengtheningthenotionofamultifacetedspectrum.
+Afewlimitationsmustbedisclosedexaminingourstudyinlightofitsresults. Onone
+side,largercohortsofASDwouldbeneededtomakereliablebutsubtleeffectsemergeand
+allowresearcherstoapplystratificationsaccordingtothemainclinicalanddemographic
+variables. Ontheotherside,complementingthisquestionnaire-basedinformationwith
+biologicalsignalsrepresentativeofsensoryprocessescouldbridgethegapbetweenthe
+notionthatadeficitispresentandtheknowledgeofitsunderlyingmechanisms.
+5. Conclusions
+Aside from the classical knowledge that the ASD population suffers from sensory
+processingdisorders,werevealedthatdifferentsensorypatternsareassociatedwithhigh
+orlowcognitivefunctioning.WhilethisaspectdoesnotreflectadifferenttotalscoreatSMP,
+anHFversusLFdifferenceemergesfromtheanalysisoftheindividualsubscales. This
+onlypartialdifferencemightexplaintheinconsistencyofpreviousfindings[34,35]. Beyond
+itsneurobiologicalinterest,suchknowledgemaybeoffundamentalimportanceforthe
+individualizationofpsychoeducationalinterventionsinbothpreschool-andschool-aged
+childrenandlaterdevelopmentalstages. Isolatingthespecificsensoryfeaturescorrelated
+withthecognitivelevelwouldultimatelybringinsightsintothecausesandconsequencesof
+sensoryalterationsinASD,potentiallyenrichingthediagnosticandtherapeuticprocedures
+withamorecomprehensiveviewoftheneurobiologyofautism.
+AuthorContributions:Conceptualization,A.N.,R.B.andM.F.-D.;Methodology,A.N.andM.F.-D.;
+DataCollection,A.N.,R.B.,S.B.,E.P.,A.P.,R.M.,E.V.,V.V.andS.S.;DataAnalysis,M.F.-D.,G.C.,P.F.,
+S.P.,F.M.andA.N.;Writing—OriginalDraftPreparation,A.N.andM.F.-D.;ReviewandEditing,A.N.,
+A.M.,R.R.andG.M.;Supervision,G.M.Allauthorshavereadandagreedtothepublishedversionof
+themanuscript.
+Funding:Thisworkhasbeenpartiallysupportedbygrant-RC2.06andthe5x1000voluntarycontributions,ItalianMinistryofHealthandbytheTuscanyRegion(ACCESS-PORFSE–2014-2020).
+InstitutionalReviewBoardStatement:ThestudywasconductedinaccordancewiththeDeclaration
+ofHelsinkiandapprovedbytheInstitutionalReviewBoardPediatricEthicsCommitteeoftheTuscany
+Region(protocolcodeACCESS144/21–1June2021).
+InformedConsentStatement:Informedconsentwasobtainedfromallsubjectsinvolvedinthestudy.
+J.Clin.Med.2022,11,1668 8of10
+DataAvailabilityStatement: Thedatapresentedinthisstudyareavailableonrequestfromthe
+correspondingauthor.Thedataarenotpubliclyavailableduetoethicalrestrictions.
+Acknowledgments: Wewishtoacknowledgeallthepatients,familymembers,andresearchstaff
+fromalltheunitsthatparticipatedinthestudy.
+ConflictsofInterest:G.M.hasreceivedinstitutionalresearchgrantsfromLundbeckandHumana,
+wasonanadvisoryboardforAngelini,andhasbeenaspeakerforAngelini,FBHealth,Janssen,
+Lundbeck,andOtsuka.Alltheotherauthorsdonothaveconflictofinteresttodeclare.
+References
+1. Kanner,L.Autisticdisturbancesofaffectivecontact.NervousChild1943,2,217–250.
+2. Robertson,C.E.;Baron-Cohen,S.Sensoryperceptioninautism.Nat.Rev.Neurosci.2017,18,671–684.[CrossRef][PubMed]
+3. DuBois,D.;Lymer,E.;Gibson,B.E.;Desarkar,P.;Nalder,E.AssessingSensoryProcessingDysfunctioninAdultsandAdolescents
+withAutismSpectrumDisorder:AScopingReview.BrainSci.2017,7,108.[CrossRef][PubMed]
+4. Tomchek,S.D.;Dunn,W.Sensoryprocessinginchildrenwithandwithoutautism:Acomparativestudyusingtheshortsensory
+profile.Am.J.Occup.Ther.2007,61,190–200.[CrossRef]
+5. Tavassoli,T.;Miller,L.J.;Schoen,S.A.;Nielsen,D.M.;Baron-Cohen,S.Sensoryover-responsivityinadultswithautismspectrum
+conditions.Autism2014,18,428–432.[CrossRef]
+6. Ahn,R.R.;Miller,L.J.;Milberger,S.;McIntosh,D.N.Prevalenceofparents’perceptionsofsensoryprocessingdisordersamong
+kindergartenchildren.Am.J.Occup.Ther.2004,58,287–293.[CrossRef]
+7. Ben-Sasson,A.;Hen,L.;Fluss,R.;Cermak,S.A.;Engel-Yeger,B.;Gal,E.Ameta-analysisofsensorymodulationsymptomsin
+individualswithAutismSpectrumDisorders.J.AutismDev.Disord.2009,39,1–11.[CrossRef][PubMed]
+8. Miller,L.J.;Anzalone,M.E.;Lane,S.;Cermak,S.A.;Osten,E.Conceptevolutioninsensoryintegration:Aproposednosologyfor
+diagnosis.Am.J.Occup.Ther.2007,61,135–140.[CrossRef][PubMed]
+9. Cesaroni,L.;Garber,M.Exploringtheexperienceofautismthroughfirsthandaccounts.J.AutismDev.Disord.1991,21,303–313.
+[CrossRef]
+10. Ermer,J.;Dunn,W.Thesensoryprofile:Adiscriminantanalysisofchildrenwithandwithoutdisabilities.Am.J.Occup.Ther.
+1998,52,283–290.[CrossRef]
+11. Grandin,T.ThinkinginPictures:MyLifewithAutism;Doubleday:NewYork,NY,USA,1995.
+12. Chamak,B.;Bonniau,B.;Jaunay,E.;Cohen,D.Whatcanwelearnaboutautismfromautisticpersons?Psychother.Psychosom.
+2008,77,271–279.[CrossRef][PubMed]
+13. Grandin,T.Visualabilitiesandsensorydifferencesinapersonwithautism.Biol.Psychiatry2009,65,15–16.[CrossRef][PubMed]
+14. Dahlgren,S.O.;Gillberg,C.Symptomsinthefirsttwoyearsoflife.Apreliminarypopulationstudyofinfantileautism.Eur.Arch.
+PsychiatryNeurol.Sci.1989,238,169–174.[CrossRef][PubMed]
+15. Hoshino,Y.;Kumashiro,H.;Yashima,Y.;Tachibana,R.;Watanabe,M.;Furukawa,H.Earlysymptomsofautisticchildrenandits
+diagnosticsignificance.FoliaPsychiatrNeurol.J.1982,36,367–374.[CrossRef]
+16. Glod,M.;Riby,D.M.;Honey,E.;Rodgers,J.PsychologicalCorrelatesofSensoryProcessingPatternsinIndividualswithAutism
+SpectrumDisorder:ASystematicReview.Rev.J.AutismDev.Disord.2015,2,199–221.[CrossRef]
+17. Schauder,K.B.;Bennetto,L.TowardanInterdisciplinaryUnderstandingofSensoryDysfunctioninAutismSpectrumDisorder:
+AnIntegrationoftheNeuralandSymptomLiteratures.Front.Neurosci.2016,17,268.[CrossRef][PubMed]
+18. AmericanPsychiatricAssociation.DiagnosticandStatisticalManualofMentalDisorders:DSM-5,5thed.;AmericanPsychiatric
+PublishingInc.:Arlington,VA,USA,2013.
+19. Ben-Sasson,A.;Gal,E.;Fluss,R.;Katz-Zetler,N.;Cermak,S.A.UpdateofaMeta-analysisofSensorySymptomsinASD:ANew
+DecadeofResearch.J.AutismDev.Disord.2019,49,4974–4996.[CrossRef][PubMed]
+20. Gillberg,C.;Coleman,M.Autismandmedicaldisorders:Areviewoftheliterature.Dev.Med.ChildNeurol.1996,38,191–202.
+21. Rimland,B.;Edelson,S.M.Briefreport:Apilotstudyofauditoryintegrationtraininginautism.J.AutismDev.Disord.1995,25,
+61–70.[CrossRef][PubMed]
+22. Osterling,J.;Dawson,G.Earlyrecognitionofchildrenwithautism:Astudyoffirstbirthdayhomevideotapes.J.AutismDev.
+Disord.1994,24,247–257.[CrossRef][PubMed]
+23. Baranek,G.T.Autismduringinfancy:Aretrospectivevideoanalysisofsensorymotorandsocialbehaviorsat9-12monthsofage.
+J.AutismDev.Disord.1999,29,213–224.[CrossRef]
+24. Wiggins,L.D.;Robins,D.L.;Bakeman,R.;Adamson,L.B.Briefreport: Sensoryabnormalitiesasdistinguishingsymptomsof
+AutismSpectrumDisordersinyoungchildren.J.AutismDev.Disord.2009,39,1087–1091.[CrossRef][PubMed]
+25. Wing,L.Autisticspectrumdisorders.BMJ1996,312,327–328.[CrossRef]
+26. Kientz,M.A.;Dunn,W.AcomparisonoftheperformanceofchildrenwithandwithoutautismontheSensoryProfile. Am. J.
+Occup.Ther.1997,51,530–537.[CrossRef][PubMed]
+27. Baranek, G.T.; Foster, L.G.; Berkson, G. Tactile defensiveness and mtyped behaviors. Am. J. Occup. Ther. 1997, 51, 91–95.
+[CrossRef][PubMed]
+J.Clin.Med.2022,11,1668 9of10
+28. Afif,I.Y.; Farkhan,M.; Kurdi, O.; Maula, M.I.; Ammarullah,M.I.; Setiyana,B.; Jamari,J.; Winarni,T.I.EffectofShort-Term
+Deep-PressurePortableSeatonBehavioralandBiologicalStressinChildrenwithAutismSpectrumDisorders:APilotStudy.
+Bioengineering2022,9,48.[CrossRef]
+29. Adamson,A.;O’Hare,A.;Graham,C.Impairmentsinsensorymodulationinchildrenwithautisticspectrumdisorder. Br. J.
+Occup.Ther.2006,69,357–364.[CrossRef]
+30. Dawson,G.;Finley,C.;Phillips,S.;Lewy,A.Acomparisonofhemisphericasymmetriesinspeech-relatedbrainpotentialsof
+autisticanddysphasicchildren.BrainLang.1989,37,26–41.[CrossRef]
+31. Gillberg,C.;Ehlers,S.;Schaumann,H.;Jakobsson,G.;Dahlgren,S.O.;Lindblom,R.;Bågenholm,A.;Tjuus,T.;Blidner,E.Autism
+underage3years: Aclinicalstudyof28casesreferredforautisticsymptomsininfancy. J.ChildPsychol. Psychiatry1990,31,
+921–934.[CrossRef]
+32. Levante,A.;Petrocchi,S.;Lecciso,F.TheCriterionValidityoftheFirstYearInventoryandtheQuantitative-CHecklistforAutism
+inToddlers:ALongitudinalStudy.BrainSci.2020,10,729.[CrossRef][PubMed]
+33. Kern,J.K.;Trivedi,M.H.;Grannemann,B.D.;Garver,C.R.;Johnson,D.G.;Andrews,A.;Savla,J.S.;Mehta,J.A.;Schroeder,J.L.
+Sensorycorrelationsinautism.Autism2007,11,123–134.[CrossRef][PubMed]
+34. Baranek,G.T.;David,F.J.;Poe,M.D.;Stone,W.L.;Watson,L.R.SensoryExperiencesQuestionnaire: Discriminatingsensory
+featuresinyoungchildrenwithautism,developmentaldelays,andtypicaldevelopment. J.ChildPsychol. Psychiatry2006,47,
+591–601.[CrossRef]
+35. Rogers, S.J.; Hepburn, S.; Wehner, E. Parent reports of sensory symptoms in toddlers with autism and those with other
+developmentaldisorders.J.AutismDev.Disord.2003,33,631–642.[CrossRef][PubMed]
+36. Lord,C.;Rutter,M.;DiLavore,P.C.;Risi,S.;Gotham,K.;Bishop,S.AutismDiagnosticObservationSchedule2;WesternPsychological
+Services:Torrance,CA,USA,2012.
+37. Wechsler,D.WechslerIntelligenceScaleforChildren,4thed.;PsychCorp:SanAntonio,TX,USA,2003.
+38. Parham,D.L.;Ecker,C.L.;Kuhaneck,H.;Henry,D.A.;Glennon,T.J.SensoryProcessingMeasure(SPM-2);WPS:Torrance,CA,
+USA,2013.
+39. Edgar,J.C.;Khan,S.Y.;Blaskey,L.;Chow,V.Y.;Rey,M.;Gaetz,W.;Cannon,K.M.;Monroe,J.F.;Cornew,L.;Qasmieh,S.;etal.
+Neuromagneticoscillationspredictevoked-responselatencydelaysandcorelanguagedeficitsinAutismSpectrumDisorders.J.
+AutismDev.Disord.2015,45,395–405.[CrossRef][PubMed]
+40. Roberts,T.P.;Khan,S.Y.;Rey,M.;Monroe,J.F.;Cannon,K.;Blaskey,L.;Woldoff,S.;Qasmieh,S.;Gandal,M.;Schmidt,G.L.;etal.
+MEGdetectionofdelayedauditoryevokedresponsesinAutismSpectrumDisorders:Towardsanimagingbiomarkerforautism.
+AutismRes.2010,3,8–18.[CrossRef][PubMed]
+41. Brandwein,A.B.;Foxe,J.J.;Butler,J.S.;Frey,H.-P.;Bates,J.C.;Shulman,L.H.;Molholm,S.Neurophysiologicalindicesofatypical
+auditoryprocessingandmultisensoryintegrationareassociatedwithsymptomseverityinautism.J.AutismDev.Disord.2015,45,
+230–244.[CrossRef]
+42. OramCardy,J.E.;Flagg,E.J.;Roberts,W.;Roberts,T.P.Auditoryevokedfieldspredictlanguageabilityandimpairmentinchildren.
+Int.J.Psychophysiol.2008,68,170–175.[CrossRef][PubMed]
+43. Stevenson,R.A.;Segers,M.;Ferber,S.;Barense,M.D.;Wallace,M.T.Theimpactofmultisensoryintegrationdeficitsonspeech
+perceptioninchildrenwithAutismSpectrumDisorders.Front.Psychol.2014,21,379.[CrossRef][PubMed]
+44. Mansour,Y.;Burchell,A.;Kulesza,R.J.CentralAuditoryandVestibularDysfunctionAreKeyFeaturesofAutismSpectrum
+Disorder.Front.Integr.Neurosci.2021,15,743561.[CrossRef][PubMed]
+45. Remington,A.;Fairnie,J.ASoundadvantage:Increasedauditorycapacityinautism.Cognition2017,166,459–465.[CrossRef]
+[PubMed]
+46. Estes,A.;Zwaigenbaum,L.;Gu,H.;StJohn,T.;Paterson,S.;Elison,J.T.;Hazlett,H.;Botteron,K.;Dager,S.R.;Schultz,R.T.;etal.
+Behavioral,cognitive,andadaptivedevelopmentininfantswithautismspectrumdisorderinthefirst2yearsoflife.J.Neurodev.
+Disord.2015,7,24.[CrossRef]
+47. Pellicano,E.;Burr,D.Whentheworldbecomes’tooreal’:ABayesianexplanationofautisticperception.TrendsCogn.Sci.2012,
+16,504–510.[CrossRef]
+48. Cermak,S.A.;Daunhauer,L.A.Sensoryprocessinginthepostinstitutionalizedchild. Am. J.Occup. Ther. 1997,51,500–507.
+49. Lai,M.C.;Lombardo,M.V.;Chakrabarti,B.;Ruigrok,A.N.;Bullmore,E.T.;Suckling,J.;Auyeung,B.;Happé,F.;Szatmari,P.;
+Baron-Cohen,S.;etal.Neuralself-representationinautisticwomenandassociationwith‘compensatorycamouflaging’.Autism
+2019,23,1210–1223.[CrossRef][PubMed]
+50. Hull,L.; Petrides,K.V.; Allison,C.; Smith,P.; Baron-Cohen,S.; Lai, M.C.; Mandy,W.“PuttingonMyBestNormal”: Social
+CamouflaginginAdultswithAutismSpectrumConditions.J.AutismDev.Disord.2017,47,2519–2534.[CrossRef][PubMed]
+51. Fabbri-Destro,M.;Gizzonio,V.;Avanzini,P.Autism,motordysfunctionsandmirrormechanism.Clin.Neuropsychiatry2013,10,
+177–187.
+52. Ritvo,E.R.;Ornitz,E.M.;Eviatar,A.;Markham,C.H.;Brown,M.B.;Mason,A.Decreasedpostrotatorynystagmusinearlyinfantile
+autism.Neurology1969,19,653–658.[CrossRef]
+53. Ornitz,E.M.Vestibulardysfunctioninschizophreniaandchildhoodautism.Compr.Psychiatry1970,11,159–173.[CrossRef]
+J.Clin.Med.2022,11,1668 10of10
+54. Molloy,C.A.;Dietrich,K.N.;Bhattacharya,A.Posturalstabilityinchildrenwithautismspectrumdisorder.J.AutismDev.Disord.
+2003,33,643–652.[CrossRef][PubMed]
+55. Baum,S.H.;Stevenson,R.A.;Wallace,M.T.Behavioral,perceptual,andneuralalterationsinsensoryandmultisensoryfunctionin
+autismspectrumdisorder.Prog.Neurobiol.2015,134,140–160.[CrossRef]
+56. Parham,L.D.;Cohn,E.S.;Spitzer,S.;Koomar,J.A.;Miller,L.J.;Burke,J.P.;Brett-Green,B.;Mailloux,Z.;May-Benson,T.A.;Roley,
+S.S.;etal.Fidelityinsensoryintegrationinterventionresearch.Am.J.Occup.Ther.2007,61,216–227.[CrossRef]
+57. SmootReinert,S.;Jackson,K.;Bigelow,K.Usingposturographytoexaminetheimmediateeffectsofvestibulartherapyfor
+childrenwithAutismSpectrumDisorders:Afeasibilitystudy.Phys.Occup.Ther.Pediatr.2015,35,365–380.[CrossRef][PubMed]
+58. Slavik,B.;Kitsuwa-Lowe,J.;Danner,P.;Green,J.;Ayres,A.Vestibularstimulationandeyecontactinautisticchildren.Neuropediatrics1984,15,33–36.[CrossRef]
+59. Maurer,R.G.;Damasio,A.R.Vestibulardysfunctioninautisticchildren.Dev.Med.ChildNeurol.1979,21,656–659.[CrossRef]

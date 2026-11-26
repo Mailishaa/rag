@@ -1,0 +1,687 @@
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Middle East Current
+https://doi.org/10.1186/s43045-024-00441-6
+Psychiatry
+RESEARCH Open Access
+Sensory processing patterns among children
+with autism spectrum disorder (ASD)
+and attention deficit hyperactivity disorder
+(ADHD) using short sensory profile and evoked
+potentials: a case–control study
+Alaa Salah1* , Mostafa Amr1, Mohamed El‐Sayed1, Mohamed ElWasify1, Khaled Eltoukhy2, Samer Salama2 and
+Salwa Tobar1
+Abstract
+Background Both autism spectrum disorder (ASD) and attention‐deficit hyperactivity disorder (ADHD) are early neu‐
+rodevelopmental disorders that present notable diagnostic problems and share clinical features. The current research
+intends to clarify the sensory profile, visual‐evoked potential (VEP), and auditory‐evoked potential of children diag‐
+nosed with autism spectrum disorder (ASD), ADHD, and typically developing children (TD). We have observed sensory
+processing problems in 42–88% of children diagnosed with autism and approximately 50% of children diagnosed
+with ADHD.
+Results The parents of 37 children diagnosed with ASD, 41 children diagnosed with ADHD, and 43 children who
+were typically developing completed the short sensory profile (SSP) along with standardized questionnaires used
+to assess the symptoms and autistic behaviors. We assessed intellectual functioning and evoked potential in all
+the groups. There were more sensory problems in the ASD and ADHD groups than in the control group (P < 0.001);
+however, autism and ADHD differed in all subscales except unresponsiveness, auditory filtering, and visual/audi‐
+tory subscales. Also, the ASD group and ADHD group showed a more significant delay in visual‐evoked potential
+VEP than the control group (mean and SD of right eye p100 latency 150.85 ± 48.70 in ASD vs 119.28 ± 18.06 in ADHD
+vs 103.42 ± 5.19 in typically developing group, left p100 latency 141.09 in ASD ± 32.55 vs 116.51 ± 10.1 in ADHD vs
+103.0 ± 5.91 typically developing group). Additionally, the ASD group significantly deviated from norms in the abso‐
+lute latency of waves I, III, and V, as well as the inter‐wave intervals of I–III and III–V in the auditory‐evoked potential.
+Furthermore, there was a statistically significant distinction between the ADHD and the TD groups in terms of left
+wave III and V latency and left interpeak latency between I–III and III–V.
+Conclusion Children diagnosed with ASD and ADHD have a greater likelihood than typically developing children
+to experience sensory processing abnormalities; as a result, we recommend basic assessment, follow‐up, and design‐
+ing the most appropriate intervention.
+*Correspondence:
+Alaa Salah
+alaasalah@mans.edu.eg
+Full list of author information is available at the end of the article
+© The Author(s) 2024. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which
+permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the
+original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or
+other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line
+to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this
+licence, visit http://creativecommons.org/licenses/by/4.0/.
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 2 of 14
+Keywords Autism, Attention deficit hyperactivity disorder, Short sensory profile, Visual‐evoked potential, Auditory‐
+evoked potential
+Introduction for normal brain function. One of the main factors
+Neurodevelopmental disorders including attention defi- influencing higher electrical conductivity in nerve fibcit hyperactivity disorder (ADHD) and autism spectrum ers is the existence of the myelin coating. The plasma
+disorder (ASD) are often linked to atypical reactions to membrane of glial cells produces myelin, a fatty subsensory stimuli [1]. The varied presentations of ASD stance essential for rapid neural communication. Myedistinguish it as a neurodevelopmental disorder. ASD lination, a crucial step in brain development, involves
+commonly manifests as a combination of the following the creation of the myelin coating around axons. It
+symptoms: typically starting in early infancy, these condi- begins early in development in the motor and sensory
+tions can include impaired social communication, repeti- pathways, which include the visual pathway [17].
+tive behaviors, sensory abnormalities, and/or restricted Visual-evoked potential (VEP) is a technique that
+interests. A recent cohort research in Sweden found that records the electrophysiological signals of the brain
+the prevalence of ASD and ADHD was 1.1% and 7.6%, across the occipital lobe in reaction to simple visrespectively [2]. ual input. People in general use VEP to determine
+Sensory integration refers to the act of combining optic nerve lesions and evaluate visual functions [18].
+sensory information from different parts of the body’s Numerous research investigations have demonstrated
+organs into one organization, which is then processed anomalies in VEP in a variety of mental and neuroby the brain to complete the perception of the inside and logical illnesses, such as schizophrenia, migraine headoutside of the body and provide feedback [3]. aches, and Alzheimer’s disease [19].
+Sensory processing disorder (SPD) is defined by [4] Children who experience developmental delays may
+as a dysfunction that impairs the appropriate reception, also exhibit VEP anomalies. Children with developmenmodulation, integration, discrimination, or organization tal delays frequently have delayed nerve conduction,
+of sensory stimuli, as well as behavioral responses to sen- reflected in the VEP waveforms’ lengthening. Visual
+sory input. system abnormalities, like poor eye control and light
+Dunn (1991) stated that an individual’s reaction to a sensitivity, are commonly seen in children diagnosed
+sensory stimulus can differ according to their neurologi- with autism. These unusual findings might be the concal threshold. When these brain functions, known as sen- sequence of anomalies in the brain networks responsory processing (SP), are disrupted, two types of atypical sible for social cognition or faulty sensory processing.
+SP can result [5]. A high neurological threshold is linked In a recent study using steady-state VEP, patients with
+to hyporeactivity to sensory stimuli. In contrast, low neu- high-functioning autism showed hyperresponsivity to
+rological thresholds are linked to hyper-reactivity, which visual stimuli [20].
+can impact all sense modalities (tactile, auditory, taste, The auditory brainstem response (ABR) is an audivestibular, olfactory, and proprioceptive). In the gen- tory-evoked potential represented by a waveform with
+eral population, 12% of children have atypical SP, which five waves: the auditory nerve is where wave I begins,
+necessitates the development of methods to modify their while the upper brainstem is the source of wave V. Latbehavior in everyday situations [6]. est studies have shown infants with ASD, later on, had
+People with SPD have trouble responding to, organiz- a longer wave V latency. Infants and kids with ASD
+ing, and processing sensory data, which makes it difficult consistently had prolonged ABR, demonstrating that it
+for them to engage in tasks and routines that are neces- may function as a biomarker for ASD in young children
+sary for daily functioning [7]. Moreover, most individu- [21, 22]. Studies have shown that young infants with
+als with ASD react abnormally to sensory stimuli [8]. This probable ASD already exhibit signs of a neurological
+includes depressive, anxious, hyperactive, and aggressive brainstem dysfunction. The claim that an auditory prostates [9, 10]. Studies reveal that children with typical cessing deficiency may be the fundamental cause of this
+development receive sensory information differently than condition is supported by the results of the ABR [23].
+those with ASD and ADHD [11–14]. ASD is frequently Few researchers have used the results of VEP and
+associated with differences in sensory processing [15]. ABR testing as brain maturation markers to compare
+They were just listed among DSM-5 for the illness [16]. and contrast the degree of sensory processing dispariBoth the proper amount of synaptic contact and the ties and overlaps between children diagnosed with ASD
+appropriate pace of neural transduction are necessary and ADHD. Therefore, this study aimed to compare
+S alah et al. Middle East Current Psychiatry (2024) 31:52 Page 3 of 14
+children with autism spectrum disorder (ASD), atten- The SCICA Profile has six additional scales for scortion-deficit hyperactivity disorder (ADHD), and healthy ing problem items consistent with DSM-5 diagnoses:
+children using the short sensory profile, visual-evoked affective problems, anxiety problems, somatic problems,
+potential, and auditory-evoked potential. attention deficit/hyperactivity problems, oppositional
+defiant problems, and onduct issues [24, 25].
+The reliability and validity of the SCICA have been
+Subjects and methods
+established for an Arab sample [26, 27].
+Thirty-seven children with autistic disorder and 41 children with attention deficit hyperactive disorder were
+Short sensory profile (SSP)
+included in this study, and aged 6–16 years, who fulfilled
+The short sensory profile [28] is a caregiver report scale
+the criteria of the Diagnostic and Statistical Manual of
+applied in clinical and research settings to evaluate senMental Disorders (DSM-5) and were recruited from the
+sory problems in children who have autism spectrum disoutpatient psychiatry clinic at Mansoura University Hosorder and those who do not. The shorter SSP expands the
+pital were included in this study. Children with other
+sensory profile (SP) [5].
+psychiatric diseases and children with visual and audiSeven subscales divide the 38 items in the SSP: there
+tory defects were excluded. Forty-three age- and sexare 6 items in the low-energy/weak subscale, 7 items
+matched controls were included in the study. They were
+in the under-responsive/seeks sensation subscale, 7
+chosen from outpatient clinic attendees other than a psyitems in tactile sensitivity, 4 items in the taste/smell
+chiatry clinic at Mansoura University Children’s Hospital.
+sensitivity subscale, 3 items in the movement sensitivBefore the procedure, parents or other carers gave their
+ity subscale, 6 items in the auditory filtering (AFL), and
+informed consent, and the research subjects underwent
+5 items in the visual/auditory sensitivity. We used the
+the following:
+Arabic version [29].
+Clinical evaluation through taking history, comprising
+the child’s sociodemographic details, details on the periChildhood Autism Rating Scale (CARS)
+natal period, developmental history, family background,
+The 15-item CARS is an observation-based rating scale
+and history of autism disorder, as well as information on
+that assesses social, emotional, cognitive, adaptive, and
+the illness’s origin, course, and symptoms, as well as a
+communication abilities among other functions. Its purthorough medical examination.
+pose is to accurately pinpoint, quantify, and differentiate
+ASD symptoms from those of other developmental dis• Psychometric assessment tools: We used a progressive
+orders. We used a 4-point rating system (1, 1.5, 2..., 4)
+matrices intelligence exam which was used to evalufor each of the 15 items. Whereas a score of 4 denotes
+ate intellectual capacity, and CARS was used to clas“severe symptoms for that age, while a score of 1 denotes
+sify the degree of autism symptoms. The Vanderbilt
+“within the normal range for that age,” with a minimum
+ADHD Diagnostic Parent Rating Scale was used to
+CARS score of 15. The cutoff for diagnosing ASD was 30,
+classify the ADHD subtype. A short sensory profile
+and the maximum CARS score was 60 [30] provided the
+was used to evaluate SPD.
+translation into Arabic.
+• Semistructured Clinical Interview for Children and
+Adolescents (SCICA/6–18) was used.
+Vanderbilt ADHD diagnostic parent rating scale
+• Neurophysiological assessment tools: Visual- and
+To evaluate ADHD, the parent-reported VADPRS has
+auditory-evoked potential were assessed.
+strong concurrent validity, factor structure, and internal consistency. The VADPRS has 18 ADHD symptoms,
+each of which is graded on a 4-point scale (0 = never,
+Tools 1 = occasionally, 2 = often, and 3 = very often) to indicate
+The Semistructured Clinical Interview for Children how frequently it occurs, and Arabic translation of it is
+and Adolescents (SCICA) available [31].
+It is a clinical interview for children ages 6–18. The Scores are presented for the three subtypes of ADHD:
+SCICA Observation Form has 120 items to rate observations of children’s behavior, affect, and interaction style. 1. Predominately inattentive subtype: A child meets the
+Examples include fighting; avoiding eye contact; defi- diagnostic criteria if they have six or more “often”
+ant, talking back, or sarcastic; disconnected or tangential or “very often” on items 1 to 9, plus a performance
+communication; does not sit still, restless, or hyperactive; problem (scores of 1 or 2) on questions 48 to 55.
+limited discourse; sudden changes in mood or feelings; 2. Predominately hyperactive/impulsive subtype: A
+and miserable, sad, or melancholy. child meets diagnostic criteria if they have six or
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 4 of 14
+Fig. 1 Sample size calculation by G power
+more “often” or “very often” on items 10 through 18, labels I–VII. These waveforms often appear 10 ms after a
+plus a performance. click stimulus that is delivered at loud levels (70–90 dB)
+3. Combined subtype: A child meets the diagnostic cri- over the average level of hearing [34].
+teria if they meet the above criteria for both inattentive and hyperactive/impulsive subtypes. Sample size calculation
+Sample size calculation was based on sensory profile
+◦ Inattentive subtype = items 1 to 9 between cases with ADHD, ASD, and control group
+◦ Hyperactive/impulsive subtype = items 10 to 18 based on the domain that yields the highest sample size.
+Using G*Power program version 3.1.9.7 to calculate sample size based on effect size of 0.31, using 2-tailed test, α
+Raven progressive matrices error = 0.05, and power = 80.0%, the total calculated samWe used the “Raven’s Colored Progressive Matrices ple size will be 35 in each group at least (Figs. 1 and 2).
+1998 edition,” which has 36 questions divided into
+Statistical analysis and data interpretation
+three segments A, Ab, and B, to estimate each child’s
+IQ. The test is nonverbal and has one missing compo- SPSS software, version 25 (SPSS Inc., PASW Statistics for
+nent. The questions follow a geometric structure. We Windows version 25), performed the data analysis, Chiconverted the obtained data to percentiles and evalu- cago: SPSS, Inc. We used percentages and statistics to
+ated the final result using Raven’s Colored Progressive explain the qualitative data. After using the Kolmogorov–
+Matrices handbook [32]. Smirnov test to verify normality, the mean ± standard
+deviation was utilized to characterize quantitative data
+Visual‐evoked potentials (VEP) for normally distributed data and the median (minimum
+The experiment was carried out in a room with mod- and maximum) (interquartile range) for non-normally
+erate lighting, with the video monitor positioned at a distributed data. The acquired results were deemed sigdistance of 1 m (range = 75–150 cm). The monitor was nificant at the ≤ 0.05 level.
+precisely calibrated from the nose to the screen; high
+Results
+contrast (> 80%) black and white checks were shown on
+the screen, and when visual stimulation occurred, they We classified our total sample of 121 children into three
+abruptly reversed with a reversal rate of < 4 reversals/s groups. Thirty-seven children had ASD, 41 children had
+(blacks turned into whites, and whites turned into ADHD, and 43 children normally developed. According
+blacks) [33]. to Table 1, no statistical distinctions among the studied
+groups regarding age, sex, or residence have been found.
+Auditory‐evoked potential The mean and SD of the ASD group were 8.46 ± 2.69, the
+An earphone or headphone is an example of an acoustic mean and SD of the ADHD group were 9.34 ± 2.15, and
+transducer, which transmits a brief click or tone pip that the mean and age group of the normally developed chilgenerates the evoked potential. Surface electrodes, usu- dren were 8.63 ± 2.38.
+ally positioned at the scalp’s vertex and the lobes of the Table 2 reveals a notable variation among the studied
+ears, measured the elicited waveform response, similar to groups related to intellectual function. In the ASD group,
+electroencephalography. The peaks of the waveform have 13.5% were intellectually superior to the 26.8% in the
+S alah et al. Middle East Current Psychiatry (2024) 31:52 Page 5 of 14
+Fig. 2 Sample size calculation by G power
+group of ADHD. A total of 16.3% in the normal group normal, left p100 latency 141.09 ± 32.55 vs 116.51 ± 10.1
+and 29.7% in the ASD group were above the average intel- vs 103.0 ± 5.9). Regarding ABR, we also found considerlectual capacity; 14.6% in the ADHD group in contrast to able variations between autism and the healthy group
+55.8% in the normal group; 24.3% in the ASD group were regarding the absolute latency of waves I, III, and V, as
+intellectually average, in contrast to 51.2% in the ADHD well as the inter-wave intervals of I–III and III–V. The
+group and 20.9% in the normal group; and 32.4% were TD group and the ADHD group differed statistically
+clearly below the average, compared to 7.3% in the group significantly. They were regarding left waves III and V
+of ADHD and 7% in the normal group. latency and left interpeak latency between I–III and
+Table 3 displays statistically notable differences III–V.
+between the groups regarding the Childhood Autism In Table 6, a negative correlation between the SSP total
+Rating Scale and Vanderbilt. For example, the mean and and all subscale scores and the degree of autistic sympstandard deviation of the ASD group were 37.22 ± 3.89, toms measured by CARS have been observed; in other
+while the mean and standard deviation of the Vanderbilt words, the more severely autistic the child was, the more
+ADHD Scale in ADHD were 34.05 ± 3.85. sensory deficits they experienced.
+The findings, shown in Table 4, revealed a notable dif- Table 7 revealed no statistically considerable correlaferent sensory processing pattern between the healthy tion between the degree of autism spectrum disorder and
+children and both the diagnosed groups in all meas- p100 latency.
+ures. This meant that the healthy participants had less Table 8 showed that the subtype of ADHD had no relasevere sensory processing problems. We observed no tion to the type of sensory deficit.
+differences between the two diagnosed groups regarding Table 9 showed no notable link between the type of
+under responsive/sensory seeking, auditory filtering, and ADHD and the p100 latency in VEP, the absolute latenvisual/auditory subscales. In the ASD group, those with cies, or the interpeak latencies of ABR.
+a “definite difference” in sensory processing represented
+73% of the cases, 27% had a “probable difference,” and 0%
+had a “typical performance.” In the ADHD group, 80.5% Discussion
+of respondents were classified as having a possible sen- This study’s main goal was to look at the sensory prosory deficiency or a definite sensory processing deficit, cessing patterns of children diagnosed with autism specand 19.5% (n = 8) had a typical performance. trum disorder, ADHD, and normal children using a short
+Table 5 regarding p100 latency in VEP showed that sensory profile, visual-evoked potential, and auditorythe group of autism had a more notable delay regard- evoked potential. The research additionally sought to
+ing VEP than the group of ADHD and the normal investigate any relation between the clinical severity of
+group (Rt eye p100 latency in ASD was 150.85 ± 48.70 each group and the sensory processing patterns, visualvs 119.28 ± 18.06 in ADHD versus 103.42 ± 5.19 in evoked potentials, and auditory-evoked potentials.
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 6 of 14
+Table 1 Sociodemographic attributes of the examined groups
+ASD ADHD Normal Test of significance WithinN 37 (%) N 41 (%) N 43 (%) group
+Age (years)
+6–9 28 (75.7) 29 (70.7) 32 (74.4) MC = 2.64 P1 = 0.446
+10–13 8 (21.6) 12 (29.3) 9 (20.9) P = 0.619 P2 = 0.900
+14–16 1 (2.7) 0 2 (4.7) P3 = 0.282
+Age (years) 8.46 ± 2.69 9.34 ± 2.15 8.63 ± 2.38 F = 1.51 P1 = 0.109
+P = 0.225 P2 = 0.756
+P3 = 0.177
+Sex P1 = 0.172
+Boy 31 (83.8) 29 (70.7) 30 (69.8) MC = 2.48 P2 = 0.142
+Girl 6 (16.2) 12 (29.3) 13 (30.2) P = 0.289 P3 = 0.923
+Residence
+Rural 24 (64.9) 20 (48.8) 29 (67.4) MC = 2.36 P1 = 0.153
+Urban 13 (35.1) 21 (51.2) 14 (32.6) P = 0.426 P2 = 0.808
+P3 = 0.08
+School placement
+Do not attend 18 (48.6) 8 (19.5) 1 (2.3) P1 = 0.009*
+Primary 11 (29.7) 27 (65.9) 34 (79.1) MC = 29.99 P2 < 0.001*
+Preparatory 1 (2.7) 2 (4.9) 3 (7.0) P = 0.001* P3 = 0.809
+Special school 7 (18.9) 4 (9.8) 5 (11.6)
+MC Monte Carlo test, *statistically significant, p1 variation between ASD and ADHD, p2 variation between ASD and normal group, p3 variation between ADHD and
+normal group. F one-way ANOVA test
+Table 2 Intelligence assessment using the raven progressive matrices among studied groups
+Raven progress ASD ADHD Normal Test of significance Within-group
+N 37 (%) N 41 (%) N 43 (%) significance
+Intelligently superior 5 (13.5) 11 (26.8) 7 (16.3) P1 = 0.003*
+Definitely above the average 11 (29.7) 6 (14.6) 24 (55.8) Mc = 33.19 P2 = 0.027*
+in intelligence capacity
+Average intelligence 9 (24.3) 21 (51.2) 9 (20.9) P < 0.001* P3 = 0.001*
+Definitely below average 12 (32.4) 3 (7.3) 3 (7.0)
+Intellectually impaired 0 0 0
+normal group
+Table 3 Clinical parameters among the studied groups
+ASD ADHD Normal group Test of significance Withingroup
+CARS 37.22 ± 3.89 20.39 ± 3.42 20.37 ± 3.27 F = 293.78 P1 < 0.001*
+P = 0.001* P2 < 0.001*
+P3 = 0.981
+Total Vanderbilt 20.57 ± 5.56 34.05 ± 3.85 21.98 ± 15.76 KW = 21.54 P1 = 0.001*
+P = 0.001* P2 = 0.537
+F one-way ANOVA test, p1 variation between ASD and ADHD, p2 variation between ASD and normal group, p3 variation between ADHD and normal group
+*Statistically significant, p1 variation between ASD and ADHD, p2 variation between ASD and normal group, p3 variation between ADHD and normal group
+S alah et al. Middle East Current Psychiatry (2024) 31:52 Page 7 of 14
+Table 4 Short sensory profile among studied groups
+Tactile sensitivity
+Definite difference 22 (59.5) 3 (7.3) 0 P1 < 0.001*
+Probable difference 11 (29.7) 13 (31.7) 6 (14.0) MC = 63.67 P2 < 0.001*
+Typical performance 4 (10.8) 25 (61.0) 37 (86.0) P < 0.001* P3 = 0.02*
+Taste/smell sensitivity
+Definite difference 21 (56.8) 7 (17.1) 0 (0.0) P1 < 0.001*
+Probable difference 9 (24.3) 8 (19.5) 5 (11.6) MC = 47.08 P2 < 0.001*
+Typical performance 7 (18.9) 26 (63.4) 38 (88.4) P < 0.001* P3 = 0.007*
+Movement sensitivity
+Definite difference 16 (43.2) 2 (4.9) 0 P1 < 0.001*
+Probable difference 12 (32.4) 14 (34.1) 5 (11.6) MC = 33.19 P2 < 0.001*
+Typical performance 9 (24.3) 25 (61.0) 38 (88.4) P < 0.001* P3 = 0.012*
+Under responsive / seek sensation
+Definite difference 26 (70.3) 27 (65.9) 0 P1 = 0.886
+Probable difference 9 (24.30 12 (29.3) 6 (14.0) MC = 85.17 P2 < 0.001*
+Typical performance 2 (5.4) 2 (4.9) 37 (86.0) P < 0.001* P3 < 0.001*
+Auditory filtering
+Definite difference 19 (51.4) 18 (43) 1 (2.3) P1 = 0.98
+Probable difference 10 (27.0) 14 (24.4) 4 (9.3) MC = 44.08 P2 < 0.001*
+Typical performance 8 (21.6) 9 (21.9) 38 (88.4) P < 0.001* P3 < 0.001*
+Low energy
+Definite difference 25 (67.6) 2 (4.9) 0 MC = 83.48 P1 < 0.001*
+Probable difference 9 (24.3) 7 (17.1) 1 (2.3) P < 0.001* P2 < 0.001*
+Typical performance 3 (8.1) 32 (78.0) 42 (97.7) P3 = 0.02*
+Visual/ auditory sensitivity
+Definite difference 14 (37.8) 21 (51.2) 1 (2.3) P1 = 0.490
+Probable difference 11 (29.7) 10 (24.4) 3 (7.0 MC = 45.59 P2 < 0.001*
+Typical performance 12 (32.4) 10 (24.4) 39 (90.7) P < 0.001* P3 < 0.001*
+Total
+Definite difference 27 (73.0) 8 (19.5) 0 MC = 1 08.06 P1 < 0.001*
+Probable difference 10 (27.00 25 (61.0) 3 (7.0) P < 0.001* P2 < 0.001*
+Typical performance 0 8 (19.5) 40 (93.0) P3 < 0.001*
+Sensory problems results spectrum disorder exhibit similar sensory processing
+Our findings support the literature’s claim that children patterns to those with attention deficit hyperactivity, pardiagnosed with autism spectrum disorder or atten- ticularly in the areas of seeking and auditory processing.
+tion deficit hyperactivity disorder are more likely than Our results disagreed with some of the literature that
+those with normal development to display abnormal- has revealed typical sensory processing patterns for both
+ity in sensory processing [35], but compared with the ADHD and autism [38–40].
+ADHD group, the autism group showed a noticeably A systematic review and meta-analysis could explain
+more intense and regular pattern of sensory problems. this finding, indicating that the visual/auditory and
+Our findings are consistent with earlier research that dis- under-responsive/sensory seeking subscales were more
+covered variations in sensory processing styles among severe in ADHD than the other subscales and potentially
+individuals diagnosed with ADHD and autism [36, resolve the contradictory findings in this field’s literature.
+37]. A study by [1] suggested that children with autism These findings agree with our current understanding of
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 8 of 14
+Table 5 Visual‐ and auditory‐evoked potential among the studied group
+ASD ADHD Normal Test of significance WithinN 37(%) N 41 (%) N 43 (%) group
+Visual-evoked potential
+Right p100 150.85 ± 48.70 119.28 ± 18.06 103.42 ± 5.19 F = 27.09 P1 = 0.001*
+P3 = 0.014*
+Left P 100 141.09 ± 32.55 116.51 ± 10.1 103.0 ± 5.91 F = 39.60 P1 = 0.001*
+P3 = 0.002*
+Auditory-evoked potential
+Right wave I 1.45 ± 0.10 1.42 ± 0.06 1.39 ± 0.04 F = 5.65 P1 = 0.04*
+P = 0.005* P2 = 0.001*
+P3 = 0.202
+Left wave I 1.47 ± 0.09 1.41 ± 0.05 1.41 ± 0.04 F = 10.97 P1 = 0.001*
+P3 = 0.936
+Right wave III 3.76 ± 0.15 3.64 ± 0.20 3.49 ± 0.18 F = 23.18 P1 = 0.001*
+P3 = 0.003*
+Left wave III 3.68 ± 0.21 3.55 ± 0.23 3.38 ± 0.20 F = 20.38 P1 = 0.001*
+Right wave V 5.97 ± 0.42 5.51 ± 0.28 5.26 ± 0.39 F = 36.48 P1 = 0.051
+P3 = 0.082
+Left wave V 5.93 ± 0.38 5.54 ± 0.28 5.12 ± 0.28 F = 65.91 P1 = 0.001*
+Right wave from I to III 2.32 ± 0.14 2.21 ± 0.20 2.13 ± 0.31 F = 6.85 P1 = 0.051
+P = 0.002* P2 = 0.001*
+Left waves I to III 2.23 ± 0.22 2.14 ± 0.23 1.97 ± 0.21 F = 13.92 P1 = 0.092
+Right waves III to V 2.19 ± 0.44 1.96 ± 0.65 1.78 ± 0.44 F = 6.41 P1 = 0.046*
+P3 = 0.116
+Left waves III to V 2.22 ± 0.38 1.99 ± 0.31 1.75 ± 0.26 F = 21.59 P1 = 0.003*
+the features of ADHD. The SSP describes behaviors such Similarly, there was a strong correlation between audias reaching for objects and people, haphazardly switch- tory filtering, ADHD, and attention. The capacity to
+ing between tasks, and seeking mobility as under-respon- instinctively and unintentionally block out irrelevant
+sive and sensory-seeking [5]. sounds in our environment is known as “auditory filterAs we know, the diagnostic criteria for ADHD include ing,” while the deliberate effort to focus on what is imporbehaviors like fidgeting or wriggling frequently, having tant to us is known as “attention” [41].
+trouble staying sat, having trouble maintaining attention, Therefore, if the automated filtration of sound-based
+or failing to finish activities [16]. As a result, there is an input is diminished, the system of active attention will
+overlap between behaviors classified as sensory seeking be subjected to more information, making it harder to
+or under-responsive and behaviors classified as traits of focus on the most prominent stimuli in the surroundings.
+ADHD. One weakness of this study was the overlap in Prior research on auditory filtering in ADHD has not
+the measures employed to evaluate the symptomatology revealed any group distinctions when compared to indiand patterns of sensory processing. viduals without the diagnosis [42, 43]. Nonetheless, other
+S alah et al. Middle East Current Psychiatry (2024) 31:52 Page 9 of 14
+Table 6 Correlation between sensory profile and clinical severity Table 8 Correlations between subtypes of ADHD and short
+among ASD group sensory profile in the ADHD group
+ASD CARS Inattention Hyperactive Combined
+Tactile sensitivity r ‐ 0.392* Tactile sensitivity r ‐ 0.399 0.123 0.285
+p‐value .017 p .010 0.442 .071
+Taste–smell r ‐ 0.481** Taste–smell r ‐ 0.399 ‐ .027 0.287
+p‐value .003 p .010 0.867 .069
+Movement sensitivity r ‐ 0.398* Movement sensitivity r ‐ 0.396 0.156 0.254
+p‐value .015 p .010 0.330 0.109
+Under responsive r ‐ .053 Under responsive r .075 .088 ‐ 0.152
+p‐value 0.755 p 0.643 0.582 0.344
+Auditory filtering r ‐ .374* Auditory filtering r ‐ .065 ‐ .098 .019
+p‐value .023 p .689 0.544 0.906
+Low energy r ‐ .503** Low energy r ‐ 0.283 0.138 .065
+p‐value .002 p .074 0.390 0.685
+Visual auditory r ‐ .090 Visual auditory r ‐ 0.124 ‐ 0.116 0.164
+p‐value 0.596 p 0.440 0.472 0.307
+Total r ‐ 0.448** Total r ‐ 0.162 ‐ .091 0.160
+p‐value .005 p 0.311 0.572 0.317
+*statistically significant, p1 variation between ASD and ADHD, p2 variation
+between ASD and normal group, p3 variation between ADHD and normal group
+Table 9 Correlations between subtypes of ADHD and evoked
+Table 7 Correlation between clinical severity and evoked potential in ADHD group
+potential in ASD group
+Inattention Hyperactive Combined
+CARS
+RT P100 r .068 0.259 ‐ 0.295
+RT P100 r 0.256 p 0.673 0.102 .061
+p 0.126 LT P100 r .068 0.259 ‐ 0.295
+LT P100 r 0.324 p 0.673 0.102 .061
+p .051 RT wave V r ‐ .023 0.214 ‐ .064
+RT wave 1 r .078 p 0.889 0.180 0.689
+p 0.646 LT wave V r ‐ .023 0.214 ‐ .064
+LT wave 1 r 0.206 p 0.889 0.180 0.689
+p 0.222 RT waves IIII–V r ‐ .023 0.214 ‐ .064
+RT wave V r 0.285 p 0.889 0.180 0.689
+p .087 LT waves III–V r ‐ .013 .070 .057
+LT wave V r 0.285 p 0.936 0.663 0.725
+p .087
+RT waves IIII–V r 0.285
+p .087 with sensory processing, a parent-report measure. In
+LT waves III–V r 0.285 addition, the results of our research are consistent with a
+p .087 study conducted by [46] on sensory processing and attention patterns in children with autism spectrum disorders
+and children with sensory processing disorders which
+research has linked concentration issues to auditory fil- found that the ASD group scored 95.8% had either probtering [44, 45]. able or definite sensory processing problems [13, 47].
+Regarding the autism spectrum disorder group, 73% Regarding the ADHD group, 80.5% were determined
+were determined to have definite sensory processing to have either a definite sensory problem or a probproblems, 27% had possible sensory processing prob- able sensory problem, and 19.5% (n = 8) had a typical
+lems, and no one had a typical performance. This result performance. These results aligned with other studaligns with a study indicating that, according to the sen- ies on ADHD and deficiencies in sensory processing
+sory profile, 42–95% of autistic children have problems [12, 48–52]. In line with a study by [53] that found a
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 10 of 14
+considerable variation in the total score of sensory Auditory‐evoked potential results
+processing between the group of ADHD and the typi- Regarding ABR, we determined the inter-wave intercal developing group, our study additionally found a vals of waves I–III and III–V in addition to the relative
+significant difference in short sensory profiles between latencies of waves I, III, and V. This study compared the
+the ADHD group and typically developed children. autistic group with children with ADHD and typically
+This study showed that the total most affected sen- developing children.
+sory processing in ADHD was in under-responsive/ Regarding children diagnosed with autism spectrum
+seeks sensation which is consistent with [39, 54, 55] disorder group, we found that the absolute latency of
+who reported that individuals with ADHD obtained waves I, III, and V and the inter-wave intervals of I-III
+high scores in the sensation-seeking component which and III–V significantly deviated from the norms in the
+indicates a tendency to seek opportunities to enhance ASD group. These results show that children diagnosed
+sensory experiences that are perceived as pleasurable. with autism spectrum disorder have central auditory
+However, these individuals easily become bored in nervous system dysfunction or immaturity.
+unstimulating environments and tend to seek stimuli In harmony with what we found, [23] revealed that in
+that may be distracting to others [54]. comparison to clinical norms, all absolute latencies and
+IPLs were noticeably longer in the ASD group, excluding
+IPL III–V [22] which is inconsistent with our study which
+Visual‐evoked results found delays in inter-wave interval III–V.
+Using pattern-reversal visual-evoked potential (VEP), [60] assessed auditory-evoked potentials in a group
+we looked at neuronal transmission in the visual sys- of children with autism. The quantitative data analysis
+tem of children with ASD and of controls, who were revealed that only the ABR’s latencies of waves III and V
+the same age. The major metric for comparison was and interpeak I–III and I–V have considerable variations
+the p100 latency. between the ASD and the control groups.
+In the current study, the ASD group in our study dis- [61, 62] revealed that the latency of wave V and waves
+played a more notable delay in VEP contrasted with I–V IPLs was notably delayed in the group of ASD. In a
+the group of ADHD and the group of normal chil- similar vein, [63] found that statistical analysis was perdren (Rt eye p100 latency in ASD was 150.85 ± 48.70 formed on the findings. The research revealed that the
+vs 119.28 ± 18.06 in ADHD vs 103.42 ± 5.19 in nor- absolute latency of waves III and V on the right ear, those
+mal, left p100 latency 141.09 ± 32.55 vs 116.51 ± 10.1 of waves I and III on the left ear, and the right and left
+vs 103.0 ± 5.91). These findings coincide with those ear’s interpeak latencies I–III and I–V deviated considerobtained by [17, 33, 56] who found that P100 latencies ably from the norm. Inconsistent with our results, [64]
+were substantially prolonged in the group of autism discovered that there were no appreciable variations in
+spectrum disorder contrasted with the group of nor- ABR amplitude or latency between the ASD and control
+mal children, and this result could be attributed to groups.
+slower neural communication and altered connectivity ABR prolongation in ASD may be explained by an
+within the visual pathways, which might contribute to underlying neuropathology, although this is unknown.
+the diminished social interaction seen in autism spec- One possible explanation is that infants with ASD have
+trum disorder [17]. slower rates of myelination in their auditory systems,
+A study by [57, 58], which found that latency meas- which could lead to longer wave V latencies; nevertheures failed to determine diversity between ASD- less, some data indicates that these delays are significant
+subjects for the P100-components, contradicts our [65–68]; others claim that white matter growth is accelerfindings. The size of the windows utilized to obtain ated in ASD [69, 70].
+these measures may be the cause of the ambiguous According to various contemporary theories of ASD
+variations between the two groups and their latency. neurophysiology, infants with ASD may display tempoOur results showed that there was a statistically con- rary abnormalities during early, crucial developmental
+siderable variation between the group of ADHD and stages that eventually normalize (e.g., early brain overthe normal group; however, [59] found that the latency growth) [71–73].
+could not provide a statistically considerable variation Regarding the ADHD group, we found that only left
+between the two groups, which could be assigned to waves III and V latency as well as left interpeak latency
+the limited size of the sample in which he only con- between I–III and III–V were significantly away from the
+ducted 12 cases of ADHD and 12 normal subjects; in norms. Comparable to a study by [74] which discovered
+contrast, our study was performed on 41 subjects with longer latencies of waves III and V in children with attenADHD and 43 normal subjects. tion deficit disorder (ADD) and a considerable variation
+S alah et al. Middle East Current Psychiatry (2024) 31:52 Page 11 of 14
+in the mean inter-peak latency between waves I–III and revealed an extremely substantial positive association
+I–V between ADD subjects and controls, these results between the frequency of reported sensory processhold similar significance. These findings appear to sug- ing issues and the number of ADHD characteristics.
+gest a deficiency in central auditory process activation as Despite earlier research suggesting hyperactive chilwell as aberrant brainstem transmission. dren may have greater challenges with sensory processAnother study by [75] discovered extended latencies ing [85–87]. Further research with larger sample sizes
+of wave V in both sexes and of wave III in females of the should further investigate if there is a distinct SPD
+study group. Inconsistent with our study [76], found all expression for every form of ADHD.
+children had typical findings of ABR and typical latency A higher grade of ADHD was linked with a greater
+of wave V. Another study conducted by [77] did not find rate of sensory problems in all modalities. However,
+considerable variations in the absolute peak latencies, an accurate recognition of the link between SPD and
+inter-peak latencies. ADHD has proven difficult to come by [50, 52]. Furthermore, there has not been enough discussion in
+Correlations results the study literature about whether children with variChildren with more severe autism in this study showed ous forms of ADHD have distinct sensory processing
+higher sensory deficiencies. There was a negative relation capacities.
+between the SSP total and all subscale scores and CARS. The results of our research found that there was no
+It is crucial to recall that the more aberrant sensory pro- considerable relation between the subtype of ADHD
+cessing, the lower the sensory pProfile score is when and visually evoked potential, and these results are
+analyzing the correlation analyses between the CARS consistent with research conducted by [88] and not in
+and the sensory profile. Conversely, a lower CARS score a similar vein to the study conducted by [89] who disis connected to a less in severity of autism. Thus, a posi- covered a favorable correlation between P300 latency
+tive association suggests that either a sensory processing levels and the ADHD rating scale’s inattention subimproves, autism gets worse, or the opposite occurs, with scale scores. However, the disparity in the results could
+autism getting better. A negative connection indicates be explained by the different visual-evoked potential
+that autism is more severe when sensory processing dete- and scales used to assess ADHD in our investigation
+riorates or less severe when sensory processing improves. and the aforementioned study. Our study used pattern
+The obtained results are in harmony with those detected reversal, while the aforementioned study used eventin many other studies in which the severity of ASD was related evoked potential.
+linked to the severity of sensory deficits [78–81]. Previ- Our study did not reveal a significant correlation
+ous studies, however, did not find a statistically significant between the severity of ADHD and auditory-evoked
+diverse in frequent sensory complaints between low- and potential, and these results are inconsistent with the
+high-functioning autism subgroups [82]. study that found a significant correlation between
+As the sensory processing data, as well as autism sever- ADHD main symptoms and loud-dependent auditoryity, were reported by parents (or teachers), this could evoked potential [90]. There has been evidence of a
+cause the respondent to rank behaviors similarly across relationship between evoked potential and impulsivthe scales. The latest research publication recommends ity, inattention, and both. More impulsive people have
+a present tendency to utilize other measures in addition also been discovered to have increased r LDAEP levels.
+to psychometric tools to assess sensory processing and [91] and reflect behavioral suppression and emotional
+investigate how it correlates with autism severity, even sensitivity [92]. In a recent study, evoked potential was
+though this was the case in the current research (we found to be unrelated to the hyperactive subscale but
+investigated the link between the clinical severity of ASD highly linked with the inattention subscale and sympand visual and auditory-evoked potentials), but we did toms of ADHD in adults with depression [93].
+not find a statistically significant correlation, and these Evaluation of the child’s sensory functioning helps
+findings agree with the study conducted by [17, 33]. us in the therapeutic implementation of sensory-based
+This study found that there was no considerable rela- interventions. When it comes to intervention practices
+tion between the severity of ADHD as well as sensory like Ayres Sensory Integration Therapy, the data gathproblems; in other words, there were no discernible dif- ered from the assessment is then utilized to develop an
+ferences across the types of ADHD either inattention individually customized intervention program of senor hyperactivity and sensory issues—in this investiga- sory-rich experiences that are intended to either pertion, consistent with the study conducted by [83]. How- manently support sensory processing or improve future
+ever, the current study is inconsistent with [84] which integration of sensory information [94].
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 12 of 14
+Strengths Availability of data and materials
+The corresponding author can provide the datasets used and analyzed in the
+A noteworthy aspect of our research is that we employed
+current study upon reasonable request.
+visual-evoked potential as well as auditory-evoked potential for all three groups and compared children with ASD Declarations
+not just with the TD group but also with age-matched
+children with ADHD. Ethics approval and consent to participate
+Ethical approval for this research was granted by the Ethical Committee of
+the Faculty of Medicine, Mansoura University, following the Code of Ethics
+Limitations
+of the World Medical Association, as stated in the Declaration of Helsinki
+First, the SSP measures, widely used in clinical practice (MD.21.09.528). Before their participation, all participants’ guardians were
+presented with a transparent description of the research’s objectives and com‐
+and research, are all parent-report measures, making
+prehensive details of the questionnaire. Every participant’s parent provided
+them vulnerable to shared method variance. Second, informed written consent particularly mothers, to ensure their understanding
+SSP items do not distinguish between context (i.e., social and voluntary agreement to participate in the study. Participants were assured
+of the confidentiality of their information and explicitly educated about
+vs. non-social), and some may assess hyperactivity and
+their right to decline participation or leave the study whenever they wanted
+attentional issues, potentially explaining the correlation without facing any repercussions. No financial incentives were provided to
+between ADHD symptoms and the wide age range of participants for their involvement in the research.
+the sample. Third, larger sample sizes in future research
+Consent for publication
+would allow for the use of stratification by some vari- The subjects gave their permission for publication.
+ables, including age, to analyze VEP measurements and
+Competing interests
+frequency bands [95]. Finally, one of our limitations
+The authors declare that they have no competing interests.
+is that we did not have a group of medicated children
+to compare with non-medicated ones. This is because Author details
+1 Psychiatry department, Faculty of Medicine, Mansoura University, Mansoura,
+we included children in the ASD and ADHD groups Egypt. 2 Neurology department, Faculty of Medicine, Mansoura University,
+who were not on medication, so the severity of the dis- Mansoura, Egypt.
+ease may have been higher than in the overall patient
+Received: 8 April 2024 Accepted: 7 June 2024
+population.
+Conclusion
+Sensory processing issues are more common in children
+References
+with ASD and ADHD than in typically developed chil- 1. Little LM, Dean E, Tomchek S, Dunn W (2018) Sensory processing patterns
+dren; therefore, we recommend basic testing, follow- in autism, attention deficit hyperactivity disorder, and typical develop‐
+ment. Phys Occup Ther Pediatr 38:243–254
+up, and encouragement of modifications to therapeutic
+2. Fast K, Wentz E, Roswall J, Strandberg M, Bergman S, Dahlgren J (2024)
+intervention. Prevalence of attention‐deficit/hyperactivity disorder and autism in
+12‐year‐old children: a population‐based cohort. Dev Med Child Neurol
+Abbreviations 66:493–500
+ASD Autism spectrum disorder 3. Junilia E, Dharmawan AK (2023) Sensory integration ability and social
+ADHD Attention deficit hyperactivity disorder adjustment in elementary school students. Nusantara J Behav Soc Sci
+SP Sensory processing 2:1–4
+SPD Sensory processing difficulties 4. Fotoglou A, Moraiti I, Stergios V, Ashley PE, Vogindroukas I, Speis PD,
+VEP Visual‐evoked potential Papantoniou S, Chrysouli K, Karabatzaki Z, Stathopoulou A (2023) Socia‐
+ABR Auditory brainstem response bility: the key to sensory processing disorder. Braz J Sci 2:82–97
+CARS Childhood Autism Rating Scale 5. Dunn W (1991) Sensory profile. San Antonio. Psicological Corporation,
+DSM5 Diagnostic and Statistical Manual of Mental Disorders Texas
+SSP Short sensory profile 6. Adams JN, Feldman HM, Huffman LC, Loe IM (2015) Sensory processing
+VADPRS Vanderbilt ADHD Diagnostic Parent Rating Scale in preterm preschoolers and its association with executive function. Early
+TD Typically developing Hum Dev 91:227–233
+7. Miller L (2009) Perspectives on sensory processing disorder: a call for
+Acknowledgements translational research. Front Integr Neurosci. https:// doi. org/ 10. 3389/
+We like to show our appreciation to every participant in the current study, as neuro. 07. 022. 2009
+well as their families, for giving their invaluable time. 8. McPartland JC, Law K, Dawson G (2016) Autism spectrum disorder. In:
+Encyclopedia of Mental Health. Academic Press Oxford, Elsevier. pp
+Authors’ contributions 124–130. https:// doi. org/ 10. 1016/ B978‐0‐ 12‐ 397045‐ 9. 00230‐5.
+AS collected the data and interviewed the patients, KE performed evoked 9. Amr M, Raddad D, El‐Mehesh F, Bakr A, Sallam K, Amin T (2012) Comorbid
+potential to children, and ME contributed to writing the manuscript. ME psychiatric disorders in Arab children with autism spectrum disorders.
+contributed to writing the manuscript. MA revised and edited the manu‐ Res Autism Spectr Disord 6:240–248
+script. ST revised the manuscript, and all authors read and approved the final 10. Tsai C‐H, Chen K‐L, Li H‐J, Chen K‐H, Hsu C‐W, Lu C‐H, Hsieh K‐Y, Huang
+manuscript. C‐Y (2020) The symptoms of autism including social communication defi‐
+cits and repetitive and restricted behaviors are associated with different
+Funding emotional and behavioral problems. Sci Rep 10:20509
+None.
+S alah et al. Middle East Current Psychiatry (2024) 31:52 Page 13 of 14
+11. Baranek GT, David FJ, Poe MD, Stone WL, Watson LR (2006) Sensory Expe‐ 36. Ermer J, Dunn W (1998) The sensory profile: a discriminant analysis of
+riences Questionnaire: discriminating sensory features in young children children with and without disabilities. Am J Occup Ther 52:283–290
+with autism, developmental delays, and typical development. J Child 37. Mohammed HO, Elsayed SAA, Mahmoud NF (2024) Sensory process‐
+Psychol Psychiatry 47:591–601 ing profile among a sample of Egyptian children with different types
+12. Reynolds S, Lane SJ (2009) Sensory overresponsivity and anxiety in chil‐ of delayed language development: correlations of different variables.
+dren with ADHD. Am J Occup Ther 63:433–440 Egypt J Otolaryngol. https://d oi.o rg/1 0.1 186/s 43163‐0 23‐0 0554‐5
+13. Tomchek SD, Dunn W (2007) Sensory processing in children with and 38. Sanz‐Cervera P, Pastor‐Cerezuela G, González‐Sala F, Tárraga‐Mínguez
+without autism: a comparative study using the short sensory profile. Am R, Fernández‐Andrés M‐I (2017) Sensory processing in children with
+J Occup Ther 61:190–200 autism spectrum disorder and/or attention deficit hyperactivity dis‐
+14. Yochman A, Parush S, Ornoy A (2004) Responses of preschool children order in the home and classroom contexts. Front Psychol. https://d oi.
+with and without ADHD to sensory events in daily life. Am J Occup Ther org/1 0.3 389/f psyg.2 017.0 1772
+58:294–302 39. Dellapiazza F, Michelon C, Vernhet C, Muratori F, Blanc N, Picot M‐C,
+15. Baranek GT, Little LM, Diane Parham L, Ausderau KK, Sabatos‐DeVito Baghdadli A (2021) Sensory processing related to attention in children
+MG (2014) Sensory features in autism spectrum disorders. Handbook of with ASD, ADHD, or typical development: results from the ELENA
+Autism and Pervasive Developmental Disorders, Fourth Editionhttps:// cohort. Eur Child Adolesc Psychiatry 30:283–291
+doi. org/ 10. 1002/ 97811 18911 389. hautc 16 40. Clince M, Connolly L, Nolan C (2016) Comparing and exploring the
+16. American Psychiatric Association (2013) Diagnostic and Statistical Manual sensory processing patterns of higher education students with atten‐
+of Mental Disorders. https:// doi. org/ 10. 1176/ appi. books. 97808 90425 596 tion deficit hyperactivity disorder and autism spectrum disorder. Am J
+17. Sayorwan W, Phianchana N, Permpoonputtana K, Siripornpanich V (2018) Occup Ther 70:7002250010p1–7002250010p9
+A study of the correlation between VEP and clinical severity in children 41. Gibson E, Rader N (1979) Attention. Attention and Cognitive Develop‐
+with autism spectrum disorder. Autism Res Treat 2018:1–8 ment. Springer, US, Boston, MA, pp 1–21
+18 Walsh P (2005) The clinical role of evoked potentials. J Neurol Neurosurg 42. Holstein DH, Vollenweider FX, Geyer MA, Csomor PA, Belser N, Eich
+Psychiatry 76:ii16–ii22 D (2013) Sensory and sensorimotor gating in adult attention‐deficit/
+19. Stothart G, Kazanina N, Näätänen R, Haworth J, Tales A (2015) Early visual hyperactivity disorder (ADHD). Psychiatry Res 205:117–126
+evoked potentials and mismatch negativity in Alzheimer’s disease and 43. Conzelmann A, Pauli P, Mucha RF et al (2010) Early attentional deficits
+mild cognitive impairment. J Alzheimer’s Dis 44:397–408 in an attention‐to‐prepulse paradigm in ADHD adults. J Abnorm Psy‐
+20. Takarae Y, Sablich SR, White SP, Sweeney JA (2016) Neurophysiologi‐ chol 119:594–603
+cal hyperresponsivity to sensory input in autism spectrum disorders. J 44. Conzelmann A, Werst E, Schulz S, Renner T, Pauli P (2015) Emotional‐
+Neurodev Disord 8:29 motivational deficits in healthy student with an increase in ADHD
+21. Cohen IL, Gardner JM, Karmel BZ, Phan HTT, Kittler P, Gomez TR, Gonzalez symptoms. 5th World Congress on ADHD, W{\"u}rzburg, Germany.
+MG, Lennon EM, Parab S, Barone A (2013) Neonatal brainstem function https://d oi.o rg/1 0.1 037/a 00198 59
+and 4‐month arousal‐modulated attention are jointly associated with 45. Hutchison AK, Hunter SK, Wagner BD, Calvin EA, Zerbe GO, Ross
+autism. Autism Res 6:11–22 RG (2017) Diminished infant P50 sensory gating predicts increased
+22. Miron O, Ari‐Even Roth D, Gabis LV, Henkin Y, Shefer S, Dinstein I, Geva R 40‐month‐old attention, anxiety/depression, and externalizing symp‐
+(2016) Prolonged auditory brainstem responses in infants with autism. toms. J Atten Disord 21:209–218
+Autism Res 9:689–695 46. Crasta JE, Salzinger E, Lin M‐H, Gavin WJ, Davies PL (2020) Sensory pro‐
+23. Roth DA, Muchnik C, Shabtai E, Hildesheimer M, Henkin Y (2012) Evidence cessing and attention profiles among children with sensory processing
+for atypical auditory brainstem responses in young children with sus‐ disorders and autism spectrum disorders. Front Integr Neurosci.
+pected autism spectrum disorders. Dev Med Child Neurol 54:23–29 https://d oi.o rg/1 0.3 389/f nint.2 020.0 0022
+24. McConaughy SH and ATM (2001) Manual for the semistructured clinical 47. Liss M, Saulnier C, Fein D, Kinsbourne M (2006) Sensory and attention
+interview for children & adolescents. ASEBA, Burlington abnormalities in autistic spectrum disorders. Autism 10:155–172
+25. McConaughy SH, Whitcomb SA (2022) Sample chapter: Clinical Inter‐ 48. Miller LJ, Nielsen DM, Schoen SA (2012) Attention deficit hyperactivity
+views for Children and Adolescents: Third Edition. Guilford Publica‐ disorder and sensory modulation disorder: a comparison of behavior
+tions. www. guilf ord. com/p/ mccon aughy and physiology. Res Dev Disabil 33:804–818
+26. Amr M, Bakr A, El Gilany AH, Hammad A, El‐Refaey A, El‐Mougy A (2009) 49. Mangeot SD, Miller LJ, McIntosh DN, McGrath‐Clarke J, Simon J, Hager‐
+Multi‐method assessment of behavior adjustment in children with man RJ, Goldson E (2001) Sensory modulation dysfunction in children
+chronic kidney disease. Pediatr Nephrol 24:341–347 with attention‐deficit–hyperactivity disorder. Dev Med Child Neurol
+27. Amr MA‐M, Amin TT, Hablas HR (2010) Psychiatric disorders in a sample 43:399
+of Saudi Arabian adolescents with sickle cell disease. Child Youth Care 50. Lane SJ (2010) Sensory over‐responsivity and ADHD: differentiating
+Forum 39:151–166 using electrodermal responses, cortisol, and anxiety. Front Integr
+28. McIntosh DN, Miller LJ, Shyu Vu, Dunn W (1999) Development and valida‐ Neurosci. https://d oi.o rg/1 0.3 389/f nint.2 010.0 0008
+tion of the short sensory profile. Sens Profile Man 61:59–73 51. Gunn TE, Tavegia BD, Houskamp BM, McDonald LB, Bustrum JM, Welsh
+29. Almomani FM, Brown C, Dahab SA, Almomani M, Nadar M (2014) Cross RK, Mok DS (2009) Relationship between sensory deficits and external‐
+cultural adaptation of the adolescent/adult sensory profile: establishing izing behaviors in an urban, Latino preschool population. J Child Fam
+linguistic equivalency and psychometric properties of the Arabic version. Stud 18:653–661
+Disabil Rehabil 36:765–770 52. Dunn W, Bennett D (2002) Patterns of sensory processing in children
+30. El‐Defrawi M, Atef A, Arafa M (1998) Infantile autism in Egyptian children. with attention deficit hyperactivity disorder. OTJR (Thorofare N J)
+Assessment and clinical correlates. Egypt J Psychiatry 21:58–93 22:4–15
+31. Alqahtani MM (2010) The comorbidity of ADHD in the general popula‐ 53. Dalpatadu M, Wijetunga S, Kapugama K, Kotalawala S, Suraweera C
+tion of Saudi Arabian school‐age children. J Atten Disord 14:25–30 (2017) Sensory processing in children with and without attention defi‐
+32. Raven JC, JHC, (1998) Raven’s progressive matrices and vocabulary scales. cit hyperactivity disorder: a comparative study using the short sensory
+Oxford Psychologists Press, Oxford profile. Eur Psychiatry 41:S435–S435
+33. Hamdan FB, Shareef HR, Jasim HS (2022) Visual evoked potential findings 54. Fabio RA, Orsino C, Lecciso F, Levante A, Suriano R (2024) Atypical
+and correlation between visual evoked potential and clinical severity in sensory processing in adolescents with attention deficit hyperactiv‐
+children with autism spectrum disorder. Med J Babylon 19:133–141 ity disorder: a comparative study. Res Dev Disabil. https://d oi.o rg/1 0.
+34. Burkard RF and EJJ and DM (2007) Auditory evoked potentials: basic prin‐ 1016/j.r idd.2 024.1 04674
+ciples and clinical application. Lippincott Williams & Wilkins, Philadelphia 55. Schultz‐Krohn W (2021) Encyclopedia of Autism Spectrum Disorders
+35. Cheung PPP, Siu AMH (2009) A comparison of patterns of sensory pro‐ 56. Kovarski K, Malvy J, Khanna RK, Arsène S, Batty M, Latinus M (2019)
+cessing in children with and without developmental disabilities. Res Dev Reduced visual evoked potential amplitude in autism spectrum disor‐
+Disabil 30:1468–1480 der, a variability effect? Transl Psychiatry 9:341
+Salah et al. Middle East Current Psychiatry (2024) 31:52 Page 14 of 14
+57. Fournier NFL, Hutsler JJ, Advisor T (2022) Early visual processing in 81. Green D, Chandler S, Charman T, Simonoff E, Baird G (2016) Brief report:
+autism spectrum disorder as assessed by visual evoked potentials DSM‐5 sensory behaviours in children with and without an autism spec‐
+58. Frey H‐P, Molholm S, Lalor EC, Russo NN, Foxe JJ (2013) Atypical cortical trum disorder. J Autism Dev Disord 46:3597–3606
+representation of peripheral visual space in children with an autism 82. Elwin M, Ek L, Kjellin L, Schröder A (2013) Too much or too little: hyper‐
+spectrum disorder. Eur J Neurosci 38:2125–2138 and hypo‐reactivity in high‐functioning autism spectrum conditions. J
+59. Nazhvani AD, Boostani R, Afrasiabi S, Sadatnezhad K (2013) Classification Intellect Dev Disabil 38:232–241
+of ADHD and BMD patients using visual evoked potential. Clin Neurol 83. Engel‐Yeger B, Ziv‐On D (2011) The relationship between sensory
+Neurosurg 115:2329–2335 processing difficulties and leisure activity preference of children with
+60. Magliaro FCL, Scheuer CI, Assumpção Júnior FB, Matas CG (2010) Estudo different types of ADHD. Res Dev Disabil 32:1154–1162
+dos potenciais evocados auditivos em autismo. Pro Fono 22:31–36 84. Panagiotidi M, Overton PG, Stafford T (2018) The relationship between
+61. Kwon S, Kim J, Choe B‐H, Ko C, Park S (2007) Electrophysiologic assess‐ ADHD traits and sensory sensitivity in the general population. Compr
+ment of central auditory processing by auditory brainstem responses in Psychiatry 80:179–185
+children with autism spectrum disorders. J Korean Med Sci 22:656 85. Hern KL, Hynd GW (1992) Clinical differentiation of the attention deficit
+62. Azouz HG, kozou H, Khalil M, Abdou RM, Sakr M, (2014) The correlation disorder subtypes: do sensorimotor deficits characterize children with
+between central auditory processing in autistic children and their lan‐ ADD/WO? Arch Clin Neuropsychol 7:77–83
+guage processing abilities. Int J Pediatr Otorhinolaryngol 78:2297–2300 86. {Schaughency EA (1987) Neuropsychological functioning of children
+63. El Wafa HEA, Ghobashy SAEL, Kozou H, Zakaria AK, El WEA (2020) Auditory diagnosed as attention deficitdisorder with and without hyperactivity.
+brainstem responses in children with autistic spectrum disorder. Egypt J https:// doi. org/ 10. 1016/j. compp sych. 2017. 10. 008
+Psychiatr 41:171–176 87. Reeves J and WJ (1987) Soft signs in hyperactivity. Soft neurological signs
+64. Gopal KV, Schafer EC, Nandy R, Brown A, Caldwell J, Phillips B, Ballard G 225–245. https:// doi. org/ 10. 1093/ arclin/ 7.1. 77
+(2021) Characteristic deviations of auditory evoked potentials in individu‐ 88. Gonen‐Yaacovi G, Arazi A, Shahar N, Karmon A, Haar S, Meiran N, Dinstein
+als with autism spectrum disorder. J Am Acad Audiol 32:379–385 I (2016) Increased ongoing neural variability in ADHD. Cortex 81:50–63
+65. Wolff JJ, Gu H, Gerig G et al (2012) Differences in white matter fiber tract 89. Yamamuro K, Ota T, Iida J et al (2016) Event‐related potentials correlate
+development present from 6 to 24 months in infants with autism. Am J with the severity of child and adolescent patients with attention deficit/
+Psychiatry 169:589–600 hyperactivity disorder. Neuropsychobiology 73:131–138
+66. Roberts TPL, Lanza MR, Dell J, Qasmieh S, Hines K, Blaskey L, Zarnow DM, 90. Park EJ, Park Y‐M, Lee S‐H, Kim B (2022) The loudness dependence of
+Levy SE, Edgar JC, Berman JI (2013) Maturational differences in thalamo‐ auditory evoked potentials is associated with the symptom severity
+cortical white matter microstructure and auditory evoked response and treatment in boys with attention deficit hyperactivity disorder. Clin
+latencies in autism spectrum disorders. Brain Res 1537:79–85 Psychopharmacol Neurosci 20:514–525
+67. Peterson D, Mahajan R, Crocetti D, Mejia A, Mostofsky S (2015) Left‐hem‐ 91. Gow RV, Rubia K, Taylor E, Vallée‐Tourangeau F, Matsudaira T, Ibrahimovic
+ispheric microstructural abnormalities in children with high‐functioning A, Sumich A (2012) Abnormal centroparietal ERP response in predomi‐
+autism spectrum disorder. Autism Res 8:61–72 nantly medication‐naive adolescent boys with ADHD during both
+68. Perkins TJ, Stokes MA, McGillivray JA, Mussap AJ, Cox IA, Maller JJ, Bittar response inhibition and execution. J Clin Neurophysiol 29:181–189
+RG (2014) Increased left hemisphere impairment in high‐functioning 92. Kim JS, Kim S, Jung W, Im C‐H, Lee S‐H (2016) Auditory evoked potential
+autism: a tract based spatial statistics study. Psychiatry Res Neuroimaging could reflect emotional sensitivity and impulsivity. Sci Rep 6:37683
+224:119–123 93. Kim JS, Kim D‐W, Kwon YJ, Lee HY, Kim S, Shim SH (2019) The relationship
+69. Ben Bashat D, Kronfeld‐Duenias V, Zachor DA, Ekstein PM, Hendler T, between auditory evoked potentials and symptoms of attention‐deficit/
+Tarrasch R, Even A, Levy Y, Ben Sira L (2007) Accelerated maturation of hyperactivity disorder in adult patients with major depressive disorder.
+white matter in young children with autism: a high b value DWI study. Int J Psychophysiol 142:50–56
+Neuroimage 37:40–47 94. Baranek GT (2002) Efficacy of sensory and motor interventions for chil‐
+70. Weinstein M, Ben‐Sira L, Levy Y, Zachor DA, Ben IE, Artzi M, Tarrasch R, dren with autism. J Autism Dev Disord 32:397–422
+Eksteine PM, Hendler T, Ben BD (2011) Abnormal white matter integrity in 95. Zemon V, Eisner W, Gordon J, Grose‐fifer J, Tenedios F, Shoup H (1995)
+young children with autism. Hum Brain Mapp 32:534–543 Contrast‐dependent responses in the human visual system: childhood
+71. Courchesne E, Pierce K, Schumann CM, Redcay E, Buckwalter JA, Kennedy through adulthood. Int J Neurosci 80:181–201
+DP, Morgan J (2007) Mapping early brain development in autism. Neuron
+56:399–413
+Publisher’s Note
+72. Bailey A (1998) A clinicopathological study of autism. Brain 121:889–905
+73. Amaral DG, Schumann CM, Nordahl CW (2008) Neuroanatomy of autism. Springer Nature remains neutral with regard to jurisdictional claims in pub‐
+Trends Neurosci 31:137–145 lished maps and institutional affiliations.
+74. Puente A, Ysunza A, Pamplona M, Silva‐Rojas A, Lara C (2002) Short
+latency and long latency auditory evoked responses in children with
+attention deficit disorder
+75. Lahat E, Avital E, Ban J, Berkovitch M, Arlazoroff A, Aladjem M (1995) BAEP
+studies in children with attention deficit disorder. Dev Med Child Neurol
+37:119–123
+76. Schochat E, Scheuer C, Roberto De Andrade Ê (2002) ABR and auditory
+P300 findings inchildren with ADHD
+77. Anjana Y, Khaliq F Neelam Vaney, MD.
+78. Ben‐Sasson A, Hen L, Fluss R, Cermak SA, Engel‐Yeger B, Gal E (2009)
+A meta‐analysis of sensory modulation symptoms in individuals with
+autism spectrum disorders. J Autism Dev Disord 39:1–11
+79. Ausderau K, Sideris J, Furlong M, Little LM, Bulluck J, Baranek GT (2014)
+National Survey of Sensory Features in Children with ASD: factor structure
+of the Sensory Experience Questionnaire (3.0). J Autism Dev Disord
+44:915–925
+80. Tavassoli T, Bellesheim K, Siper PM, Wang AT, Halpern D, Gorenstein
+M, Grodberg D, Kolevzon A, Buxbaum JD (2016) Measuring sensory
+reactivity in autism spectrum disorder: application and simplification of
+a Clinician‐Administered Sensory Observation Scale. J Autism Dev Disord
+46:287–293

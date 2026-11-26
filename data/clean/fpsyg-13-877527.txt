@@ -1,0 +1,1099 @@
+fpsyg-13-877527 May11,2022 Time:15:42 #1
+REVIEW
+published:17May2022
+doi:10.3389/fpsyg.2022.877527
+Sleep, Sensory
+Integration/Processing, and Autism:
+A Scoping Review
+ShellyJ.Lane1*,MarcoA.Leão1andVirginiaSpielmann2
+1SensoryIntegration,Play,andOccupationalTherapyResearchLab,DepartmentofOccupationalTherapy,ColoradoState
+University,FortCollins,CO,UnitedStates,2STARInstituteforSensoryProcessing,Centennial,CO,UnitedStates
+Theprevalenceofsleepdysfunctionisconsiderablyhigherintheautisticpopulationthan
+in the non-autistic. Similarly, the incidence of sensory reactivity differences in autism
+exceeds that in the neurotypical population. The basis of sleep disorders in autism is
+multifactorial, but sensory integration/processing concerns may play a role. Research
+that investigates this interplay for autistic individuals is limited but vital. In this scoping
+review, we examined literature addressing the following research question: What is
+the relationship between sleep and sensory integration/processing in autism? We
+includedarticlesiftheywerepeer-reviewed,EnglishorSpanish,purposefullyaddressed
+Editedby:
+sensory integration/processing differences, were sleep focused and included autism
+CatanaBrown,
+MidwesternUniversity,UnitedStates as the primary diagnosis or population. Articles were excluded if the language was
+Reviewedby: not English or Spanish, research was conducted with animals, they were non-peerAngelesF.Estévez, reviewed,theprimarypopulationwasnotautistic,thesensoryfocusreflectedaspecific
+UniversityofAlmería,Spain
+sensorineural loss (e.g., blindness, or deafness), there was not a clear inclusion of
+EnricoGiora,
+Vita-SaluteSanRaffaeleUniversity, sensory integration/processing or sleep. We searched six databases and included all
+Italy
+citations from the inception of each database through June 2021. The search strategy
+*Correspondence:
+identified 397 documents that were reduced to 24 included articles after exclusion
+ShellyJ.Lane
+shelly.lane@colostate.edu criteria were applied. The majority of studies we identified characterized the relation
+between sleep and sensory integration/processing differences in autism. Investigators
+Specialtysection:
+found multiple sleep concerns such as bedtime resistance, sleep anxiety, delayed
+Thisarticlewassubmittedto
+PerceptionScience, sleep onset, night awaking, and short sleep duration in autistic individuals. Identified
+asectionofthejournal
+sensory concerns focused on reactivity, finding hyper- and hypo-reactivity as well as
+FrontiersinPsychology
+sensoryseekingacrosssensorydomains.Co-existenceofsleepconcernsandsensory
+Received:16February2022
+Accepted:15April2022 integration/processing differences was frequently reported. Few intervention studies
+Published:17May2022 showedaclearsensoryfocus;thosethatdidemphasizedpressure,movement,touch,
+Citation: and individual sensory preferences/needs. Swimming programs and massage showed
+LaneSJ,LeãoMAand
+promisingresults.Nostudieswereofhighquality.Ataminimum,thereisaco-existence
+SpielmannV(2022)Sleep,Sensory
+Integration/Processing,andAutism: of sensory reactivity differences and sleep concerns in autistic children, and possibly
+AScopingReview.
+autisticadults.Therelationshipbetweenpoorsleepandsensoryintegration/processing
+Front.Psychol.13:877527.
+doi:10.3389/fpsyg.2022.877527 differences is complex and multi-faceted, requiring additional research. Interventions
+FrontiersinPsychology|www.frontiersin.org 1 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #2
+that purposefully include a central sensory component have not been well studied
+in autistic children or adults. Overall studies with greater rigor and purposeful use of
+sensationandsensorimotorsupportsasacomponentofinterventionareneeded.This
+studywasnotfunded.
+Keywords: autism spectrum disorder, sleep disturbances, sensory processing/integration, sensory reactivity,
+children,adults,insomnia
+INTRODUCTION integration/processing differences and the occupation of sleep
+hasreceivedonlylimitedattention.
+Sleep is a critical occupation for adequate neural function and
+Importantly, both sensory reactivity differences and sleep
+maturation. Inadequate sleep has been linked to disruptions in
+concernsinterferewithoccupationandparticipationinactivities
+attention,memory,mood,andbehavior(cf.Soudersetal.,2017;
+of daily life (Roley et al., 2015; Dunn et al., 2016; Medic et al.,
+TesterandFoss,2018),allofwhichinfluenceparticipationacross
+2017;SilvermanandTyszka,2017;Berkley,2021;Neufieldetal.,
+occupations.Whilemanyneurotypicalchildrenexperiencesleep
+2021).Clinically,understandingtherangeofthesedifferences,as
+difficulties, the incidence in autistic children1 is reported to be
+wellastheirinter-relatedness,hasthepotentialtosupportmore
+substantially higher; sleep disorders have been identified in as
+focusedintervention.DeliensandPeigneux(2019)suggestedthat
+many as 50% of autistic adults and 80% of autistic children
+sensory reactivity and unusual sensory interests might play a
+(Hirata et al., 2016; Souders et al., 2017; Deliens and Peigneux,
+role in sleep disturbances in autistic individuals. Drawing from
+2019; Hohn et al., 2019). Reported sleep difficulties vary and
+theliteratureonneurotypicalchildren(Tzchishinskyetal.,2008;
+maydifferacrossthelifespan.However,themostoftenreported
+Shochatetal.,2009),DeliensandPeigneux(2019)suggestedthat
+sleepconcernsincludereducedtotalsleeptime,prolongedsleep
+difficultyintheabilitytofilteroutenvironmentalsensationcould
+latency, poor sleep efficiency, and wake after sleep onset; the
+interfere with sleep. Consistent with this suggestion, Hollway
+literatureishighlyvariableinbothincidenceandcharacteristics
+etal.(2013)indicatedthattofallasleepandstayasleepindividuals
+ofsleepconcerns(Malowetal.,2006;Mianoetal.,2007;Goldman
+must be able to filter out sensation from the environment; as
+etal.,2012;Morganetal.,2020).
+sensory reactivity differences are core to autism, this ability is
+Sensory reactivity differences are ubiquitous in autism and
+heavilyimplicated.
+include sensory hyper-reactivity, sensory hypo-reactivity, and
+Endeavoringtoexplainthelinkbetweenhistoricallyperceived
+unusualsensoryinterests(TomchekandDunn,2007;Craneetal., core characteristics2 associated with autism (e.g., differences in
+2009;Marcoetal.,2011;Putsetal.,2014;Tavassolietal.,2014b;
+social communication challenges, insistence on sameness, and
+Tayloretal.,2020).Unusualsensoryinterestsmaybeexpressed
+resistancetochange)andsleepdifficulties,Hollwayetal.(2013)
+as sensory seeking or craving (such as extensive smelling or
+suggested that autistic children may interpret external cues
+touchingofobjects)and,alongwithreactivitydifferences,maybe
+around bedtime to be stressors, leading to sleep difficulties.
+seenacrosstherangeofsensorydomains(SchaafandLane,2015).
+These bedtime challenges may result in hyperarousal and
+Importantly,investigatorshaveindicatedthatsensorydifferences
+difficulty falling asleep (Deliens and Peigneux, 2019). Hollway
+can negatively impact participation in autistic children (Little
+and colleagues also indicate that the relationship between sleep
+et al., 2015) and adults (Tavassoli et al., 2014b; Robertson and
+challengesandautismmaybebidirectionalsuchthatpoorsleep
+Simmons, 2015; Clince et al., 2016; Syu and Lin, 2018). More
+exacerbates features of autism, which in turn leads to sleep
+specifically,sensoryintegration/processingdifferencesinautistic
+challenges. Other investigators (Schreck et al., 2004; Hundley
+children have been associated with participation differences
+et al., 2016; Cohen et al., 2018) have also indicated that poor
+duringmealtimes(Zobel-Lachiusaetal.,2015),intheclassroom
+sleepers have more significant autism features. However, the
+(Ashburner et al., 2008), during sleep (Reynolds et al., 2011),
+bidirectional relationship between sleep and features of autism
+and with social participation (Watson et al., 2011). In addition,
+is not universally accepted (Deliens and Peigneux, 2019). For
+researcherssuchasHochhauserandEngel-Yeger(2010)indicate
+instance,andadmittedlywithsomeinconsistency,investigators
+that the choice of and setting for engagement in leisure is
+have found that sleep problems in individuals with a range of
+influencedbysensoryseekingandsensorysensitivity.Inautistic
+autism features correlate with IQ (Gabriels et al., 2005; Bruni
+adults, sensory integration/processing differences have been
+etal.,2007;Giannottietal.,2008),andchallenging behaviorsin
+shown to impact participation in higher education, and at least
+bothchildrenandadults(Limogesetal.,2005;Alliketal.,2006;
+indirectly, social interactions (Robertson and Simmons, 2015;
+Syu and Lin, 2018), and other daily life activities (Tavassoli 2What have historically been considered as features, core features, core
+et al., 2014b). While there has been a great deal of research characteristics, and challenging behaviors associated with autism are feasibly
+symptomsofautisticdistress,vs.stableandperceptibledifferences(Lafranceand
+conductedonmanyoftheseassociatedoccupationaldivergences,
+McKenzie-Mohr, 2013). We recognize that attributes such as autistic features,
+particularlyinautisticchildren,therelationshipbetweensensory corecharacteristics,andDSM-Vdiagnosticcriteriaforautism,arehotlydebated,
+particularlyincontextofrecentparticipatoryresearch(SweetandDecoteau,2017;
+O’Reillyetal.,2020).Tohonorcurrenttrendsinunderstandingautismandin
+1Wehavechosentouseidentityfirstlanguagethroughoutthismanuscript,in respectingautisticindividuals,inthispaperweitalicizeattributedtermsanduse
+keepingwithcurrenttrendsinunderstandingautism. identityfirstlanguage.
+FrontiersinPsychology|www.frontiersin.org 2 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #3
+Bruni et al., 2007). In addition, Hundley et al. (2016) indicated of sensory integration/processing to the development of health,
+that sleep challenges do not correlate universally with what wellness, occupation, and participation, providing support for
+are considered challenging behaviors. Instead, they found that thisreview.WithintheDSM-Vthefoundationalimportanceof
+poorsleepcorrelateswithhighratesofrepetitivesensory-motor sensoryintegration/processingtowellbeingfindssomeadditional
+behaviors but not insistence-on-sameness. These investigators support,althoughitcomesfromtheperspectiveofdysfunction.
+indicatedthatinterventionforthemyriadsleepchallengesneeds Within this framework, sensory reactivity differences are
+to be multifaceted and should consider sensory aspects of the associated with autistic core characteristics and included under
+environment(Hundleyetal.,2016). the “restricted, repetitive patterns of behaviors, interests, or
+We are faced with challenges. First, there is inconsistency activities”diagnosticfeature.Whilenodirectlinkismadetosleep
+inresearchrelativetotherelationshipbetweensleepdifficulties concerns, they are considered either a reflection of underlying
+and sensory integration/processing differences. Second, there anxietyordepression,oraconcomitantfeatureofautism.
+remains some uncertainty about the impact of poor sleep
+and sensory integration/processing differences on occupation
+METHODS
+and participation in autistic individuals. Together these factors
+make for challenges in appreciating this interplay and lead
+This scoping review was structured based on the framework
+to difficulties in providing appropriate intervention services.
+developed by Arksey and O’Malley (2005) and guidelines from
+Further, investigations looking at this interconnectedness focus
+theJoannaBriggsInstitute(Petersetal.,2020),andutilizedthe
+primarilyonchildrenwithverylimitedinformationavailablefor
+PRISMA-ScR checklist (Tricco et al., 2018). This project was
+autisticadults.Inthisreview,weexaminedhowthisrelationship
+registeredwithProspero,CRD42020209872.
+is characterized and defined by current research and looked at
+the interventions that have been used. Due to the broad nature
+Identifying the Research Question
+of this aim, we determined that a scoping review was the most
+Our intention in this review was to examine literature that
+appropriateapproach.
+investigatedtherelationsbetweensensoryintegration/processing
+In conducting our review we considered both the National
+differencesandsleepchallengesinautisticindividuals,acrossthe
+Institute of Mental Health Research Domain Criteria (RDoC)
+life span. Our research question was: What is the relationship
+framework3 andtheDiagnosticandStatisticsManualV(DSMbetweensleepandsensoryintegration/processinginautism?
+V; American Psychiatric Association [APA], 2013) to examine
+the interplay between the dimensions of sleep and sensory
+Identifying and Locating Relevant
+integration/processing. The RDoC is a framework designed
+Studies
+to guide understanding of mental health as well as illness,
+in psychological and biological systems. The RDoC addresses We conducted an initial search in CINAHL, Pubmed,
+the construct of Sleep/Wakefulness within the domain of PsychINFO, Academic Search Premier, Web of Science,
+Arousal and Regulatory Systems. Sensory reactivity, of interest and Embase databases, and included all citations from the
+in this review, is arguably also included under arousal in the inception of each database through November 2020. A sample
+domain of Arousal and Regulatory Systems: “sensitivity of the search strategy comprised the terms: [sleep OR “sleep-wake
+organismtostimuli,bothexternalandinternal.”4 Sensorimotor disorders” OR “sleep dysfunction” OR “sleep disorder” OR
+systems are represented as a separate domain and include “sleep problems” for Sleep; [“sensory processing” OR “sensory
+constructs of motor actions, agency and ownership, habit– processing disorder∗” OR “sensory integration” OR “sensory
+sensorimotor, and innate motor patterns. In addition, sensory
+integrationdysfunction∗”OR“sensoryintegrationdysfunction”
+systems are embedded within the Cognitive Systems domain OR “sensory processing disorder” OR “sensation disorder”
+under the construct of perception (visual, auditory, olfactory, OR “sensory over responsivity” OR “sensory reactivity” OR
+somatosensory, and multimodal). While the inclusion of both vestibular OR propriocept∗ OR interocept∗ OR tactile OR
+sleep and sensory reactivity within the Arousal and Regulatory touch OR somatosensory OR “somatosensory” OR Postur∗ OR
+system domain supports our examination of this interaction, “multisensory”ORmultisensoryORsensorimotor]forsensory
+the multiple representations of sensory integration/processing integration/processing; and [“autism spectrum disorder” OR
+across other domains present challenges for examining the “autistic disorder” OR asperger OR autism OR autistic] for
+interaction of these constructs. In addition, there have been autism.Thesearchtermswereenteredintothedatabaseswithan
+notable calls to include sensory processing as a unique domain “AND”termbetweeneachofthem.
+in the RDoC (Harrison et al., 2019), and leading theorists are In June 2021, we conducted a follow-up search in the same
+recognizing the importance of sensory integration/processing databases to check for newer articles. We hand searched the
+across disciplines (Bogdashina, 2016; Robertson and Baron- referencelistsfromincludedarticles(August2021)toensurethat
+Cohen, 2017; Sinclair et al., 2017; Mueller and Tronick, 2020). allappropriatearticleswerecomprised.
+Thesepositionscloselysupportourperspectiveonthecentrality
+Study Selection
+Based on our research question, we set the inclusion criteria
+3NationalInstituteofMentalHealth,ResearchDomainCriteriaInitiative(NIMH
+RDoC).https://www.nimh.nih.gov/research/research-funded-by-nimh/rdoc. to be as follows: (1) peer-reviewed articles (qualitative or
+4NIMHRDoC. quantitativeresearchpapers),writteninEnglishorSpanish;(2)
+FrontiersinPsychology|www.frontiersin.org 3 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #4
+TABLE1|Resultsperdatabase. populations other than autism; (5) sensory focus on a specific
+sensorineural loss (e.g., blindness, or deafness); (6) no clear
+Results
+inclusionofsensoryintegration/processingorsleep.
+Pubmed 85 Initial and follow-up searches resulted in a total of 397
+EBSCOHost CINAHL 33 references. Of these, 114 duplicate articles were removed.
+PsychINFO 52 A total of 283 abstracts were screened by title and abstract
+Academicsearchpremier 32 by two reviewers; conflicts were resolved by a third reviewer
+Webofscience 87 or through discussion and 179 articles were excluded. Two
+Embase 108 reviewers conducted full-text reviews of the remaining 104
+Handsearch 2 potential articles; 82 additional articles were excluded for the
+Total 399 followingreasons:onestudywasconductedwithanimalsrather
+than humans; 32 articles were not peer reviewed, seven articles
+collecteddatafrompopulationsotherthanautism;40studiesdid
+sensoryintegration/processingdifferencespurposefullyincluded not include a clear definition of sensory integration/processing
+(3); sleep focused and (4) autism as the primary diagnosis or or sleep; one article was an additional duplicate and one full
+population. We detailed the exclusion criteria in the following text was not available. Per hand search of reference lists in
+hierarchical order: (1) articles written in a language other all included articles, we identified and added two additional
+than English or Spanish; (2) articles conducted with animals; articles (Table 1). Figure 1 shows the Preferred Reporting
+(3) presentations, conference proceedings, non–peer-reviewed Items for Systematic Reviews and Meta-Analyses (PRISMAresearchliterature,dissertations,andtheses;(4)primaryfocuson ScR; Tricco et al., 2018) flow diagram of the search strategy.
+FIGURE1|PreferredReportingItemsforSystematicReviewsandMeta-Analyses(PRISMA-ScR).
+FrontiersinPsychology|www.frontiersin.org 4 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #5
+The search strategy used for Web of Science is available as a concerns in all domains tapped by the CSHQ, along with wake
+SupplementaryTable. after sleep onset. Hohn et al. (2019), the only study found
+addressing adults, reported that autistic adults experienced an
+Charting the Data elevatedincidenceofinsomnia.
+Atotalof24articlesmettheinclusioncriteriaandwereincluded
+in the final review (Figure 1). Data extraction was conducted Measures of Sensory
+using these fields: title, authors, year, journal, source country, Integration/Processing and Identified
+studydesign,researchquestion,samplesize,andcharacteristics, Concerns
+inclusion and exclusion criteria, diagnostic tools, measures of
+Sensory integration/processing was assessed using a variety
+sensory integration/processing, sleep and other characteristics,
+of tools, although some form of the Sensory Profile ([SP];
+intervention, quantitative and qualitative findings, identified
+Dunn,1999) or Short Sensory Profile ([SSP]; McIntosh et al.,
+relationships between sensory integration/processing and sleep,
+1999) were used most commonly (Table 2, studies #6, #9,
+andauthorsconclusions.
+#12, #14, #15, #16, #19, #23, #24; Table 3, studies #7, #13,
+#22). In the SP and the SSP the authors consider the interface
+Collating, Summarizing, Reporting
+between neurological threshold and self-regulation in response
+Wecollatedandsummarizedthedatafromtheextractiontable
+to sensation, defining sensory processing patterns across four
+and determined there were two broad categories into which
+quadrants: poor sensory registration, sensory seeking, sensory
+studiesfell:characterizationandintervention.Wepresentresults
+avoiding, and sensory sensitivity. With the SP, Dunn also
+basedonthesecategories.
+identifies reactivity differences within each sensory domain
+(sensorysectionscores)alongacontinuumfromhyper-tohypoRESULTS reactivity, and within behavioral domains (behavioral section
+scores); this finer delineation is not available to users of the
+A total of 24 articles were included in the data extraction. Of SSP. Thus, in these identified studies, the focus of sensory
+these, 17 articles offered information characterizing a relation integration/processing differences was on sensory reactivity
+between sleep concerns and sensory integration/processing rather than perception or discrimination. There was variability
+differences(Table2),andsevenarticleswereinterventionstudies in examining and reporting sensory differences across the
+using approaches with a clear sensory focus (Table 3). We studies. However, overall findings can be generalized to reflect
+consideredtheseinterventionssensory-based ifconsiderationof sensory hyper-reactivity (which includes both sensory avoiding
+thesensorycomponentswasafocalpoint,orsensoryincidental and sensory sensitivity), hypo-reactivity, and sensory seeking.
+whentheinterventionprovidedsensoryinput,buttheinclusion Oftenacombinationofthesesensoryprocessingdifferenceswas
+ofsensationwasnottheprimaryfocus. identified.Whilesomeinvestigatorsreporteddifferenceswithin
+specific sensory domains, we did not find consistency across
+Measures of Sleep and Identified studies; investigators variously reported sensory processing
+Concerns differences within visual, tactile, auditory, taste-smell, and
+vestibularsensorydomains.
+Themostcommonlyreportedtoolusedtoreflectsleepconcerns
+was the Children’s Sleep Habits Questionnaire (CSHQ; Owens
+Characterizing the Relation Between
+et al., 2000). This screening tool asks parents to reflect on
+Sleep Disturbances and Sensory
+their child’s sleep characteristics over a typical recent week.
+Integration/Processing Differences
+Subscales include bedtime resistance, sleep onset delay, sleep
+duration,sleepanxiety,nightwakings,sleepdisorderbreathing, Most investigators agreed that there was, at minimum, a
+parasomnias, and daytime sleepiness. A total sleep score is co-existenceofsensoryreactivitydifferencesandsleepconcerns.
+also generated (Owens et al., 2000). The original version of This finding was clearly stated by Silva and Schalock (2012):
+this tool had 45 questions [CSHQ (45)]; the authors created a sleepandsensoryprocessingdifferencesco-existinautism,and
+33-item revised version to reduce redundancy and ambiguity disordered sensory processing has a negative impact on sleep.
+[CSHQ (33)]. The CSHQ, or a version of it, was used to define In a family-based study, Nieminen-von Wendt et al. (2005)
+sleep concerns in seven of the 17 articles that characterized a set out to examine familial traits of Asperger Syndrome not
+relationshipbetweenpoorsleepandsensoryreactivitydifferences included in specific diagnostic criteria (DSM-IV or ICD-10).
+(Table 2, studies #2, #9,#14, #15, #16,#23,#24) and one of the While they did not delineate a specific relationship between
+sevenarticlesthatutilizedsensory-basedinterventions(Table3, sleep concerns and sensory differences, they did find that these
+study #13). A variety of other means of determining sleep concerns and differences co-existed in their participants. These
+concerns,includingbothpublishedtoolsandthosepurpose-built investigatorssuggestedthatsensoryprocessingdifferencesmight
+forindividualstudies,wereusedbyotherauthors(Tables2,3).In beconsideredinthediagnosticcriteriaforAspergerSyndrome.
+somestudies,sleepconcernswereidentifiedusingbothsubjective Other investigators indicated that the combination of sleep
+measures based on parent report, and more objective measures concerns and sensory reactivity differences in autistic children
+such as actigraph (Table2, study #12; Table3, study #7). Sleep exceeded that found in neurotypical children (Nieminen-von
+concerns of autistic children were multifaceted and included Wendt et al., 2005; Reynolds et al., 2012; Tzischinsky et al.,
+FrontiersinPsychology|www.frontiersin.org 5 May2022|Volume13|Article877527
+#6
+TABLE2|Characterizingsleep/sensoryprocessingrelations.
+References,Studydesignandaim Participants, Sensoryprocessing Sleeptooland Othermeasures Findingsrelatedtosleepand Country Quant Qual
+table,ID# N,Agerange,Mage, tool;areasofsensory areasof relatedtoaims sensoryprocessing
+Eyuboglu Cross-sectional,descriptive, ASC Sensoryreactivityscale CSHQ:autistic Hospitalanxiety Sleepconcernsandsensoryreactivity Turkey X X
+and correlational N=48,age (purposebuilt):autistic childrenhadhigher depressionscale differencesmoreprevalentinautistic
+Eyuboglu, Aim:Examineincidenceof 18-60months childrenhadhigher frequencyofBR; (mother);AuBC; children;autismseveritycorrelatedwith
+2020,#2 sleepproblemsinautisticvsNT Mage=33.3+9.6 scoresinSOR, TST;Parasomnias; CARS sensoryreactivityandsleepconcerns;
+children;examinethe 83%male; SUR,SS amountofsleep maternaldepressionandanxiety
+relationshipbetweenmaternal NT correlatedwithsleepproblemsand
+anxietyandchildsensory N=51, sensoryreactivity;parasomnia
+reactivityandsleepproblems. 18-60months** predictedmaternaldepression
+Ghanbari Cross-sectionaldescription, ASC SSP:95.3%showed SDSC:68.6% Demographicform Nosignificantrelationshipbetween Iran X
+andRezaei, correlational N=35,age somedegreeof showedsleep sensoryprocessingdisordersandsleep
+2016,#6 Aim:Determinerelationship 3-12years sensoryprocessing disturbances disturbances
+betweensensoryprocessing Mage=9+2.30 disorder
+disorderandsleepdisturbance 80%male
+inautisticchildren
+Hohnetal., Cross-sectional,descriptive, ASC SPQ,ShortForm: ISI:Subthreshold AutismSpectrum Insomniaextendsintoadulthoodfor Netherlands X
+2019,#8 correlational N= 631 outcomenotspecified insomnia,higher Quotient-28Social autistics;severityofinsomnia
+Aim:Examinelinkbetween 18-65years thanreportedin SkillsSubscale symptomspredictedbyhighlevelsof
+sensoryresponsiveness,social Mage=42.62+12.21 generalpopulation; sensoryreactivityandlowersocial
+skills,andinsomnia 48%male influencedbysex, skills.Sensoryreactivityimpactseems
+inautisticadults IQ drivenbyvisualsystem
+Hollway Cross-sectionalretrospective, ASC SSP:Domainfindings CSHQ:Domain VABS,MSEL,SB5, Greatertaste/smellimpairment UnitedStates X
+etal.,2013, correlationalchartanalysis N=1583 notpresented findingsnot CBCL associatedwithmoresleepanxiety;
+#9 Aim:Explorevariablesrelated 2-17years presented greaterSUR,SS,andauditoryfiltering
+tosleepinautisticchildrento Mage=6.34±3.5 contributedtoapredictionofCSHQ
+replicatepriorfindings;provide 84%male 23-itemtotalscore***
+foundationforevidence-based
+interventions.
+Jamioł-Milc Cross-sectional,descriptive, ASC IdentificationofTSM AIS(difficultyfalling Purposebuilt Trendtowardhigherprevalenceof Poland X
+etal.,2021, correlational N=27 disorderviaparent asleep,nightand parent insomniainautisticchildrenwithtactile
+#10 Aim:DeterminewhetherTactile Mage=6.8±2.9 interview;observation earlymorning questionnaire SUR;lackofsignificancerelatedto
+StimilationModulation years** oftactileresponsivity awakenings,TST, (pregnancy, smallsamplesize
+disordersarelinkedtoinsomnia 81.5%male accordingtobehaviors andwellbeing childbirth,perinatal
+inautisticchildren. identifiedbyMiller,etal: duringthenext circumstances,
+TactileSOR74.1%; day):40.7% schoolhistory,
+tactileSUR25.9% childrenshowed sensitivitytowards
+insomnia tactilestimuliat
+home)
+6
+#7
+Klintwall Cross-sectional,descriptive, ASC PARISschedule Nonespecified AuBC;VABS; Greaternumberofsensorydifferences Sweden X
+etal.,2011, correlationalwithASC N=208 interview(SOR,SUR):> cognition; foundinautisticchildrenwithsleep
+#11 subgroups <4.5years** 1majorsensory expressive problems
+Aim:Describesensory 84.6%male differencefoundfor language
+differencesinpreschoolautistic 76%children:SOR:
+children;compareautism 44%sound,19%
+acrossautismsubgroups; touch,5%smell;19%
+relatefindingstootherclinically visualstimuli;SUR:
+relevantsymptomdomains 40%pain,22%cold,
+7%heat.
+Numberofsensory
+differencesvaried
+acrossautistic
+subgroups
+Kosaka Two-groupcomparison, ASC SP-J;allsensory JSQP:autistic NA Activityperminuteduringsleepin Japan X
+etal.,2021, cross-sectional,descriptive, N= 20, subscalesdiffered childrenshowed autisticgroupcorrelatedwithvestibular
+#12 correlational 3-6years betweengroupsfor higherscoresRLS, andoralsensorysensitivity
+Aim:Validaterelationship Mage=5.1+1.3 bothhighandlow SOSA;CRD;DS,
+betweensensory 85%male; thresholditems SE,WASO,TST
+characteristicsandsleep NT parasomnias,
+dynamicsamongautistic N=20 insomnia
+children 3-6years Actiwatch
+Mage=5.1±0.9years SpectrumPlus:
+60%male significantgroup
+differenceinactivity
+duringsleep,
+activityperminute
+duringsleep
+Manelis- Longitudinal,descriptive, ASC Infant/ChildSP:All HebrewCSHQ BSID ChangesT1toT2:35%childrenhad Israel X
+Baram correlational N=103 childrenshowedSOR autisticchildren WPPSI worsesleep,34%werestable;28%
+etal.,2021, Aim:Furtherexaminethe Mage=3+1.12years (avoidingand showedBR,SOD, hadgreatersensorysensitivity,55%
+#14 longitudinalrelationship [atbaseline,T1]**, sensitivity),SUR,SS SD,SA,NW,SDB, stable;34%hadmoresensory
+betweensleepdisturbances Mage=4.5+1.19 aboveexpectedlevels DS,parasomnias, avoiding,43%stable;34%hadmore
+andsensorysensitivities years[atfollow-up, atbaseline childrensleeping SS,49%stable;23%hadworse
+T2]** 1-2hr35minless sensoryregistration,52%stable.
+75.7%male thanNTpeers Changesinsleepparalleledsensory
+changes,exceptforsensoryseeking.
+Significanttotalsleepdisturbance
+correlatedwithsensorysensitivity,
+sensoryavoiding,andsensory
+registration,notwithSS.Changesin
+sleepdisturbancescorrelatedwith
+sensorysensitivityonly.
+RegressionshowedsleepT1predicted
+sleepT2,andsensorysensitivitywas
+onlysensoryquadrantthatimproved
+prediction.
+7
+#8
+Mazurek Cross-sectional,descriptive, ASC SubsetofSSP CSHQ:Domain CBCL Forbothagegroups,SORcorrelated UnitedStates X
+and correlational N=1547 reflectingSORintouch, findingsnot DSM-oriented withallsubscalesofCSHQusing
+Petroski, Aim:Determinethe 2-17.6years; taste/smell,movement, presented AnxietyProblems bivariatemodel
+2015,#15 relationshipsamongsleep Mage=7.9+3.4 visualandauditory scale Multivariatemodel:youngerchildren
+problems,sensoryproblems, youngergroup2-5 domain;Domain showedSORassociatedwithSOD,
+andanxietyinautisticchildren. years** findingsnotpresented SD,NW,butnoothersleepchallenges;
+82.9%male; olderchildrenshowedlinksbetween
+oldergroup SORandallsleepchallengesother
+6-18years** thanNW.Anxietyshowedbivariateand
+85.9%male multivariaterelationshipwithallsleep
+challengesforbothgroups
+Mazurek Descriptive,correlational, ASC SubsetofSSP CSHQ:BR;SOD; CBCLscales: Significantrelationshipbetweensleep UnitedStates X
+etal.,2019, longitudinal N=437 reflectingSORintouch, NW;SDB;SD; Aggressive difficultiesandSORinbothyounger
+#16 Aim:Examinechronicityof youngergroup taste/smell,movement, SA;DS;TST BehaviorSyndrome andolderparticipants;SORpredicted
+sleepdisturbanceinautistic 2-3years[atT1] visualandauditory Scale;Attention latersleepproblemsinyounger
+children;determinelongitudinal Mage=2.98+.58 domain:SOR Deficit/Hyperactivity children,andsleepdisturbance
+relationsamongsleepproblems 84%male; DSM-Oriented longitudinallypredictshyperactivityand
+andco-occurringsymptoms oldergroup4-10years Scale; attentionchallenges
+[atT1]; AnxietyProblems
+Mage=6.35+1.7 DSM-Oriented
+81.5%male Scale;
+Somatic
+Complaints
+SyndromeScale;
+ABC;
+AuBC
+Nieminen- Cross-sectional,descriptive, N=10families(138 Purposebuilt Purposebuilt VABS Noclearlinksexamined;both Finland X
+vonWendt correlational individuals), questionnaire(face questionnaire differencesinsensoryprocessingand
+etal.,2005, Aim:Determineifasetof 58ASC recognitiondifficulties, (sleeping greatersleepdisturbancesare
+#17 clinicalfeaturesnotincludedin 4.5-78.2years presenceofaberrant disturbances): importanttoconsiderinAS.
+theDSM-IVorICD-10forAS, Mage=32.8 sensibilities,aberrant Sleepdisturbances
+areassociatedwithASora eatinghabits):Face inAS,48.3%;NT
+familialtraitthatisnotrelatedto recognitiondifferences 23.2%
+AS. andaberrant Riskofsleep
+sensitibilities(touch, problemsslightly
+light,sound,smell)high higherinAS
+infamilymemberswith
+AS;aberranteating
+habitshigherinAS
+Ornitz Cross-sectional,descriptive, ASC NA REMactivityduring EEGtodetermine AutisticchildrenshowedfewerREM UnitedStates X
+etal.,1973, correlational N=6 REMsleep;#REM sleepstage;eye bursteyemovementswithvestibular
+#18 Aim:Examinesleep 39.3-94.5months periods,durationof movementsto stimulation,suggesting
+characteristicsofautisticand Mage=57.57 REMburstwithin reflectREMbursts under-responsivity
+NTchildrenunder3sensory 100%male; eachREMperiod,
+conditionsduringsleep: NT durationofREM
+nostimulation;mildcontinuous N=8 period,%timein
+sinusoidalvestibular 43-128months REM,#night
+stimulation;auditoryclick Mage=65.44 wakings;proportion
+stimulation 75%male oftimeawake.
+8
+#9
+Reynolds Cross-sectional,descriptive, ASC SP:ASCchildrenhad Sleepquestions EDA,EDR,cortisol Autisticchildrenhavemoresleep UnitedStates X
+etal.,2012, correlational N=27 higherpercentageof fromCBCLformed responseto disturbancesandsensorymodulation
+#19 Aim:Examinerelationship 6-12years definitedifference sleepindex sensorychallenge differencesthanNT;sensationavoiding
+betweenphysiologicresponses Mage=104.85+21.9 scoresforallSP (nightmares, highlycorrelatedwithsleepproblems;
+tosensationandsleepin 85%male; quadrants,significantly overtired,sleeps poorsleeperstogetherhadhavehigh
+autisticandNTchildren; NT greaterdysfunction lessthanmostkids, afternooncortisol,greaterEDR
+determinevariables N=29 relativetoNTchildren; sleepsmorethan responsetosensorychallenge,trend
+distinguishinggoodfrompoor 6-12years 81%scoreddefinite mostkids,talksor towardhighercortisol25-30minutes
+sleepers Mage=105.04+22.9 differenceforatleast walksinsleep, postsensorychallenge;auditory
+50%male onequadrant troublesleeping): stimulusmostsalientindistinguishing
+autisticchildrenhad goodvspoorsleepers;poorsleepers
+higherfrequencyof alsohadhighermagnituderesponses
+problemsleep tosmellandvisualstimuli
+behaviors;sleep
+indexinautistic
+childrenhigher
+Sacco Cross-sectional,descriptive, ASC Purposebuilt Purposebuilt VABS,Griffith Identifiedfourmedicalcomponentsof Italy X
+etal.,2010, correlational N=245 questionnaire(pain questionnaire(sleep Mental autism,onetermed‘circadianand
+#20 Aim:Delineatemedical 2-30years sensitivity,presenceof disorderatintake): Developmental sensorydysfunction’
+componentsofautism;assess Mage=8.82+5.62 musclehypotoniaat Notspecified Scales;Colored
+associationwithbiological 88.2%male intake):Decreasedpain RavenMatrices;
+endophenotypes sensitivity,36.7% Bayley
+Hypotonia,10.2% Developmental
+Scales;Leiter
+International
+PerformanceScale
+Silvaand Cross-sectional,descriptive, ASC SSC:SORandSURin SSC, PDDBI Selfregulatoryandsensorydifferences UnitedStates X X
+Schalock, measurevalidation N=99 4sensorydomains self-regulatory co-existsignificantly;sleepisnegatively
+2012,#21 Aim:ValidationofSenseand Mage3.9+1.2** (touch–painauditory, itemsresleep: impacted
+Self-regulationChecklist(SSC). 81.8%male visual,taste–smell) Significant
+DD brokenintobodypart differencesfor
+N= 28 areas:96%prevalence autisticchildren
+Mage=2.26+1.4** of>1SORorSUR relativetoothersfor
+60.7%males response;moreSOR TST,andtotal
+NT thanSUR sensory+TST;all
+N=138 self-regulatory
+Mage=3.9+.89** domains
+50.7%male differentiated
+autisticchildren
+fromothers
+9
+#10
+Tzischinsky Two-groupcomparison; ASC SP:significantbetween CSHQ:Autism Autismgroupshowedsignificant Israel X
+etal.,2018, correlational N= 69 groupdifferencesinall grouphadgreater negativecorrelationbetweentouch+
+#23 Aim:Performmoreindepth 3-7years 5sensorymodalities; disturbancefor oralsensitivityandtotalsleep
+studyofsleepdisturbances Mage=4.94+1.23 autismgroup totalscoreandall disturbance;controlgroupbetween
+andsensorydifferencesin 81%male significantlylower subscalesexcept touch+vestibularsensitivityandtotal
+childrenwithautism NT scorescomparedto sleepDB,NW,DS sleepdisturbance.Bothgroups
+N= 62 normsandcontrols. showedsamepatternofscoresforlow
+3-7years Autismgrouphadlower thresholditems.
+Mage=4.84+1.15 scoresforbothhigh Touchsensitivitypredicted29%of
+66%male andlowthreshold varianceintotalsleepdisturbance
+items. scoreinautismgroup,16%incontrol;
+20%ofvarianceincontrolsexplained
+byvestibularsensitivity.Touchlow
+thresholditemsalonepredicted24%
+varianceintotalsleepdisturbancein
+autismgroup.
+Wangetal., One-group,cohort, ASC SSP:ASCsignificantly C-SHQ:Greater SCQ,SDQ, Inautismgroup,significantrelationship China X
+2019,#24 cross-sectional N=81 moreSUR,SS, BR,SOD,SA,DS, MealtimeBehavior betweenCSHQtotalandSORfor
+Aim:Evaluateassociation 3-6years auditoryfiltering,low totalsleepscore Questionnaire; tactileandmovement,SUR,SS,low
+betweensensoryprocessing Mage=5.18+.92 energy/weak,andtotal PeabodyPicture energy/weak,
+problemsandsleep 82.7%male VocabularyTest totalSSP;SURandSSexplain8%
+disturbances,emotionaland NT varianceintotalCSHQscores;SSP
+behavioralproblemsand N=153 totalexplained18.7%varianceinsleep
+abnormalmealtimebehaviorsin 3-6years disturbance
+autisticchildren Mage=5.34+1.14
+73.2%male
+Descriptiveterms:AS:AspergerSyndrome;DD:developmentaldisability;NT:neurotypical;LD:learningdisability.
+Assessmenttools:ABC:AberrantBehaviorChecklist;AIS:AthensInsomniaScaleAuBC:AutismBehaviorChecklist;BSID:BayleyScalesOfInfantandToddlerDevelopment;CARS:ChildhoodAutismRatingScale;
+CBCL:ChildBehaviorChecklist;CSHQ:Children’sSleepHabitsQuestionnaire;C-SHQ:ChineseSleepHabitsQuestionnaire;EDA:electrodermalactivityEDR:electrodermalresponse;ISI:InsomniaSeverityIndex;JSQP:
+JapaneseSleepQuestionnaireforPreschoolers;MSEL:MullenScalesofEarlyLearning;PDDBI:PervasiveDevelopmentalDisordersBehaviorInventory;SB5:StandfordBinet5thedition;SCQ:SocialCommunicatoin
+Questionnaire;SDQ:StrengthsandDifficultiesQuestionnaire;SDSC:SleepDisturbanceScaleforChildren;SP:SensoryProfile;SP-J:JapaneseSensoryProfile;SPQ:SensoryPerceptionQuotient;SSP:ShortSensory
+Profile;TMS:TactileStimulationModulation;VABS:VinelandAdaptiveBehaviorScale;WPPSI:WechslerPreschoolandPrimaryScaleofIntelligence.
+Sleepparameters:BR:bedtimeresistance;CRD:circadianrhythmdisorder;DS:daytimesleepiness;RLS:restlesslegsyndrome;SA:sleepanxiety;SD:sleepduration;SDB:sleepdisorderedbreathing;SE:sleep
+efficiency;SOD:sleeponsetdelay;SOSA:sensoryobstructivesleepapnea;NW:NightWakings;TST:totalsleeptime;WASO:wakeaftersleeponset.
+Sensorydomains:SOR:sensoryover-reactivityorresponsivity;SS:sensoryseeking;SUR:sensoryunder-reactivityorresponsivity.
+∗Otherdetailsonagenotprovided.
+∗∗Thesearticlesappeartobeduplicatesintermsofparticipants,design,andoutcomes;differentauthorsandjournal.Onlyonewasfullyreported?inthecurrentreview.
+∗∗∗CSHQTotalScorewasbasedonlyonitemslistedininsomniasubscale.
+10
+#11
+TABLE3|Interventionsaddressingsleepandsensoryprocessing.
+References, Studyaim(s)and Participants, Sensoryprocessingtool; Sleeptoolandareasofdifference Other Intervention Findings Country Quant Qual
+table3ID# design agerange,% areasofsensory measures
+male difference
+Cullenetal., One-groupcohort, ASC Parentreportoftactile Parentreportofpoorsleeppatterns Parentinterview Improvedsleeppatterns UK X
+2005,#1 exploratory N=14 defensiveness,food andHome in6/7childrenwithsleep
+Aim:Exploreexperience 2-13years** aversionrelatedtotexture RecordSheet difficulties;morerelaxed
+ofparent/childtouch 87%male andtemperature andcalmerchild;
+beforeandaftertouch improvedtoleranceof
+therapytrainingprogram; touch,increasedsenseof
+developmodeloftouch closenessbetween
+therapyprocess parentandchild
+Geeetal., Singlesubject,pre-post N=2 SPM-P: CHSQ; Dailyonline A(1):9dybaseline; Weightedblankethad UnitedStates X
+2021a,#3* testABA P1:4years5 P1:definitedifferencefor SensSleepApp surveyresleep B:14consecutive littleinfluencere
+(Geeetal., Aim:Assess months,male; tactile,auditory,visualSOR P1:poorsleepquality;difficulty parameters daysweighted improving
+2021b,#4*) effectivenessofweighted P2:4years1 P2:definitedifferencefor fallingasleep(sevendaysaweek), blanket(10%body sleepqualitythroughthe
+blanketuseonsleep month,female tactile,auditory,visual WASO(sevendays weight)use;A(2):7 objectiveandsubjective
+qualityinautisticchildren SOR aweek),wakesuptooearly(fivedays days,noblanket. measures
+withsleepdisturbances aweek),experiencesapoormorning Datacollectedfor
+andSOR mood(fivedaysaweek) timetofallasleep,
+P2:difficultystayingasleep(wakes> numberofwakings,
+x1,fivedaysaweek),wakesuptoo hoursofsleep,
+early(sevendaysaweek), morningmood
+experiences
+apoormorningmood(fivedaysa
+week).
+Geeetal., Singlesubjectwith N=2, SPM: CHSQ;P1:fallingasleeponhisown, Dailyonline A(1):9days, Minimalimprovement UnitedStates X
+2016,#5 repetition;ABAdesign P1:4years,2 P1:definitedifferencein NW,stayinginbedatbedtime,SD surveyresleep baseline;B:14 (slightincreasein
+Aim:Explore month,male; socialparticipation,visual, P2:WASO,fearofthedark,breathing parameters consecutivedays TST/nightanddecrease
+effectivenessofweighted P2:5years,1 auditory,tactileprocessing, difficulties(chroniccongestion, weightedblanket intimetofallasleep).
+blanketswithautistic month,male bodyawareness, historyofearinfections)atnight, (10%bodyweight);
+childrenages3-6,and balanceandmotion, awakeninginnegativemood A(2):7days,no
+SOR(touchand/or planningandideas blanket.
+auditory) P2:definitedifferencein Datacollectedfor
+socialparticipation,visual, timetofallasleep,
+auditory,tactileprocessing, numberNW,hoursof
+bodyawareness,balance sleep,morningmood
+andmotion,planningand
+ideas
+Gringras RCT,multicenter, N= 73;6 SSP:domainscoresnot Baselineparentreport:Failingtofall CSDI,ABC, Baseline:7-21dys; NodifferenceinTST,SE, UK X X
+etal.,2014, controlled,crossover discontinued provided asleepwithin1hrof“lightsoff”,3/5 SBQ,SCQ Weightedblanketvs WASO,sleeplatency
+#7 Aim:Determineif 5-16years and/orfailingtoachieve7hrs non-weighted betweenblanketsin
+weightedblankets Mage=8.7+3.3 continuoussleep,3/5nights. blanket,12-16dys actigraphorsleepdiary.
+increaseTSTand 88%male[in Studymeasures:actigraphandsleep CSDIshowedslight
+improveothersleep interventionfirst], diaryforTST,SOL,CHSQ:SOD,poor improvedsleepwith
+parametersforautistic Mage=9.9+2.8 sleepmaintenance,poorsleeponset controlblanket.
+children 74%male[in andmaintenance Children“reallyliked”
+controlfirst] weightedblanketmore
+thancontrol;parents
+indicatedsleepwas
+muchbetter,childcalmer
+withweightedblanket.
+11
+#12
+Lawsonand One-group,cohort, ASC SP:Definiteorprobable CSHQ:Elevatedsleepdisturbance Demographic 8wkly30-minute Allfamiliescompleted; UnitedStates X X
+Little,2017, cross-sectional,pre-post N=10 differenceforallquadrants scoresatbaseline form swimlessons;1:1 highparentsatisfaction;
+#13 test 5-12.3years forbothrespondersand SRS withsocial interventionfeasible.
+Aim:Understandeffects Mage=7.5+2.4 non-responders Parent opportunities(e.g., Variablechangesinsleep
+ofswimmingonsleepin years satisfaction songsandgames)at (4/10improved,1/10
+ASCchildren questionnaire thestart/endeach remainedthesame;5/10
+Examinefeasibilityof lesson. increasedsleep
+swimmingprogram Lessons disturbance).
+Definefeaturesof individualizedbased Responderswereolder,
+childrenshowing onlearningand haddecreasedASC
+decreasedsleep sensorypreferences, severity,attendedmore
+disturbance emphasizedboth sessionsandhad
+skilldevelopment sensorycharacteristics
+andwatersafety reflectinghighsensory
+sensitivityandavoidance,
+withlowSS
+Silvaetal., One-group,cohort, ASC SP;Allfivesenseswere Parentquestionnairesleepitems BDI:Cognitive TheCignoliniQigong SPscoresimproved UnitedStates X
+2007,#22 cross-sectional,pre-post N=15 involved,althoughdifferent Domain methodology:11 overall(totalSP)and
+test [intervention] childrenhaddifferent ScreeningTest differentQigong withineachsensory
+Aim:Replicateearlier N=7[control] combinationsof VABS:Daily massage domaininintervention
+studywithsmall 3-6years involvement LivingSkills, movementsfrom group;decreasein
+controlledsampleand Mage=3.9+1.2 Responsetomassagetool; Socialization, headtofootalong numberofbodyareas
+blindedexaminers 81.8%male scoringnumberofareasof Communication, acupuncture showingadverse
+At5months aversionanddurationof Motordomains channels;durationof responsestogentle
+controlgroup tolerancetotouch. Parent 15min.Deliveredfor touch;improvedsleep
+alsoreceived Videooffirstvisit: Questionnaire 5monthstotal, andbowelconcerns.
+treatment;N=5 addressing alternating Improvementsindaily
+bowelpatterns practitioner livingskillsandsocial
+Studydesigned administrationtwice learning
+ScoringToolfor dailyfor5weekswith
+CignoliniMethod parentadministration
+atleastoncedailyfor
+5weeks.
+Descriptiveterms:NT:neurotypical;STS:sleeptosoundmattress.
+Assessmenttools:ABC:AberrantBehaviorChecklist;BDI:BatelleDevelopmentalInventory;CCC:Children’sCommunicationchecklist;CFQL:ChildandFamilyQualityofLifequestionnaire;CSDI:CompositeSleep
+DisturbanceIndex;CSHQ:Children’sSleepHabitsQuestionnaire;FISH:FamilyInventoryofSleepHabits;PDDBI:PervasiveDevelopmentalDisordersBehaviorInventory;SBQ:SensoryBehaviorQuestionnaire;P:
+SensoryProfile;SCQ:SocialCommunicationQuestionnaire;SRS:SocialResponsivenessScale;SSP:ShortSensoryProfile;VABS:VinelandAdaptiveBehaviorScale.
+Sleepparameters:DS:daytimesleepiness;SD:sleepduration;SOD:sleeponsetdelay;SOL:sleeponsetlatency;NW:NightWakings;TST:totalsleeptime;WASO:wakeaftersleeponset.
+∗Thesearticlesappeartobeduplicatesintermsofparticipants,design,andoutcomes;differentauthorsandjournal.Onlyonewasfullyreportedinthecurrentpaper.
+∗∗Otherdetailsonagenotprovided.
+12
+fpsyg-13-877527 May11,2022 Time:15:42 #13
+2018;Wangetal.,2019;EyubogluandEyuboglu,2020)andthat insomnia in autistic children could be related to tactile hypoa greater number of sensory integration/processing differences reactivity.Ornitzetal.(1973)investigatedauditoryandvestibular
+couldbeseeninautisticchildrenwithsleepconcerns(Klintwall input and the relationship to aspects of REM sleep. These
+et al., 2011). Jamioł-Milc et al. (2021), investigating tactile investigators found fewer REM burst eye movements in the
+modulation differences in autistic children through parent autistic children who slept on a custom-made mattress that
+interview and observation, identified a potential relationship delivered continuous sinusoidal vestibular input, compared to
+betweentactilehypo-responsivityandinsomniabutnorelation thenon-autisticgroup.Onesuggestedconclusionfromthisstudy
+between tactile hyper-responsivity or sensory seeking and wasthatthevestibularsystemmightbehypo-responsiveduring
+insomnia. Interestingly, Ghanbari and Rezaei (2016) found no sleepinyoungautisticchildren.
+relationship between sensory processing differences and sleep Hohn et al. (2019) examined the relationship between sleep
+concerns. concerns, measured using the Insomnia Severity Index (ISI;
+UsingaHebrewversionoftheCSHQ(45)(Tzchishinskyetal., Morin, 1993), and sensory processing differences, using the
+2008)andaversionoftheInfant-ChildSensoryProfile(Neuman Sensory Perception Quotient (SPQ; Tavassoli et al., 2014a) in
+et al., 2004; Dunn, 2014) that had been validated in Israel, autistic adults, along with a link to social skills. They predicted
+Manelis-Barametal.(2021)examinedtherelationshipbetween thatfindingswouldparallelthoseinautisticchildren,andmight
+sleepandsensoryreactivityatages3(time1)and4.47(time2) vary relative to the sensory domain addressed. Overall, they
+years.Lookingfirstattime1,investigatorsindicatedthatsensory found subthreshold insomnia in their population, although it
+sensitivity was the only reliable indicator of sleep disturbance was higher than that in a neurotypical population. The severity
+when controlling for scores in other sensory quadrants on the of insomnia was predicted, and potentially driven by, high
+SP. Sensory sensitivity showed a strong relationship with both levels of visual reactivity (neither proprioception nor vestibular
+nighttime and total sleep time (including naps). Looking at modulationwereassessed),butalsorelatedtoincreaseddifficulty
+change over time, these investigators found that more than engaginginneurotypicalsocialskillsasmeasuredbytheAutism
+50%oftheirparticipantsshowedconsiderablechanges(positive Spectrum Quotient short form (ASQ; Hoekstra et al., 2011).
+or negative) in either sleep severity or sensory reactivity. Sacco et al. (2010) included adults and children in their study,
+Hierarchical regression modeling, using age at time 1, time seeking to define factors that contribute to autistic traits using
+between assessments, time 1 sleep score, and the change in statisticalmethods.Usingapurpose-builtsurveybasedonclinical
+sensorysensitivitybetweentimes1and2,investigatorsstrongly featuresofautism,participantandfamilyfeatures,andsupporting
+predictedsleepdisturbanceattime2;noothermeasureofsensory assessments, these investigators completed a complex principal
+reactivity contributed to this prediction. They concluded that components analysis resulting in the identification of four
+sleep disturbance and sensory reactivity severity were coupled componentsthattheyhypothesizedmayallowforcategorization
+andpossiblyrootedinacommonphysiologicalmechanism. of autistic endophenotype subgroups with some homogeneity.
+With a somewhat different focus, Mazurek and Petroski One such component was, “circadian and sensory dysfunction”
+(2015) and Mazurek et al. (2019) drew items from the SP that which was linked to sleep disorders, self-injurious behavior,
+reflected only sensory hyper-reactivity. Mazurek and Petroski hyperactivity, decreased pain sensitivity, and differences and
+(2015)groupedchildrenwithautismintoyounger(2–5yrs.)and delays in language development. Authors suggest that sleep
+older (6–18 yrs.) subsets and found sensory hyper-reactivity to challenges and sensory differences could be connected in
+significantly correlate with all CSHQ (45) subscales. Applying acomplexmanner.
+a path analysis, they found sensory hyper-reactivity to be
+associated only with sleep onset delay, sleep duration, and Effect of Sensory-Based Interventions on
+night waking for the younger group. In contrast, sensory Sleep
+hyper-reactivity was related to all CSHQ (45) subscales except
+We found relatively few studies we considered sensory-based,
+night waking for the older children. In a later study, Mazurek
+havingaprimarysensoryinterventionfocus.Geeandcolleagues
+et al. (2019) identified a relationship between sensory hyper(Gee et al., 2016, 2021a,b5), as well as Gringras et al. (2014),
+reactivityandallsubscalesoftheCSHQ(45)inbothpreschool
+investigatedtheuseofweightedblanketsinimprovingsleepfor
+and school-aged children. These investigators further indicated
+autisticchildren.Basedonexistingtheory,theyreasonedthatthe
+that sensory hyper-reactivity in preschoolers predicted sleep
+provisionofdeeptouchpressuremight releaseendorphinsand
+challengesatschoolage.
+serotonin,leadingtoasenseofcalm.Ineachoftheinvestigative
+Looking within specific sensory systems, Tzischinsky et al.
+reportsbyGeeetal.(2021a,b)asinglesubjectABAdesignwith
+(2018) used the Hebrew version of the SP (Neuman et al.,
+replication was used (N = 2 in each study). These investigators
+2004)andfoundthatwhiletactileandoralsensitivitydifferences
+collected data across a 9-day baseline, 14-day intervention, and
+were related to total sleep disturbances [Hebrew CSHQ (45)],
+7-day intervention withdrawal period in all studies. Outcomes
+tactile hyper-reactivity explained 24% of the variance in total
+reflectednomeaningfulimprovementinCSHQ(33)sleepquality
+sleep disturbance scores in autistic children. Jamioł-Milc et al.
+eithersubjectivelyorobjectively.Gringrasetal.(2014)conducted
+(2021)investigatedtactilemodulationdisorders(eitherhyper-or
+amorerigorousrandomizedcontrolstudywithcrossover,anda
+hypo-reactivity) and poor-quality sleep in autistic children
+using their own tools. While they did not find significant 5Geeetal.,2021a,bappeartousethesamepopulationandhavethesameaims.
+relationships because of small sample size, they suggested that Theyhavebeentreatedasasinglemanuscriptforreportingpurposes.
+FrontiersinPsychology|www.frontiersin.org 13 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #14
+muchlargersamplesize(N =73).Basedontheactigraphsleep on improvements in the intervention group. Silva et al. (2007)
+measureused,theweightedblanket(usedfor12–16days)failed reportedglobalimprovementinsensoryprocessingscoresonthe
+to lead to improved quantitative sleep scores, although parents Sensory Profile following the intervention, and a worsening of
+perceivedtheirchildsleptbetterandwascalmerafterusingthe sensory concerns in the control group prior to being switched
+weighted blanket. In addition, parents reported that their child tointervention.Sleepimprovementswerereportedbyparentsin
+likedsleepingundertheweightedblanket. areasincludinggoingtosleepatatypicaltime,fastersleeponset
+Lawson and Little (2017) investigated a sensory-enhanced timeandsleepingthroughthenight.
+swim program for autistic children. In this pre/post single
+groupstudyautisticchildrenwithsensoryintegration/processing
+concernsidentifiedusingtheSP,participatedin8weekly1:1swim DISCUSSION
+lessons, each 30 min in length. There was also the opportunity
+for social interaction. The sensory enhancements to swimming While there is a body of literature addressing the sensory
+were based on sensory strengths and needs, as identified on differences experienced by autistic individuals (cf. Crane et al.,
+thesensoryprofile,alongwithvisualschedules,communication 2009; Elwin et al., 2017; Feldman et al., 2020) and another
+strategies, physical supports, and modeling. They found the addressing sleep concerns (cf. Malow et al., 2006; Goldman
+interventiontobefeasible,withhighparentsatisfaction.Looking et al., 2012; Morgan et al., 2020), the interplay between these
+at sleep outcomes reflected on the CSHQ (33), 40% of the constructs has not received the same degree of consideration.
+children showed reduced sleep disturbance, and 50% showed We report evidence indicating, at minimum, a co-existence of
+increasedsleepdisturbance.Ofthe40%showingimprovements sensoryintegration/processingdifferencesandsleepconcernsin
+in sleep, children were older, autism severity scores were lower, autisticchildren,andtosomeextent,autisticadults(Nieminenthechildrenattendedmoreswimsessions,andbaselinesensory von Wendt et al., 2005; Klintwall et al., 2011; Reynolds et al.,
+differences reflected sensory hyper-reactivity but low sensory 2012; Silva and Schalock, 2012; Tzischinsky et al., 2018; Wang
+seeking. Investigators concluded that children with sensory et al., 2019; Eyuboglu and Eyuboglu, 2020; Kosaka et al.,
+hyper-reactivitymaybethebestcandidatesforthisintervention; 2021).Insomeinstancestherelationshipwaspredictive(Hohn
+theyhypothesizedthatengagementintheinterventionprovided et al., 2019; Mazurek et al., 2019). Some narrative reviews,
+proprioceptiveandtactileinputsthathelpedthechildrenregulate however, have suggested a causal relationship between sensory
+their arousal. Johnson et al. (2021) also utilized a swimming sensitivityanddifficultieswithsleepinautism(cf.Cortesietal.,
+intervention, provided in 12-sessions over a 3-week timeframe. 2010; Reynolds and Malow, 2011). A handful of investigators
+Althoughthefocusofthisstudywasonchildchallengingbehavior have begun to examine interventions that are sensory-based or
+andparentwellbeing,parentreportindicatedimprovedsleepon sensory incidental in nature, with some having a positive, or
+thedaysofswimlessons. partiallypositive,impactonsleep(Cullenetal.,2005;Silvaand
+Cullen et al. (2005) trained parents to implement a touch Schalock,2012;LawsonandLittle,2017).However,therearefew
+therapy (massage) program, titled “Training and Support interventionstudies,andtheyarehamperedbysmallsamplesizes
+Programme” (TSP). Parents received 8 weekly training sessions andoftennocomparisongroups.
+with the therapist and their child. In addition, they received Of note, the vast majority of literature we identified was on
+writteninformationwhichincludedinstructions,diagrams,and childrenandteens;onlyHohnetal.(2019)focusedonadults,and
+photographs to guide the touch interactions with their child. resultsindicatedthatinsomniainautisticadultswaspredictedby
+Parents completed home record sheets and engaged in an highlevelsofsensoryreactivitydifferences,alongwithdecreased
+interview 16 weeks from baseline. The home record sheets socialskillsasdefinedinneurotypicalindividuals,asmeasuredby
+indicatedthattouchtherapysessionsleadtocalm,relaxation,and the ASQ. Approaching this data dimensionally—per the RDoC
+sleepinessinfiveofsevenchildren,andimprovedsleeppatterns framework—Hohn and colleagues suggest that these relations
+for six of the seven children reported to have sleep difficulties. indicate a cyclical influence between quality of sleep, sensory
+Otherbenefitswerealsonoted,includinganincreasedfeelingof responsivity and the resources autistic adults have available to
+closenessbetweenparentandchild. navigateneurotypicalsocialinteractions.
+Silvaetal.(2007)examinedtheeffectofprovidingCignolini While Sacco et al. (2010) included adults in their sample,
+Qigong massage to autistic children, determining if they could the mean age in this study was 8.82 ± 5.62 years. They did
+replicate outcomes from an earlier case series (Silva and identify a component of autism characterized by circadian
+Cignolini, 2005). Using a two-group design (treatment and and sensory integration/processing differences, linking
+control), trained practitioners initially provided massage (11 sensory integration/processing differences and sleep concerns
+massage movements delivered in approximately 15 min) twice across several life stages. Thus, while we have some insight
+weekly for 5 weeks. Parents were given written and verbal into the relationship between sleep concerns and sensory
+instructionduringinitialsessionsanddemonstratedtheirability integration/processing differences in autistic adults, this
+to provide intervention during later sessions. For the next 5 connectionrequiresfurtherinvestigation.
+weeks, the parent provided the massage at least once daily. Sleep concerns in autistics run the full gamut; bedtime
+Practitionerandparentinterventionsthenalternatedin5-week resistance,sleeponsetdelay,shortsleepduration,sleepanxiety,
+blocks for the 5-month intervention. At the 5-month time, night wakings, sleep disorder breathing, parasomnias, daytime
+investigators offered intervention to the control group, based sleepiness; and shortened total sleep have all been reported.
+FrontiersinPsychology|www.frontiersin.org 14 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #15
+Investigators have variably found that sleep in autistics may of posture and motor planning defined in a recent model
+or may not be influenced by age (Tzischinsky et al., 2018), of sensory integration (Bundy and Lane, 2020). Expansion of
+autismseverity(HollwayandAman,2011),behavioraldifferences researchtoincludethesedimensionswouldenableinvestigators
+(Hollway and Aman, 2011), medications, (Hollway et al., to explore the dynamic interactions among constructs that
+2013; Tzischinsky et al., 2018) and intellectual ability (Hollway contributetohealthandillness.
+etal.,2013).Similarly,sensoryintegration/processingdifferences Sleep is a universal and core occupation throughout
+encompass a range of findings, including hyper- and hypo- the lifespan. Inadequate sleep can interfere with synaptic
+reactivity andsensory seeking, withinvestigators also reporting development and brain maturation, attention, memory,
+a variety of specific sensory domain differences. The outcomes mood regulation, behavior, and other aspects of daytime
+related to specific sensory domains are somewhat conflicting. function (Killgore, 2010; Beebe, 2011), leading to restrictions
+Hohn et al. (2019) suggested that visual sensory sensitivity in occupation and participation. While sleep difficulties are not
+is a driver for insomnia in autistic adults. In children, uncommonintheneurotypicalpopulation,sleepdisordershave
+investigators report poor auditory filtering and taste/smell beenreportedinupto80%ofautisticindividuals(Richdaleand
+differences (Hollway et al., 2013), tactile hypo-reactivity (Wang Schreck,2009;Soudersetal.,2009;Cortesietal.,2010;Morgan
+etal.,2019;Jamioł-Milcetal.,2021),vestibularandoralhyper- etal.,2020).Soudersandcolleaguessuggestedthatautismalone
+reactivity(Kosakaetal.,2021),vestibularhypo-reactivity(Ornitz may predispose individuals to sleep problems. Alternatively,
+et al., 1973; Wang et al., 2019), and touch and oral hyper- being autistic in a neurotypical world may itself predispose
+reactivity(Tzischinskyetal.,2018). individualstosleepproblems.
+As might be expected, the relationship between poor sleep Differences in neural synaptic pruning and neural
+andsensoryintegration/processingdifferencesisoftendescribed organization,circadianfunction,andmelatoninproduction,and
+as complex and multi-faceted. The inconsistencies noted by arousal and sensory processing have been identified in autistic
+these investigators are likely related, in part, to the assessment individuals, and are putative causes of insomnia. The potential
+and outcome tools used. As noted, investigators often used connectionwithsensoryintegration/processingandestablishing
+the CSHQ or a version of it. Other investigators used sleep supportive circadian rhythm cannot be overlooked. Verhoeff
+diaries, or purpose-built tools, all relying on parent report. et al. (2018) suggest that sleep concerns are part of the overall
+While literature reports consistency between parent report and pictureofautism.Theyindicatethatsleepproblemsinautistics
+objective measures of some domains of sleep (Malow et al., increase as children age, and contrast this with the decrease in
+2006),othersleepconcernsmaybeunder-estimated(e.g.,night sleepproblemsacrossagesseenintheneurotypicalpopulation.
+wakings)orover-estimated(e.g.,totalsleepduration)(Goodwin The effect of sleep deprivation, the high incidence of sleep
+et al., 2007) by parents. The intervention study conducted concernsinautistics,andthepossibilitythatsleepconcernsmay
+by Gringras et al. (2014), and the characterization study by worsen during childhood, make it critical to consider effective
+Kosaka et al. (2021) coupled parent report tools with an interventions.Inaddition,andimportantly,sleepchallengesfor
+objective measure of sleep such as actigraphy. To optimally autisticchildrenalsohaveanegativeimpactonthesleepoftheir
+measure sleep challenges many investigators recommended the parents(Lopez-Wagneretal.,2008).
+use of actigraphy, polysomnography or activity trackers to Therapeutic supports have been suggested. A recent review
+enhanceaccuracy. and meta-synthesis of sleep interventions for autistic children
+A variety of frameworks and models have been proposed indicated that intervention fell into five broad approaches:
+to describe sensory reactivity differences, and, while there is pharmacological, melatonin (which is sometimes included in
+someoverlapbetweenthemodels,thereisnocurrentconsensus the pharmacological category), behavioral, parent education,
+regardingtypology.Mostofthestudiesexaminedinthisreview and alternative therapies (Cuomo et al., 2017). In terms of
+reliedonthemodelderivedfromtheSensoryProfile(SP;Dunn, pharmacological interventions, melatonin appears to have the
+1999),theShortSensoryProfile(SSP;McIntoshetal.,1999),and strongest level of support, especially for sleep duration and
+theSensoryProfile2(Dunn,2014).Asnotedearlier,inthismodel latency to sleep onset. A major drawback relative to melatonin
+Dunnconsiderstheinterfacebetweenneurologicalthresholdand is that it may stop working after its initial success (Bruni et al.,
+self-regulation in response to sensation, and identifies patterns 2007).Inaddition,Espositoetal.(2020)indicatedthatparentsof
+acrossfourquadrants(poorsensoryregistration,sensoryseeking, autisticchildrenoftenprefernon-pharmacologicalinterventions.
+sensoryavoiding,andsensorysensitivity).Reactivitydifferences There is some evidence suggesting that behavioral
+within each sensory domain (sensory section scores) can be interventions, which include a wide array of approaches
+identified along a continuum from hyper- to hypo-reactivity, ranging from extinction, to developing sleep hygiene, may
+and within behavioral domains (behavioral section scores). have positive effects. Practice Guidelines from the American
+Other models of sensory processing differences have also been Academy of Neurology (Buckley et al., 2020) support trying
+developed, but few were used in the studies included in our behavioral interventions initially, and offering melatonin as a
+review. Thus, our review findings regarding sensory processing second line of defense. Esposito et al. (2020) suggested that
+differences are informed more by the SP, or a derivative of it, behavioral interventions will not be a good fit for all families;
+thananyothermodelortool.Furthermore,theselectionofthese suchinterventionsshouldbeguidedbyaknowledgeableclinician
+tools emphasizes differences in sensory modulation and omits andutilizedbymotivatedcaregivers.Theyfurtherindicatedthat
+sensorydiscriminationandthesensory-basedmotordifferences approaches such as sleep hygiene and behavioral interventions
+FrontiersinPsychology|www.frontiersin.org 15 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #16
+are not well utilized or understood by parents, and are not studies included a measure of sensory integration/processing
+wellresearched. they were not included in our review. Further, Cuomo et al.
+Parenteducationprogramsshowsomeeffectiveness,although (2017) point out that the available studies using alternative
+itappearstoberelativelyweak(Cuomoetal.,2017).TheAutism interventions are of low quality. The guidelines from the
+TreatmentNetwork6providesaparentguideandsleeptoolkitfor AmericanAcademyofNeurology(Buckleyetal.,2020)indicate
+parentsthataddressessleepsettingandaspectsofsleephygiene; that there is no evidence for the efficacy of interventions such
+it also includes a supplemental calming module, addressing as weighted blankets or specialized mattresses, much as we
+internalfactorsincludingsensoryandarousaldysregulationthat reportedinthisreview.
+threaten sleep. However, Adkins et al. (2012) have suggested Overall, the range of potential interventions coupled with
+thatwrittenmaterialaloneisnotsufficientsupportforparents. limitedresearchtosupportmostdescribedinterventionspoints
+Both Cullen et al. (2005) and Silva et al. (2007) provided toalargegapinexistingliterature.Infact,Cuomoandcolleagues
+writtenmaterialsandone-to-onetrainingintheirinvestigations concludedthatoftheavailableinterventions,nosingleapproach
+of different forms of massage. Cullen and colleagues noted was effective across all domains of sleep concerns. Further,
+that, while some of the child participants initially found touch noted interventions failed to adequately address pre-sleep
+therapy (massage) unsettling, the majority accommodated over concerns (e.g., sleep anxiety). Given the clear relation between
+the course of the program. Cullen et al. (2005) indicated that sleep concerns and sensory integration/processing differences
+parentsreportedpositivechangesinmanybehaviors;oftheseven (including modulation, discrimination and sensorimotor
+childrenwithsleepconcerns,sixshowedimprovementsinsleep. dimensions) identified in this review, we suggest that future
+This investigation did not include a comparison group. Silva investigationsconsidertheinclusionoftoolstoaddresssensory
+andcolleaguesalsoreportimprovedsleepfollowingaCignolini differences within sleep focused interventions may provide a
+Qigong intervention, along with positive changes in sensory missingpiecetothesleepinterventionpuzzle.Thisissupported
+processing, adaptive and social skills. While still a relatively in a case report by Souders et al. (2017), in which pre-sleep
+small study (total n = 15), a comparison group was included, calming was based on sensory needs, along with anxiety,
+addingsomerigor. interests, and preferences, with positive outcomes for both
+Alternative interventions, including types of massage sleepandanxiety.
+described above, have been noted to have some positive
+outcomes. In conducting this review we identified studies that
+LIMITATIONS
+we interpreted as sensory incidental, delivering sensation as an
+importantcomponentoftheintervention.Twowereyoga-based
+We limited our search to articles published in English and
+interventions, which would have incorporated proprioception
+Spanish. As such we may have missed pertinent articles. In
+and vestibular inputs as well as addressing sensorimotor
+addition,thereisconsiderablevariabilityinterminologyaround
+differences like posture and bilateral coordination. In a pilot
+sensoryintegration/processing;wemayhavemissedsomearticles
+and follow-up study Narasingharao et al. (2017a,b) provided
+duetovariabilityinkeyworduse.Wedidnotrestrictourreview
+yoga to autistic children, delivered by a trained yoga teacher;
+to studies with high rigor, thus some of the reported findings
+parents were encouraged to practice asanas at home with their
+require replication. Some studies lacked detail, and this along
+child. Investigators documented changes in all aspects of sleep
+withthevariabilityinassessmenttoolsandterminologymadeit
+measured by a purpose-built questionnaire in both studies;
+challengingtosummarizeacrossstudies.
+parent report indicated uninterrupted and longer duration
+nighttime sleep, and a reduction in daytime sleeping. Sleep
+disordered breathing also improved. Sensory changes noted
+CONCLUSION
+included better body balance and body awareness, although
+there was no clear measure of sensory differences. Frazier
+Thereisanestablishedrelationshipbetweensleepconcernsand
+et al. (2017) examined the effectiveness and tolerability of the
+sensoryintegration/processingdifferencesinautisticchildren.In
+“Sleep-to-Sound” mattress. This mattress technology allows
+contrast,thereisinsufficientevidencetomakethisdetermination
+users to hearany audio file, feel vibration,or have both stimuli
+forautisticadults.Overall,researchexaminingsensoryandsleep
+coming through the mattress; the intensity of both sensations
+differences in autistic individuals warrants future investigation.
+could be set by the user. In this study, a baseline period was
+While the number of studies examining characteristics of this
+followed by a 2-week intervention (mattress either on or off)
+relationshipexceededthoseexaminingintervention,thereisstill
+withimmediatecrossover.Findingsindicatedoveralltolerability,
+muchthatisunclear.Interventionstudiesarefewinnumber,and
+and improvement in sleep parameters including sleep duration
+generallyoflowquality.Thisisanarearipeforfutureresearch.
+and efficiency, as determined by actigraphy. In addition,
+parent-completedsleepdiariesindicatedimprovedsleepquality
+andeaseoffallingasleep.Unfortunately,becauseneitherofthese AUTHOR CONTRIBUTIONS
+SJL participated in developing search terms, initial abstract
+6Autism Treatment Network (n.d.). A parents guide to improving sleep in
+and title review, full-text review, and data extraction, was
+children with autism. https://www.autismspeaks.org/sites/default/files/2018-08/
+Sleep%20Tool%20Kit.pdf. responsible for writing the initial draft, doing, and overseeing
+FrontiersinPsychology|www.frontiersin.org 16 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #17
+edits, and was first and primary author of the manuscript. development and editing. VS participated in full text review
+MAL participated in developing search terms, running the and data extraction, and contributed to the editing process.
+search, de-duplicating, initial abstract, title review, full text All authors contributed to the article and approved the
+review, and data extraction and assisted in manuscript submittedversion.
+REFERENCES andsensoryprocessing.Dev.Med.ChildNeurol.61,1368–1376.doi:10.1111/
+dmcn.14235
+Adkins,K.,Molloy,C.,Weiss,S.,Reynolds,A.,Goldman,S.,Burnette,C.,etal. Dunn,W.(1999).SensoryProfile.SanAntonio,TX:PsychologicalCorporation.
+(2012).Effectsofastandardizedpamphletoninsomniainchildrenwithautism Dunn,W.(2014).SensoryProfile2User’sManual.SanAntonio,TX:Psychological
+spectrumdisorders.Pediatrics130,S139–S144.doi:10.1542/peds.2012-0900K Corporation.
+Allik, H., Larsson, J., and Smedje, H. (2006). Insomnia in school-age children Dunn,W.,Little,L.,Dean,E.,Robertson,S.,andEvans,B.(2016).Thestateofthe
+withAsperger’ssyndromeorhigh-functioningautism.BMCPsychiatr.28,6–18. scienceonsensoryfactorsandtheirimpactondailylifeforchildren:ascoping
+doi:10.1186/1471-244X-6-18 review.OTJR36,3S–26S.doi:10.1177/1539449215617923
+American Psychiatric Association. (2013). Diagnostic and Statistical Manual of Elwin,M.,Schröder,A.,Ek,L.,Wallsten,T.,andKjellin,L.(2017).Sensoryclusters
+MentalDisorders(DSM-5),5thEdn.Washington,D.C:AmericanPsychiatric ofadultswithandwithoutautismspectrumconditions.J.AutismDev.Dis.47,
+Publishing. 579–589.doi:10.1007/s10803-016-2976-1
+Arksey, H., and O’Malley, L. (2005). Scoping studies: towards a Esposito, D., Belli, A., Ferri, R., and Bruni, O. (2020). Sleeping without
+methodological framework. Int. J. Soc. Res. Methodol. 8, 19–32. prescription: Management of sleep disorders in children with autism with
+doi:10.1080/1364557032000119616 non-pharmacologicalinterventionsandover-the-countertreatments.BrainSci.
+Ashburner,J.,Ziviani,J.,andRodger,S.(2008).Sensoryprocessingandclassroom 10:441.doi:10.3390/brainsci10070441
+emotional, behavioral, and educational outcomes in children with autism Eyuboglu,M.,andEyuboglu,D.(2020).Sensoryreactivityandsleepproblemsin
+spectrumdisorder.Am.J.Occup.Ther.62,564–573.doi:10.5014/ajot.62.5.564 toddlerswithautismspectrumdisorderandanxiety/depressionsymptomsin
+Beebe, D. W. (2011). Cognitive, behavioral, and functional consequences of theirmothers:aretheyrelated?EarlyChildDev.Care190,1791–1801.doi:
+inadequate sleep in children and adolescents. Pediatr. Clin. North Am. 58, 10.1080/03004430.2018.1550750
+649–665.doi:10.1016/j.pcl.2011.03.002 Feldman,J.I.,Cassidy,M.,Liu,Y.,Kirby,A.V.,Wallace,M.T.,andWoynaroski,
+Berkley,A.S.(2021).Sleep,aging,anddailyfunctioning.Nurs.Clin.NorthAm.56, T.G.(2020).Relationsbetweensensoryresponsivenessandfeaturesofautism
+287–298.doi:10.1016/j.cnur.2021.02.007 inchildren.BrainSci.10:775.doi:10.3390/brainsci10110775
+Bogdashina,O.(2016).SensoryPerceptualIssuesinAutismandAspergerSyndrome: Frazier, T. W., Krishna, J., Klingemier, E., Beukemann, M., Nawabit, R., and
+Different Sensory Experiences-Different Perceptual Worlds. Philadelphia, PA: Ibrahim,S.(2017).Arandomized,crossovertrialofanovelsound-to-sleep
+JessicaKingsleyPublishers. mattresstechnologyinchildrenwithautismandsleepdifficulties.J.Clin.Sleep
+Bruni, O., Ferri, R., Vittori, E., Novelli, L., Vignati, M., Porfirio, M. C., et al. Med.13,95–104.doi:10.5664/jcsm.6398
+(2007).SleeparchitectureandNREMalterationsinchildrenandadolescents Gabriels,R.L.,Cuccaro,M.L.,Hill,D.E.,Ivers,B.J.,andGoldson,E.(2005).
+with Asperger’s syndrome. Sleep 30, 1577–1585. doi: 10.1093/sleep/30.11. Repetitivebehaviorsinautism:relationshipswithassociatedclinicalfeatures.
+1577 Res.Dev.Disabil.26,169–181.doi:10.1016/j.ridd.2004.05.003
+Buckley,A.W.,Hirtz,D.,Oskoui,M.,Armstrong,M.J.,Batra,A.,Bridgemohan, Gee, B. M., Peterson, T. G., Buck, A., and Lloyd, K. (2016). Improving sleep
+C., et al. (2020). Practice guideline: Treatment for insomnia and disrupted qualityusingweightedblanketsamongyoungchildrenwithanautismspectrum
+sleep behavior in children and adolescents with autism spectrum disorder. disorder.Int.J.Ther.Rehabil.23,173–181.doi:10.12968/ijtr.2016.23.4.173
+Report of the Guideline Development, Dissemination, and Implementation Gee,B.M.,Lloyd,K.,Sutton,J.,andMcOmber,T.(2021a).Weightedblankets
+SubcommitteeoftheAmericanAcademyofNeurology.Neurology94,392–404. andsleepqualityinchildrenwithautismspectrumdisorders:asingle-subject
+doi:10.1212/WNL.0000000000009033 design.Children8:10.doi:10.3390/children8010010
+Bundy,A.C.,andLane,S.J.(2020).“Sensoryintegration:A.JeanAyres’theory Gee,B.M.,Scharp,V.,andWilliams,A.(2021b).Weightedblanketsandsleep
+revisited,”inSensoryIntegrationTheoryandPractice,3rdEdn,edsA.C.Bundy quality in children with autism spectrum disorders: a single-subject design.
+andS.J.Lane(Philadelphia:F.A.Davis)2–55. OpenJ.Occup.Ther.9:10.doi:10.15453/2168-6408.1704
+Clince, M., Connolly, L., and Nolan, C. (2016). Comparing and exploring the Ghanbari,S.,andRezaei,A.(2016).Therelationshipbetweensensory-processing
+sensoryprocessingpatternsofhighereducationstudentswithattentiondeficit disorders and sleep disturbances in school-aged autistic children in shiraz.
+hyperactivitydisorderandautismspectrumdisorder.Am.J.Occup.Ther.70, Jundishapur.J.Chronic.Dis.Care5:e32337.doi:10.17795/jjcdc-32337[Epub
+7002250010p1–9.doi:10.5014/ajot.2016.016816 aheadofprint].
+Cohen,S.,Fulcher,B.D.,Rajaratnam,S.M.W.,Conduit,R.,Sullivan,J.P.,St Giannotti,F.,Cortesi,F.,Cerquiglini,A.,Miraglia,D.,Vagnoni,C.,Sebastiani,T.,
+Hilaire,M.A.,etal.(2018).Sleeppatternspredictiveofdaytimechallenging etal.(2008).Aninvestigationofsleepcharacteristics,EEGabnormalitiesand
+behaviorinindividualswithlow-functioningautism.AutismRes.11,391–403. epilepsyindevelopmentallyregressedandnon-regressedchildrenwithautism.
+doi:10.1002/aur.1899 J.AutismDev.Dis.38,1888–1897.doi:10.1007/s10803-008-0584-4
+Cortesi,F.,Giannotti,F.,Ivanenko,A.,andJohnson,K.(2010).Sleepinchildren Goldman,S.E.,Richdale,A.L.,Clemons,T.,andMalow,B.A.(2012).Parental
+withautisticspectrumdisorder.SleepMed.11,659–664.doi:10.1016/j.sleep. sleep concerns in autism spectrum disorders: variations from childhood to
+2010.01.010 adolescence.J.AutismDev.Dis.42,531–538.doi:10.1007/s10803-011-1270-5
+Crane, L., Goddard, L., and Pring, L. (2009). Sensory processing in Goodwin,J.L.,Silva,G.E.,Kaemingk,K.L.,Sherrill,D.L.,Morgan,W.J.,and
+adults with autism spectrum disorders. Autism 13, 215–228. doi: Quan, S. F. (2007). Comparison between reported and recorded total sleep
+10.1177/1362361309103794 timeand sleeplatencyin 6-to11-year-oldchildren:the TucsonChildren’s
+Cullen, L. A., Barlow, J. H., and Cushway, D. (2005). Positive touch, the Assessment of Sleep Apnea Study (TuCASA). Sleep Breath. 11, 85–92. doi:
+implicationsforparentsandtheirchildrenwithautism:anexploratorystudy. 10.1007/s11325-006-0086-6
+Compl.Ther.Clin.Pract.11,182–189.doi:10.1016/j.ctcp.2004.12.004 Gringras,P.,Green,D.,Wright,B.,Rush,C.,Sparrowhawk,M.,Pratt,K.,etal.
+Cuomo, B. M., Vaz, S., Lee, E., Thompson, C., Rogerson, J. M., and Falkmer, (2014). Weighted blankets and sleep in autistic children - a randomized
+T.(2017).Effectivenessofsleep-basedinterventionsforchildrenwithautism controlledtrial.Pediatrics134,298–306.doi:10.1542/peds.2013-4285
+spectrumdisorder:ameta-synthesis.Pharmacotherapy37,555–578.doi:10. Harrison, L. A., Kats, A., Williams, M. E., and Aziz-Zadeh, L. (2019). The
+1002/phar.1920 importanceofsensoryprocessinginmentalhealth:Aproposedadditionto
+Deliens,G.,andPeigneux,P.(2019).Sleep–behaviourrelationshipinchildrenwith theResearchDomainCriteria(RDoC)andsuggestionsforRDoC2.0.Front.
+autismspectrumdisorder:methodologicalpitfallsandinsightsfromcognition Psychol.10:103.doi:10.3389/fpsyg.2019.00103
+FrontiersinPsychology|www.frontiersin.org 17 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #18
+Hirata,I.,Mohri,I.,Kato-Nishimura,K.,Tachibana,M.,Kuwada,A.,Kagitani- spectrumdisorder.J.AutismDev.Dis.49,2101–2115.doi:10.1007/s10803-019Shimono,K.,etal.(2016).Sleepproblemsaremorefrequentandassociated 03894-5
+withproblematicbehaviorsinpreschoolerswithautismspectrumdisorder.Res. Mazurek,M.O.,andPetroski,G.F.(2015).Sleepproblemsinchildrenwithautism
+Dev.Disabil.4,86–99.doi:10.1016/j.ridd.2015.11.002 spectrumdisorder:examiningthecontributionsofsensoryover-responsivity
+Hochhauser, M., and Engel-Yeger, B. (2010). Sensory processing abilities and andanxiety.SleepMed.16,270–279.doi:10.1016/j.sleep.2014.11.006
+theirrelationtoparticipationinleisureactivitiesamongchildrenwithhigh- McIntosh,D.N.,Miller,L.J.,Shru,V.,andDunn,W.(1999).“Overviewofthe
+functioning autism spectrum disorder (HFASD). Res. Autism Spectr. Dis. 4, Short Sensory Profile,” in Sensory Profile, ed. W. Dunn (San Antonio, TX:
+746–754.doi:10.1016/j.rasd.2010.01.015 PsychologicalCorporation),59–75.
+Hoekstra,R.A.,Vinkhuyzen,A.A.,Wheelwright,S.,Bartels,M.,Boomsma,D.I., Medic, G., Wille, M., and Hemels, M. E. (2017). Short- and long-term health
+Baron-Cohen,S.,etal.(2011).Theconstructionandvalidationofanabridged consequencesofsleepdisruption.Nat.Sci.Sleep9,151–161.doi:10.2147/NSS.
+versionoftheAutism-SpectrumQuotient(AQ-Short).J.AutismDev.Dis.41, S134864
+589–596.doi:10.1007/s10803-010-1073-0 Miano, S., Bruni, O., Elia, M., Trovato, A., Smerieri, A., Verrillo, E., et al.
+Hohn,V.D.,deVeld,D.M.J.,Mataw,K.J.S.,vanSomeren,E.J.W.,andBegeer,S. (2007).Sleepinchildrenwithautisticspectrumdisorder:aquestionnaireand
+(2019).Insomniaseverityinadultswithautismspectrumdisorderisassociated polysomnographic study. Sleep Med. 9, 64–70. doi: 10.1016/j.sleep.2007.01.
+withsensoryhyper-reactivityandsocialskillimpairment.J.AutismDev.Dis. 014
+49,2146–2155.doi:10.1007/s10803-019-03891-8 Miller,L.J.,Anzalone,M.E.,Lane,S.J.,Cermak,S.A.,andOsten,E.T.(2007).
+Hollway, J. A., and Aman, M. G. (2011). Sleep correlates of pervasive Conceptevolutioninsensoryintegration:aproposednosologyfordiagnosis.
+developmentaldisorders:areviewoftheliterature.Res.Dev.Dis.32,1399–1421. Am.J.Occup.Ther.61,135–140.
+doi:10.1016/j.ridd.2011.04.001 Morgan, B., Nageye, F., Masi, G., and Cortese, S. (2020). Sleep in adults with
+Hollway,J.A.,Aman,M.G.,andButter,E.(2013).Correlatesandriskmarkersfor autismspectrumdisorder:systematicreviewandmeta-analysisofsubjective
+sleepdisturbanceinparticipantsoftheAutismTreatmentNetwork.J.Autism andobjectivestudies.SleepMed.65,113e20.doi:10.1016/j.sleep.2019.07.019
+Dev.Dis.43,2830–2843.doi:10.1007/s10803-013-1830-y Morin, C. M. (1993). Insomnia: psychological Assessment and Management.
+Hundley,R.J.,Shui,A.,andMalow,B.A.(2016).Relationshipbetweensubtypes NewYork:GuilfordPress.
+ofrestrictedandrepetitivebehaviorsandsleepdisturbanceinautismspectrum Mueller, I., and Tronick, E. (2020). “Sensory processing and meaning making
+disorder.J.AutismDev.Dis.46,3448–3457.doi:10.1007/s10803-016-2884-4 in autism spectrum disorder,” in Autism 360◦, 1st Edn, eds U. N. Das, N.
+Jamioł-Milc,D.,Bloch,M.,Liput,M.,Stachowska,L.,andSkonieczna-Z ̇ydecka, Papaneophytou,andE.El-Kour(Cambridge,MA:AcademicPress).
+K.(2021).Tactileprocessingandqualityofsleepinautismspectrumdisorders. Narasingharao,K.,Pradhan,B.,andNavaneetham,J.(2017a).Efficacyofstructured
+BrainSci.11:362.doi:10.3390/brainsci11030362 yogainterventionforsleep,gastrointestinalandbehaviourproblemsofASD
+Johnson,N.L.,Bekhet,A.K.,Karenke,T.,andGarnier-Villarreal,M.(2021).Swim children:anexploratorystudy.J.Clin.Diagn.Res.11,VC01–VC06.doi:10.
+programpilotforchildrenwithautism:impactonbehaviorsandhealth.WestJ. 7860/jcdr/2017/25894.9502
+Nurs.Res.43,356–363.doi:10.1177/0193945920948867 Narasingharao,K.,Pradhan,B.,andNavaneetham,J.(2017b).FeasibilityofparentKillgore,W.D.(2010).Effectsofsleepdeprivationoncognition.Prog.BrainRes. based yoga intervention for group of autism spectrum disorder children in
+185,105–129.doi:10.1016/B978-0-444-53702-7.00007-5 specialschools:apilotstudy.Int.J.Res.Ayurveda.Pharm.8,56–60.doi:10.
+Klintwall,L.,Holm,A.,Eriksson,M.,Carlsson,L.H.,Olsson,M.B.,Hedvall,A., 7897/2277-4343.08263
+etal.(2011).Sensoryabnormalitiesinautism.Abriefreport.Res.Dev.Disabil. Neufield, J., Eriksson, L. H., Hammarsten, R., Remnelius, K. L., Tillmann, J.,
+32,795–800.doi:10.1016/j.ridd.2010.10.021 Isaksson,J.,etal.(2021).Theimpactofatypicalsensoryprocessingonadaptive
+Kosaka,T.,Kawatani,M.,Ohta,G.,Mizuno,Y.,Takiguchi,S.,Kumano,A.,etal. functioningwithinandbeyondautism:theroleoffamilialfactors.Autism25,
+(2021).Lowthresholdtovestibularandoralsensorystimulimightaffectquality 2341–2355.doi:10.1177/13623613211019852
+ofsleepamongchildrenwithautismspectrumdisorder.BrainDev.43,55–62. Neuman,A.,Greenberg,D.F.,Labovitz,D.R.,andSuzuki,L.A.(2004).Crossdoi:10.1016/j.braindev.2020.07.01 culturaladaptationoftheSensoryProfile:Establishinglinguisticequivalencyof
+Lafrance, M. N., and McKenzie-Mohr, S. (2013). The DSM and its lure of theHebrewversion.Occup.Ther.Int.11,112–130.doi:10.1002/oti.201
+legitimacy.Fem.Psychol.23,119–140.doi:10.1177/0959353512467974 Nieminen-vonWendt,T.,Paavonen,J.E.,Ylisaukko-Oja,T.,Sarenius,S.,Kallman,
+Lawson,L.M.,andLittle,L.(2017).Feasibilityofaswimminginterventionto T., Jarvela, I., et al. (2005). Subjective face recognition difficulties, aberrant
+improve sleep behaviors of children with autism spectrum disorder. Ther. sensibility,sleepingdisturbancesandaberranteatinghabitsinfamilieswith
+Recreat.J.51,97–108.doi:10.18666/TRJ-2017-V51-I2-7899 Aspergersyndrome.BMCPsychiatr.5:20.doi:10.1186/1471-244X-5-20
+Limoges,E.,Mottron,L.,Bolduc,C.,Berthiaume,C.,andGodbout,R.(2005). O’Reilly, M., Lester, J. N., and Kiyimba, N. (2020). “Autism in the twentieth
+Atypicalsleeparchitectureandtheautismphenotype.Brain128,1049–1061. century: An evolution of a controversial condition,” in Healthy minds in
+doi:10.1093/brain/awh425 the twentieth century, eds S. J. Taylor and A. Brumby (London: Palgrave
+Little, L. M., Ausderau, K., Sideris, J., and Baranek, G. T. (2015). Activity Macmillan),137–165.doi:10.1007/978-3-030-27275-3_7
+participation and sensory features among children with autism spectrum Ornitz,E.M.,Forsythe,A.B.,anddelaPena,A.(1973).Effectofvestibularand
+disorders.J.Autism.Dev.Dis.45,2981–2990.doi:10.1007/s10803-015-2460-3 auditorystimulationontheREMsofREMsleepinautisticchildren.Arch.Gen.
+Lopez-Wagner,M.C.,Hoffman,C.D.,Sweeney,D.P.,Hodge,D.,andGilliam,J.E. Psychiatr.29,786–791.doi:10.1001/archpsyc.1973.04200060062009
+(2008).Sleepproblemsofparentsoftypicallydevelopingchildrenandparents Owens,J.A.,Spirito,A.,andMcGuinn,M.(2000).TheChildren’sSleepHabits
+ofchildrenwithautism.J.Genet.Psychol.169,245–259.doi:10.3200/GNTP. Questionnaire (CSHQ): psychometric properties of a survey instrument for
+169.3.245-260 school-agedchildren.Sleep23,1043–1051.
+Malow,B.A.,Marzec,M.L.,McGrew,S.G.,Wang,L.,Henderson,L.M.,andStone, Peters,M.D.J.,Godfrey,C.,McInerney,P.,Munn,Z.,Tricco,A.C.,andKhalil,H.
+W.L.(2006).Characterizingsleepinchildrenwithautismspectrumdisorders:a (2020).“Scopingreviews,”inJBIManualforEvidenceSynthesis,Chap.11,eds
+multidimensionalapproach.Sleep29,1563–1571.doi:10.1093/sleep/29.12.1563 E.AromatarisandZ.Munn.
+Manelis-Baram,L.,Meiri,G.,Ilan,M.,Faroy,M.,Michaelovski,A.,Flusser,H.,etal. Puts,N.A.,Wodka,E.L.,Tommerdahl,M.,Mostofsky,S.H.,andEdden,R.A.
+(2021).Sleepdisturbancesandsensorysensitivitiesco-varyinalongitudinal (2014).Impairedtactileprocessinginchildrenwithautismspectrumdisorder.
+mannerinpre-schoolchildrenwithautismspectrumdisorders.J.AutismDev. J.Neurophysiol.111,1803–1811.doi:10.1152/jn.00890.2013
+Disord.52,923–937.doi:10.1007/s10803-021-04973-2 Reynolds,A.M.,andMalow,B.A.(2011).SleepandAutismSpectrumDisorders.
+Marco, E. J., Hinkley, L. B., Hill, S. S., and Nagarajan, S. S. (2011). Sensory Pediatr.Clin.N.Am.58,685–698.doi:10.1016/j.pcl.2011.03.009
+processinginautism:areviewofneurophysiologicfindings.Pediatric.Res.69, Reynolds,S.,Bendixen,R.M.,Lawrence,T.,andLane,S.J.(2011).Apilotstudy
+48R–54R.doi:10.1203/pdr.0b013e3182130c54 examiningactivityparticipation,sensoryresponsiveness,andcompetencein
+Mazurek,M.O.,Dovgan,K.,Neumeyer,A.M.,andMalow,B.A.(2019).Course childrenwithhighfunctioningautismspectrumdisorder.J.Autism.Dev.Dis.
+and predictors of sleep and co-occurring problems in children with autism 41,1496–1506.doi:10.1007/s10803-010-1173-x
+FrontiersinPsychology|www.frontiersin.org 18 May2022|Volume13|Article877527
+fpsyg-13-877527 May11,2022 Time:15:42 #19
+Reynolds,S.,Lane,S.J.,andThacker,L.(2012).Sensoryprocessing,physiological Tavassoli, T., Hoekstra, R. A., and Baron-Cohen, S. (2014a). The Sensory
+stress, and sleep behaviors in children with and without autism spectrum Perception Quotient (SPQ): Development and validation of a new sensory
+disorders.OTJR32,246–257.doi:10.1186/s12868-016-0283-6 questionnaireforadultswithandwithoutautism.Mol.Autism5:29.doi:10.
+Richdale,A.L.,andSchreck,K.A.(2009).Sleepproblemsinautismspectrum 1186/2040-2392-5-29
+disorders:prevalence,nature,&possiblebiopsychosocialaetiologies.SleepMed. Tavassoli, T., Miller, L. J., Schoen, S. A., Nielsen, D. M., and Baron-Cohen, S.
+Rev.13,403–411.doi:10.1016/j.smrv.2009.02.003 (2014b).Sensoryover-responsivityinadultswithautismspectrumconditions.
+Robertson,C.E.,andBaron-Cohen,S.(2017).Sensoryperceptioninautism.Nat. Autism18,428–432.doi:10.1177/1362361313477246
+Rev.Neurosci.18,671–684.doi:10.1038/nrn.2017.112 Taylor,E.,Holt,R.,Tavassoli,T.,Ashwin,C.,andBaron-Cohen,S.(2020).Revised
+Robertson,A.E.,andSimmons,R.D.R.(2015).Thesensoryexperiencesofadults scoredSensoryPerceptionQuotientrevealssensoryhypersensitivityinwomen
+withautismspectrumdisorder:aqualitativeanalysis.Perception44,569–586. withautism.Mol.Autism11:18.doi:10.1186/s13229-019-0289-x
+doi:10.1068/p7833 Tester,N.J.,andFoss,J.J.(2018).Sleepasanoccupationalneed.Am.J.Occup.
+Roley,S.S.,Mailloux,Z.,Parham,L.D.,Schaaf,R.C.,Lane,C.J.,andCermak,S. Ther.72,7201347010p1–7201347010p4.doi:10.5014/ajot.2018.020651
+(2015).Sensoryintegrationandpraxispatternsinchildrenwithautism.Am.J. Tomchek,S.D.,andDunn,W.(2007).Sensoryprocessinginchildrenwithand
+Occup.Ther.69:6901220010.doi:10.5014/ajot.2015.012476 withoutautism:acomparativestudyusingtheShortSensoryProfile.Am.J.
+Sacco,R.,Curatolo,P.,Manzi,B.,Militerni,R.,Bravaccio,C.,Frolli,A.,etal.(2010). Occup.Ther.61,190–200.doi:10.5014/ajot.61.2.190
+Principalpathogeneticcomponentsandbiologicalendophenotypesinautism Tricco,A.C.,Lillie,E.,Zarin,W.,O’Brien,K.K.,Colquhoun,H.,Levac,D.,etal.
+spectrumdisorders.AutismRes.3,237–252.doi:10.1002/aur.151 (2018).PRISMAextensionforscopingreviews(PRISMA-ScR):checklistand
+Schaaf, R. C., and Lane, A. E. (2015). Toward a best-practice protocol for explanation.Ann.Int.Med.169,467–473.doi:10.7326/M18-0850
+assessment of sensory features in ASD. J. Autism Dev. Dis. 45, 1380–1395. Tzchishinsky,O.,Lufi,D.,andShochat,T.(2008).ReliabilityoftheChildren’sSleep
+doi:10.1007/s10803-014-2299-z HabitsQuestionnaireHebrewtranslationandcrossculturalcomparisonofthe
+Schreck,K.A.,Mulick,J.A.,andSmith,A.F.(2004).Sleepproblemsaspossible psychometricproperties.SleepDiagnosis.Ther.3,30–34.
+predictors of intensified symptoms of autism. Res. Dev. Disabil. 25, 57–66. Tzischinsky,O.,Meiri,G.,Manelis,L.,Bar-Sinai,A.,Flusser,H.,Michaelovski,A.,
+doi:10.1016/j.ridd.2003.04.007 etal.(2018).Sleepdisturbancesareassociatedwithspecificsensorysensitivities
+Shochat,T.,Tzchishinsky,O.,andEngel-Yeger,B.(2009).Sensoryhypersensitivity inchildrenwithautism.Mol.Autism.9:22.doi:10.1186/s13229-018-0206-8
+as a contributing factor in the relation between sleep and behavioral Verhoeff,M.E.,Blanken,L.,Kocevska,D.,Mileva-Seitz,V.R.,Jaddoe,V.,White,
+disordersinnormalschoolchildren.Behav.SleepMed.7,53–62.doi:10.1080/ T., et al. (2018). The bidirectional association between sleep problems and
+15402000802577777 autismspectrumdisorder:apopulation-basedcohortstudy.Mol.Autism.9:8.
+Silva, L., and Cignolini, A. (2005). A medical qigong methodology for early doi:10.1186/s13229-018-0194-8
+interventioninautismspectrumdisorder:Acaseseries.Am.J.Chin.Med.33, Wang,G.F.,Li,W.L.,Han,Y.,Gao,L.,Dai,W.,Su,Y.Y.,etal.(2019).Sensory
+315–327.doi:10.1142/S0192415X05002837 processing problems and comorbidities in Chinese preschool children with
+Silva, L. M., Cignolini, A., Warren, R., Budden, S., and Skowron-Gooch, A. autismspectrumdisorders.J.Autism.Dev.Dis.49,4097–4108.doi:10.1007/
+(2007).Improvementinsensoryimpairmentandsocialinteractioninyoung s10803-019-04125-7
+children with autism following treatment with an original Qigong massage Watson, L. R., Patten, E., Baranek, G. T., Poe, M., Boyd, B. A., Freuler, A.,
+methodology. Am. J. Chin. Med. 35, 393–406. doi: 10.1142/S0192415X0700 etal.(2011).Differentialassociationsbetweensensoryresponsepatternsand
+4916 language, social, and communication measures in children with autism or
+Silva, L. M. T., and Schalock, M. (2012). Sense and self-regulation checklist, a other developmental disabilities. J. Speech Lang. Hear. Res. 54, 1562–1576.
+measureofcomorbidautismsymptoms:initialpsychometricevidence.Am.J. doi:10.1044/1092-4388(2011/10-0029)
+Occup.Ther.66,177–186.doi:10.5014/ajot.2012.001578 Zobel-Lachiusa,J.,Andrianopoulos,M.V.,Mailloux,Z.,andCermak,S.A.(2015).
+Silverman,F.,andTyszka,A.C.(2017).Supportingparticipationforchildrenwith Sensory differences and mealtime behavior in children with autism. Am. J.
+sensoryprocessingneedsandtheirfamilies:community-basedactionresearch. Occup.Ther.69:6905185050.doi:10.5014/ajot.2015.01679
+Am.J.Occup.Ther.71,7104100010p1–7104100010p9.
+Sinclair,D.,Oranje,B.,Razak,K.A.,Siegel,S.J.,andSchmid,S.(2017).Sensory ConflictofInterest:Theauthorsdeclarethattheresearchwasconductedinthe
+processinginautismspectrumdisordersandFragileXsyndrome-Fromthe absenceofanycommercialorfinancialrelationshipsthatcouldbeconstruedasa
+clinictoanimalmodels.Neurosci.Biobehav.Rev.76,235–253.doi:10.1016/j. potentialconflictofinterest.
+neubiorev.2016.05.029
+Souders,M.,Mason,T.,Valladares,O.,Bucan,M.,Levy,S.,Mandell,D.,etal. Publisher’sNote:Allclaimsexpressedinthisarticlearesolelythoseoftheauthors
+(2009). Sleep behaviors and sleep quality in children with autism spectrum anddonotnecessarilyrepresentthoseoftheiraffiliatedorganizations,orthoseof
+disorders.Sleep32,1566–1578.doi:10.1093/sleep/32.12.1566 thepublisher,theeditorsandthereviewers.Anyproductthatmaybeevaluatedin
+Souders,M.C.,Zavodny,S.,Eriksen,W.,Sinko,R.,Connell,J.,Kerns,C.,etal. thisarticle,orclaimthatmaybemadebyitsmanufacturer,isnotguaranteedor
+(2017).SleepinchildrenwithAutismSpectrumDisorder.Cur.Psychiatr.Rep. endorsedbythepublisher.
+19:34.doi:10.1007/s11920-017-0782-x
+Sweet, P. L., and Decoteau, C. L. (2017). Contesting normal: The DSM-5 and Copyright © 2022 Lane, Leão and Spielmann. This is an open-access article
+psychiatricsubjectivation.BioSocieties13,103–122.doi:10.1057/s41292-017- distributedunderthetermsoftheCreativeCommonsAttributionLicense(CCBY).
+0056-1 Theuse,distributionorreproductioninotherforumsispermitted,providedthe
+Syu,Y.A.,andLin,L.-Y.(2018).Sensoryoverresponsivity,loneliness,andanxiety original author(s) and the copyright owner(s) are credited and that the original
+inTaiwaneseadultswithautismspectrumdisorder.Occup.Ther.Int.2018, publicationinthisjournaliscited,inaccordancewithacceptedacademicpractice.No
+9165978.doi:10.1155/2018/9165978 use,distributionorreproductionispermittedwhichdoesnotcomplywiththeseterms.
+FrontiersinPsychology|www.frontiersin.org 19 May2022|Volume13|Article877527

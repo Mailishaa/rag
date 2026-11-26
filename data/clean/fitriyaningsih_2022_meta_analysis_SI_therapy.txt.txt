@@ -1,0 +1,417 @@
+Journal of Maternal and Child Health (2022), 06(06): 52-63
+Meta Analysis
+Masters Program in Public Health, Universitas Sebelas Maret
+Meta-Analysis the Effect of Sensory Integration Therapy
+on Sensoric and Motoric Development in Children
+with Autism Spectrum Disorder
+Ayu Fitriyaningsih1), Yulia Lanti Retno Dewi2), Rita Benya Adriani3)
+1)Master’s Program in Public Health, Universitas Sebelas Maret
+2)Faculty of Medicine, Universitas Sebelas Maret
+3)Health Polytechnics, Ministry of Health Surakarta
+ABSTRACT
+Background: It is estimated that 90% of children diagnosed with ASD will show impaired sensory
+processing. Children with sensory processing problems present with delayed motor development
+which is caused by an underlying disorder in their ability to interpret sensations. Sensory
+integration therapy is one of the therapeutic methods to overcome sensory and motor problems.
+This study aims to estimate the effect of sensory integration therapy on sensory and motor
+development in children with autism spectrum disorders.
+Subjects and Method: This research was conducted using a systematic review study design and a
+meta-analysis conducted with PRISMA flow diagrams. The article search process was carried out
+between 2011-2021 using databases from PubMed, Science Direct, AJOT, Springer Link, and
+Google Scholar. The keywords used are “sensory integration” OR “sensory integration therapy” OR
+“ayres sensory integration” OR “sensory intervention” OR “sensory stimulation” AND “sensory
+processing” OR “sensory skills” OR “sensory system” AND “motor skills ” OR “motor developmental” AND “autism spectrum disorder” OR “autism”. Based on the database, there were 16 articles that met the inclusion criteria. The study design used was a Randomized Control Trial (RCT).
+The analysis was carried out using RevMan 5.3 software.
+Results: The meta-analysis is of 16 articles consisting of the continents of Asia, America, and
+Australia. Results showed that sensory integration therapy improved sensory development (SMD
+= 0.14; 95% CI -0.64 to 0.92; p = 0.73) and motor development (SMD = 0.42; 95% CI -0.27 to
+1.11; p = 0.24).
+Conclusion: Sensory integration therapy did not significantly improve sensory and motor
+Keywords: sensory integration therapy, sensory, motor, autism, meta-analysis
+Correspondence:
+Ayu Fitriyaningsih. Master’s Program in Public Health. Universitas Sebelas Maret, Jl.Ir. Sutami
+36A, Surakarta 57126, Central Java, Indonesia. Email: ayufitriya03@students.uns.ac.id. Mobile:
++6281228530733.
+Cite this as:
+Fitriyaningsih A, Dewi YLR, Adriani RB (2022). Meta-Analysis the Effect of Sensory Integration Therapy on
+Sensoric and Motoric Development in Children with Autism Spectrum Disorder. J Matern Child Health.
+07(01): 44-51. https://doi.org/10.26911/thejmch.2022.07.01.06.
+Journal of Maternal and Child Health is licensed under a Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License.
+BACKGROUND skills both verbal and non-verbal, social inAutism Spectrum Disorder (ASD) or more teraction, motor behavior, emotions, and
+commonly called autism is a developmental sensory perception (Hodges et al., 2020).
+disorder of brain function that affects Clinically, people with autism have neurolanguage development, communication developmental disorders characterized by
+e-ISSN: 2549-0257 52
+Fitriyaningsih et al./ Sensory Integration Therapy on Sensoric and Motoric Development
+deficits in social communication and limit- touching people or objects around, likes to
+ed interests and repetitive behaviors (APA, change activities, ignores dirty face or
+2013). hands, and has difficulty focusing attention.
+In 2018, the Centers for Disease Con- This behavior can have a negative impact
+trol and Prevention (CDC) in 2018 reported on daily activities.
+that 1 in 59 children in the United States Children with sensory processing prohad ASD (Baio et al., 2018). In 2012 in blems present with motor developmental
+Atlanta the number of children with autism delays such as difficulty initiating, planning,
+was estimated at 1 in 88 children. Accord- sequencing, and interpreting sensory inforing to data from the World Health Organi- mation for motor planning in completing
+zation (WHO) in 2018 predicts 1 in 160 daily activities (Roley et al., 2015). Other
+children in the world to suffer from ASD. In impacts of children who experience motor
+Indonesia, the number of people with au- problems are poor coordination skills, weak
+tism is increasing. Based on the projections muscles, stiff muscles, poor posture, limited
+of the Central Statistics Agency (BPS), motor planning and sequences, and the inaIndonesia's population in 2018 was more bility to carry out tasks (Camarata et al.,
+than 265 million with a population growth 2020).
+rate of 1.19%, it is estimated that people Sensory integration therapy is a therawith ASD (Autism Spectrum Disorder) in peutic method to help children with sensory
+Indonesia are 3.1 million people with the disorders. Based on the theory of Ayres
+addition of 500 new people/year (Simbolon (1972), sensory integration therapy is a
+et al., 2020). It is estimated that more than therapy method commonly used by occu90% of children diagnosed with ASD will pational therapists to improve children's
+show impaired sensory integration ability to process and integrate sensory
+(Geschwind, 2009; Marco et al., 2011). information. During therapy sessions,
+Sensory integration (SI) is the process children will be exposed to sensory stimuli
+of organization and interpretation carried in a repetitive and structured manner. Over
+out by the brain when it receives sensory time, the child's brain is expected to expeinformation from outside the body. Sensory rience adaptations so that it can process
+information can be in the form of touch, and respond to sensory stimuli better (Case
+movement, sight, sound, smell, and taste -Smith et al., 2015). In children with Autism
+(Camarata et al., 2020). Children with sen- Spectrum Disorder (ASD), disturbances in
+sory processing disorders report being slow processing sensory impulses can cause proto respond to sensations, showing little or blems that affect motor and behavioral deno response, and/or requiring more intense velopment. These problems can cause
+stimuli to respond to environmental sense- children to be less sensitive or even too sentions such as not responding to calls and sitive to sensory stimuli around them
+having difficulty feeling pain when injured, (Myles, 2007; Pfeiffer et al., 2011).
+thirsty, or hungry (Miller et al., 2014). Kashefimehr et al., (2018) states that
+Ben-Seasson et al (2019) said that sensory integration therapy can improve
+children have insatiable sensory needs, far occupational performance and
+beyond normal children, and often even do development of sensory processing in ASD
+not pay attention to their safety such as children. On motor development skills, the
+always moving (unable to sit still), while intervention group scored significantly
+moving children look very happy, like higher. Karim & Mohammed (2015) also
+www.thejmch.com 53
+reported that sensory integration therapy full paper articles with Randomized Controlwas able to improve fine and gross motor led Trial (RCT), intervention given is sendevelopment. sory integration therapy, research subjects
+The systematic review conducted by are children with Autism Spectrum DisMay-Benson & Koomar (2010) with 27 order, age range of research subjects <17
+review studies showed that sensory integra- years, research outcome measurement using
+tion therapy had a positive effect on motor standardized instruments.
+skills, socialization, attention, behavioral 3. Exclusion Criteria
+control, reading skills, participation in This study has exclusion criteria, including:
+game activities, and achievement of life the article is not full text, the article does not
+goals. use English, the article was published before
+Sensory integration therapy has 2011.
+shown effectiveness but most of the litera- 4. Operational Definition of Variables
+ture shows inconsistent terminology Articles included in the study were PICOcoverage between studies, limited high qua- adjusted. The search for articles was carried
+lity evidence, small sample, and design out by considering the feasibility defined
+limitations (Miller et al., 2007; Schaaf et al., using the PICO model, namely Population:
+2018). autism spectrum disorder children, InterBased on an understanding of the vention: sensory integration therapy, Comeffectiveness of sensory integration therapy parison: no sensory integration therapy, and
+to improve sensory and motor develop- Outcome: increased sensory and motor
+ment, the author are interested in conduct- development.
+ing a systematic review and meta-analysis Sensory development is the ability to
+of sensory integration therapy. This study integrate sensory information to perform
+aimed to provide evidence of the effect of daily activities as measured by a sensory
+sensory integration therapy on sensory and profile.
+motor development. Motor development is a person's ability
+to control physical movements through
+SUBJECTS AND METHOD coordinated nerve centers, nerves, and mus1. Study Design cles as measured by standardized instruThis was a systematic review and meta-ana- ments.
+lysis using PRISMA flow diagram guidelines. Sensory integration therapy is a theraThe article search process was carried out py that provides sensory stimuli repeatedly
+between 2011-2021 using databases from in order to process and respond to sensory
+PubMed, Science Direct, AJOT, Springer stimuli better as measured by Evaluation in
+Link, and Google Scholar. The keywords Ayres Sensory Integration (EASI).
+used are “sensory integration” OR “sensory 5. Instrument
+integration therapy” OR “ayres sensory inte- The study used PRISMA flow diagram
+gration” OR “sensory intervention” OR “sen- guidelines and article quality assessment
+sory stimulation” AND “sensory skills” OR using the Critical Appraisal Checklist for
+“sensory” OR “sensory system” AND “motor RCT Study tools (CEBM, 2014).
+skills” OR “motor developmental” AND 6. Data Analysis
+“autism spectrum disorder” OR “autism”. Data analysis in this study was carried out
+2. Inclusion Criteria using the Review Manager application (RevThis study has inclusion criteria including: Man 5.3) to calculate the effect size and
+www.thejmch.com 54
+heterogeneity of the study. The results of Articles were obtained from 3 continents,
+data processing are presented in the form of namely Asia with 6 articles, America with 10
+forest plots and funnel plots. articles, and 1 article from Australia. The
+next step is to assess the quality of research
+RESULTS using the Critical Appraisal Checklist for
+The article review process uses the PRISMA RCT Study tools and then carry out the proflow diagram which can be seen in Figure 1. cess of quantitative meta-analysis using
+The total articles obtained were 16 articles. RevMan 5.3.
+Articles identified through
+Duplicate articles removed (n=58 )
+database search (n= 705)
+Articles issued (n = 487)
+Filtered articles
+1. Not RCT = 302
+(n= 671)
+2. Not full text = 147
+3. Articles not in English = 38
+Full text of articles issued with reasons
+Full text of articles that are
+n = 165)
+considered eligible
+1. Outcomes not on topic = 69
+(n= 189)
+2. Subjects not according to inclusion = 57
+3. Intervention not on topic = 39
+Articles issued in
+qualitative synthesis
+Limited comparison investigation (n = 3)
+reasons (n = 19)
+Articles issued in the
+quantitative synthesis
+meta-analysis (n = 16)
+Figure 1. PRISMA Flow Diagram
+1. The effect of sensory integration Effects Model (REM). The provision of
+therapy on the sensory develop- sensory integration therapy in ASD children
+ment of children with autism was able to increase sensory development by
+spectrum disorders 0.14 times than the no SIT intervention.
+a. Forest Plot These results were not statistically signifiFigure 2 shows that the heterogeneity bet- cant (SMD= 0.14; 95% CI -0.64 to 0.92; p =
+ween experiments is quite high (I2= 93%; p 0.73).
+<0.001) so the analysis uses the Random
+www.thejmch.com 55
+Table 1 on the effect of sensory integration therapy on the sensory development
+of children with autism spectrum disorders
+Author Country Sample Population Instrument Results
+(Year) Intervention Comparison
+Fazlioglu Turkey I = 15 ASD SEF SI No SI
+& Baran, C = 15 Mean = 66.5 Mean = 97.3
+2011 SD = 11.4 SD = 17.8
+Hana & South I = 17 ASD SSP SIT No SI
+Kim, 2019 Korea C = 17 Mean = 57.99 Mean = 49.38
+SD = 10.04 SD = 8.64
+Kashefime Iran I = 16 ASD SP SIT Routine school OT
+hr et al., C = 15 Mean: 51 Mean: 58.53
+2017 SD: 7.22 SD: 10.02
+Liu, 2013 US I = 32 ASD SSP SI No SI
+C = 32 Mean = 120.07 Mean = 83.96
+SD = 21.95 SD = 15.23
+Miller et US I = 7 ASD SSP SI Activity Protocol
+al., 2011 C = 10 Mean = 2.76 Mean = 2.60
+SD = 1.84 SD = 2.02
+Mills et Australia I = 13 ASD SSP SI Teacher directed
+al., 2020 C = 17 Mean : 87.96 Mean : 85.82
+SD : 4.1 SD : 7.16
+Padmanab India I = 21 ASD SSP SI Standart therapy
+ha et al., C = 19 Mean: 19.47 Mean: 25.21
+2018 SD: 3.47 SD: 4.22
+Pfeiffer et USA I = 20 PDD-Nos SPM SI Fine motor activity
+al., 2011 C = 17 Mean : 39.36 Mean : 24.60
+SD : 4.97 SD : 4.87
+Rabeyron UK I = 19 ASD SSP SIT No SIT
+et al., C = 17 Mean = 2.28 Mean = 3.4
+2020 SD = 0.9 SD = 0.6
+Roley et Los I = 46 ASD SPM SI No SI
+al., 2015 Angeles C = 26 Mean = 69 Mean = 62
+SD = 7.1 SD = 7.2
+Tavassoli, UK I = 38 ASD SSP SIT: No SIT
+2012 C = 42 Mean: 6.47 Mean: 6.13
+SD: 3.36 SD: 2.60
+Figure 2. Forest plot of the effect of sensory integration therapy on sensory
+www.thejmch.com 56
+b. Funnel plot disorders showing publication bias which is
+Figure 3 funnel plot graph of the effect of indicated by the asymmetry of the right and
+sensory integration therapy on sensory de- left plots.
+velopment in children with autism spectrum
+Figure 3. Funnel plot of the effect of sensory integration therapy on sensory
+2. The effect of sensory integration 0.42 times than the no SIT intervention.
+therapy on the motor development These results were not statistically signifiof children with autism spectrum cant (SMD = 0.42; 95% CI -0.27 to 1.11; p =
+disorders 0.24).
+a. Forest Plot b. Funnel Plot
+Based on the results of the analysis in Figure Based on Figure 5, the funnel plot graph of
+4.6, it shows that the heterogeneity between the effect of sensory integration therapy on
+experiments is quite high (I2= 87%; p the motor development of children with au<0.001) so the analysis uses the Random tism spectrum disorders shows publication
+Effects Model (REM). The provision of bias which is indicated by the asymmetry of
+sensory integration therapy in ASD children the right and left plots.
+was able to increase motor development by
+www.thejmch.com 57
+Table 2. The effect of sensory integration therapy on motor development of
+children with autism spectrum disorder
+Beevi et al., India I = 30 ASD GMA SIT No SIT
+2020 C = 30 Mean = 37.5 Mean = 29.4
+SD = 8.1 SD = 6.5
+Hana & South I = 17 ASD PDMS-2 SIT No SIT
+Kim., 2019 Korea C = 17 Mean = 84.11 Mean = 76.50
+SD = 6.91 SD = 6.43
+Kashefimehr Iran I = 16 ASD SCOPE SIT No SIT
+et al., 2017 C = 15 Mean: 12.31 Mean: 12.66
+SD: 2.72 SD: 2.66
+Lourenco, Portugal I = 8 ASD BOT-2 SIT: No SIT
+2015 C = 8 Trampoline Mean: 26.13
+based SD: 8.254
+Mean: 17.88
+SD: 12.495
+Liu, 2013 US I = 32 ASD MABC-2 SIT No SIT
+C = 32 Mean = 4.06 Mean = 4.03
+SD = 2.64 SD = 2.59
+Miller et al., US I = 7 ASD GAS SI Activity
+2011 C = 10 Mean = 37.37 Protocol
+SD = 9.10 Mean = 13.59
+SD = 13.02
+Padmanabha India I = 21 ASD CGAS SI Standart
+et al., 2018 C = 19 Mean : 60.14 therapy
+SD : 3.47 Mean : 51.53
+SD : 4.22
+Sarabzadeh Iran I = 9 ASD M-ABC-2 SI No SI
+et al., 2019 C = 9 Mean = 34.30 Mean = 61.38
+SD = 3.48 SD = 7.38
+Schaaf et al., USA I = 17 ASD GAS SI UC
+2013 C = 15 Mean: 56.53 Mean: 42.71
+SD: 12.38 SD: 11,21
+Srinivasan et USA I = 12 ASD BOT-2 SI Robotic group
+al., 2015 I = 12 Mean = 44.52 Mean = 41.73
+SD = 10.83 SD = 12.02
+a. Forest Plot cant (SMD = 0.42; 95% CI -0.27 to 1.11; p =
+Based on the results of the analysis in Figure 0.24).
+4.6, it shows that the heterogeneity between b. Funnel Plot
+experiments is quite high (I2= 87%; p Based on Figure 5, the funnel plot graph of
+<0.001) so the analysis uses the Random the effect of sensory integration therapy on
+Effects Model (REM). The provision of the motor development of children with ausensory integration therapy in ASD children tism spectrum disorders shows publication
+was able to increase motor development by bias which is indicated by the asymmetry of
+0.42 times than the no SIT intervention. the right and left plots.
+These results were not statistically signifiwww.thejmch.com 58
+Figure 4. Forest plot of the effect of sensory integration therapy on motor
+Figure 5. Funnel plot of the effect of sensory integration therapy on motor
+development of children with autism spectrum disorders
+DISCUSSION sion criteria can increase the internal and
+This research was conducted using a syste- external validity of this study.
+matic review and meta-analysis study design The results of the research are presentby synthesizing the evidence needed to ed in the form of forest plots and funnel
+provide information in clinical decision-ma- plots. Forest plots can show effect sizes and
+king and policy (Mikolajewicz, 2019). Syste- 95% confidence intervals or display results
+matic review and meta-analysis are research from meta-analysis studies (Makowski et al.,
+synthesis study designs that are at the high- 2019). The forest plot graph contains point
+est level in the research hierarchy that estimates, confidence intervals, study
+provide the strongest scientific evidence. weights and statistical significance values
+The synthesis research itself is carried out (Woodall, 2014). The funnel plot shows the
+systematically which will help gather the effect size and precision of the effect size and
+best information currently available (Smith makes it possible to evaluate the possibility
+& Pattanayak, 2002). Inclusion and exclu- of publication bias in the form of a symwww.thejmch.com 59
+metrical triangular graphic (Makowski et al., dom Effects Model (REM). The provision of
+2019; Li et al., 2020). sensory integration therapy in ASD children
+This systematic review and meta- was able to increase sensory development by
+analysis research raised the theme of the 0.14 times than the no SIT intervention but
+effect of sensory integration therapy on sen- the results were not statistically significant
+sory and motor development in children (SMD= 0.14; 95% CI -0.64 to 0.92; p= 0.73).
+with autism spectrum disorders. The inter- Statistically insignificant results were
+vention was designed to improve sensory obtained which are in line with research by
+and motor development in children with Vaijayanthimala & Judie (2014) concluding
+autism spectrum disorders with a random- that sensory sensitivity is something that is
+ized controlled trial study design. This re- individual and subjective so that only people
+search is useful to identify more clearly who suffer can explain it (Farrag, 2018). The
+about the magnitude of the effect of sensory sensory stimulus given is the same but the
+integration therapy on the sensory and mo- response of each individual is different. Sentor development of children with autism sory perceived by respondents varied in the
+spectrum disorders. treatment group and the control group.
+In this systematic review, 16 articles Sensory responses that are emitted exceswith 5 duplicate articles for intervention stu- sively because the child feels uncomfortdies were identified worldwide from 2011 to table, resulting in less adaptive behavior
+2021. This study analyzed articles using the (Rahmi et al., 2018). This is in accordance
+Mean SD measure. The results of the syste- with the gate control theory which states
+matic review and meta-analysis are pre- that the sensory evoked depends on the
+sented in the form of forest plots and funnel work of the central nervous system (Osório
+plots. The forest plot visually displays the et al., 2014).
+magnitude of variation (heterogeneity) Murdock et al. (2014) reported the
+between study results. The funnel plot effect of sensory integration therapy on senshows the relationship between the effect sory responses in children with autism
+size of study and the sample size or standard spectrum disorders stated that there was no
+error of the effect size of the various studies significant difference between the treatment
+studied (Murti, 2018). The possibility of and control groups. Changes noted in respublication bias in the funnel plot can be pondents could not be attributed to age,
+seen from the asymmetry of the number of diagnosis, or sensory response.
+studies on the right and left sides. This study is in line with Miller et al.
+1. The Effect of Sensory Integration (2007) and Schaaf et al., (2018) in which
+Therapy on the Sensory Develop- sensory integration therapy has shown effecment of Children with Autism Spec- tiveness but inconsistent terminology
+trum Disorder coverage, limited high-quality evidence,
+11 articles with randomized controlled trials small sample, and design limitations have
+study design as a source of meta-analysis of led to the results are not significant. Accordthe effect of sensory integration therapy on ing to Bowker et al., (2011) that sensory intesensory development in children with gration therapy is not a one-size-fits-all
+autism spectrum disorders. The forest plot intervention but must look at other factors
+results show that the heterogeneity between in its application. Although some literature
+experiments is quite high (I2= 93%; p discusses disagreement about the benefits of
+<0.001) so that the analysis uses the Ran- sensory interventions, sensory interventions
+www.thejmch.com 60
+continue to be the most commonly used moderate to severe. Children who have
+interventions to manage sensory, behavio- moderate motor problems after the interral, and therapeutic settings. vention experienced changes, but children
+In individuals with ASD, several stu- who had severe motor problems did not
+dies that show a positive effect often prove experience any changes. In addition, it is
+problematic methodology (Lang et al., 2012) also influenced by the duration of therapy
+or the effect of documenting through parent- which is too short.
+al reports rather than through objective Drobnyk study (2019) showed that
+behavior measures so that the results are sensory integration therapy showed small
+subjective. This is what makes the effective- improvements in motor skills because the
+ness of therapy biased (Baranek, 2012). sample included in the study was small, the
+Research efforts are currently underway to timing of the intervention was intermittent
+utilize better methodologies even with high or inconsistent, and the health conditions of
+control and objective measurements the children participating in the study were
+(Pfeiffer et al., 2011; Rie & Heflin, 2009; not taken into account, for example. There
+Watling & Dietz, 2007). On the other hand, are children who have active seizure disstudies on sensory-based techniques such as orders and gastrointestinal problems that
+using weighted vests and gym balls have will affect their participation.
+used objective behavioral measurements but
+the results also show negative results and AUTHOR CONTRIBUTION
+are constrained by small sample sizes Ayu Fitriyaningsih is the main researcher
+(Bagatell et al., 2010). who selects the topic, searches and collects
+2. The Effect of Sensory Integration research data. Yulia Lanti Retno Dewi and
+Therapy on the Motor Development Rita Benya Adriani analyze data and review
+of Autism Spectrum Disorder research documents.
+Children
+In 10 research articles with randomized FUNDING AND SPONSORSHIP
+controlled trials study design as a source of This study is self-funded.
+meta-analysis of the effect of sensory integration therapy on motor development in CONFLICT OF INTERESTS
+children with autism spectrum disorders. There is no conflict of interest in this study.
+The results of the forest plot show that the
+heterogeneity between experiments is quite ACKNOWLEDGMENT
+high (I2= 87%; p<0.001) so the analysis uses The researcher would like to thank all those
+the Random Effects Model (REM). The who have helped in compiling this article
+provision of sensory integration therapy in and also thank the database providers
+ASD children was able to increase motor de- PubMed, Science Direct, Google Scholar,
+velopment by 0.42 times than the no SIT in- AJOT, and SpingerLink.
+tervention. The results were not statistically
+significant (SMD= 0.42; 95% CI -0.27 to REFERENCES
+1.11; p = 0.24). American Psychiatric Association. (2013).
+Monica (2015) explains that sensory Diagnostic and statistical manual of
+integration therapy does not have a motor mental disorders -5 edition. London :
+effect on children with autism because it is American Psychiatric Publishing.
+influenced by the level of motor skills from Ben-Sasson A, Gal E, Fluss R, Katz-Zetler N,
+www.thejmch.com 61
+Cermak SA. (2019). Pembaruan meta- El Shemy SA, El-Sayed MS. (2018). The
+analisis gejala sensorik di ASD: dekade impact of auditory rhythmic cueing on
+baru penelitian (An updated meta- gross motor skills in children with
+analysis of sensory symptoms in ASD: autism. J Phys Ther Sci. 30(8), 1063–
+a new decade of research). J Autism 1068. https://doi.org/10.1589/jpts.30
+Dev Disord. 4974–4996. doi: 10.10- .1063.
+07/s10803-019 - 04180-0. Fazlioǧlu Y, Baran G (2011). A sensory inteBeevi TMA, Nimya M, Xavier EK. (2020). A gration therapy program on sensory
+randomised control trial to evaluate problems for children with autism.
+the effectiveness of sensory integration Percept Mot Skills. 106(2), 415 –422.
+therapy on motor activity amongst https://doi.org/10.2466/PMS.106.2.41
+children with intellectual disability. 5-422.
+Indian J Adv Nurs. 29(6): 425-429. Hana P, Kim K. (2019). Effects of Ayres
+https://doi.org/10.5001/omj.2014.113. sensory integration intervention on
+Camarata S, Miller LJ,Wallace MT. (2020). sensory processing ability and motor
+Evaluating Sensory Integration /Sen- development in children with ASD.
+sory Processing Treatment: Issues and Adv. Autism. 17(2): 18–30. https: //Analysis. Front. Neurosci. 14 (Novem- doi.org/10.899/HIN.17.2.18-30.
+ber), 1–13. https://doi.org/10.3389/fnin- Hodges H, Fealko C, Soares N. (2020).
+t.2020.556660. Autism spectrum disorder: Definition,
+Case-Smith J, Weaver LL, Fristad MA epidemiology, causes, and clinical eva(2015). Sebuah tinjauan sistematis luation. Pediatrics. 9(8): S55–S65.
+dari intervensi pemrosesan sensorik https://doi.org/10.21037/tp.2019.09.untuk anak-anak dengan gangguan 09.
+spektrum autisme (A systematic re- Karim AAE, Mohammed AH (2015). Effecview of sensory processing intervent- tiveness of sensory integration proions for children with autism spectrum gram in motor skills in children with
+disorders). Autism. 133-148. doi: 10.1- autism. Egypt. J. Medical Hum. Genet.
+177/ 1362361313517762. 16(4), 375–380. doi: 10.1016/j.ejmDahlan MS. (2012). Seri 12 Pengantar Meta- hg.2014.12.008.
+Analisis: Disertai Aplikasi Meta Kashefimehr B, Kayihan H, Huri M (2018).
+Analisis dengan Menggunakan Pro- The effect of sensory integration
+gram Excel (Series 12 Introduction to therapy on occupational performance
+Meta-Analysis: Accompanied by Meta- in children with autism. Thorofare N J.
+Analysis Applications Using the Excel 38(2), 75–83. https://doi.org/10.1177
+Program). PT. Epidemiologi Indo- /1539449217743456.
+nesia. Lourenço, C. (2015). The effect of a tramEbrahimi M, Amin A, Salari SM, Danaiefard poline-based training program on the
+F. (2016). The effectiveness of sensory muscle strength of the inferior limbs
+integration, emphasizing the proprio- and motor proficiency in children with
+ceptive and vestibular senses on child- autism spectrum disorders. J. Phys.
+ren academic achievement suffering Educ. Sport. 15(3), 592–597. https:from Attention deficit hyperactivity //doi.org/10.7752/ jpes.2015.03089.
+disorder. Iran Stud. 91-95. https://doi- May-Benson TA, Koomar JA (2010). Syste.org/17.1189/ifn.2016.563660. matic review of the research evidence
+www.thejmch.com 62
+examining the effectiveness of inter- skills in autism spectrum disorders.
+ventions using a sensory integrative Physiother. Q. 29(2): 44–48. https://
+approach for children. Am J Occup doi.org/10.5114/pq.2020.100277.
+Ther. 64: 403-414. https: //doi.- Myles BS (2007). Autism Spectrum Disorg/10.7689/ajo.86.2.403-414. orders: A Handbook for Parents and
+Miller LJ, Anzalone M, Lane S, Cermak S, Professionals. London, England:
+Osten E (2011). Konsep integrasi sen- Greenwood Publishing Group.
+sorik evolusi: nosologi yang diusulkan Padmanabha H, Singhi P, Sahu JK, Malhi P.
+untuk diagnosis (Evolutionary sensory (2019). Home-based Sensory Intervenintegration concept: proposed noso- tions in Children with Autism Speclogy for diagnosis). Am J Occup Ther. trum Disorder: A Randomized Con135-140. http://doi.org//10.5014/ajo.- trolled Trial. Indian J Pediatr. 86(1):
+61.2.135. 18–25. https://doi.org/10.1007/ s120Miller LJ, Fuller DA, Roetenberg J. (2014). 98-018-2747-4.
+Anak-anak Sensasional: Harapan dan Pfeiffer BA, Koenig K, Kinnealey M, ShepBantuan untuk Anak Dengan Gang- pard M, Henderson L (2011). Efektiguan Pemrosesan Sensorik (SPD). vitas intervensi integrasi sensorik pada
+New York, NY: Penguin. anak-anak dengan gangguan spektrum
+Mills CJ, Chapparo C, Hinitt J. (2020). The autisme: studi percontohan (Effectiveimpact of sensory activity schedule ness of sensory integration intervent(SAS) intervention on classroom task ions in children with autism spectrum
+performance in students with autism– disorders: a pilot study). Am J of
+a pilot randomised controlled trial. Occup Ther. 76-85. doi: 10.5014/ajotAdv. Autism. https://doi.org/10.1108/ .2011.09205.
+AIA-05-2019-0015 Rabeyron T, Robledo del Canto JP, Carasco,
+Moher D, Liberati A, Tetzlaff J, Altman DG, E, Bisson V, Bodeau N, Vrait FX,
+Altman D, Antes G, Atkins D, et al. Berna F, et al. (2020). A randomized
+(2009). Preferred reporting items for controlled trial of 25 sessions comsystematic reviews and meta-analyses: paring music therapy and music listenThe PRISMA statement. PLoS Med. ing for children with autism spectrum
+6(7).https://doi.org/10.1371/journal.p disorder. Psychiatry Res. 293(August):
+med.1000097. 113377. https://doi.org/10.1016/j.psyMurti B. (2018). Prinsip dan Metode Riset chres.2020.113377.
+Epidemiologi (edisi IV) (Epidemiologi- Randell E (2019). Sensory integration
+cal Research Principles and Methods therapy versus usual care for sensory
+(IV ed). Program Studi Ilmu Kesehat- processing difficulties in autism specan Masyarakat, Program Pascasarjana, trum disorder in children: Study proUniversitas Sebelas Maret. tocol for a pragmatic randomised conMuthusamy R, Padmanabhan R, Ninan B, trolled trial. Trials. 20(1): 1–11. doi:
+Ganesan S. (2021). Impact of sensory 10.1186/s13063-019-3205-y.
+processing dysfunction on fine motor
+www.thejmch.com 63

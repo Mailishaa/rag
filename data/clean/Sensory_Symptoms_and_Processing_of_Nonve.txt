@@ -1,0 +1,625 @@
+DOI10.1007/s10803-015-2367-z
+PERCEPTION IN AUTISM
+Sensory Symptoms and Processing of Nonverbal Auditory
+and Visual Stimuli in Children with Autism Spectrum Disorder
+Claire R. Stewart • Sandra S. Sanchez • Emily L. Grenesko •
+Christine M. Brown • Colleen P. Chen • Brandon Keehn •
+Francisco Velasquez • Alan J. Lincoln • Ralph-Axel Mu ̈ller
+(cid:2)SpringerScience+BusinessMediaNewYork2015
+Abstract Atypical sensory responses are common in Keywords Autism (cid:2) Visual (cid:2) Auditory (cid:2) Sensory
+autism spectrum disorder (ASD). While evidence suggests integration (cid:2) Bisensory facilitation (cid:2) Sensory profile
+impaired auditory–visual integration for verbal information, findings for nonverbal stimuli are inconsistent. We
+tested for sensory symptoms in children with ASD (using Introduction
+the Adolescent/Adult Sensory Profile) and examined unisensory and bisensory processing with a nonverbal audi- Sensory abnormalities are among the most common clinitory–visual paradigm, for which neurotypical adults show cal features observed in autism spectrum disorder (ASD),
+bisensory facilitation. ASD participants reported more affecting all sensory modalities (auditory, visual, tactile
+atypical sensory symptoms overall, most prominently in and taste/smell) (Kern et al. 2006, 2007; Marco et al.
+the auditory modality. On the experimental task, reduced 2011). Clinical observations suggest a 30–100 % prevaresponsetimes for bisensory compared tounisensory trials lence of sensory symptoms in people with ASD (Dawson
+were seen in both ASD and control groups, but neither andWatling2000).AssuggestedinareviewbyIarocciand
+groupshowedsignificantracemodelviolation(evidenceof McDonald (2006), behavioral and physiological responses
+intermodal integration). Findings do not support impaired to visual and auditory stimuli in children with ASD frebisensory processing for simple nonverbal stimuli in high- quentlydifferfromthoseseenintypicallydeveloping(TD)
+functioning children with ASD. children.Indeed,atypicalresponsestosensorystimulimay
+differentiate ASD from other developmental disorders
+(Gillberg and Coleman 2000; Dunn et al. 2002; Coleman
+ClaireR.StewartandSandraS.Sanchezhavecontributedequallyto and Gillberg 2012).
+thisstudy.
+C.R.Stewart(cid:2)S.S.Sanchez(cid:2)E.L.Grenesko(cid:2) F.Velasquez
+C.M.Brown(cid:2)C.P.Chen(cid:2)B.Keehn(cid:2)F.Velasquez(cid:2) DepartmentofPsychology,UniversityofMichigan,AnnArbor,
+R.-A.Mu ̈ller MI,USA
+BrainDevelopmentImagingLab,DepartmentofPsychology,
+SanDiegoStateUniversity,SanDiego,CA,USA A.J.Lincoln
+DepartmentofClinicalPsychology,AlliantInternational
+PresentAddress: University,SanDiego,CA,USA
+C.M.Brown
+PacificScienceandEngineeringGroup,SanDiego,CA,USA R.-A.Mu ̈ller(&)
+DepartmentofPsychology,SanDiegoStateUniversity,6363
+C.P.Chen AlvaradoCt.,Suite200,SanDiego,CA92120,USA
+ComputationalScienceResearchCenter,SanDiegoState e-mail:rmueller@sdsu.edu
+University,SanDiego,CA,USA
+PresentAddress:
+B.Keehn
+PurdueUniversity,WestLafayette,IN,USA
+Auditory difficulties in individuals with ASD can It has been suggested that ASD may be associated with
+include lack of response to one’s name, distress over impaired integration of audiovisual information (Iarocci
+sound,ordistractibilitybybackground noise(Dunn1999). and McDonald 2006). For example, two recent studies
+A review by O’Connor (2012) indicates that auditory suggestedthatthetemporalwindowduringwhichauditory
+impairments in ASD apply selectively to complex stimuli, andvisualinformationisintegratedisatypicallyprolonged
+whereasprocessingofsimpleauditorystimulimayactually inchildren with ASD(Foss-Feigetal. 2012;Miller1982).
+be superior in comparison with TD controls. Visual diffi- Studiesofaudiovisualintegrationinspeechhaveproduced
+culties include both hyper- and hypo-responsiveness, mixed results. Mongillo et al. (2008) found that children
+which can range from severe dislike of bright light or withASDperformedsignificantlyworseonavowelmatch/
+rapidly moving stimuli, to staring intently at objects or mismatch task and exhibited a significantly weaker
+people,andfascinationwithbrightlycoloredobjects(Dunn McGurk effect compared to TD children. These results
+1999;BrownandDunn2002).ReviewsbyDakinandFrith were attributed to reduced processing of visual cues (lip(2005) and Simmons et al. (2009) suggest that vision in reading)inchildrenwithASD.SmithandBennetto(2007)
+ASD is characterized by an uneven profile, with islands of used full-length sentences to study unisensory processing
+superiorprocessingoffinedetails(asinvisualsearch),but and audiovisual integration. Although no differences for
+potential impairment at the global level, as well as with auditory ability were found, children with ASD had more
+respect to visual attention, biological motion, and color difficultythanTDchildrenonlip-reading(visual-only)and
+vision. audiovisual integration tasks. Conversely, Williams et al.
+Sensory symptoms in ASD have been examined using (2004) reported poorer accuracy during unisensory audithe Sensory Profile (Dunn 1999). Kern et al. (2006, 2007) tory and visual trials for children with ASD, compared to
+found abnormal sensory processing in all modalities in TD children. Significant group differences for audiovisual
+children and adults with ASD. In each sensory modality, integration in a speech paradigm were attributed to
+childrenwithASDmayeithershowlittleornoresponseto impaired unisensory performance in ASD. More recently,
+sensory cues (high threshold) or, conversely, may be Foxe et al. (2015) found that word recognition gain for
+overwhelmed by stimuli (low threshold). While the Sen- multisensory (audiovisual) compared to unisensory stimuli
+sory Profile was designed for ages 3–10 years, an adapta- wasseverelyreducedunderenvironmentalnoiseconditions
+tion for older participants, the Adolescent/Adult Sensory in 7–12 year old high-functioning children with ASD,
+Profile (AASP), is also available (Brown and Dunn 2002). whereas it approached normal levels in 13–15 year-olds.
+The AASP classifies sensory behaviors according to four A study including both verbal and non-verbal stimuli
+quadrants: low registration (high threshold, passive suggestedthatabisensoryintegrationdeficitinASDmight
+responsepattern),sensationseeking(highthreshold,active be specifically verbal. Bebko et al. (2006) studied audioresponse pattern), sensory sensitivity (low threshold, pas- visualintegrationinapreferentiallookingparadigm,using
+sive response pattern), and sensation avoiding (low synchronous and asynchronous nonverbal (video of
+threshold, active response pattern). Results from the few ‘Mousetrap’), simple verbal, and complex verbal stimuli.
+studies that have implemented this measure indicate that ResultsindicatedthatchildrenwithASDdifferedfromTD
+sensory abnormalities persist in adolescents with ASD children and children with other developmental disorders
+(Jones et al. 2009; Crane et al. 2009). onlyonthecomplexlinguisticcondition,inwhichtheydid
+In natural environments, sensory perception is typically not show preference to synchronous versus asynchronous
+multimodal,withconcurrentstimulationinseveralsensory stimuli. Conversely, Brandwein et al. (2013) failed to
+modalities. Stein and Meredith (1993) found that multi- detect bisensory facilitation for simple auditory and visual
+sensory cells in the midbrain (superior colliculus) showed stimuli in 7–16 year old children with ASD.
+more intense activation for congruent bisensory stimuli While studies using language stimuli directly tap into
+than the summed activation for the corresponding two communicative deficits in ASD, the question thus remains
+unisensory stimuli. Miller (1991) demonstrated that bi- whether basic abnormalities of sensory processing and
+sensory detection involves the interaction of congruent integration may contribute to higher-level cognitive and
+targets rather than separate activation of each unisensory sociocommunicative impairments. Therefore non-social
+target. Specifically, facilitation through interactive audio- and non-verbal paradigms are needed to examine basic
+visual processing can be tested when response times (RT) mechanismsofsensoryintegration.Thecurrentstudyused
+violate the ‘race model’, i.e., when bisensory RT is faster a simple non-verbal auditory–visual paradigm, for which
+than expected from independent unisensory stimulus pro- bisensory facilitation effects (reduced response times for
+cessing that competes for response initiation (Molholm congruentbimodalstimuli)havebeenreportedintypically
+et al. 2004). Reduced RT for congruent bisensory stimuli developing adults (Miller 1991). The Adolescent/Adult
+has been termed bisensory facilitation (Miller 1991). Sensory Profile (Brown and Dunn 2002) was additionally
+administeredtoexaminesensorysymptomsinASDandto Table1 Participantcharacteristicsbygroupandanalysis
+explore potential links between sensory symptoms and
+SampleforAASPdata
+bisensory facilitation. We hypothesized that children with
+ASD would show atypical sensory profiles and reduced
+ASDa(n=25) TD(n=33)
+bisensory facilitation. Additionally, based on the results of Mean SD Mean SD
+previous studies using the AASP (Crane et al. 2009; Jones
+Age(years) 13.1 2.8 13.6 2.7
+etal.2009),itwashypothesizedthat—incomparisontothe
+WASI
+TD group—ASD participants would show more sensory
+VerbalIQ 108.1 16.2 107.8 12.7
+behaviors in the low registration, sensory sensitivity, and
+NonverbalIQ 110.5 14.9 110.9 11.8
+sensation avoiding quadrants,but reduced behaviors in the
+FullScaleIQ 110.6 15.5 110.8 12.9
+sensationseekingquadrant.Furthermore,wepredictedthat
+ADOS
+atypical sensory responses and reduced bisensory facilitaSocialinteraction 8.5 2.0 N/A N/A
+tionwouldbeassociatedwithhigherdiagnosticscoresand
+reduced functional level (VIQ, NVIQ). Communication 3.4 1.9 N/A N/A
+Combined 11.9 3.3 N/A N/A
+Repetitive/restricted 2.2 1.7 N/A N/A
+Sampleforexperimentaltask
+Methods
+ASDb(n=24) TD(n=29)
+Thirty-three children with ASD aged 8–18 years particiMean SD Mean SD
+pated (Table 1). Diagnosis of Autism, Asperger syndrome
+or PDD-NOS was confirmed by co-author AJL, based on Age(years) 12.8 2.9 12.9 3.0
+DSM-IV criteria (American Psychiatric Association 2000) WASI
+and using the Autism Diagnostic Interview Revised (ADI- VerbalIQ 106.6 15.6 109.3 12.6
+R; Lord et al. 1994) and the Autism Diagnostic Observa- NonverbalIQ 110 13.7 111.4 12.3
+tion Schedule (ADOS; Lord et al. 1989). The TD control FullScaleIQ 109.4 15.3 111.9 13.5
+group included 37 participants without history of neuro- ADOS
+logical, psychiatric, or developmental disorders. IQ was Socialinteraction 8.0 2.3 N/A N/A
+assessed using the Wechsler Abbreviated Scale of Intelli- Communication 3.6 2.4 N/A N/A
+gence(WASI;Wechsler2000).Thestudywasapprovedby Combined 11.6 3.6 N/A N/A
+the San Diego State University and University of Califor- Repetitive/restricted 2.4 1.6 N/A N/A
+nia, San Diego Institutional Review Boards. Written
+SubsampleforexperimentaltaskwithAASPdata
+informed consent and assents were acquired from participants and caregivers. ASDc(n=18) TD(n=25)
+Mean SD Mean SD
+Sensory Profile
+Age(years) 12.9 2.8 13.3 3.0
+Thirty-three TD participants and twenty-five participants
+VerbalIQ 108.7 17.6 109.5 13.2
+withASDcompletedthefullAASPduringtheirvisit.Note
+NonverbalIQ 110.4 14.5 112.1 12.8
+that this subsample included six TD and eleven ASD parFullScaleIQ 110.9 15.8 112.5 14.2
+ticipants aged 8–10 years, i.e., slightly below the preADOS
+scribedagerangefortheAASP.Independentsamplet-tests
+Socialinteraction 8.2 2.0 N/A N/A
+confirmed that these ASD (n = 25) and TD subsamples
+Communication 3.4 1.9 N/A N/A
+(n = 33) were matched for age, t(56) = .661, p = .64,
+Combined 11.6 3.3 N/A N/A
+nonverbal IQ, t(54) = .358, p = .70, and verbal IQ
+Repetitive/restricted 2.5 1.7 N/A N/A
+t(54) = -.095, p = .305.
+TheAdolescent/AdultSensoryProfile(BrownandDunn a Autisticdisordern=10;Asperger’sdisordern=15
+2002) was administered to assess sensory symptoms. The b Autisticdisordern=10;Asperger’sdisordern=14
+measurewasexplainedandtheneitherself-administeredor c Autisticdisordern=6;Asperger’sdisordern=12
+read aloud and marked, if help with comprehension was
+needed. The AASP includes 60 items scored in four quad- never(1)toalmostalways(5),withhigherscoresreflecting
+rants; low registration, sensation seeking, sensory sensitiv- moresensorybehaviorswithinagivenquadrant.AASPdata
+ity, and sensation avoiding. Responses range from almost were analyzed using full-scale quadrant raw scores (all
+modalities).Scoresforeachquadrantcanrangefrom15to75 auditorycondition(A)consistedofahightone(4,000 Hz)and
+withhigherscoresindicatingahigherincidenceofsensory alowtone(1,600 Hz).Thebisensorycondition(B)included
+symptoms. Since our experimental paradigm employed congruentvisualandauditorystimuli(top-box/hightoneand
+auditory and visual stimuli we further examined quadrant bottom-box/low tone). Participants were instructed to
+scoresspecificallyforauditoryandvisualmodalities. ‘‘respondasquicklyandascorrectlyaspossible.’’Theywere
+shown how to respond using the laptop and were provided
+Experimental Task withpracticetrials.Participantsindicatedtheirresponseswith
+rightindexandmiddlefingersaseither‘high’or‘low’,using
+Twenty-six children with ASD and thirty-one TD children twokeyswithcorrespondinglocation(up,down)onthelaptop
+participated in a session that included the behavioral para- keyboard. Block orders (AVB, VAB, BVA) were pseudordigm and intelligence testing. One TD participant was andomlycounterbalancedwithineachgroup.
+excludedforlowperformance(\70 %accuracy)andthree
+participants(2ASD,1TD)wereexcludedduetocomputer
+malfunction. Independent sample ttests confirmed that the Results
+final ASD (n = 24) and TD groups (n = 29) remained
+matched for age, t(51) = .16, p = .87, nonverbal IQ, Sensory Profile
+t(50) = .387,p = .70,andverbalIQt(50) = .658,p = .51.
+The experimental task consisted of three stimulus types: Independent samples t tests were conducted to test for
+unisensory auditory, unisensory visual, and bisensory (con- differences between the ASD and TD groups for the four
+gruent auditory and visual stimuli). Each task block lasted quadrants of the AASP. The ASD group reported signifi2 minand28 s,including36stimulustrialsand38jitterednull cantly fewer sensory behaviors than the TD group for the
+trials (pseudo-randomly inserted using AFNI’s [afni.- sensation seeking quadrant, t(56) = 2.95, p = .005,
+nimh.nih.gov] RSFgen), with a 2,000 ms duration for each r = .37 The ASD group trended towards more sensory
+trial.StimuliwerepresentedusingPsyScopeX(http://psy.ck. behaviors than the TD group for the low-registration
+sissa.it/).Inthevisualcondition(V),adotappearedineither quadrant,t(56) = -1.516,p = .135,r = .20(SeeFig. 2a).
+the top or bottom box of a vertical rectangle (Fig. 1). The In a secondary analysis, excluding participants below the
+(a)
+(b)
+(c) Null
+Fig.1 Bisensorytaskparadigmincluding(a)auditory,(b)visual,and(c)bisensoryconditions(blocks).Eachtaskblocklasted2minand28s,
+witheachindividualtriallasting2s
+recommended age range for the AASP (i.e., all 8–10 year F(1,51) = 14.83, p\.05, g2 = .225 (Fig. 3a). While not
+olds), ASD participants reported significantly fewer sen- part of our planned analyses, we noted a significant RT
+sorybehaviorsthantheTDgroupforthesensationseeking difference for auditory trials between the diagnostic subquadrant, t(49) = 3.059, p = .004, r = .40 and signifi- groups within the ASD group, with longer RTs in particicantly more sensory behaviors than the TD group for the pants with autistic disorder compared to those with
+low-registration quadrant, t(49) = -2.106, p = .040, Asperger’sdisorder,F(1,22) = 5.18,p = .033,g2 = .191.
+r = .29. Foraccuracy(percentcorrect),amaineffectoftrialtype
+We also tested for group differences in the four quad- was found, F(2,51) = 8.02, p\.01, g2 = .243 indicating
+rants separately for auditory and visual processing thatthetypeofsensoryinformationpresentedhadaneffect
+domains. The ASD group reported significantly more on accuracy. For group, the main effect was only marginauditory behaviors than the TD group for the low-regis- ally significant, F(1,51) = 3.96, p = .052, g2 = .072,
+tration quadrant, t(56) = -2.795, p = .007, r = .35 as reflecting overall slightly reduced accuracy in the ASD
+wellassignificantlymoresensorybehaviorsforthesensory group.Follow-uptestswereconductedprotectingthealpha
+sensitivity quadrant, t(56) = -2.63, p = .011, r = .33. level at .05usingthe Multivariate Scheffe ́ criticalvalueof
+TheTDgroupreportedsignificantlymoreauditorysensory 6.51. Both groups were significantly more accurate for
+behaviors than the ASD group for the sensation seeking bisensory than for auditory trials, F(1,51) = 15.09,
+quadrant, t(56) = 3.17, p = .002, r = .39. There were no p\.05, g2 = .228, and for visual compared to auditory
+significantdifferencesforanyofthequadrantsinthevisual trials, F(1,51) = 16.3, p\.05, g2 = .242. There was no
+modality (see Fig. 2b). A secondary analysis (including significant difference between accuracy for bisensory veronly 11–18 year olds) showed significantly more auditory sus visual trials in either group (Fig. 3b).
+behaviors in the ASD than in the TD group for the low- We also performed identical analyses excluding 6 ASD
+registration quadrant, t(49) = -3.083, p = .003, r = .40 and8TDparticipantswhowere\11 yearsold(i.e.,below
+as well as a trend toward more sensory behaviors for the theagerangefortheAASP).ForRT,amaineffectoftrial
+sensory sensitivity quadrant, t(49) = -1.863, p = .068, type was found, F(2, 36) = 38.921, p\.001, g2 = .684.
+r = .26. TD participants reported significantly more audi- The main effect of group was not significant (p[.5). In
+tory sensory behaviors than ASD participants for the sen- follow-uptests,responsetimesweresignificantlyshorterin
+sation seeking quadrant, t(49) = 3.435, p = .001, r = .44. both groups for bisensory trials than for averaged auditory
+No significant differences between diagnostic subgroups andvisualtrials,F(1,37) = 72.124,p\.05,g2 = .661,as
+(autistic vs. Asperger’s disorder) were detected for AASP well as for auditory trials, F(1,37) = 71.691, p\.05,
+data. g2 = .660, and for visual trials, F(1,37) = 19.810,
+p\.05, g2 = .349. RT was also significantly faster in
+Experimental Task both groups for visual than for auditory trials,
+F(1,37) = 13.431, p\.05, g2 = .266. For accuracy, we
+Group means for behavioral performance are shown in found a main effect of trial type, F(2, 36) = 7.802,
+Table 2. All response times (RTs in ms) were transformed p = .002, g2 = .302, but not of group, F(1,36) = 1.422,
+using a natural log due to a skewed distribution. Only p = .241. Follow-up tests showed that both groups were
+responseswithRTsbetween250 msand2 swereincluded significantly more accurate for bisensory than for auditory
+as valid responses. A mixed-design repeated measures trials, F(1,37) = 12.713, p\.05, g2 = .256, and for
+ANOVA was used to investigate the differences in RT for visual compared to auditory trials, F(1,37) = 15.750,
+all correct trials and accuracy for the three conditions p\.05, g2 = .299. There was no significant difference
+(auditory, visual, and bisensory) across the two groups. betweenaccuracyforbisensoryversusvisualtrialsineither
+For RT, a main effect of trial type was detected, group.
+F(2,51) = 40.43, p\.001, g2 = .442. No main effect of We further tested whether shorter RTs for bisensory
+group was found (p[.5), indicating TD and ASD ado- (compared to unisensory) trials reflected separate activalescents had similar response times. Follow-up tests were tion (independently for each stimulus modality) versus
+conducted protecting the alpha level at .05 using the coactivation (of processes in each modality) (Molholm
+Scheffe ́ critical value of 6.37. Response times were sig- et al. 2002). Following procedures previously applied by
+nificantlyshorterinbothgroupsforbisensorycomparedto Molholm et al. (2002), we examined the cumulative
+averaged auditory and visual trials, F(1,51) = 86.87, probability (CP) of RT at each latency (t) and determined
+p\.05, g2 = .630, as well as for auditory trials, whether the CP of observed latencies for bisensory trials
+F(1,51) = 84.95, p\.05, g2 = .625, and for visual trials, was below or equal to the summed CPs for unisensory
+F(1,51) = 28.1, p\.05, g2 = .355. RT was also signifi- trials, after subtraction ofthe joint CP of unisensory trials:
+cantly faster for visual than for auditory trials, CP B (CP ? CP ) - (CP 9
+(t)bisensory (t)visual (t)auditory (t)visual
+compared to predicted CPs [(CP ? CP ) - (t)visual (t)auditory
+(CP 9 CP )], using paired t tests to test for
+(t)visual (t)auditory
+violationsoftheracemodel.Nosignificantviolationofthe
+race model was detected in either group, despite overall
+reduced RTs for bisensory compared to unisensory trials
+(Fig. 3).
+Pearson’s correlations were calculated using task performanceandAASPscoreswiththecriticalpvalueof.01.
+After controlling for age and IQ (i.e., partialling out these
+variables, which were significantly correlated with performance),significantnegativecorrelationswerefoundforthe
+ASD group between visual accuracy and the sensation
+12 seeking full-scale quadrant, r(13) = -.646, p\.01 as
+well as the auditory only sensation-seeking quadrant,
+10 r(13) = -.734,p\.01,indicatingthatchildrenwithASD
+that scored low on sensation seeking behaviors were more
+8
+accurate on the visual task. No correlations reached significance between the auditory quadrant scores and RT or
+6
+accuracy for the auditory condition. When excluding 5
+ASDand4TDparticipants\11 yearsofage(thoseoutside
+4
+the age range for the AASP), significant positive correlations in the ASD group were found between auditory RT
+2
+and the sensation avoiding full-scale quadrant, r(8) =
+-.943 p\.001 as well as the auditory only sensation0
+sensitivity quadrant, r(8) = .814, p = .004. Note, however,thatsamplesizeforthisparticularanalysiswaslowin
+the ASD group (n = 13). No correlations reached significance in the TD group.
+Age was also not correlated with accuracy in either
+group. In order to further explore what factors were
+involved in accuracy for the auditory condition, Pearson’s
+r partial correlations were also calculated to assess the
+relationship between the performance on the auditory
+condition and IQ while controlling for age. For both
+groups, IQ was significantly correlated with accuracy on
+the auditory task. In the TD group, auditory accuracy was
+significantly correlated with non-verbal IQ, r(25) = .497,
+p = .008 and marginally with verbal IQ, r(25) = .437,
+p = .023; whereas in the ASD group, auditory accuracy
+was significantly correlated with both verbal IQ,
+r(21) = .603, p = .002, and non-verbal IQ, r(21) = .671,
+p\.001 (Fig. 4a, b).
+NeitherverbalnornonverbalIQwascorrelatedwithRT
+foranyofthethreetasks.Therelationshipbetweenageand
+RT was therefore explored using partial correlations while
+controlling for verbal and nonverbal IQ scores. The TD
+group showed a significant negative correlation between
+age and visual RT r(24) = -.575,p = .002 andbisensory
+RT, r(22) = -.518, p = .007. The ASD showed similar
+significant negative correlations between age and auditory
+CP ) (Fig. 3c). For each participant the range of RT, r(20) = -.592, p = .004, visual RT, r(20) = -.754,
+(t)auditory
+RTs from correct trials was converted into quantiles in p\.001, and bisensory RT, r(20) = -.772, p\.001
+5 % increments. Actual CPs for bisensory trials were (Fig. 4c–e). For the ASD group further partial correlations
+noitartsigeR
+woL
+gnikeeS
+noitasneS
+ytivitisneS
+ecnadiovA
+50
+40
+30
+20
+10
+0
+ASD
+TD
+Auditory Quadrants Visual Quadrants
+erocs
+PSAA
+!"
+*
+Fig.2 Mean AASP quadrant scores by group with standard error.
+(a)AASPfull-scalequadrantscores.(b)Auditoryandvisualquadrant
+scores
+Table2 Behavioralperformanceonexperimentaltaskbygroup
+ASD(n=24) TD(n=29)
+Mean SE Mean SE
+Reactiontime(log)
+e
+Auditorytask 6.387 .046 6.454 .036
+Visualtask 6.325 .042 6.325 .041
+Bisensorytask 6.208 .040 6.239 .041
+Accuracy
+Auditorytask .84 .037 .92 .014
+Visualtask .95 .015 .97 .005
+Bisensorytask .95 .012 .96 .010
+Fig.3 (a)Responsetimeforbisensory(B),auditory(A),andvisual group,aswellaspredictedCPfromracemodel,by(b)reactiontime
+(V)trials in TDgroup(toprow)andASD group(bottomrow)with and(c)percentile;(d)MillerInequality.Asignificantviolationofthe
+standarderror;cumulativeprobabilities(CPs)foreachconditionand racemodelwasnotdetectedineithergroup
+were calculated to assess the relation between RTs and and were specific to the auditory modality. Results from
+diagnostic scores as measured by the ADOS. The repeti- the experimental task further showed reduced RTs for bitive/restrictive ADOS score was significantly negatively sensory compared to unisensory trials in both groups.
+correlated with visual task accuracy after controlling for However,asignificant violation oftheracemodelwasnot
+age,r(22) = -.617p = .001.AftercontrollingforIQ,the detected in either group.
+reaction times for the auditory task were positively corre- Correlation analyses revealed no links between sensory
+lated with scores on the social and social communication symptoms and bisensory facilitation. Instead, IQ and age
+scales and reaction times for the bisensory task were pos- were found to be associated with task performance.
+itively correlated with scores on the social and restricted, OntheAASP,sensorysymptomstrendedtowardgreater
+repetitive scales (Table 3). prevalenceintheASDgroupcomparedtotheTDgroupfor
+one out of the four sensory quadrants, the low registration
+quadrant,meaningthatchildrenwithASDmorefrequently
+Discussion reportedbehaviorssuchasmissingcuesintheenvironment
+and difficulty following rapid or unfamiliar conversations.
+We used the Adolescent/Adult Sensory Profile (AASP; The TD group displayed significantly more behaviors on
+Brown and Dunn 2002) and an experimental test of bi- the sensation-seeking quadrant than the ASD group, consensory facilitation to test for sensory abnormalities and sistent with a study by Crane et al. (2009) in adults with
+links with sensory integration in children and adolescents ASD.
+with ASD. As expected, ASD participants reported more Inview of thenature ofthe experimentaltask,quadrant
+atypical sensory behaviors on the AASP, although our scores were also calculated specifically for auditory and
+findings were overall less robust than those from other visual modalities. For the auditory modality, the ASD
+studies(KientzandDunn1997;TomchekandDunn2007) group had significantly more sensory behaviors in the low
+Fig.4 Partial correlations between auditory accuracy and (a) nonverbal and (b) verbal IQ by group. Correlations between age and RT for
+(c)auditory,(d)visual,and(e)bisensoryconditionpergroup
+Table3 Correlationsbetween
+Social Communication Socialcommunication Restricted,repetitive
+taskperformanceandADOS
+scoresintheASDgroup Reactiontime
+(n=24),controllingforIQ
+Auditorytask .573* .191 .509* .213
+Visualtask .408 .225 .416 .156
+Bisensorytask .472* .158 .419 .430*
+Auditorytask .130 -.023 .075 .138
+Visualtask .033 -.412 -.228 -.702**
+Bisensorytask .240 -.402 -.081 -.581*
+*p\.05;**p\.001
+registrationandthesensorysensitivityquadrants,butfewer The results from Crane et al. (2009) as well as Jones
+in the sensation-seeking quadrant, as compared to the TD et al. (2009) indicate that high frequency of sensory
+group. These results are consistent with previous studies behaviors in the sensation-seeking quadrant is a characthat have shown seemingly paradoxical responses to teristic of neurotypical development, in comparison with
+auditorystimuliincludingbothhypo-andhyper-sensitivity ASD, probably related to social factors. This quadrant
+to auditory stimuli (Baranek 1999; Dahlgren and Gillberg includesitemssuchas‘‘Ifindactivitiestoperforminfront
+1989; Tomchek and Dunn 2007; Kern et al. 2007). Jones of others (for example, music, sports, acting, public
+et al. (2009) found a similar pattern, using questions from speaking, andansweringquestionsin class)’’,‘‘I choose to
+the AASP that pertained to the auditory modality. Their engage in physical activities’’, and ‘‘I like to attend events
+ASDgroupshowedsignificantlymorebehaviorsthantheir with lots of music’’, which may apply more often to TD
+TDgroupforthelowregistration,sensationsensitivity,and adolescents than to those with ASD because they include
+sensationavoidingquadrants,buttheoppositetrendforthe social components rather than solely reflecting basic sensensation-seeking quadrant. sory processing (Jones et al. 2009).
+Forthevisualmodality,nodifferenceswerefoundinanyof ourvisualtask.NotethatASDandTDparticipantsactually
+thefourquadrants.Toourknowledge,nopreviousstudyhas performed at similar levels in the bisensory condition in
+examinedthisspecificaspectusingtheAASP.Itispossible this study. Brandwein et al. (2013) found bisensory facilthatvisualitemsonthe AASPmaynotspecifically tapinto itation and violation of the race model for very simple
+visualabnormalitiesinASD.However,arecentmeta-analysis auditoryandvisualstimuliinonlyaminorityof7–10 yearoffunctionalneuroimagingevidencehasbeeninterpretedas old children with ASD. A potentially crucial difference in
+indicating potential sparing of the visual domain in ASD task paradigms was that our study required participants to
+(Samsonetal.2012;seealsoreviewsbyMilneetal.2009,and make a discriminatory decision (stimulus ‘high’ or ‘low’),
+Simmons et al. 2009). In addition, neuroanatomical studies whereas in the study by Brandwein et al. (2013), particisuggestthatvisualregionsintheoccipitallobemaybespared pant response only indicated the detection of a stimulus.
+with respect toearly brain overgrowth and cytoachitectonic Attentionalabnormalitieshavebeendocumentedinalarge
+abnormalitiesobservedinotherforebrainlobes(Carperand ASD literature (Keehn et al. 2013), and these may affect
+Courchesne2005;Palmenetal.2004). performance less when a task design forces participants to
+Although expected atypical sensory behaviors were attend to stimuli, as in our study. Aside from attentional
+detected in the ASD group, our findings of sensory implications, our null finding for race model violations in
+symptomsfromtheAASPwerenotasrobustasreportedin the TD group is consistent with observations by Barutchu
+previous studies including younger children (Kientz and et al. (2009) who found that multisensory (audiovisual)
+Dunn 1997; Tomchek and Dunn 2007). Relatively subtle coactivation does not fully mature in TD children until
+groupdifferencesmightthusreflectimprovementwithage afterage11 years.Furthermore,thepatternofresultsfrom
+in ASD (Kern et al. 2007). Although no significant corre- our study and the literature is in line with a dichotomy
+lationsbetweenAASPscoresandageweredetectedinour between low-level sensory integration, which may be
+cohort,thedataforthesensorysensitivityquadrantshowed mostly intact in ASD, and audio-visual integration for
+a trend of diminished symptoms with age. Samples from verbal stimuli, which has been reported to be disrupted
+the cited two studiesby Dunn and colleagues also differed (Samson et al. 2006; Bebko et al. 2006).
+from ours because ASD and TD groups were not IQ mat- Whereas AASP scores were not correlated with bisenched, whereas ASD participants in the current study were sory facilitation, age and IQ were found to be associated
+high functioning and IQ matched. withperformanceonunisensoryaswellasbisensorytasks.
+Our experimental paradigm was based on a study by This pattern of findings may shed light on why our ASD
+Miller (1991) that showed significantly faster reaction group,whichwasmatchedonageandIQtotheTDgroup,
+times for congruent bisensory stimuli compared to uni- reported more abnormal sensory responses on the AASP,
+sensory cues in TD adults. Our second hypothesis, which while performing at normal levels on the experimental
+predicted reduced bisensory facilitation in the ASD group, task. Performance on the experimental sensory task was
+was not confirmed. Reduced RTs for bisensory compared heavily affected by age and IQ, whereas this was not the
+tounisensorytrialswerefoundforbothgroups.Inaddition, case for sensory behaviors on the AASP. Increasing age
+there were no group differences in accuracy for any of the was associated with faster RTs for two of the tasks in the
+three conditions. This absence of group differences in RT TD group and all three in the ASD group. The results for
+andaccuracymaysupportpreviousstudiesthathavefound theTDgroupareconsistentwithfindingsofage-dependent
+intact low-level audio-visual integration in children and decreases in RTs for simple tasks in childhood and adoadultswithASD(vanderSmagtetal.2007;Mongilloetal. lescence (Kail 1991). Our findings further suggest that
+2008). However, note that a bisensory facilitation effect similar age-dependent changes occur in high-functioning
+reflecting crossmodal integration could not be demon- children and adolescents with ASD.
+strated, as no significant violation of Miller’s race model We also found links between IQ and auditory accuracy
+(Miller 1982) was detected in either group. inbothgroups.CorrelationswererobustintheASDgroup
+Our findings stand in contrast to two recent studies. forbothverbalandnonverbalIQ,whereasintheTDgroup
+Collignon et al. (2013) found that adolescents and adults they reached significance only for nonverbal IQ. No
+with ASD performed better than matched TD participants developmental causality can be easily attributed to these
+onavisualsearchtaskinvolvinglineorientationandcolor correlations. The link between auditory accuracy and
+changes. However, an added auditory alert improved per- nonverbal IQ in the TD group appears puzzling, but may
+formance solely in the TD group, suggesting a lack of bi- indicate general effects of attention on performance in the
+sensory facilitation in the ASD group. The complexity of relativelydifficultauditorycondition.Therelationbetween
+the visual task (with error rates up to 20 % and RTs up to auditory accuracy and IQ in the ASD group may reflect
+8.5 s in the TD group) makes findings from this paradigm similar general effects, but the specific correlation with
+hardtocomparewithours,giventheextremesimplicityof verbal IQ could also imply some causal role of low-level
+auditory processing, which has been found impaired in which suggests that some sensory processing difficulties
+some studies (Gage et al. 2003; Gervais et al. 2004; Ro- mayberelatedtosymptomatologyinASD.
+senhall et al. 1999; Siegal and Blades 2003), in language Limitationsofthecurrentstudyconcerntheinclusionof
+delay and mildly impaired language outcome. nine of the participants (4 TD, 5 ASD) slightly below the
+Such links between subtle auditory impairments and recommended age range for the AASP, which is designed
+cognitive deficits in ASD, especially for language, have forages11 yearsandolder.Inaddition,completematching
+been suggested (Tanguay and Edwards 1982; Siegal and of stimulus presentation between auditory and visual
+Blades2003;Hitoglouetal.2010).Therearereportsofco- modalities was hard to achieve and the auditory condition
+morbid hearing loss and deafness in children with autism provedtobeoverallmoredifficult,presumablysincethere
+(Rosenhall et al. 1999) as well as of more subtle impair- was no auditory equivalent to the continuous presentation
+ments, such as difficulty with auditory filtering (Rogers of a box in the visual condition.
+et al. 2003), and hypo-responsiveness and unusual sensi- Consistent with our first hypothesis and with previous
+tivity to auditory stimuli (Dahlgren and Gillberg 1989). studies (Kern et al. 2006; Tomchek and Dunn 2007), our
+Bomba and Pang (2004) reviewed findings of abnormal results indicate that high-functioning children with ASD
+event related potentials corresponding to impaired regula- frequentlyshowatypicalsensorybehaviors,inparticularin
+tion and selective attention to auditory stimuli, reversed the auditory modality. This may relate to auditory sensihemispheric dominance, and impairments of auditory tivitiesanddifficulty with auditory filtering that have been
+information encoding in children with ASD. Imaging identified as among the earliest ASD symptoms in retrostudies have also found reduced or reversed hemispheric spective videotape studies (Rogers 2009; Rogers et al.
+dominance for nonverbal and verbal auditory stimulation 2003). Our second hypothesis of reduced sensory integra(Boddaertetal.2004;Eyleretal.2012;Mu ̈lleretal.1999). tion in ASD was not confirmed. Instead, our experimental
+Subtle auditory abnormalities may affect early stages of results suggest that bisensory facilitation of simple nonlanguage acquisition in some children with ASD, possibly verbal stimuli may not be impaired in ASD. This was
+through similar mechanisms as in developmental dyslexia unexpected, given theories of impaired integrative pro(McAnally and Stein 1996; Rapin and Dunn 2003). cessing in ASD (Brock et al. 2002; Happe ́ and Frith 2006;
+Lower scores on the sensation-seeking quadrant were Iarocci and McDonald 2006; Mottron et al. 2006). Howassociated with greater accuracy on the visual task. This ever, our results are consistent with some recent studies
+correlation was specifically detected for auditory items in suggesting potentially intact audiovisual integration for
+this quadrant, suggesting that reduced auditory sensation- simple, non-social stimuli (Mongillo et al. 2008; Van der
+seekingbehaviorsinASDwereassociatedwithbetterlow- Smagt et al. 2007). Alternatively, our null finding may
+level visual processing. This effect was exclusively found relate to the low ecological validity of the experimental
+intheASDgroup(inthefullsamplethatincludedchildren paradigm. As one of the fundamental principles of cogni\11 years of age) and may reflect compensatory links tive psychology, the need for tight experimental control
+between low-level auditory and visual functions, possibly tends to go along with use of stimulus designs that differ
+relatedtovisualsparingorsuperiority,asdiscussedabove. vastly from more complex and less controlled real-life
+SincenoanalogousrelationshipwasseenintheTDgroup, experience. We therefore cannot rule out that bisensory
+it is likely that the correlation between auditory sensation- facilitation for non-verbal stimuli of greater complexity
+seeking behaviors and visual detection accuracy reflects and ecological validity may be affected in ASD.
+atypical sensory function in ASD. Giventhenullfindingforthesecondhypothesis,itisnot
+We further found a negative correlation between the surprising that our third hypothesis was not confirmed
+ADOSdiagnosticscoresforrepetitive/restrictivebehaviors either. No direct relationship was found between sensory
+andaccuracyonthevisualtask,suggestingthatpresenceof symptoms and performance on the experimental sensory
+repetitivebehaviorsmaybedetrimentaltolow-levelvisual detection task in ASD participants. Abnormalities in senprocessing.Sincethevisualtaskwasextremelysimple,our sory behaviors were not found to translate into impaired
+finding may imply a link between repetitive behaviors and task performance, presumably due to the absence of comimpairedattentioninASD.Ourfindingmaythereforerelate peting stimuli in the experimental setting that contrasts
+toresultsreportedbySouthetal.(2007)thatsuggestasso- withtypicaleverydayenvironmentsassessedbytheAASP.
+ciationsofrepetitivebehaviorswithexecutiveimpairmentin
+ASD.ADOSscoresforrepetitive/restrictivebehaviorswere Acknowledgments This research was supported by the National
+InstitutesofHealthR01-DC006155andR01-MH081023,withaddialso related to increased response times and decreased
+tionalfundingfrom1T32DC007361-03(BK).Specialthankstothe
+accuracy in the bisensory task after controlling for IQ.
+children and families who generously participated, and to Sophie
+Additionally,increasedresponsetimeswereassociatedwith MolholmandJohnS.Butlerforhelpwithimplementationoftherace
+higher ADOS social and social communications scores, model.
+References and fundamental property of autism. Brain: A Journal of
+Neurology,135(Pt33),949–960.
+Foss-Feig, J. H., Heacock, J. L., & Cascio, C. J. (2012). Tactile
+AmericanPsychiatricAssociation.(2000).Diagnosticandstatistical
+responsiveness patternsand theirassociation with core features
+manualofmentaldisorders—IV-TR(4thed.).Washington,DC:
+in autism spectrum disorders. Res Autism Spectr Disord, 6(1),
+AmericanPsychiatricAssociation.
+337–344.
+Baranek,G.T.(1999).Autismduringinfancy:Aretrospectivevideo
+Foxe,J.J.,Molholm,S.,DelBene,V.A.,Frey,H.P.,Russo,N.N.,
+analysis of sensory-motor and social behaviors at 9–12months
+Blanco,D.,etal.(2015).Severemultisensoryspeechintegration
+ofage.JournalofAutismandDevelopmentalDisorders,29(3),
+deficits in high-functioning school-aged children with autism
+213–224.
+spectrum disorder (ASD) and their resolution during early
+Barutchu, A., Crewther, D. P., & Crewther, S. G. (2009). The race
+adolescence.CerebralCortex,25(2),298–312.
+that precedes coactivation: development of multisensory facilGage,N.M.,Siegel,B.,Callen,M.,&Roberts,T.P.(2003).Cortical
+itationinchildren.DevelopmentalScience,12(3),464–473.
+sound processing in children with autism disorder: An MEG
+Bebko, J. M., Weiss, J. A., Demark, J. L., & Gomez, P. (2006).
+investigation.NeuroReport,14(16),2047–2051.
+Discrimination of temporal synchrony in intermodal events by
+Gervais,H.,Belin,P.,Boddaert,N.,Leboyer,M.,Coez,A.,Sfaello,
+children with autism and children with developmental disabilI., et al. (2004). Abnormal cortical voice processing in autism.
+ities without autism. Journal of Child Psychology and PsychiNatureNeuroscience,7(8),801–802.
+atry,47(1),88–98.
+Gillberg, C. & Coleman, M. (2000). The biology of the autistic
+Boddaert,N.,Chabane,N.,Gervais,H.,Good,C.D.,Bourgeois,M.,
+syndromes.London,NewYork:MacKeithPress;Distributedby
+Plumet, M. H., et al. (2004). Superior temporal sulcus anatomCambridgeUniversityPress.
+ical abnormalities in childhood autism: A voxel-based morHappe ́,F.,&Frith,U.(2006).Theweakcoherenceaccount:DetailphometryMRIstudy.NeuroImage,23(1),364–369.
+focusedcognitivestyleinautismspectrumdisorders.Journalof
+Bomba, M. D., & Pang, E. W. (2004). Cortical auditory evoked
+AutismandDevelopmentalDisorders,36(1),5–25.
+potentials in autism: A review. International Journal of
+Hitoglou, M., Ververi, A., Antoniadis, A., & Zaferiou, D. I. (2010).
+Psychophysiology:OfficialJournaloftheInternationalOrganiChildhood autism and auditory system abnormalities. Pediatric
+zationofPsychophysiology,53(3),161–169.
+Neurology,42(5),309–314.
+Brandwein,A.B.,Foxe,J.J.,Butler,J.S.,Russo,N.N.,Altschuler,T.S.,
+Iarocci, G., & McDonald, J. (2006). Sensory integration and the
+Gomes, H., et al. (2013). The development of multisensory
+perceptualexperienceofpersonswithautism.JournalofAutism
+integrationinhigh-functioningautism:High-densityelectricalmapandDevelopmentalDisorders,36(1),77–90.
+ping and psychophysical measures reveal impairments in the
+Jones,C.R.G.,Happe ́,F.,Baird.G.,Simonoff,E.,Marsden,A.J.S.,
+processingofaudiovisualinputs.CerebralCortex,23(6),1329–1341.
+Tregay, J., et al. (2009). Auditory discrimination and auditory
+Brock, J., Brown, C. C., Boucher, J., & Rippon, G. (2002). The
+sensory behaviours in autism spectrum disorders. Neuropsychtemporalbindingdeficithypothesisofautism.Developmentand
+ologia,47(13),2850–2858.
+Psychopathology,14(2),209–224.
+Kail, R. (1991). Processing time declines exponentially during
+Brown, C., & Dunn, W. (2002). Adolescent/adult sensory profile
+childhood and adolescence. Developmental Psychology, 27(2),
+manual.SanAntonio,TX:ThePsychologicalCorporation.
+259–266.
+Carper,R.A.,&Courchesne,E.(2005).Localizedenlargementofthe
+Keehn,B.,Mu ̈ller,R.-A.,&Townsend,J.(2013).Atypicalattentional
+frontalcortexinearlyautism.BiologicalPsychiatry,57(2),126–133.
+networks and the emergence of autism. Neuroscience and
+Coleman, M., & Gillberg, C. (2012). The autisms (4th ed.). New
+BiobehavioralReviews,37(2),164–183.
+York:OxfordUniversityPress.
+Kern, J. K., Trivedi, M. H., Garver, C. R., Grannemann, B. D.,
+Collignon, O., Charbonneau, G., Peters, F., Nassim, M., Lassonde,
+Andrews,A.A.,Savia,J.S.,etal.(2006).Thepatternofsensory
+M.,Lepore,F.,etal.(2013).Reducedmultisensoryfacilitationin
+processing abnormalities in autism. Autism: The International
+personswithautism.Cortex,49(6),1704–1710.
+JournalofResearchandPractice,10(5),480–494.
+Crane, L., Goddard, L., & Pring, L. (2009). Sensory processing in
+Kern, J. K., Trivedi, M. H., Grannemann, B. D., Garver, C. R.,
+adultswithautismspectrumdisorders.AutismTheInternational
+Johnson, D. G., Andrews, A. A., et al. (2007). Sensory
+JournalofResearchandPractice,13(3),215–228.
+correlations in autism. Autism: The International Journal of
+Dahlgren, S. O., & Gillberg, C. (1989). Symptoms in the first two
+ResearchandPractice,11(2),123–134.
+yearsoflife.Apreliminarypopulationstudyofinfantileautism.
+Kientz,M.A.,&Dunn,W.(1997).Acomparisonoftheperformanceof
+European Archives of Psychiatry and Neurological Sciences,
+children with and without autism on the Sensory Profile. The
+238(3),169–174.
+AmericanJournalofOccupationalTherapy:OfficialPublicationof
+Dakin,S.,&Frith,U.(2005).Vagariesofvisualperceptioninautism.
+theAmericanOccupationalTherapyAssociation,51(7),530–537.
+Neuron,48(3),497–507.
+Lord, C., Rutter, M., Goode, S., Heemsbergen, J., Jordan, H.,
+Dawson, G., & Watling, R. (2000). Interventions to facilitate
+Mawhood, L., et al. (1989). Autism diagnostic observation
+auditory, visual, and motor integration in autism: A review of
+schedule: A standardized observation of communicative and
+the evidence. Journal of Autism and Developmental Disorders,
+social behavior. Journal of Autism and Developmental Disor30(5),415–421.
+ders,19(2),185–212.
+Dunn, W. (1999). Sensory profile San Antonio. San Antonio:
+Lord, C., Rutter, M., & Le Couteur, A. (1994). Autism diagnostic
+PsychologicalCorporation.
+interview-revised:Arevisedversionofadiagnosticinterviewfor
+Dunn,W.,Myles,B.S.,&Orr,S.(2002).Sensoryprocessingissues
+caregiversofindividualswithpossiblepervasivedevelopmental
+associatedwithAspergersyndrome:Apreliminaryinvestigation.
+disorders. Journal of Autism and Developmental Disorders,
+The American Journal of Occupational Therapy: Official
+24(5),659–685.
+PublicationoftheAmericanOccupationalTherapyAssociation,
+Marco, E. J., Hinkley, L. B., Hill, S. S., & Nagarajan, S. S. (2011).
+56(1),97–102.
+Sensory processing in autism: A review of neurophysiologic
+Eyler, A., Pierce, K., & Courchesne, E. (2012). A failure of left
+findings.PediatricResearch,69(5Pt2),48R–54R.
+temporalcortextospecializeforlanguageisanearlyemerging
+McAnally, K.I.,& Stein,J. F.(1996).Auditorytemporalcodingin Rogers, S. J., Hepburn, S., & Wehner, E. (2003). Parent reports of
+dyslexia. Proceedings. Biological Sciences/The Royal Society, sensorysymptomsintoddlerswithautismandthosewithother
+263(1373),961–965. developmentaldisorders.JournalofAutismandDevelopmental
+Miller, J. (1982). Divided attention: Evidence for coactivation with Disorders,33(6),631–642.
+redundantsignals.CognitivePsychology,14,247–279. Rosenhall,U.,Nordin,V.,Sandstrom,M.,Ahlsen,G.,&Gillberg,G.
+Miller,J.(1991).Channelinteractionandtheredundant-targetseffect (1999). Autism and hearing loss. Journal of Autism and
+inbimodaldividedattention. JournalofExperimental Psychol- DevelopmentalDisorders,29(5),349–357.
+ogy:HumanPerceptionandPerformance,17(1),160–169. Samson, F., Mottron, L., Jemel, B., Belin, P., & Ciocca, V. (2006).
+Milne, E.,Griffiths, H.,Buckley, D., &Scope, A.(2009).Vision in Canspectro-temporalcomplexity explaintheautisticpatternof
+children and adolescents with autistic spectrum disorder: performance on auditory tasks? Journal of Autism and DevelEvidence for reduced convergence. Journal of Autism and opmentalDisorders,36(1),65–76.
+DevelopmentalDisorders,39(7),965–975. Samson,F.,Mottron,L.,Soulieres,I.,&Zeffiro,T.(2012).Enhanced
+Molholm, S., Ritter, W., Javitt, D. C., & Foxe, J. J. (2004). visual functioning in autism: An ALE meta-analysis. Human
+Multisensory visual-auditory object recognition in humans: A BrainMapping,33(7),1553–1581.
+high-density electrical mapping study. Cerebral Cortex, 14(4), Siegal,M.,&Blades,M.(2003).Languageandauditoryprocessingin
+452–465. autism.TrendsinCognitiveSciences,7(9),378–380.
+Molholm,S.,Ritter,W.,Murray,M.M.,Javitt,D.C.,Schroeder,C. Simmons, D., Robertson, A., McKay, L., Toal, E., McAleer, P., &
+E., & Foxe, J. J. (2002). Multisensory auditory–visual interac- Pollick, F. (2009). Vision in autism spectrum disorders. Vision
+tionsduringearlysensoryprocessinginhumans:Ahigh-density Research,49(22),2705–2739.
+electrical mapping study. Cognitive Brain Research, 14(1), Smith,E.G.,&Bennetto,L.(2007).Audiovisualspeechintegration
+115–128. and lipreading in autism. Journal of Child Psychology and
+Mongillo,E.A.,Irwin,J.R.,Whalen,D.H.,Klaiman,C.,Carter,A. PsychiatryandAlliedDisciplines,48(8),813–821.
+S.,&Schultz,R.T.(2008).Audiovisualprocessinginchildren South,M.,Ozonoff,S.,&McMahon,W.M.(2007).Therelationship
+with andwithout autism spectrum disorders. Journal of Autism betweenexecutivefunctioning,centralcoherence,andrepetitive
+andDevelopmentalDisorders,38(7),1349–1358. behaviorsinthehigh-functioningautismspectrum.Autism:The
+Mottron, L., Dawson, M., Soulleres, I., Hubert, B., & Burack, J. InternationalJournalofResearchandPractice,11(5),437–451.
+(2006). Enhanced perceptual functioning in autism: An update, Stein, B. E., & Meredith, M. A. (1993). The merging of the senses.
+andeightprinciplesofautisticperception.JournalofAutismand Cambridge,Mass:MITpress.
+DevelopmentalDisorders,36(1),27–43. Tanguay, P. E., & Edwards, R. M. (1982). Electrophysiological
+Mu ̈ller, R. A., Behen, M. E., Rothermel, R. D., Chugani, D. C., studies of autism: The whisper of the bang. Journal of Autism
+Muzik, O., Mangner, T. J., et al. (1999). Brain mapping of andDevelopmentalDisorders,12(2),177–184.
+language and auditory perception in high-functioning autistic Tomchek,S.D.,&Dunn,W.(2007).Sensoryprocessinginchildren
+adults: A PET study. Journal of Autism and Developmental with and without autism: A comparative study using the short
+Disorders,29(1),19–31. sensoryprofile.TheAmericanJournalofOccupationalTherapy:
+O’Connor, K. (2012). Auditory processing in autism spectrum Official Publication of the American Occupational Therapy
+disorder: A review. Neuroscience and Biobehavioral Reviews, Association,61(2),190–200.
+36(2),836–854. vanderSmagt,M.J.,vanEngeland,H.,&Kemner,C.(2007).Brief
+Palmen, S. J., van Engeland, H., Hof, P. R., & Schmitz, C. (2004). report:Canyouseewhatisnotthere?Low-levelauditory–visual
+Neuropathological findings in autism. Brain: A Journal of integration in autism spectrum disorder. Journal of Autism and
+Neurology,127(12),2572–2583. DevelopmentalDisorders,37(10),2014–2019.
+Rapin, I., & Dunn, M. (2003). Update on the language disorders of Wechsler, D. (2000). Wechsler’s abbreviated scale of intelligence.
+individuals on the autistic spectrum. Brain & Development, SanAntonio:ThePsychologicalCorporation.
+25(3),166–172. Williams, J. H., Massaro, D. W., Peel, N. J., Bosseler, A., &
+Rogers,S.J.(2009).Whatareinfantsiblingsteachingusaboutautism Suddendof,T.(2004).Visual-auditoryintegrationduringspeech
+in infancy? Autism Research: Official Journal of the Interna- imitation in autism. Research in Developmental Disabilities,
+tionalSocietyforAutismResearch,2(3),125–137. 25(6),559–575.

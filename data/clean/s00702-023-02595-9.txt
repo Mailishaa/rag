@@ -1,0 +1,4520 @@
+Journal of Neural Transmission (2023) 130:325–408
+https://doi.org/10.1007/s00702-023-02595-9
+NEUROLOGY AND PRECLINICAL NEUROLOGICAL STUDIES - REVIEW ARTICLE
+Autism Spectrum Disorder and auditory sensory alterations:
+a systematic review on the integrity of cognitive and neuronal
+functions related to auditory processing
+Ana Margarida Gonçalves1,2 · Patricia Monteiro1,2,3
+Received: 16 August 2022 / Accepted: 17 January 2023 / Published online: 14 March 2023
+© The Author(s) 2023
+Abstract
+Autism Spectrum Disorder (ASD) is a neurodevelopmental condition with a wide spectrum of symptoms, mainly characterized by social, communication, and cognitive impairments. Latest diagnostic criteria according to DSM-5 (Diagnostic and
+Statistical Manual of Mental Disorders, Fifth Edition, 2013) now include sensory issues among the four restricted/repetitive
+behavior features defined as “hyper- or hypo-reactivity to sensory input or unusual interest in sensory aspects of environment”. Here, we review auditory sensory alterations in patients with ASD. Considering the updated diagnostic criteria for
+ASD, we examined research evidence (2015–2022) of the integrity of the cognitive function in auditory-related tasks, the
+integrity of the peripheral auditory system, and the integrity of the central nervous system in patients diagnosed with ASD.
+Taking into account the different approaches and experimental study designs, we reappraise the knowledge on auditory
+sensory alterations and reflect on how these might be linked with behavior symptomatology in ASD.
+Keywords Autism spectrum disorder (ASD) · Auditory · Sensory · Neuroscience · Patients
+Introduction
+symptoms in ASD. Unlike other diagnoses, such as a specific
+phobia, it is not easy to draw a straight line from symptoms
+Autism spectrum disorder
+to diagnostic criteria. Each neurodivergent individual with
+ASD is unique, and the diagnosis is based on behavioral
+Autism spectrum disorder (ASD) is a neurodevelopment observation.
+condition characterized by deficits in social communication
+ASD diagnosis evolution: DSM‐5 and ICD‐11
+and interaction, and restricted/repetitive behavioral features
+(Peça et al. 2011), showing first symptoms typically around
+three years old (Robertson and Baron-Cohen 2017). In 2018, The year 2013 was an important landmark for Autism conthe Centers for Disease Control and Prevention (CDC) ceptualization, with the release of the latest version of the
+reported approximately one in 44 children diagnosed with Diagnostic and Statistical Manual of Mental Disorders
+ASD, with a four times higher prevalence in boys versus (DSM–5) (American Psychiatric Association (APA) 2013).
+girls. There is a wide variation in the type and severity of Before DSM-5, there were poor diagnostic criteria with limited reliability in assigning subcategory diagnosis (Walker
+et al. 2004). The diagnosis of autism was categorized by sub* Patricia Monteiro categories (e.g., autistic disorder, Asperger’s disorder, and
+pmonteiro@med.up.pt pervasive developmental disorder not otherwise specified).
+With the fifth edition of DSM, there was an important shift in
+1 Life and Health Sciences Research Institute, School
+the conceptualization of dimension: Autism became a single
+of Medicine, University of Minho, Campus de Gualtar,
+4710-057 Braga, Portugal diagnosis based on multiple dimensions. The DSM-5 refers
+2 ICVS/3B’s—PT Government Associate Laboratory, to Autism as a Spectrum Disorder, embracing an umbrella
+4710-057 Braga/Guimarães, Portugal of symptoms with wide variety and severity levels. The new
+3 Experimental Biology Unit, Department of Biomedicine, diagnosis of ASD includes persistent deficits in social comFaculty of Medicine, University of Porto, Porto, Portugal munication and social interaction across multiple contexts,
+Vol.:(0112 33456789)
+3 26 A. M. Gonçalves, P. Monteiro
+and restricted and repetitive patterns of behavior, interests, or and can be noticeable early in development (Robertson and
+activities (American Psychiatric Association (APA) 2013). Baron-Cohen 2017). Symptoms can include hypersensitivThese symptoms are present in early developmental period, ity, avoidance, diminished responses, or even sensory seeksignificantly interfering with individuals’ daily functioning ing behavior (Robertson and Baron-Cohen 2017; Sinclair
+(American Psychiatric Association (APA) 2013). et al. 2017). These alterations in sensory processing may
+In 2018, the World Health Organization updated the interfere with the typical development of higher order funcclassification of autism in the International Classification tions such as social communication, which requires quick,
+of Diseases (ICD-11) (Organization 2018), to be more in accurate integration of sensory cues in real time (Robertson
+line with DSM-5. The latest version of ICD-11 came into and Baron-Cohen 2017; Siemann et al. 2020). Many studeffect on January 2022 (Organization 2018). Both authori- ies have looked into multisensory processing, highlighting
+tative guidebooks used by medical professionals for the the role of temporal binding windows as a critical factor in
+diagnosis and treatment of diseases and disorders collapse information integration (Robertson and Baron-Cohen 2017).
+autism into a single diagnosis of Autism Spectrum Disor- The concept of temporal binding window refers to a window
+der, embracing the same two major aspects: difficulties in of time where specific modalities are perceptually bound
+initiating and sustaining social communication and social (Hillock et al. 2011). A recent review from Siemann and colinteraction, and restricted interests and repetitive behaviors leagues describes numerous findings related to the presence
+(Rosen et al. 2021). of multisensory and temporal processing deficits in indiThe evolution of Autism criteria diagnosis reflects the viduals with ASD (2020) (Siemann et al. 2020), suggesting
+evolving concern of clinicians and, particularly, researchers. atypical multisensory temporal processing with increased
+If the diagnostic criteria are not easily well defined, peo- stimulus complexity. Although atypical sensory processple with autistic-like traits might be included, leading to ing can be present across several sensory domains, atypical
+misleading clinical cohorts that might hinder a clear under- behavioral response to environmental sounds is among the
+standing of autism neurobiology. As an example, as DSM-IV most prevalent and disabling sensory feature of autism, with
+(American Psychiatric Association (APA) 1994), the previ- more than 50% of individuals exhibiting impaired sound tolous version of the International Classification of Diseases, erance (Williams et al. 2021).
+ICD-10 (Organization 1993), included a third category for
+Auditory sensory processing in ASD
+language problems. The ICD-10 subdivided communication and social interaction into different clusters. Given that
+clinicians found it hard to categorize symptoms as either, Many individuals diagnosed with ASD have auditory sensiboth DSM-5 and ICD-11 now combine social and language tivities, and it is common to observe children with ASD covdeficits into a single measure. These deficits seem to be ering their ears, even in the absence of salient background
+interrelated, being understood that a child with limited lan- noise. Individuals with ASD can present hyper- or hypoguage or communication problems would have limited social sensitivity to a variety of sensory stimuli, which can cause a
+interaction. However, the cause of these communication and wide range of behavioral manifestations and maladaptations
+language impairments is still unclear. (Sinclair et al. 2017). Children underresponsive to sensory
+input appear to be unaware of auditory stimuli that are saliSensory processing in ASD
+ent to others. Studies have shown that pronounced to profound bilateral hearing loss or deafness seems to be present
+Over the years, the focus of ASD diagnosis was mainly in 3.5% of all cases, and hyperacusis (increased sensitivrelated to cognitive, communication, and social impair- ity or decreased tolerance to sound) affects nearly 18–40%
+ments. But more recently, the criteria of diagnosis started of children with autism (Williams et al. 2021; Rosenhall
+to include another feature: the sensory processing domain et al. 1999; Wilson et al. 2017). Individuals with auditory
+(Robertson and Baron-Cohen 2017). The DSM-5, and more hypersensitivity can notice auditory stimuli at intensity levrecently the ICD-11, now include sensory hyper- and hypo- els that are not salient or would not trouble others, which
+sensitivities as part of the restricted and repetitive behavior may cause sensory overload. For a person experiencing
+domain (American Psychiatric Association (APA) 2013; sensory overload, everyday sounds can be unpleasant and
+Organization 2018). Atypical responses to sensory stimuli overwhelming, and that may lead to poor emotional and
+can also help to differentiate ASD from other developmental social regulation (Wilson et al. 2017), with impairments at
+disorders (Stewart et al. 2016). the level of filtering out irrelevant input. The appropriate
+Sensory integration is a neurobiological process that filtering of sensory information is crucial for healthy brain
+refers to the integration and interpretation of sensory stim- function, allowing salient awareness and focus on relevant
+uli from surrounding context to the brain. Atypical sensory social cues. Deficits in auditory processing can thus affect
+experience seems to occur in 85% of individuals with ASD behavior, with profound effects on a person’s life, especially
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 327
+in the development of higher level skills such as social com- Participants
+munication. However, the knowledge about phenomenology
+or neurocognitive underpinnings that underlie these audi- Only studies with human participants with a clear diagnotory sensory processing deficits is still scarce. In fact, many sis of ASD were considered. To avoid confounding results,
+studies have been performed before DSM-5 criteria, having studies with ASD participants that were also diagnosed with
+a confound effect of potential misdiagnosis or comorbidity other symptomatology and/or disorders were excluded: epiwith other disorders. lepsy, Williams Syndrome, ADHD, Rett Syndrome, AngelTo avoid such potential confounds, we opted for a sys- man Syndrome, Fragile X Syndrome, etc. Participants
+tematic review of auditory sensory function in patients with diagnosed with ASD in early childhood but without current
+ASD, considering studies performed between 2015 and 2022 ASD symptoms, or participants with the diagnosis based on
+(2 years after DSM-5 implementation), thus considering the the DSM-IV without other assessments of diagnosis valirecent adaption of autism diagnosis as a spectrum disorder. dation (e.g., ICD-11 and ADOS) were also excluded. No
+The following questions will be addressed: restrictions of age, gender, racial, ethnic, and socioeconomic
+groups were made.
+A. What is known about the integrity of Cognitive Function
+in auditory-related tasks?
+Outcomes
+B. What is known about the integrity of Peripheral Auditory System in auditory-related tasks?
+Studies that did not include relevant outcome data were
+C. What is known about the integrity of Central Auditory
+excluded (e.g., ASD parents’ symptomatology; studies
+Nervous System in auditory-related tasks?
+focused on visual processing that used auditory cues in the
+task that are not referred to in the results; studies focused on
+pilot training or intervention programs).
+Methods
+Protocol
+Results and critical discussion
+This systematic review follows the Preferred Reporting
+Most of the tools used to confirm ASD diagnosis in the
+Items for Systematic Reviews and Meta-Analyses (PRISMA)
+studies included on this review were: Short-Sensory Profile
+guidelines (Page et al. 2021), and review methods were
+(SPP) (Dunn 1999), Childhood Autism Rating Scale (CARS)
+established before initiating literature screening.
+(Schopler et al. 2010), Autism Diagnostic Observation
+Schedule, Second Edition (ADOS-2) (Lord et al. 2012), and
+Search strategy and screening criteria the Peabody test (Dunn and Dunn 1965). To estimate global
+intellectual ability (full-scale IQ), most tests used were the
+Wechsler Adult Intelligence Scale or the Wechsler IntelliThe search strategy started in September 2021 and used
+gence Scale for Children (Wechsler and Kodama 1949), and
+MeSH terms from PubMed. Used databases: PubMed, Web
+Raven’s Colored Progressive Matrices Test (Measso et al.
+of Science (all databases/collections), Scopus, and Scielo.
+Search terms included “autis*” AND “auditory”, and were 1993). Even if there is no official diagnosis for ASD being
+described as low or high functioning, some papers identified
+limited to studies published between 2015 and March of
+some ASD groups as being high-functioning autism (usually
+2022. The minimum year of 2015 was considered as the
+subjects with an IQ mean higher than 85).
+mark of first experimental studies using DSM-5 as a diagnosis of Autism Spectrum Disorders (American Psychiatric
+Association (APA) 2013). Integrity of cognitive function in auditory‐related
+tasks
+Study design
+Cognitive function can be assessed by mental processes
+such as perception, attention, memory, decision-making, or
+Studies were eligible if they consisted of original and
+language comprehension, and in the domain of social cognireported data, with comparison group design, written in
+tion (e.g., theory of mind, social and emotional processing).
+English and published in peer-reviewed journals. ConferPeople with ASD have a profile of cognitive strengths and
+ence abstracts, books and documents, editorials, letters,
+weaknesses, demonstrated by different levels of deficits in
+pilot studies, case studies, reviews, and meta-analyses were
+social and non-social cognition patterns. To understand how
+excluded.
+3 28 A. M. Gonçalves, P. Monteiro
+auditory input might influence cognitive function in ASD, Low-level auditory discrimination ability seems to
+it is useful to assess cognitive integrity at several domains, vary widely within ASD. When different paradigms were
+while performing auditory-related tasks. compared, no differences were found for adults with ASD
+regarding selective attention (maintain vs switch tasks)
+Attention, detection, and discrimination (Emmons et al. 2022). However, infants and children with
+ASD presented poorer performances for sustained and
+Communication in everyday life depends crucially on the control attention, attentional disengagement, and reoriability to detect stimuli and dynamically shift attention enting (Keehn et al. 2021), when compared with typically
+between competing auditory streams. We use attention to developing peers (TD). Spatial attention, a key component
+direct our perceptual systems toward certain stimuli for for social sound orientation, was measured by looking at
+further processing. Difficulties in attention processes can central or peripheral locations of target sounds location
+directly affect social interaction and communication abili- while ignoring nearby sounds (Soskey et al. 2017). Adults
+ties. When compared to neurotypical controls, individuals diagnosed with ASD show diffuse auditory spatial attenwith ASD seem to have poorer performance in many audi- tion independently of stimulus complexity: simple tones,
+tory attention tasks: divided attention (ability to attend to speech sounds (vowels), and complex non-speech sounds
+two or more stimuli at the same time), sustained attention (Soskey et al. 2017). Interestingly, children with ASD
+(ability to attend stimulus over longer periods), selective show more diffuse auditory spatial attention, indicated by
+attention (ability to ignore details of stimulus not attended), increased responding to sound at adjacent non-target locaand spatial attention (selecting a stimulus based on its spatial tions (Soskey et al. 2017). Subjects with ASD also seem
+location). Main findings are summarized in Table 1. to be less sensitive to global interference, or mixed cues,
+when compared with just one cue (local targets processed
+Table 1 Summary results of attention studies, organized by type of attention
+Type of attention Study IQ assessment Mean age (SD) Experiment
+Test Cognitive standard ASD Task Results ASD
+scores
+Mean (SD)
+DIVIDED Foster et al. (2016) WASI IQ > 70 12.9 y (2.5) Direct and Divided Less sensitive to global
+attention interference
+SUSTAINED Crasta et al. (2020) WASI 112 (12.37) 8.24 (1.39) TEA-Ch TEA-Ch: worst scores
+Sustained and control in Sustained and
+attention Control attention
+Pastor-Cerezuela Raven, Non-verbal: 100.88 81.20 m (11.18) Nepsy-II Sustained-attention:
+et al. (2020) Pea- (lv 2) worst performance
+body Verbal: 72.68 (18.19) Maintain vs sustained
+attention
+SELECTIVE Emmons et al. (2022) WASI-II 102.36 (14.33) 21.75 y (0.64) Selective vs maintain- No differences between
+listening hold and maintain
+tasks worst accuracy
+at both compared
+with TD
+SPATIAL Soskey et al. (2017) WISC-IV 111 (12.30) 13.78 y (1.93) Target and distractor Diffuse auditory spatial
+sounds attention across all
+stimulus types more
+diffuse: front target |
+increased responding
+to sounds at adjacent
+non-target locations
+DIVIDED attention ability to attend two or more stimuli at the same time, SUSTAINED attention ability to attend stimulus over long periods,
+SELECTIVE attention ability to ignore details of stimulus not attended, SPATIAL attention involves selecting a stimulus on the basis of its spatial
+location
+Raven Raven Colored Progressive Matrices Test, Peabody Peabody picture vocabulary test, TEA-Ch Test of Everyday Attention for Children, lv
+2 level 2 of severity, vs versus, y years, m months
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 329
+slower due to the presence of inconsistent global informa- asynchrony was found in ASD adults (Turi et al. 2016). This
+tion) (Foster et al. 2016). means that reduced adaptation effect in ASD individuals,
+and poorer multisensory temporal acuity, may be hindering
+Responses to sensory stimuli: visual versus auditory— speech comprehension and consequently affecting social
+distinctive multisensory integration communication.
+Social interaction implies attentional shift, such as joint
+Information from different sensory modalities, such as audi- attention (when a person intentionally focuses attention on
+tory and visual stimuli, can be easily integrated simultane- another person). A study tested whether impairments in
+ously by the nervous system. The visual sensory system of joint attention were influenced by self-relevant processing.
+ASD individuals seems to be similar to TD peers, as opposed Results showed that gaze-triggered attention is influenced
+to their auditory system (Little et al. 2018). Different sensory by self-relevant processing and symptom severity in ASD
+modalities combined can create multisensory facilitation. As individuals, with reduced cueing effect to voice compared
+an example, speech perception is boosted when a listener to tone targets (Zhao et al. 2019).
+can see the mouth of a speaker and integrate auditory and The stimulus presentation modality can lead to differvisual speech information. However, multisensory integra- ences in figurative language comprehension, even with hightion (MSI) is thought to be distinctive in ASD (Ainsworth verbal ASD individuals (matched with TD peers on intelet al. 2020) (Table 2), with temporal processing deficits that ligence and language level) (Chahboun et al. 2016). When
+are not generalized across multiple sensory domains (Gane- visual and auditory modalities are compared, individuals
+san et al. 2016). with ASD present the poorest performances in the auditory
+modality, showing difficulties to understand culturally based
+Low‐level perceptual processes An experimental design expressions (Chahboun et al. 2016). Greater difficulties in
+based on Miller’s race model (Miller 1982) was tested by language processing seem to be correlated with higher audiassessing the accuracy and reaction times of unisensory tory gap detection thresholds (minimum interval between
+and bisensory (visual and auditory) trials and by compar- sequential stimuli needed for individuals to perceive an
+ing children with ASD with typically developing peers (TD) interruption between the stimuli) (Foss-Feig et al. 2017).
+as a control group (Stewart et al. 2016). Findings did not
+support impaired bisensory processing for simple non-ver- The influence of noise on cognitive performance
+bal stimuli in high-functioning children with ASD (Stewart et al. 2016). Reduced bisensory facilitation was found Multisensory facilitation can be highly valuable, especially
+for both ASD and TD groups, suggesting intact low-level in noisy environments. A diminished capacity to integrate
+audiovisual integration. Another study assessed the reaction sensory information across modalities can potentially contime of target stimuli detection task (auditory, 3500 Hz tone; tribute to impaired social communication.
+visual, white disk ‘flash’; and audiovisual, simultaneous Cognitive performance in ASD was assessed with experitone and flash) by comparing younger (age 14 or younger) mental manipulation of noise (quiet and 75 dB gated broadand older participants (age 15 and older) (Ainsworth et al. band noise) adding different levels of task difficulty (easier
+2020). The authors found greater multisensory reaction time and harder) (Keith et al. 2019). Results show that for NT
+facilitation for neurotypical (NT) adults, increased for older adolescents, it is easier to adapt to the effect of noise. In conparticipants, and reduced multisensory facilitation for ASD, trast, the ASD group shows a detrimental effect of noise and
+both in younger and older participants. increased arousal in the harder condition (Keith et al. 2019).
+Children with ASD who attend more time to the stimulus,
+High‐level perceptual processes Audiovisual integration of such as looking longer to the speaker’s face, show better
+basic speech and object stimuli was compared in children listening performance (Newman et al. 2021). When different
+and adolescents diagnosed with ASD (Smith et al. 2017). To levels of signal-to-noise ratio (SNR) are compared, ASD and
+measure audiovisual perception, a temporal window of inte- NT groups exhibited greater benefit at low SNRs relative to
+gration was established, where individuals identify which high SNRs in phoneme recognition tasks (Stevenson et al.
+video (temporally aligned or not) matched the auditory 2017). The ASD group shows a reduced performance in both
+stimuli. Results showed similar tolerance of asynchrony auditory and audiovisual modalities for whole-word recogfor the simple speech and object stimuli for controls, while nition tasks with high SNRs (Stevenson et al. 2017), when
+ASD adolescents showed decreased tolerance of asyn- compared with TD peers. High-functioning ASD adults
+chrony for speech stimuli. These results were associated show a speech comprehension rate of nearly 100% in the
+with higher levels of symptom severity (Smith et al. 2017). absence of noise, similar to IQ-matched controls (Piatti et al.
+A similar result of instantaneous adaptation to audiovisual 2021; Dwyer et al. 2021). However, under noise conditions,
+3 30 A. M. Gonçalves, P. Monteiro
+yrosnesitlum
+)04.7(
+85.03
+)51.01(
+14.811
+erew stsoc tfihs :DSA
+,lausiV
+enimreteD
+elooP
+tegrat hcae rof devresbo
+suounitnoc
+tnapicitrap ni ytiladom
+lairt
+hcae
+deslup
+-noc >—semit esnopser – tegrat dellac snoitid tegrat suoiverp yrotidua rof tsegral :DSA taeper yrotidua( stegrat derapmoc nehw )slairt elitcat dna lausiv htiw stegrat
+)00.2(
+19.11
+)98.71(
+58.211
+VI-CSIW
+decuder dewohs DSA
+0053
+;A(
+tegraT
+te htrowsniA
+)01.4(
+50.91
+)75.11(
+61.701
+II-ISAW
+noitatilicaf yrosnesitlum
+;V(
+,)enot
+-icitrap TN ot derapmoc
+)’hsafl‘
+ksid
+tegrat elpmis a ni stnap
+)htob
+xim(
+fo diov ,ksat noitceted txetnoc laicos
+)17.4(
+12.91
+)17.31(
+59.201
+-amrofni elpmis fo ISM
+sTR
+te knelortsO
+laicos fo diov ,noit
+,.e.i( ilumits
+laicos-non
+,ytixelpmoc ro tnetnoc
+)speeb
+sehsafl
+msitua ni deretla
+8.21
+)3.51(
+4.901
+semit esnopser decudeR
+yrosnesinU
+.la te
+trawetS
+derapmoc yrosnesib rof
+dna ,lausiv
+/enot(
+hgih
+erew slairt yrosnesinu ot
+tneurgnoc(
+yrosnesib
+wol
+ro )noitisop
+dna DSA htob ni nees
+dna yrotidua
+spuorg lortnoc
+21.5
+)34.52(
+37.96
+-nomed ot deliaf :DSA
+ro( dezinorhcnys
+soediV
+ytivitisnes(
+gnikcart
+eyE
+ihgiR
+ot ytivitisnes etarts
+)ton
+seinorhcnysa
+,s 3.0 fo seinorhcnysa
+)gnissecorp
+s 0.1 ro ,s 6.0
+ISPPW
+egaugnal htiw detalerroC
+yb derusaem—seitiliba SLP
+)50.41(
+32.011
+2-ISAW
+yldipar ot liaf DSA
+citsiugnil-non
+elpmiS
+ytienatlumiS
+leoN
+lausivoidua ot etarbilacer
+dna sehsafl
+suonorhcnysa(
+dna elpmis seinorhcnysa
+)sloot
+dleh-dnah
+,speeb
+,ilumits citsiugnil-non
+)ytixelpmoc
+elbarapmoc tibihxe tub rof noitarbilacer dipar ilumits hceeps
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 331
+49.11
+)4.71(
+69.511
+-riapmi
+cfiiceps-niamoD
+-ceted
+lacisyhpohcysP
+dipar
+ni tnem
+ni gnissecorp
+taht DSA
+seitlucffiid
+)81.2(
+55.41
+)75.51(
+54.111
+ecnarelot
+ssel :DSA
+–tnanosnoc(
+cisaB
+wodniw
+htimS
+dna )secnarettu
+noitargetnI
+gnicnuob(
+)llab
+)69.0(
+3.11
+)85.41(
+17.011
+deyalpsid
+snoisserpxe
+evitarugiF
+-cip
+-ecnetnes
+ladom-ssorC
+nuobhahC
+)56.1(
+1.81
+)93.31(
+3.801
+VI-SIAW
+setar rorre
+evitarugfi
+gnihctam
+erut
+noitcaer
+detneserper
+gninaem
+ytiladom
+segami
+noitatneserp
+sulumits ytiladom
+)2.5(
+2.92
+)23.01(
+0.211
+dewohs
+lacipyT
+suoenatnatsnI
+te iruT
+stceffe
+gnorts
+,ilumits
+ediw
+215
+,egnar
+dael-yrotidua
+gal-yrotidua
+-lluF
+,selacS
+,tnempoleveD
+tnafnI
+,ssecorP
+loohcserP
+SLP
+,III-ecnegilletnI
+yramirP
+,QI
+3 32 A. M. Gonçalves, P. Monteiro
+the ASD group presents worse speech comprehension and novel voices) (Schelinski et al. 2016). These results may
+neural over-responsiveness (Piatti et al. 2021; Dwyer et al. allow us to speculate that an increased auditory capacity,
+2021). Such results suggest that noise may increase the such as heightened pitch detection, may lead to better perthreshold needed to extract meaningful information from formance at detection or discrimination tasks, but may also
+sensory inputs, affecting speech comprehension. entail a sensory overload, greatly enhancing the difficulty
+of the task for different stimuli parameters.
+Increased auditory perceptual ability: differences
+in auditory stimuli detection and discrimination
+Auditory processing and language‐related impairments
+Regarding auditory perceptual capacity, there is a wide variety of experimental designs, paradigms, and tested param- Atypical sound perception and auditory processing deficits
+eters, holding different results (Table 3). When ASD and may underlie language and learning difficulties in ASD,
+TD individuals were compared, significant differences were impairing social communication skills. Studies have found
+found in the ASD group regarding several acoustic param- that ASD patients tend to display worst performance in
+eters, such as deficits in the intensity or loudness of stimuli, whispered speech compared to normal speech (Venker
+higher auditory duration discrimination threshold of stimuli, et al. 2019; Georgiou 2020) and several differences have
+and enhanced memory for vocal melodies (Kargas and Lo been reported in terms of language processing and speech
+2015; Isaksson et al. 2018; Weiss et al. 2021). Musical and perception (Table 4).
+vocal timbre perception seems to be intact for older ASD The integration of information for successful language
+participants (Schelinski et al. 2016), with one study show- processing and speech comprehension relies on precise
+ing decreased music ability, related with deficits at the level and accurate temporal integration of auditory and visual
+of working memory and hyperactivity/inattention of young cues. Children with ASD seem to possess a wider winASD children (Sota et al. 2018). dow of audiovisual temporal integration (Stevenson et al.
+One of the common parameters used to test auditory 2017; Noel et al. 2017), and higher auditory gap detection
+perceptual capacity is pitch detection, the degree of high- thresholds (Foss-Feig et al. 2017). Deficits at the level of
+ness, or lowness of a tone. Studies have shown a height- temporal integration may contribute to impaired speech
+ened pitch detection in the ASD group, for expected and perception. Studies of auditory processing and language
+unexpected sounds (Remington and Fairnie 2017). Regard- paradigms show that language processing can be faciliing the developmental trajectory of pitch perception, find- tated in children with ASD using contextual references
+ings reveal enhanced pitch discrimination in childhood such as semantically-constrained verbs compared to neuwith stability across development in ASD (Mayer et al. tral verbs (Venker et al. 2019).
+2014). Interestingly, this low-level auditory ability seems Language components, such as phonemes, syntax, and
+to vary widely within ASD, being related to IQ level and context, work together with features to create meaningseverity of symptoms (Kargas and Lo 2015). Adults diag- ful communication among individuals. All languages use
+nosed with ASD show superior pitch perception associated pitch and contour to carry information about emotions and
+with sensory deficits (Mayer et al. 2014). Individual differ- to communicate non-verbally. The way we say something
+ences in low-level pitch discrimination tasks can predict affects its meaning, just by using different emphasis and
+performance on the higher level global–local tasks (Ger- intonation. Phonological use of pitch dissimilarities is dismain et al. 2018). Results seem to vary between detection tinct between tone and non-tone languages at several levels
+and discrimination tasks across studies. A discrimination of their phonological hierarchy (prosodic word, phonologitask assesses the ability to detect the presence of a differ- cal phrase, intonational phrase, and utterance tiers) (Beckence between two or more stimuli. Interestingly, no dif- man and Pierrehumbert 1986). Tones are associated with
+ferences were found between low and higher level pitch lexical meaning to distinguish words. English, as a non-tone
+processing (Chowdhury et al. 2017) when ASD children language, uses contrastive pitch specifications at a segmental
+were matched in terms of IQ levels and verbal and non- level, to express syntactic, discourse, grammatical, and attiverbal cognitive abilities, as measured by WASI subtests tudinal functions. A tone language, like Mandarin, uses conyield (Wechsler and Kodama 1949). For ASD adults with- structive pitch specifications at every level of the phonologiout intellectual impairment, when participants were asked cal hierarchy (Best 2019). Pitch processing was assessed in
+to identify modulation-depth differences (e.g., − 3 dB), no individuals who speak Mandarin, by testing melodic contour
+differences were found in auditory modulation–depth dis- and speech intonation (Jiang et al. 2015). ASD individuals
+crimination tasks (Haigh et al. 2016). ASD adults showed presented superior melodic contour but comparable contour
+difficulties in discriminating, learning, and recognizing discrimination, and when compared with controls, ASD perunfamiliar voices (particularly pronounced for learning formed worse on both identification and discrimination of
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 333
+yb dezinagro
+,seiduts
+1.11
+)2.91(
+4.401
+lacoV rof
+yromeM
+decnahnE :DSA
+latnemurtsni
+)al
+,al
+..g.e(
+-urtsni
+rof yromeM
+ssieW
+seidoleM
+)abmiram
+,onaip(
+latnem
+)97.31(
+13.011
+III-SIAW
+:noitome lacoV
+56( sdrow
+ylirotiduA
+noitingoceR
+noitomE
+iksnilehcS
+erbmit
+:DSA rof DN
+,tseT
+noitanimircsiD
+noitpecreP
+lacov‐noN
+7.31
+8.011
+stciderp
+noitcerid hctiP
+ni dereffid
+noitcerid
+level-woL
+niamreG
+-idni(
+ta detneserp
+dna hctip
+ni secnereffid
+laudiv
+enis
+erup(
+setar
+suoirav
+-rofrep
+ytiliba noitcerid
+)scinomrah
++ senot
+eht no ecnam
+telpirt
+enot-eerhT
+level-hgiH
+pihsnoitaler
+a htiw ,ksat
+enin
+fo secneuqes
+mrof
+ot denib
+)DSA
+cinomrah
+)4:2(
+0:11
+V-CSIW
+-hserht
+noitarud yrotiduA
+-gduj ytienatlumis
+,gnippat
+eerF
+rotoM
+nosskasI
+rof rehgih :sdlo
+-sid noitarud
+,tnem
+,noitanimirc
+noitamitse
+shtnom:sraeY
+-opmet
+htiw DSA
+retupmoc
+ruasoniD
+,gnimit
+:sksat
+gnissecorp lar
+lautpecrep evitcepsrep
+)74.2(
+26.8
+)42.21(
+58.88
+lacisuM :DSA
+AEBM
+lacisuM
+atoS
+/ytivitcarepyh
+yromem gnikroW
+noitnettani
+)3.81(
+puorg oN
+yruhdwohC
+tnacfiingiS
+esoohc
+detpmorp
+yrotidua eht no
+a dah enot
+dnoces
+ro rewol
+ni seitiliba
+ot detaler
+si noitpecrep
+rehtar
+gninosaer labrev seitiliba
+)80.2(
+94.31
+41.011
+dna esion
+lanretni
+desaercni :DSA
+noitatneiro
+esraoC
+kraP
+lanretxe esrow
+dehciwdnas
+-yrav
+fo ecneserp
+gnitalerroc
+esion lanretnI
+gnirusaeM
+lanretxe
+)SODA(
+DSA htiw
+ssorca esion
+3 34 A. M. Gonçalves, P. Monteiro
+3 elbaT
+)6.3(
+03
+)31(
+011
+-xenu lanoitidda
+gnitceted
+ta retteb
+tegrat(
+ksat-laud
+.1pxE
+noitacfiitnedi
+noitceteD
+-riaF
+notgnimeR
+detcep
+,tegrat
++ ;krab
+god
+,sdnuos
+ein
+)kcud
+dna noitcartsid
+enecs
+96 .2pxE
+-neb
+thgilhgiH(
+segatnavdasid
+stfie
+)yticapac
+)24–12(
+)4.31(
+8.411
+fo ecnedive
+)sehctap
+gnitarg(
+htped-noitaludom
+te hgiaH
+ro noit
+)senot(
+)55.71(
+83.701
+SIAW
+,gnitanimircsid
+;gninrael
+ecaf-eciov(
+LVU
+te iksnilehcS
+railimafnu
+gnizingocer
+dna ,gninrael
+-nrael
+roloc-eciov
+-cer
+suomaF
+rof decnuonorp
+ylralucitrap(
+seciov
+)erbmit
+hctip(
+FCA
+;)gni
+citsuocA
+noitingo
+)seciov
+levon gninrael
+tset
+erutaef
+ni ticfied
+-isum(
+tcatni
+dna ,lacisum
+)noitpecrep
+:seciov
+railimaF
+)35.74(
+70.621
+ht57–5(
+76.43
+ega htiw
+xelpmoC
+tnereffiD
+te reyaM
+)64.32(
+46.561
+)elitnecrep
+dna doohdlihc
+decnahne
+.)DT(
+seirotcejart
+stluda ni
+elbats
+)00.631(
+97.284
+ciballysonoM
+eseht
+devired
+sruot
+)91–21(
+-III-CSIW
+wols
+ycneuqerF
+te steoB
+LN
+)MA(
+esion-ni-pag
+retsaf
+:sdlohserht
+esion-ni
+-paG
+noituloser
+reroop
+ycneuqerf(
+sisehtopyh
+eht troppus
+toN
+)MA
+4 ,noit
+cirehpsimeh
+esion-ni-pag(
+zH 02
+,noitceted
+)30.3(
+14.9
+)77.31(
+21.911
+-nedi
+cidolem
+-anotni
+-acfiitnedi
+te gnaiJ
+elbarapmoc
+tub noitacfiit
+)71.72(
+60.611
+no slortnoc
+esrow
+demrofrep
+dna noitanimircsid
+noitanotni
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 335
+speech intonation (Jiang et al. 2015), suggesting a differential pitch processing in music that does not compensate for
+speech intonation perception deficits.
+Auditory processing and cognitive function assessment:
+EEG and ERP
+Many studies focusing on language processing use electroencephalography (EEG) to measure brain activity in real
+time. EEG signals reflect electrical activity produced by the
+brain (brain waves). An approach known as event-related
+potential (ERP), uses EEG activity that is time-locked with
+ongoing sensory, motor, or cognitive events, to help identify and classify perceptual, memory, and linguistic operations (Sur and Sinha 2009). To avoid confounding effects in
+the interpretation of ERP results, most studies only include
+children with normal or corrected-to-normal vision, normal
+hearing, and absence of genetic or neurological disorders,
+history of seizures, or past head injury. To check for hearing
+disabilities, many studies also perform a hearing screening
+with pure-tone audiometry at 20 dB. However, there is a
+wide variation regarding the inclusion criteria of participants
+(Table 5).
+Event-related potential waveforms have a series of positive and negative voltage deflections, referred by a letter
+indicating polarity (N, negative; P, positive) and a number indicating their latency in milliseconds (Luck and
+Kappenman 2012). As an example, N100 (also known as
+N1) indicates a negative polarity between 75 and 130 ms,
+usually associated with pre-attentive perceptual processing followed by P200 associated with stimulus detection
+(150–275 ms after stimulus presentation) (Key et al. 2005).
+Other components will be addressed in this review, such
+as P300 (P3; stimulus categorization and memory updating), N400 (semantics), and P600 (syntactic processing).
+Mismatch negativity (MMN) is the negative component of
+a waveform obtained by subtracting event-related potential
+responses to a frequent stimulus (standard) from those to a
+rare stimulus (deviant).
+Some ASD studies have focused on early ERP components (Table 6), mainly showing reduced P1 latencies and
+amplitude (Patel et al. 2019; Arnett et al. 2018; Bidet-caulet
+et al. 2017). Looking particularly to patterns of auditory
+habituation, data suggest reduced habituation for ASD children in the P1 component and a decrease in MMN amplitude (Ruiz-Martínez et al. 2019). Pronounced habituation
+slopes have been observed for neurotypical subjects, with
+greatest difference at channel Fp1 and in the frontal and
+fronto-central electrodes (Jamal et al. 2020). For neurotypical subjects, P1 is stronger in the initial section of stimuli
+sequence, showing a gradual reduction in ERP amplitude
+over time (habituation) (Jamal et al. 2020). On the other
+hand, the ASD group shows absence of reduction between
+)4.01(
+3.03
+)2.81(
+8.901
+-suoca
+lla
+47(
+,ssenduoL
+sagraK
+sretemarap
+cit
+5.37
+55(
+eborp
+,ytisnetni( )noitarud
+-liba
+>—DSA
+nihtiw
+ylediw
+seirav
+,level
+setaler
+sBRR
+secneuflni
+FVA
+VFU
+elacS-lluF
+,secirtaM
+evissergorP
+aisumA
+noitaulavE
+yrettaB
+laertnoM
+,sroivaheb
+evititeper
+detcirtser
+,secnereffid
+3 36 A. M. Gonçalves, P. Monteiro
+,tnemssessa
+DS
+±
+)5.4(
+y 2.13
+tuo
+derepsihw
+rewolS
+deddebme
+)/u
+o a
+e
+i/( slewov
+keerG
+lamron
+evitan
+uoigroeG
+rekaew
+nerdlihC
+/sVp
+/
+trats
+daeh
+a dewohs
+)49.3(
+51.65
+)08.62(
+60.77
+nelluM
+gniniartsnoc-yllacitnameS
+latnemercnI
+rekneV
+)koob
+daeR
+)lanidutignol(
+dniF
+)57.3(
+02.21
+)43.81(
+43.601
+4-INOT
+fo wodniw
+rediW
+oidua(
+/ag/
+ro /ab/
+elballyS
+xedni
+)stnenopmoc
+ytiuca
+)1.3(
+y 3.21
+kcalb
+sgnir
+redro
+nosnevetS
+ot detubirtnoc
+msitua
+deriap
+dnuorg
+ni stnemriapmi
+speeb
+rehgiH
+erusaem
+ot sksat
+paG
+sdlo
+sdlohserht
+lareves
+detalerroC
+,shtnom
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 337
+,sngised
+ega naeM
+)5.5(
+4.601
+)8(
+)7.21(
+4.24
+)9.8( 3.04
+etlogroB
+murtceps
+yhtapme
+tneitouq
+31.001
+)56.41(
+45.19
+)19.1(
+64.7
+)23.2( 06.7
+42gnidocne
+citenohP
+.la te nehC
+)05.01(
+38.301
+)04.31(
+33.99
+)85.11(
+73.601
+)19.02(
+52.56
+90.73
+)20.6(
+05.83
+342
+:ytienegoreteH
+.la te reywD
+)64.6(
+secneref
+dedulcnI
+12.83
+73.43
+:DD/DSA-tneiro
+lanoitnettA
+.la te ittaiP
+-rap
+:DD
+)11.7(
+ni sdnuos
+ot gni
+tnapicit
+LES-M
+26.93
+:DDon/DSA
+)45.7(
+)37.9(
+09.611)95.21(
+24.401
+8.21–1.7
+8.21–4.7
+-utibah
+.la te lamaJ
+)12(
+)63.1(
+59.9
+)9.1( 31.01
+elitcaT
+raksaldaK
+2PS
+ytivitcaer
+SRS
+snrettap
+63.601
+)94.02(
+38.46
+18
+231
+)16.11(
+04.111
+5-FLEC
+2-SRAC
+)27.1(
+05.8)91.1(
+83.7
+.la te neerG
+)85.7(
+noitaitneref
+:IL +
+92.7
+:IL + DSA
+75.16
+)07.1(
+)47.51(
+-ohcysP
+2 -SODA
+.la te thginK
+ciport
+-acidem noit dedulcni
+3 38 A. M. Gonçalves, P. Monteiro
+)00.3(
+18.71)80.2(
+12.71
+ztrawhcS
+36.901
+)38.02(
+:VLM-DSA
+18.61:VLM-DSA
+57.45
+)46.2(
+:VLM
+)42.02(
+)86.11(
+70.211)67.61(
+30.301
+-SIAW
+)22.1(
+39.81
+)11.2(
+46.81
+-raaL
+nav
+LN-VI
+te nevoh )0202(
+|
+)17.42(
+79.57)91.61(
+82.811
+)05.42(
+16.19
+:)40.22(
+76.88
+scitnameS
+onafetSiD
+)23.41(
+71.72
+)18.23(
+25.68)05.61(
+11.511-noN
+:)35.22(
+24.29
+)96.91(
+98.24
+DSAVM
+)5.9(
+8.611
+)4.8(
+5.911
+3-SPL
+)1.11(
+9.13
+)3.01(
+te inosirG
+gnidnatsrednu
+-noitseuq
+erian
+)44.31(
+29.611
+)55.22(
+11.89
+)06.7(
+99.41
+)03.6(
+22.71
+.la te letaP
+)99.51(
+)99.83(
+62.05
+TIBK
+)10.1(
+69.8
+noitautibaH
+-raM‐ziuR
+te zenít
+evitanimircsid
+)43.7(
+48.35
+)97.01(
+80.63
+-rev
+)50.9(
+22.15
+)34.9(
+92.25
+te samohT
+erocs-t
+lab
+)00.8(
+35.55
+)37.21(
+40.63
+)57.1(
+31.12
+)05.2(
+31.02
+~
+)21.2(
+24.01
+hceepS-noN
+te gnahZ
+95.311
+)55.82(
+54.88
+21.21
+67
+ticilpmI
+te ttenrA
+)91(
+811
+)92(
+0.01
+-icitrap
+611
+59
+)8.6(
+stnap
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 339
+)6.21(
+65.211
+)8.31(
+72.811
+)2.1(32.21
+68.11
+51-ssecorp
+-ingoc
+ecnelis :gni
+)07
+QI(
+-ciderP
+.la te siroG
+rorrE noit
+)71(
+301
+)32(
+47
+)88.1(
+6.9
+ot ytivitisneS
+.la te gnauH
+101
+)51(
+87
+ni stsart
+dna stxetnoc
+)19.31(
+60.511
+)85.03(
+3.18
+)43.2(
+72.31
+)65.3(
+92.21
+.la te caduH
+)93.61(
+17.511
+)80.03(
+62.28
+latnemnorivne
+)9.21(
+)98.21(
+III-CSIW
+01-DCI
+mörtsdniL
+70.921)38.21(
+39.221
+V-MSD
+)08.5(
+70.72
+)18.6(
+08.52
+laitaps
+.la te aihdoL
+labrev-noN
+BAYE
+40.01
+sserts lacixeL
+.la te gnahZ
+)52(
+96
+R-IEDE
+teluaC-tediB
+CSIW
+1(shtnom
+)shtnom
+)8.8(
+dna noitceteD
+.la te eelilaG
+hceeps-non sdnuos
+)16.6(
+3.68
+)7.11(
+7.38
+3.01
+cfiiceps-hceepS
+.la te gnaW
+)73.01(
+52.101)52.91(
+80.501
+)1.4(
+nwod–poT
+noshraK
+pu–mottob
+boloG dna
+)50.31(
+44.011
+)14.71(
+88.39
+2TIB-K
+)54.1(
+41.7
+)43.1(
+.6
+dnuos hceepS
+yeK
+3 40 A. M. Gonçalves, P. Monteiro
+)02.8(
+61.04
+)38.9(
+36.93
+)34.2(
+36.11
+)79.1(
+83.01
+-zelaznoG
+te aedaG )5102(
+)weiver
+citametsys
+noisulcni
+dedulcni(
+redrosid
+cirtaihcysp
+rojam
+citeneg
+nwonk
+stnapicitrap
+hctamsiM
+citpanys
+006P
+,scitnames
+,gnitadpu
+3P
+evitnetta-erp
+-acinummoC
+,)tnaived(
+erar
+)dradnats(
+laitnetop
+detaler-tneve
+gnitcartbus
+mrofevaw
+gnitaR
+mailliG
+,desiveR-weivretnI
+,oitidE
+eludehcS
+noitavresbO
+,eriannoitseuQ
+DD/DSA
+hsitirB
+seitilibA
+laitnereffiD
+dnoceS—tseT
+feirB
+namfuaK
+sunim
+,snoitidnoc
+RNS
+znegilletnI
+ztahcstroW–lhawhcafrheM
+DDon
+2-elfiorP
+2-PS
+,2-elacS
+ssenevisnopseR
+,R-IDA
+,weivretnI
+lanoisnemiD
+,erocS
+3-retieL
+sulp DSA
+)ecnereffid
+100.0
+< p***
+;)ecnereffid
+10.0
+< p**
+;50.0 < p*
+niag
+defiilpmA
+uacaM
+noitutitsni
+evitatirohtua
+latnemnrevog
+a si
+,uaeruB
+sriaffA
+htuoY
+noitacudE
+esongaid
+= ~
+the first and last ERP, or even a positive slope toward the
+end of the experiment (reduced habituation) (Jamal et al.
+2020). Regarding temporal processing with gap detection tasks, when compared with TD peers, ASD children
+with intact cognitive skills present reduced P2 amplitude
+(Foss-feig et al. 2018). The P2 component is associated
+with attention and stimulus classification, suggesting that
+the presence of a gap enhances the difficulty of primary
+level detection, and subsequent perceptual processes may
+fail to engage. In speech-in-noise tasks, high-functioning
+ASD adults present higher P2 amplitudes (Borgolte et al.
+2021). These results suggest that the P2 component can be
+affected by the audiovisual process and specificities of both
+stimuli and condition. Early MMN (around 120 ms) show
+enlarged responses only for pure-tone context, with no other
+modulations dependent on action sound context (Piatti et al.
+2021). Individual differences in auditory ERPs with four different loudness intensities (50, 60, 70, 80 dB SPL) (Dwyer
+et al. 2020) were tested using hierarchical clustering analysis
+based on ERP responses. It was possible to verify a pattern of linear increases in response strength accompanied
+by a disproportionately strong response to 70 dB stimuli
+for ASD young children, correlated with auditory distractibility (Dwyer et al. 2020). In a similar study, some clusters
+of ASD individuals presented weak or absent N2 by 60 dB
+and increased strength with higher intensities (70 or 80 dB)
+(Dwyer et al. 2021). However, there was an overlap between
+ASD and TD participants in several clusters (Dwyer et al.
+2020, 2021), suggesting that sensory impairments in ASD
+might be largely accounted for the wide interindividual variability that exists within the spectrum.
+A large-scale study tested 133 children and young adults
+in an auditory oddball task, comparing mismatch negativity
+and P3a results, as well as temporal patterns of habituation
+(N1 and P3a) (Hudac et al. 2018). The P3a component is
+indexed by different levels of attentional orienting. Results
+showed heightened sensitivity to change to novel sounds in ASD subjects, increased activation upon repeated auditory
+stimuli, and dynamic ERP differences driven by early sensitivity and prolonged processing (Ruiz-Martínez et al. 2019;
+Hudac et al. 2018). To test the neural indices of early perceptual and later attentional factors underlying tactile and auditory processing, ASD and age- and non-verbal IQ-matched
+TD peers were compared (Kadlaskar et al. 2021). Using an
+oddball paradigm where children watched a silent video
+while being presented with tactile and auditory stimuli,
+results showed reduced amplitudes in early ERP responses
+for auditory stimuli but not tactile stimuli in ASD children.
+The differences in neural responsivity were associated with
+social skills (Kadlaskar et al. 2021). Regarding top–down
+and bottom–up attentional processes, young ASD children with no developmental delay seemed to present more nega- tive MMN voltages and an attenuated response of P3a mean
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 341
+voltages when deviant tones were presented in speech (Piatti Bidet-caulet et al. 2017; Charpentier et al. 2018), lacking
+et al. 2021). When compared with TD peers, bilingual chil- neural enhancement in formant-exaggerated speech tasks
+dren with ASD seemed to be less sensitive to lexical stress, (Chen et al. 2021). When a non-speech sound is followed
+with reduced MMN amplitude at the right central–parietal, by a speech sound, TD children present match/mismatch
+temporal–parietal, and temporal sites (Zhang et al. 2019). effects at approximately 600 ms, as opposite to ASD (GaliChildren with developmental delay did not differ from the lee et al. 2017). Interestingly, when speech and non-speech
+control group in the P3a component (Piatti et al. 2021). sounds are compared between high-functioning ASD chilCompared to adults, there was enhanced bottom–up process- dren matched on age, gender, and non-verbal IQ with TD
+ing of sensory stimuli in participants with high-functioning group, ASD children show impaired processing ability
+autism, with early ERP responses positively correlated to regarding speech pitch information, but no differences are
+increased sensory sensitivity (Xiaoyue et al. 2017). In ASD observed for non-speech sounds (Zhang et al. 2019; Chen
+children, more positive MMR was observed in the process- et al. 2021). Regarding speech differentiation, there seems
+ing of speech pitch height (Zhang et al. 2019), suggesting to be no differences in voice perception. Low-functioning
+hypersensitivity to higher frequency tones. children with ASD seem to present atypical response to
+Another relevant feature for auditory processing is non-vocal sounds (Bidet-caulet et al. 2017), with atypiprosody, the rhythmic and intonational aspect of language. cal consonant differentiation in the 84- to 308-ms period,
+Event-related potential (ERP) studies show preserved pro- related to individual differences in non-verbal versus vercessing of musical cues in ASD individuals, but with pro- bal abilities (Key et al. 2016).
+sodic impairments (Depriest et al. 2017). Differences in There is EEG evidence for altered semantic processing
+prosody such as intonation are highly relevant for language- in children with ASD, characterized by delayed processing
+related impairments in ASD with a significant impact on speed and limited integration with mental representations
+communication. To test prosodic processing, many studies (Piatti et al. 2021; Distefano et al. 2019). Semantic processrecord brain responses to neutral and emotional prosodic ing refers to encoding the meaning of a word and relating
+deviances reflecting change detection (MMN) and orienta- it to similar words or meanings. During passive and active
+tion of attention toward change (P3a). listening, there is a pre-attentive stage of sound segregaChildren with ASD present atypical neural prosody tion. When individuals attend to auditory stimuli, there are
+discrimination, with distinct patterns depending on the some components that can distinguish the stage of neural
+experimental design. For instance, the P3a component processes. The Subject’s own name (SON) is a unique audibecomes more prominent upon greater difference of stim- tory stimulus for triggering an orienting response. Sounds
+ulus change. Studies using sound-discrimination tasks need to stand out from the background to elicit an orienting
+with lexical tone contrasts based on naturally produced response. SON is automatically distinguished from other
+words (e.g., a vowel with neutral or emotional prosody names without reaching awareness, causing involuntary
+such as sadness) show different P3a depending on the attention take (Tateuchi et al. 2015). Children with ASD
+IQ level of ASD children. A study with high-function- present the ability to selectively respond to one’s own name
+ing ASD children shows diminished amplitude of P3a with greater negativity over frontal regions, reflecting early
+(Lindström et al. 2018). In a study comparing children automatic pre-attentive detection (Thomas et al. 2019),
+and adults, low-functioning children revealed a larger P3a when compared with TD peers. After the pre-attentional
+compared to the control, with P3a latencies shorter in level, there is an orienting response to cause a shift of attenASD adults (Charpentier et al. 2018). Regarding change tion, where the auditory system makes use of amplitude and
+detection, ASD adults presented an earlier MMN (Char- timing cues to differentiate sounds from different spatial
+pentier et al. 2018). Both results suggest atypical neural locations, giving them context. Although high-functioning
+prosody discrimination and deficits in pre-attentional ori- adults with ASD do not seem to have general impairment in
+entation toward any change in the auditory environment auditory object formation, they seem to display alterations
+(Lindström et al. 2018; Charpentier et al. 2018). When in attention-dependent aspects of auditory object formation
+vowel and pure tone are compared within tone languages (P400 missing) (Thomas et al. 2019), as well as disruption
+(smaller physical difference between standard and devi- of auditory filtering (Huang et al. 2018). These deviations
+ants compared to non-tone languages), ASD children still at top–down processing might be linked with deficits in perpresented diminished response amplitudes and delayed ceptual decision-making.
+latency of MMN for pure tones, and smaller P3a for vowel Some studies highlight the importance of proper ability
+(Huang et al. 2018). At a pre-attentive perceptual process- to anticipate upcoming sensory stimuli. ASD adults seem to
+ing level, low-functional ASD children present increased be less flexible than controls in the modulation of their local
+response onset latencies during sustained vowel produc- predictions (Goris et al. 2018), affecting their function of
+tion, with reduced P1 ERP amplitudes (Patel et al. 2019; global top–down expectations. Adults diagnosed with ASD
+3 42 A. M. Gonçalves, P. Monteiro
+,stluser
+)9.8(
+3.04
+-ilpma
+2P
+hceeps esroW
+-evom
+pil(
+sedut
+-neherpmoc
+)stnem
+esion nois
+)eciov(
+-ni-hceeps
+-amrofni
+puorg
+-mirepus
+NN eht
+desop
+,noitidnoc
+noitidnoc(
+a htiw
+-idnoc(
+)1
+)2 noit
+fo etar nois %001 ylraen htob
+spuorg
+)23.2(
+06.7
+-reggaxe-tnamroF
+1P decnahnE
+hceeps-lewoV
+nehC
+:hceeps
+deta
+lewov rof
+gnidocne
+tnemecnahne
+tnamrof
+noitareggaxe DT eht
+tub puorg eht ni ton puorg DSA
+hceepsnoN :ilumits 1P ralimis -ecnahne htob ni tnem dna DSA puorg DT secnereffiD laruen
+-azinorhcnys eht ni noit ateht-atled rof sdnab gnissecorp citsuoca tnamrof segnahc ni deddebme hceeps-non
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 343
+:sretsulc
+emoS
+laitnatsbuS
+deiraV
+gninetsiL
+-oreteH
+te reywD
+tnesba
+kaew
+-enegoreteh
+ytisnetni
+:ytieneg
+seitivitagen
+)08,07,06,05(
+enis(
+ytitnedi
+rehtO
+palrevO
+lacihcrareiH
+gniretsulc
+tneserp
+owT
+evissaP
+ittaiP
+segatlov
+,segatlov
+eno(
+ot gnitneiro
+detaunettA
+na dnuof
+ew
+eno
+DDon/DSA
+)enot
+tnaived erew
+ni detneserp tub ,hceeps rehto
+ni ton
+.snoitidnoc nerdlihC /DSA
+DD
+reffid
+ni DT
+-tlov
+naem sega
+3 44 A. M. Gonçalves, P. Monteiro
+noitcuder
+27
+peeb
+:yrotiduA
+-tibah
+lamaJ
+tsrfi
+:lausiv
+;zH
+052
+noitau
+tsal
+-rekcehc
+laidar
+yarg
+draob
+detaeper
+dnuorgkcab
+-isop
+:DS
+;epols
+epols
+detalerroc lareves
+lacinilc serocs secnereffiD
+elihw
+oediv
+tneliS
+gnieb
+sedutilpma lartnec
+fo noiger tub ,)tseretni ,elitcat
+ilumits secnereffid
+retal
+lanoitnetta stnenopmoc
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 345
+stluser PRE
+ot ylekil eroM
+-sulc
+,07
+,06
+,05
+yfitnedI
+reywD
+nrettap a yalpsid
+;sret
+spuorgbus
+ylevitaler fo
+no desab
+sesaercni raenil
+-lamron
+esnopser ni
+dezi
+htgnerts
+dlefi
+fo )PFG(
+-noitroporpsiD
+sPRE
+gnorts yleta
+fo ilumits
+ilumits Bd 07
+-tcartsid yrotiduA
+ssenduol
+tne
+-orpsid :ytilibi
+seitisnetni
+yletanoitrop sesnopser gnorts Bd 08 ot ton did sretsulC eht ni reffid lacigolonorhc rieht fo sega ,stnapicitrap -gus hcihw taht stseg latnempoleved ni segnahc dekove yrotidua sesnopser tceffa ton od -ssenduol eht fo ycnedneped esnopser llarevo eht ni htgnerts wodniw-emit tneserp eht fo yduts
+3 46 A. M. Gonçalves, P. Monteiro
+0
+dehctam
+:NMM
+)91.1(
+-nesrepyh
+,ycneuqerf
+tfel(
+evitis
+dna hceeps
+)erehpsimeh
++ )taarP(
+)rekaeps
+elam(
+IL +
+DSA(
+IL–DSA
+)DT
+-roc yrosnes eht ta
+secit
+fo esnepxe ytivitcennoc -aicossa
+fo saera
+-evfi
+thginK
+mhtyhr
+-htyhr
+yportne
+nonnahS
+cim
+rorre
+smhtyhr
+ytixelpmoc
+laropmet ytixelpmoc
+18.71
+sDT
+-itlum
+teiuQ
+nwo
+s’enO
+:sV
+gnittes
+rekaeps
+)NOO(
+NOO
+sRMM
+noitpursid
+liatkcoc
+gnittesitlum
+oiranecs
+18.61:VLM
+sPPL
+ylevitisop detalerroc -idua
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 347
+:1N
+snoissimo
+srorre
+nevoh
+:snoissimo
+ecneuqes
+a ni
+noitciderp
+noissimo
+sgnidrocer
+noisiv
+palcdnah
+-iler
+noitom
+ylba
+tnetnoc dnuos
+ecnedive
+-sid
+serutciP
+deyalp
+ecneurgnoc
+etaL
+ti tub
+ro detcepxe
+-erp
+-retcarahc
+detcepxenu
+-dim
+,DT
+tnes
+noiger
+,DSAVM
+deeps
+detimil
+noitargetni latnem
+-atneserper
+3 48 A. M. Gonçalves, P. Monteiro
+-netop
+ni sticfieD
+-sap
+lacigoloiB
+inosirG
+:lait
+,gninetsil
+evis
+srotacidni
+-dnatsrednu
+fo gnidoc
+:sdnuos(
+sdrow dna
+noitca-non
+)-noitca(
+-names—sdrow
+,noitca
+tneurgnoc
+yllacit
+si hcihw
+drager
+rof tnesba
+trap
+ydob
+,lartuen
+etaler
+yeht
+,noitca-non
+yllacitnames
+tneurgnocni )detalernu
+ylraE
+rof degralne
+on ,txetnoc
+-aludom
+tnedneped
+1P decudeR
+debrutrep-hctiP
+sisab
+letaP
+-deef
+-netal tesno
+kcab
+gnirud seic
+-orp lewov
+-cudorp
+noitcud
+56
+namuH
+cinortcelE
+zenítraM-ziuR
++ taarP
+514
+-dnats(
+ni esaerceD
+-ived
+dra
+ot noitavitca
+)tna
+yldetaeper yrotidua sulumits
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 349
+,edutilpma
+001N
+retaerG
+s’tcejbuS
+nwo s’tcejbuS
+samohT
+NOS
+-afnu
+.sv eman
+-erp ni
+esnesnon
+railim
+sreloohcs
+regral
+gnahZ
+)/ag/
+dna stsartnoc
+-reP
+)ruotnoc
+-airav
+noitpec
+-ddo +
+:hceeps-noN
+llab
+)thgieh
+RMM
+evitisop
+hceeps( )thgieh
+-tal
+-itra
+,ciballys-irT
+laicfiitrA
+ttenrA
+noitazilare
+dessertsnu
+,laicfi
+-drow
+gnikcal
+)seuc
+ksat gninrael
+noitaunetta
+snoitanibmoc
+egnahC
+derettu
+/a/ lewoV
+cidosorP
+a3P(
+srekaeps
+elamef
+)stluda
+-uen
+reilraE
+lart
+,regna(
+,ssenippah
+,raef
+,tsugsid
+,esirprus ssendas
+3 50 A. M. Gonçalves, P. Monteiro
+32.21
+2P decudeR
+2P fo
+eergeD
+-isyhportcelE
+)zHk
+02–zH
+02(
++ stsrub
+ecnelis
+ylhgih
+spag tnelis
+lacinilc
+,serutaef gnidulcni -imorp
+tnen
+yrotidua gnissecorp
+-ronba
+dna seitilam ot
+eruliaf
+-nes retsiger )tupni
+gnissecorp egaugnal
+-udom
+:ksat
+-ciderp lacoL
+siroG
+detal
+ni elbixefl
+trohs
+:txetnoc
+gnitaludom
+evfi
+lacol
+lacitnedi
+detaludom
+snoitciderp
+)dradnats
+lacol(
+b3P
+a dna
+labolg ,.e.i(
+htffi
+)ycneuqerf
+)tnaived
+-nimid
+:enot-eruP
+tcnitsiD
+eruP
+-arap llabddO
+ytivitisneS
+gnauH
+dehsi
+fo snrettap
+sedutilpma
+stsartnoc
+DN ;NMM
+gnitneiro
+:lewoV
+stxetnoc
+:;a3P
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 351
+llarevO
+a fo
+caduH
+ot edutilpma
+denethgieh
+ooz
+pirt
+ylevissap
+-ived ot
+-nemnorivne
+-nar
+gnidnetta
+ecna
+lat
+ylmod
+:htuoY
+-ddo yrotiduA
+fo noitaunetta
+-erfni
+)%07(
+1N
+tneuq
+tneuqerfni
+)%51(
+a3P dna
+ot esnopser sdnuos
+yllaitnereffiD
+suolamonA
+65
+,das
+,lartuen(
+laroivaheB
+no detubirtsid
+lufnrocs
+-sid-dnuos
+placs
+)gnidnammoc
+noitanimirc
+dehsinimiD
+larutan
+:tset
+fo edutilpma
+htiw derettu
+segnahc
+snoitatonnoc
+hsiggulS
+lautpecrep -sid
+noitanimirc nerdlihc
+3 52 A. M. Gonçalves, P. Monteiro
+gnissim
+004P
+-tcejbo
+citohciD
+-aps
+aihdoL
+– ilumits
+lait
+laruaretni
+noitamrof
+ro gnimit
+evitaler
+oD
+-ran a
+ot deilppa
+ecneirepxe
+wor
+lareneg
+fo dnab
+ygrene
+tnemriapmi
+ot dael
+yllacipyt
+srae
+hctip a
+yllaitaps
+si taht
+detagerges
+-noitnetta
+esion eht
+tnedneped stcepsa -idua
+noitamrof gnissim
+6 y
+-nes-eciov
+kcal
+dna lacoV
+)m
+laitnereferp
+)hceeps
+laropmet-otnorf
+001P
+rellamS
+bT
+kaep
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 353
+-sim/hctam
+033N
+levoN
+eelilaG
+hctam
+noititeper
+-imircsid
+-imeh
+erehps
+)sdnuos
+hctamsim/hctam
+006
+-nihtiw
+snoitaived
+-hceepS
+gnaW
+yrogetac
+gnitneserper
+yrogetac-nihtiw
+lacixel
+-neewteb
+-idnoc
+-ixel
+3 54 A. M. Gonçalves, P. Monteiro
+-esenihC
+-lys
+ts1(
+rehtOM
+hsilgnE
+)desserts
+elbal
+:mgid
+-irap
+-laropmet
+laugnilib
+.sv
+)late
+)tnaived(
+ot evitisnes
+ni nerdlihc
+2L
+-agen
+rof esnopser thgir(
+-lartnec ,lateirap -laropmet dna ,lateirap laropmet
+)setis
+erehpsimeh -itca
+erom detav
+,tegrat-non
+nwod-poT
+b3P( lortnoc
+rotcartsid
+pu-mottob
+boloG
+)ycnetal
+rednu
+daol retaerg slortnoc
+05P(
+)edutilpma
+ylevit
+htiw elpoep msitua
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 355
+sm-803
+-48
+,/ab/ selballys
+xiS
+gnitsartnoC
+.la te yeK
+doirep
+tnanosnoc
+/ ,/ub/ ,/ag/
+,/ad/
+–tnanosnoc
+/ug/ dna
+,/ud
+selbal
+007–234
+sm-444
+-023
+lavretni
+secnereffid -rev-non
+susrev lab -iliba labrev seit
+dna dradnatS
+ebircseD
+noitatcepxe
+enot tnaived
+te aedaG
+-xenu
+)CF(
+-ilamronba
+-nopser
+stneve
+eb dluoc seit
+dna detcepxe(
+elbis
+ot detubirtta
+)detcepxenu
+-orpsid
+etanoitrop
+seit
+ecnailer )noisicerp( ot detacolla sfeileb roirp DSA
+-osrod
+detaicossA
+latnorferp
+laretal
+cfiiceps htiw
+)CFP(
+lortnoc
+-ahcem
+:smsin yrotibihni lortnoc
+rehto noitidnoc
+3P ,noitceted
+a ot sesnopser
+,tupni
+01 defiilpma
+msituA R-IDA
+-ssessa
+feirB namfuaK
+P***
+snoitidnoc
+− ,Bd
+− = RNS
+fo noitutitsni
+hcihw ,uaeruB
+yb desongaid
+3 56 A. M. Gonçalves, P. Monteiro
+present deficits in predictive coding of sounds and words Children with ASD seem to present lower autonomic
+in action–sound context, with no deficits in predictive cod- reactivity to human voice, with impairments in the vocal
+ing for neutral, non-action, and sounds (Grisoni et al. 2019; emotion recognition tests, albeit normal pro-social functionLaarhoven et al. 2020). When using varied auditory rhythms, ing (social awareness and social motivation) (Anna et al.
+both ASD and TD presented decreased MMN, with no dif- 2015; Schelinski and Kriegstein 2019). This interesting
+ference in error prediction (Knight et al. 2020). result raises the question whether social impairments in
+There are some interesting data regarding cognitive func- ASD could be a consequence of hyperarousal from sensory
+tion lateralization in children with ASD. When comparing overload.
+ERP responses for speech and non-speech sounds, speech- Regarding other assessment paradigms, children with
+related events where only detected over temporal electrodes in ASD seem to struggle with face-to-face matching, when
+the left hemisphere (Galilee et al. 2017), compared to bilater- compared to voice-face and word-face combinations (Golan
+ally N330 match/mismatch responses in neurotypical children et al. 2018), with worst performance in noisy environments
+(Galilee et al. 2017). Regarding ASD children with impair- (Newman et al. 2021). The ability to integrate facial-voice
+ments specifically at language level, results show hypersensi- cues seems to be correlated with socialization skills in chilbility to sounds with decreased MMN latency at the left hemi- dren with ASD (Golan et al. 2018).
+sphere (Green et al. 2020). Older children with non-verbal IQ Together, these studies highlight the importance of reapimpairments presented bilateral attenuation in a word-learning praising cognitive function in light of the sensory systems,
+task, as opposed to attenuated P1 amplitude present in the such as the auditory system: the Peripheral Auditory System,
+left hemisphere of TD children (Arnett et al. 2018). Young where auditory pathway starts, as well as the Central Audichildren with high-functioning ASD seem to fail to activate tory Nervous System, where all auditory information gets
+right-hemisphere cognitive mechanisms, probably associated integrated and processed.
+with social or emotional features of speech detection.
+Increased auditory perceptual capacity: impact on social Assessing the integrity of peripheral auditory
+and emotion perception system
+Impairments at the level of emotional perception can be Sounds are produced by acoustic waves that reach the exterrelated to internal distractions or overload of sensory infor- nal auditory canal and travel to the eardrum causing vibramation that hinder social communication. Studies using tion of the tympanic membrane at specific frequencies (the
+sympathetic skin response show that children diagnosed typical hearing frequency range in humans is 20 to 20.000
+with ASD exhibit delayed habituation to auditory stimuli Hertz, cycles per second) (Peterson et al. 2022). The vibra(Bharath et al. 2021). The predominant state of sympathetic tion of the tympanic membrane causes vibration of tiny
+nerves can affect the predisposition to filter and perceive bones in the middle ear that amplify the signal and send it
+cues, and also influence anxiety levels or valence of social to the cochlea. The signal travels to fluid-filled sections of
+cues. Individuals with ASD seem to present higher levels of the cochlea, the scala vestibuli and the scala tympani, and
+perceptual capacity, which might be correlated with higher oscillations of these sections transmit energy to the scala
+levels of sensory sensitivity (processing more information media, causing shifts between the tectorial and basilar memat any one time) (Brinkert and Remington 2020). brane. The basilar membrane contains receptor hair cells that
+Emotional expressiveness is highly important for emo- can be either activated or deactivated by shifts that open or
+tional perception, carrying non-verbal information that helps close potassium channels. Cells near the base of the cochforming social judgments, and predisposing individuals for lea respond to high frequencies, with increased flexibility to
+further social engagement. A study focusing on emotion rec- respond to lower frequencies toward the apex of the cochognition in intellectually disabled children with ASD found lea (Peterson et al. 2022; Zhao and Müller 2015; Delacroix
+that these children displayed poorer performance in recog- and Malgrange 2015). Inner hair cells are responsible for
+nizing surprise and anger in comparison to happiness and the majority of auditory processing. Outer hair cells synsadness (Golan et al. 2018). A different study tested emo- apse only on 10% of the spiral ganglion neurons (Delacroix
+tion performance by comparing ASD children with siblings and Malgrange 2015). Neurons within the spiral ganglion
+without ASD diagnosis and TD peers (Waddington et al. mostly synapse at the base of hair cells to the auditory nerve
+2018). Interestingly, the authors found not only poorer emo- (cochlear nerve). The cochlear nerve then sends up information performance in terms of speed and accuracy in the ASD tion to the brain cortex through a serious of nuclei in the
+group, but also poorer performance in the ASD sibling group brainstem: the cochlear nuclei (medulla), superior olivary
+compared to TD controls (Waddington et al. 2018), suggest- complex (pons), lateral lemniscus (pons), inferior colliculus
+ing a possible contextual influence in emotional perception. (midbrain), and medial geniculate nucleus (midbrain) (Felix
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 357
+et al. 2018). Although the primary auditory pathway mostly tested older children in a click-ABR paradigm (Claesdotterascends to the cortex through the contralateral side of the Knutsson et al. 2019). Results do not show differences in
+brainstem, all levels of the auditory system have crossing ABR latency, but reveal a higher amplitude of wave III in
+fibers, receiving and processing information from both the ASD, suggesting functional alterations at the pons region
+ipsilateral and contralateral sides (Peterson et al. 2022). (Claesdotter-Knutsson et al. 2019). This experiment used
+binaural sound exposure, showing a higher degree of corThe auditory brainstem response (ABR) in ASD relation between left and right ear in the ASD group. A different study found absence of asymmetry in the latency of
+Reported cognitive deficits in ASD regarding speed and wave V between the right and left sides, both in ASD and
+accuracy of sound stimuli assessment (Distefano et al. 2019; control groups (ElMoazen et al. 2020). The authors further
+Waddington et al. 2018) might potentially be contributed by report a reduced amplitude in the binaural interaction comimpairments in impulse initiation at the cochlear nerve, or ponent in younger children with ASD, which might reflect
+impairments in the transmission and conduction of signals reduced binaural interaction at younger ages not related to
+along the brainstem, as it occurs in demyelinating diseases. artificial latency shift (ElMoazen et al. 2020). A recent study
+One tool used to measure neural functionality of the auditory looking at newborns later diagnosed with ASD at the age
+brainstem is the auditory brainstem response (ABR) (Cele- of 3–5 years showed ABR latency delays (Delgado et al.
+sia 2015; Jewett and Williston 1971). Participants usually 2021), suggesting the emergence of differences in acoustic
+perform hearing screenings to exclude hearing disabilities, processing, at the brainstem level, right after birth. A more
+such as lesions below or within the cochlear nuclei. Of note, recent study tested adults with ASD and found no differsince 2015, there are few experimental studies assessing the ences in absolute ABR wave latencies (Fujihira et al. 2021).
+integrity of the peripheral auditory system in ASD. The authors showed a shorter summating potential (SP),
+The auditory brainstem response (ABR) measures electri- suggesting normal auditory processing in the brainstem for
+cal signals associated with the propagation of sound infor- ASD adults (Fujihira et al. 2021).
+mation through the auditory nerve to higher auditory centers, after an acoustic stimulus. Major alterations in neuronal Speech‐evoked brainstem responses (speech‐ABR)
+firing along this pathway can be detected as changes in audi- in ASD The most common speech-ABR stimulus used is
+tory brain response ([99]). Complementary to the use of a the universal syllable/da/. After the stimulus, a subcortical
+short click as a classical acoustic stimulus, ABR is also often response emerges as an ABR waveform of seven peaks (V,
+performed with complex sounds, such as syllables, which A, C, D, E, F, O). Peaks can reflect either a change in the
+incorporate an array of complexity more similar to speech. stimulus (i.e., onset, offset, or transition) or the periodicity
+Two major categories of ABR stimulus are detailed below: of the stimulus. There are two main components in speechclick-ABR and speech-ABR. ABR: the onset response (waves V and A) and the freMost ABR studies report differences in auditory brain- quency-following response (FFR; waves D, E, and F). The
+stem processing for ASD individuals when compared with wave C represents the consonant–vowel transition, while the
+control groups (Table 7). Results are discussed taking into wave O represents the end of the vowel. Analysis of FFR
+consideration the age of participants and different time- includes measurements of response timing (peaks), magnipoints, their cognitive pattern, type of stimuli, and experi- tude (robustness of encoding of specific frequencies), and
+mental design. fidelity (comparison of FFR consistency across sessions,
+which gives an index of how stable the FFR is from trial to
+Click‐evoked brainstem responses (click‐ABR) in ASD In the trial (Krizman and Kraus 2019)).
+first 10 ms after a click, click-ABR produce five-to-seven Similarly to click-ABR, speech-ABR studies (Table 8)
+waveforms (wave I–VII). These wave peaks reflect the prop- also show longer latencies for ASD participants, including
+agation of electrical activity as it travels along the auditory high-functioning ASD individuals (Ramezani et al. 2019).
+pathway, providing information in terms of latency (speed Recently, a longitudinal study included two assessment
+of transmission), amplitude of the peaks (interpreted as the time-points (interval of 9.68 months) to look for longitunumber of neurons firing), inter-peak latency (time between dinal changes in speech-ABR (Chen et al. 2019). No difpeaks), and interaural latency (correlation between left and ferences were found in the TD group, whereas differences
+right ear) (Musiek and Lee 1995). were found in the ASD group (shorter latency wave V and
+Some studies with click-ABR (Table 8) show longer increased amplitude wave A and C), suggesting an age effect
+latencies for ASD participants in wave V, and longer latency for ASD (Chen et al. 2019). Another study had two assessof inter-peak intervals in waves I–V and III–V (Tecoule- ment time-points to investigate neural response stability, a
+sco et al. 2020; Jones et al. 2020). However, these experi- metric measured by trial-by-trial consistency in the neuments were done with toddlers. Interestingly, a recent study ral encoding of acoustic stimuli (Tecoulesco et al. 2020).
+3 58 A. M. Gonçalves, P. Monteiro
+Results showed that children with a more stable neural suggesting reduced outer hair cell function at 1 kHz. Outer
+encoding of speech sounds, in both groups ASD and TD, hair cells synapse directly with neurons originating in the
+demonstrated better language processing at a phonetic dis- nuclei of the superior olivary complex. A morphological
+crimination task (Tecoulesco et al. 2020). Individuals’ per- post-mortem study of subjects with ASD showed signififormance was assessed in a different study through listening cantly fewer neurons in the Medial Superior Olive (MSO),
+structured and repetitive listening exercises, with increas- a specialized nucleus from the superior olivary complex
+ing difficulty levels (Ramezani et al. 2021). Results showed (Mansour and Kulesza 2020). Results also showed that the
+gradual improvement in ASD individuals’ temporal auditory existing fewer neurons in the MSO are smaller, rounder, and
+skills (Ramezani et al. 2021). with abnormal dendritic orientations (Mansour and Kulesza
+A relevant association has been found between sensory 2020). However, the small sample size, variability of postoverload and behavioral measures in ASD, but without mortem tissue origin and quality (7 post-mortem samples
+relevant auditory processing association (Font-Alaminos from drowning, seizure, or other death causes), may hinder
+et al. 2020). For children with ASD, the FFR signal has conclusions from this study. Previously, a different study
+been described as unstable across trials (Otto-Meyer et al. found no evidence regarding asymmetrical or reduced mid2018), tending to increase with stimulus repetition (Font- dle ear muscle (MEM) reflexes and binaural efferent supAlaminos et al. 2020), which suggests an unstable neural pression of transient evoked otoacoustic emissions responses
+tracking at the level of subcortical auditory system (Table 9). (Bennetto et al. 2016). However, a more recent study showed
+The development pattern of auditory information processing OAE asymmetry, with the medial olivocochlear system
+was assessed in preschool children with ASD (Chen et al. being apparently more effective in the right than the left ear
+2019). Results show a positive correlation between wave in ASD (Aslan et al. 2022).
+A and Gesell Developmental Diagnosis Schedules (GDDS)
+Assessing the integrity of central auditory nervous
+language score (Chen et al. 2019). According to authors, the
+system
+latency between V and A complex could suggest a weakened synchronization of neural response at the beginning of
+speech stimulus (Chen et al. 2019). A different study also ASD is a neurodevelopmental disorder with behavior and
+revealed longer latencies of the transient FFR components cognitive traits associated with atypicalities in the central
+(which include D, E, and F, ABR waves) in the ASD group nervous system (CNS). Integrity of the central nervous sys(Ramezani et al. 2019). These results suggest a possible dis- tem can be assessed experimentally by several techniques,
+turbance in brain pathways implicated in FFR generation such as magnetoencephalography (MEG; Table 10), mag[the direct pathway to the contra-lateral IC via the lateral netic resonance imaging (MRI; Table 11), as well as other
+lemniscus, and the ipsilateral pathway via superior olivary multimodal tools (Table 12).
+complex and the lateral lemniscus (Ramezani et al. 2019)] Magnetic resonance imaging (MRI) is an imaging techfurther raising the question whether this could be a potential nique that is used to assess the anatomy and physiology of
+compensatory mechanism in ASD. brain circuits. Magnetoencephalography (MEG) is a functional neuroimaging technique that detects, records, and
+Otoacoustic emission (OAE) studies in ASD analyzes the magnetic fields produced by electrical currents occurring naturally in the brain (Cohen 1972). While
+The integrity of the peripheral auditory system can also be EEG records brain electrical fields, MEG records magnetic
+evaluated using otoacoustic emissions (OAEs). Evoked otoa- fields. Similar to EEG and ERPs, MEG signals can be also
+coustic emissions are produced by healthy ears in response time-locked to particular events, being called event-related
+to an acoustic stimulus delivered into a sealed ear canal. The magnetic fields (ERFs). As previously described for N100
+acoustic stimulus causes basilar membrane motion which (EEG signal), M100 (MEG) refers to a peak signal occurtriggers an electromechanical amplification process by the ring at a latency of about 100 ms after stimulus onset. Both
+cochlear outer hair cells, producing a sound that echoes back MEG and EEG are non-invasive methods for recording
+into the middle ear (otoacoustic emissions). These nearly neural activity providing data with high temporal resoluinaudible emissions are measured using a sensitive micro- tion (measured in milliseconds), thus providing unique
+phone and help evaluate normal cochlear function. A study information in terms of timing, synchrony, and connectivtested a group of children and adolescents with ASD (ASD ity of neural activity (Port et al. 2015). Despite the fact that
+with Full-Scale IQs higher than 85) with normal audiomet- EEG signals might display superimposed sources of activric thresholds (Bennetto et al. 2016). Results showed that ity, EEG is useful to quickly determine how brain activity
+children with ASD presented reduced OAEs at 1 kHz fre- can change in response to stimuli and to directly detect
+quency range, with no differences outside this critical range abnormal activity, having the advantage of being fully or
+(at 0.5 and 4–8 kHz regions) (Bennetto et al. 2016), thus semi-portable with an accessible cost for researchers. MEG
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 359
+Table 7 Summary of publications sources used in this systematic review, related with ABR, organized by year
+Source Stimuli Country n Mean age (SD) ASD con- Timepoints
+firmation
+ASD TD ASD TD
+tools
+Delgado et al. (2021) C USA 370 (286 M) 128,181 (63882 M) 1.74 (2.93) d 1.80 (2.98) d DSM-V 2
+Fujihira et al. (2021) C Japan 17 (15 M) 20 (17 M) 30.5 (4.7) 29.3 (3.9) DSM-V 1
+IQ > 85
+ElMoazen et al. (2020) C Egypt 20 (16 M) 20 (16 M) 4.99 (2.59) 5.02 (2.64) DSM-V 1
+Jones et al. (2020) C + S USA 18 (13 M) 18 (13 M) 2.941 (0.45) y 3.058 (0.35) y ADOS 1
+Tecoulesco et al. C + S USA 12 (11 M) 12 (10 M) 19.90 (1.20) m 30.93 (5.87) m ADOS 2
+(2020)
+Claesdotter-Knutsson C Sweden 39 (18 M) 34 (23 M) 11.50 (3.0) y (M) 13.18 (3.2) y (M) ADOS 1
+et al. (2019) 12.71 (3.36) y (F) 13.12 (3.47) y (F)
+Chen et al. (2019) S China 15 (12 M) 20 (14 M) 4.86 (1.48) y 4.57 (0.53) y GDDS 2
+CARS
+Ramezani et al. (2019) S Iran 28 (28 M) 28 (28 M) 14.36 (1.86) y 14.99 (1.92) y DSM-V 1
+S speech-ABR, C click-ABR, M male, ASD autism spectrum disorder, TD typical development, y years, m months, d days, F female, M male
+has the advantage that the local variations in conductivity the primer M50 generator (Edgar et al. 2015). STG results
+of different brain matter do not attenuate the signal, pro- from the ASD group suggest increased pre-stimulus abnorviding more accurate spatial resolution of neural activity malities across multiple frequencies with an inability to rapthan EEG (Landini et al. 2018). Regarding EEG and MEG idly return to a resting state before the following stimulus
+use in young children, these two techniques offer advan- (Edgar et al. 2013). Neurotypical individuals present a negatages over some neuroimaging techniques, including fewer tive association between age and latency of M50 and M100
+physical constraints and the absence of radiation and noise (Matsuzaki et al. 2020; Roberts et al. 2020), which indicates
+(Port et al. 2015). Still, EEG and MEG have limited spa- a functional decrease with age. Results show a similar pattial resolution, making it difficult to determine the precise tern for children with ASD regarding M50, but not with
+location of neuronal activity with confidence. In contrast, M100 latencies (Matsuzaki et al. 2020). A group of ASD
+MRI provides data with good spatial resolution, but lacks children and TD peers were compared at two time-points,
+a good temporal resolution at the electrophysiological from approximately 8 to 11 years old, showing M100 latency
+level and cannot provide frequency band discrimination. and gamma-band maturation rates similar between both
+Functional magnetic resonance imaging (fMRI) uses MRI groups (Port et al. 2016). A study of cascading effects on
+to measure the oxygenation of blood flowing near active speech sound processing found lower brain synchronization
+neurons, being a valuable tool for delineating the human in the early stage of the M100 component for ASD children
+neural functional architecture (Cole et al. 2010). Combin- (Brennan et al. 2016). A group of younger ASD children
+ing EEG/MEG with MRI can increase the spatial resolu- with approximately 5 years old was assessed in a different
+tion of electromagnetic source imaging, while tracing the study, showing shorter M100 latencies in the left hemisphere
+rapid neural processes and information pathways within (Yoshimura et al. 2021). The M200, considered an endogthe brain (Liu et al. 2006), making them good candidates enous response associated with attention and cognition,
+for multimodal integration. seems to have a maximum amplitude around 8 years old,
+decaying with age. This pattern of age-dependent decrease
+Auditory evoked magnetic fields’ studies in ASD in neurotypical children was less clear in the ASD group
+(Edgar et al. 2015), indicating perhaps a maturational delay.
+Results from studies with high-functioning ASD individuals Looking at data across lifespan from individuals with
+show delayed latencies at M50 and M100 auditory evoked ASD without intellectual disability, delayed latencies
+responses, suggesting impairments at early auditory pro- were found above 10 years old versus shorter latencies in
+cesses in the primary and secondary auditory cortex (Claes- younger children, suggesting atypical brain maturation in
+dotter-Knutsson et al. 2019; Matsuzaki et al. 2020; Roberts ASD. Minimally verbal or non-verbal children with ASD
+et al. 2019; Port et al. 2016; Edgar et al. 2013). It is thought (ASD-MVNV) seem to present greater latencies delays in
+that the major activity underlying M100 is located in the M50 and M100 (components associated with language and
+supratemporal plane, with superior temporal gyrus (STG) as communication skills) compared to ASD children without
+3 60 A. M. Gonçalves, P. Monteiro
+Table 8 Summary results using click-ABR and speech-ABR, organized by year
+Source Stimuli dB SPL Material Sound Latency Amplitude Other measures
+ASD ASD ASD
+Delgado et al. Click 35 nHL Earphones Right, left Delayed NF T1: greater newborn
+(2021) ABR phase values
+T2: slower neurological responses
+Fujihira et al. (2021) Click 100 Earphones Right ear Shorter SP NF
+(67.9 nHL)
+ElMoazen et al. Click 65 nHL Headphones Right, Left longer BIC Reduced BIC No asymmetry in the
+(2020) Binaurally *Delay at wave V latency of wave V
+between the right
+and left side in both
+groups
+Jones et al. (2020) Click 98.5 Earphones Right ear Longer interpeaks ND No differences
+waves I–V; III–V between auditory
+Syllable /da/ 80 Higher in wave O processing and
+behavioral measures
+Tecoulesco et al. Click 80 Earphones Right ear Longer wave V ND Stability of encoding:
+(2020) Syllable /da/ 80 ND similar developmental patterns
+Claesdotter-Knuts- Click 80 Headphones Binaurally ND Higher wave III Higher degree of corson et al. (2019) relation between left
+and right ear
+Chen et al. (2019) Syllable /da/ 80 Headphones Right ear T1: prolonged in T1: smaller in wave Positive correlawave V, A E tion between wave
+T2: prolonged in T2: prolonged in A amplitude and
+wave F wave F GDDS language
+score
+T1—> T2: shorted T1—> T2: increased
+wave V wave A, C
+Ramezani et al. Syllable /da/ 80 Earphones Right ear Longer in wave V, ND Shorter SNR
+(2019) A, D, E, F
+Longer V-A Longer RMS amplitude
+Note: only wave V was detected in newborns
+dB SPL decibel sound pressure level, T1 timepoint1, T2 timepoint2, ND no differences, SNR obtained from the mean amplitude of the response
+divided by the mean amplitude of the pre-stimulus activity, SP summating potential, NF not referred, BIC binaural interaction component
+intellectual disabilities (Roberts et al. 2019). Similar asso- bilaterally delayed MMF latencies (Matsuzaki et al. 2019a)
+ciation for verbal comprehension was found in the left audi- as well as rightward lateralization of MMF amplitude (Mattory cortex regarding M200 latency response (Matsuzaki suzaki et al. 2019b) contrasting with the leftward lateralizaet al. 2017; Demopoulos et al. 2017). In auditory vowel- tion found in NT children (Matsuzaki et al. 2019a). ASD
+contrast mismatch field experiments (MMF), an association children with abnormal auditory sensitivity seem to have
+was found between MMF delay and language impairments longer temporal and frontal residual M100/MMF latencies
+in children with ASD (Berman et al. 2016). Furthermore, (Matsuzaki et al. 2017). These findings were correlated with
+in a study testing pre-attentive discrimination of changes the severity of auditory sensitivity in temporal and frontal
+in speech tone, the amplitude of the early MMF compo- areas for both hemispheres (Matsuzaki et al. 2017). Taknent (100–200 ms) seems to be decreased in left temporal ing these data together, ASD seems to be characterized by
+auditory areas for ASD children (Yoshimura et al. 2017). atypical neural activity in the auditory cortex, together with
+This group of ASD children, also diagnosed with speech impaired auditory discrimination in brain areas related to
+delay, seem to have increased activity in the left frontal cor- attention and inhibitory processing. Such findings seem to be
+tex compared to other ASD children without speech delay highly associated with language and comprehension deficits.
+(Yoshimura et al. 2017). Deficits in auditory discrimination have also been reported in children with ASD, namely
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 361
+EEG and MEG frequency bands in auditory tasks
+EEG and MEG can be transformed to decompose its raw
+signal into frequency band components. In adults, the typical frequency bands and their approximate spectral boundaries are delta (δ, from 1 to 3 Hz), theta (θ, from 4 to 7 Hz),
+alpha (α, from 8 to 12 Hz), beta (β, from 13 to 30 Hz), and
+gamma (γ, from 30 to 100 Hz) (Saby and Marshall 2012).
+Regarding ASD studies, decreased resting alpha power has
+been observed in children with ASD (Pierce et al. 2021). In
+noise experiment conditions, ASD children seem to have
+increased recruitment of neural resources, with reduced beta
+band top–down modulation (required to mitigate the impact
+of noise on auditory processing) (Mamashli et al. 2017).
+Interestingly, in quiet conditions, no differences were found
+between ASD and TD peers (Mamashli et al. 2017). A different study using sensory distracters (distracters that disrupts
+the processing of social cue interpretation) found decreased
+activation in auditory language and frontal regions in highfunctioning youth with ASD (Green et al. 2018).
+In auditory habituation studies measuring galvanic skin
+response, an aversion effect has been reported in ASD,
+likely due to sensory information overload. Results show
+consistent patterns of reduced habituation in ASD individuals, without the predicted steady decline that would be
+expected for habituation experiments. Instead, ASD adults
+showed a steady increase in the galvanic skin response over
+the course of the sessions (Gandhi et al. 2021). Regarding
+phase-lock auditory stimuli, no differences were found in
+the low gamma frequency range between ASD and TD children around 8 years old. A decrease in low gamma-power
+was observed in TD subjects around 17 years old but not in
+the ASD group (Stefano et al. 2019). The atypical gammaband network in ASD seems to be located around the left
+ventral central sulcus (vCS) in children around 10 years old
+(Floris et al. 2016). Older ASD participants showed more
+pronounced low gamma deficits (Stefano et al. 2019), suggesting an increased background gamma-power that, similar
+to noise, can affect proper processing of stimuli. Interestingly, a recent study tested ASD children with and without
+atypical audiovisual behavior and found that only children
+with atypical audiovisual behavior showed increased theta
+to low gamma oscillatory power in the bilateral superior
+temporal sulcus and temporal region (Matsuzaki et al. 2022).
+Cortical excitatory–inhibitory balance in ASD
+Proper development of the central nervous system requires
+a fine balance between excitatory and inhibitory (E/I) neurotransmission. This E/I balance seems to be very important for cortical gamma-band activity, given that gamma
+waves are generated through connections between GABAergic inhibitory interneurons and excitatory pyramidal cells
+,RFF
+gnitset
+dnuoS
+)9.1(
+8.8
+)7.1(
+1.9
+RFF
+esaercnI
+retlfi
+sonimalA-tnoF
+daolrevo
+detaleR
+ycneuqerf-gnivoR
+)70.2(
+17.01
+sRFF
+sseL
+ytilibats
+08–06
+kcilC
+reyeM-ottO
+tafl
+decioV
+detaludom-edutilpmA
+3 62 A. M. Gonçalves, P. Monteiro
+,GEM
+3.07
+7.47
+64
+m1P
+laretaliB
+arumihsoY
+)8.01(
+:elacS
+noitalerroC
+m1P neewteb
+)m1P(
+-pecnoc
+laut
+)6.1(
+12.9
+70.01
+-lihc
+85
+deyaleD
+slangiS
+)83.2(
+-atneserp
+:dedrocer
+fo noit
+79.62
+08.32
+nosirap
+)92.1(
+)62.6(
+stnecsel
+-sel
+stnec
+ni detsisrep
+doohtluda
+)2.6(
+7.96
+8.47
+23
+ta RSSA
+gnissessA
+onO
+)2.11(
+ot sesnopseR
+zH 04
+-nys
+detceted
+ta ynorhc
+ecnanimod
+zH-04
+-neuqerf
+seic
+edis-thgir
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 363
+98.61
+76.61
+:sRSSA
+gnol-s
+5.1
+etacilpeR
+sRSSA
+ruomyeS
+)8.2(
+)2.3(
+04>
+RBGt
+niartkcilc
+dnetxe
+sgnidnfi
+gnidrager
+-lof s 1.0-0
+-cuder
+gniwol
+yrotallicso
+ta rewop
+5.1 ot
+5.0 morf
+sulumits-tsop
+rof ,tesno
+1A thgir
+-rehoc
+lairt-retni
+esahp(
+revo ycnetsisnoc zH 04
+ta )slairt
+s 28.0-46.0
+dna 1A
+thgir rof
+rof s
+22.1-40.1 1A tfel
+3 64 A. M. Gonçalves, P. Monteiro
+80.01
+96.9
+73
+< DSA
+etagitsevnI
+yllartcepS
+-orp
+-ortS
+ni detanimod
+avonag
+-imeh thgir
+cidoirep
+laruanom
++ RSSA(
+)FS
+sniart
+-noc erehpsimeh eht ot laretalart rae detalumits RSSA
+htiw desaercni spuorg htob
+yletaredom
+:FS
+ni detaunetta -imeh
+DSA serehps yldekram
+dna deyaled eht ni decalpsid erehpsimeh
+)syob
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 365
+00.01
+60.01
+xedni laruen
+dekovE
+yelgaW
+)46.1(
+)74.1(
+)DSA(
+ni gninrael
+-nemges
+sIOR eerht
+:noitat
+derusaem
+-utan
+citsilar
+ni egnahc
+esnopser dekove
+citsilarutan
+a sa edutilpma
+-lys fo noitcnuf
+lasirprus elbal
+suproc
+egassap ssorca
+snoititeper
+lasirprus
+>- desaercni
+,xetroc
+eht fo edutilpma
+,GTSp
+esnopser laruen
+,GFI
+retfa( desaercni
+eerht
+-opxe detaeper
+)erus
+egas
+-tap siht wohs gninrael fo
+nret
+3 66 A. M. Gonçalves, P. Monteiro
+01 elbaT
+ILC FLEC
+:VNVM-DSA
+FFM
+-DSA“ ;58>
+yllaretalib
+“V
+ylemertxe
+na
+)a9102(
+41.01
+76.9
+76.01
+55.01
+eroc FLEC
+)83.1(
+)14.1(
+)12.1(
+;58< xedni
+”IL-DSA“
+dna egaugnal
+VNVM-DSA :DSA
+-azilaretal
+draw noit
+81.01
+43
+enoT
+streboR
+***V-DSA
+-netal
+,seic
+58.9
+46.01
+55
+seicnetaL
+)23.1(
+)13.1(
+iryg
+> V-DSA
+***VNVM
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 367
+-srap
+netsiL
+nannerB
+tnelaviuqe
+kooboidua
+ecnetnes
+-hgih
+yrots
+-erpmoc
+gninoitcnuf
+noisneh
+slaudividni
+dna DSA
+-yrots
+sreep
+:LABREV
+citengamorueN
+-roc
+drow-yb-drow
+setats
+citsiugniL
+-loohcs
+ni noit
+dega
+52.72
+22.22
+)36.6(
+)47.5(
+-opmoc
+)b9102(
+elgnis
+ot tnen
+/a/(
+snekot
+.)/u/
+3 68 A. M. Gonçalves, P. Monteiro
+3:52
+elba
+nosirapmoC
+-erbmaL
+)1:8(
+tciderp
+-arud
+sthc
+fo noitarud
+-ucesnoc
+yletarucca
+gnidrocca
+m:y
+egagnE
+ro noitarud
+secruoser
+noitaruD
+sseldrager txetnoc
+rof yti
+noitanimircsid ni yllaruoivaheb
+era
+ot elba
+fo tesffo
+tcid
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 369
+97.9
+28.9
+-ingaM
+secidnI
+-omeD
+)11.1(
+)71.1(
+-amoS
+soluop
+**001
+sesnopseR
+yrosnesotamos
+no ecnamrofrep VI-CSIW
+ton erew
+-nesotamos lacitroc
+-orp evitingoc
+3 70 A. M. Gonçalves, P. Monteiro
+)2(
+)3(
+:noitidnoc teiuQ
+ilhsamaM
+laruen nommoc
+-ssecorP
+eht fo secruos
+esnopser FMM
+,dnuorg
+esioN
+spuorg htob ni
+)2
+)GFI + GTR(
+.mgidarap
+-noN
+:noitidnoc esioN
+lar
+*DSA>DT
+GFI thgir eht ni
+devreserp saw
+,puorg DT eht ni
+-acol
+decuder tub
+dna ,snoit
+eht ot evitaler
+noitidnoc teiuq
+puorg DSA ni
+decuder :esioN
+dezilamron
+lartceps
+eht ni ecnerehoc
+yticfiiceps
+–41( dnab ateb
+neewteb )zH 52
+laropmet tfel
+snoitacol
+roirefni tfel dna -bus latnorf snoiger dezilamronnU ecnerehoc yltnacfiingis ni desaercni elpitlum ni DSA sdnab ycneuqerf
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 371
+_DSA
+QI :DN
+regnol : S_DSA
+dna FMM
+Son
+dna laropmet
+laudiser latnorf
+FMM/001M
+dradnats(
+003
+ohw DSA
+54.9
+70.9
+26.9
+-diser degnolorP
+,zH
+-irepxe
+)15.1(
+)28.1(
+FMM/001M lau
+007
+erew seicnetal
+htiw detalerroc
+fo ytireves eht
+-idua lamronba
+ytivitisnes yrot dna laropmet
+fo saera latnorf -imeh htob serehps
+4.85
+desaerced :DSA
+)97–73(
+DOS
+ni noitavitca
+:secneuqes
+roirepus tfel eht
+suryg laropmet
+-ilpma FMM(
+,semit
+654(
+- DSA(
+)edut
+)%38
+dna DOS
+5.26
+1.85
+DOS-DSA
+tnacfiingis :DSA
+- DSA
+)27–04(
+-roc evitagen
+)DOSoN
+neewteb noitaler
+09(
+-ilpma FMM eht
+)%71
+tfel eht ni edut silatibro srap egaugnal dna ecnamrofrep
+< DOS-DSA
+:DOS - DSA
+detibihxe
+yralubacoV
+ytivitca desaercni
+DSA>DT
+latnorf tfel eht
+srap ,.e.i( xetroc )silatibro
+3 72 A. M. Gonçalves, P. Monteiro
+7.9
+3.9
+lacigolonohP
+ecnoN
+remrofmaeB
+evitpeceR
+> )DSA(
+si gnissecorp
+ecruos
+**09
+ni detcapmi
+taht ilumits
+:egaug
+did rehtie
+desu
+-dacsac
+etalosi
+:sesnopser
+mrofnoc
+-elli ot esnopser
+-igolonohp
+03–1.0(
+lag
+selur
+lagel ot evitaler
+nrevog
+degreme
+sm 033 dnuora
+tesno eht
+lacitirc
+emenohp
+77.31
+5.21
+,labrev :DN
+-fid puorg
+fo ecneuqeS
+nasenaG
+)27.3(
+)12.5(
+-non dna
+eht ni ecneref
+QI labrev
+htiw seslup
+ni niamod
+-orp dipar
+)sm 007(
+gnol
+trohs(
+-arapes laropmet
+)gnol
+seslup
+erocs hcuoT
+noitarapes
+ni secneref
+eht ot sesnopser a htiw ecneuqes )sm 002(
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 373
+63(
+8.66
+83(
+7.66
+labolG
+FEA
+atiruK
+)79
+)29
+agemO
+-idrooc
+-azinorhc
+seitixelpmoc
+wodniw-emit
+sm05–0
+yllaitaps -birtsid
+tfel-thgir
+niarb detu
+noitazinorhcnys
+gnisu agemO -moc ytixelp sisylana labolg
+-anidrooc fo noit sFEA
+4.8
+7.8
+-emiT
+dah"
+lluF
+:2_DSA
++ 1_DSA
+-idutignoL
+le
+troP
+)7.0(
+tniop
+"DSA
+001>
+:yduts lan
+-icossa
+,deyaled
+-arutam
+htiw deta
+/yramirp
+yradnoces yrotidua
+9.11
+8.11
+1.21
+-moC
+)4.0(
+noisneherp
+niamod
+CTI
+sm 001(
+001M :DN
+noitarutam
+:"DSA-dah"
+))001M(
+-ceps dna
+laropmetort
+-ammag(
+neewteb-ni
+seulav
+dnab
+dna DT
+dna rewop
+stniop-emit
+lairt-retni ecnerehoc ))CTI(
+3 74 A. M. Gonçalves, P. Monteiro
+20.01
+18.01
+nekops
+roop :DSA
+noitaicossA
+uaY
+)93.2(
+**)DSA(
+roop
+-ipyta dna
+)sm
+004
+ot 002(
+-tneve lac
+dlefi )FRE( sesnopser
+09.01
+501001
+> QI
+-erp :DSA
+-licso tseT
+-orueN
+ragdE
+)87.2(
+)73.2(
+,003
+,002
+yrotal
+,005
+-monehp
+-licsO
+000,1
+ni ane
+snoital
+ni DSA
+fo smret
+ane
+eroC
+-hgih ylraE
+emit dna
+GTS(
+ycneuqerf-wol
+)saera
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 375
+9.82
+1.72
+-tap
+tnetsisnoC
+:yduts
+ts1
+cimonotuA
+,RSG
+ihdnaG
+fo snret
+peeb(
+RSG
+-cele
+-isyhport
+)noit
+:DT_RSG
+:ecnedive
+enilced
+ydaets
+:DSA_RSG
++ enilced
+ni esaercni
+revo RSG
+fo esruoc noisses
+57.41
+21.51
+:DT_GEM
+)6.5(
+:DSA_GEM
+ylrae(
+degnahcnu
+)sesnopser
+emit revo
+GTR
+,ytilibasid
+lautcelletni
+ohw
+ro labrev
+yllaminim
+VNVM-DSA
+SS
+,dlefi
+,esnopser
+etats-ydaets
+,sdlefi
+GTS
+niks
+cinavlag
+,tseretni
+sIOR
+GTSp
+,elitnecrep
+4-FLEC
+desab
+denfied
+ammaG
+,ypocsortceps
+,ytivitisnes
+Son_DSA
+sa—lasirprus
+yeht—noitamrofni
+etubirtnoc
+.txetnoc
+nevig
+setubirtnoc
+ralucitrap
+hcum
+woh
+yfitnauq
+2 tniopemit
+,1
+tniopemit
+stcejbus
+"DSA-dah"
+50.0
+p
+yltnacfiingiS*
+;10.0
+p ta
+DT morf
+yltnacfiingiS**
+;100.0
+yltnacfiingiS***
+3 76 A. M. Gonçalves, P. Monteiro
+,IRM
+)5.7(
+4.62
+9.72
+fo gnissecorp
+-ydomeh
+/ycnaived
+dna eciov
+ciman
+sraeppa
+ytlevon
+fo slevel
+ni lacipyt
+ycnaived(
+ycneilas
+)ytlevon
+ecnereffid
+*DSA
+dna lortnoc
+tnetnoc
+detroper
+saw DSA
+.)yrgna
+rof ro
+ytlevon/ycnaived -drager
+fo ssel tnetnoc
+oN :DSA
+gnirapmoC
+detpursiD
+yarruM
+tneisnart
+laitini eht
+yna
+ni esnopser
+-enatlumis
+ereht noiger niarb
+suo
+on si
+,yrot
+ytilibaticxe
+daerpsediw
+gniwollof
+,tesffo
+8–6 yletamixorppa -animret
+eht retfa s
+dna yrosnes
+rehgih :DSA
+- tesffo
+-rednu“
+na fo kcal a ”toohs
+tesffO :DT
+edutingam
+htiw deta )TR( semit
+llarevo :DSA TR
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 377
+3.52
+7.32
+021
+%8.01
+-ten
+niarb-elohW
+-gam
+D3
+neniakitaaR
+-ats
+dah
+sriap
+NSR
+)sNSR(
+skrow
+citen
+yllacitsit
+-irav
+-oser
+ecnan
+-ahpecne
+noitcerroc
+devivrus
+yhpargol
+etagorrus
+gnidlohserht
+snoitaretlA
+-hcet
+,ecneilas
+:snrettap
+dellac
+euqin
+,evitucexe
+edom-tluafed
+)ALD(
+-gis
+%3.29
+tnacfiin
+:
+naidem
+%6.48(
+sgal )DT
+3 78 A. M. Gonçalves, P. Monteiro
+)49.2(
+)90.4(
+-niretni
+erom :DSA
+woh enigamI
+noitalupop“
+ehT
+odageP
+laudivid
+elpoep tsom
+:”gnikniht
+stnemgduj
+egduj dluow
+lausiv-oidua
+etipsed
+fo ssenetairporppa
+mron
+laicos‘
+tnapicitrap-nihtiw
+ni secnarettu
+’ecnerefni
+ytilibailer
+ot noitaler
+lanoitome stxetnoc
+:DT + DSA
+a gnihctaW
+-raeh
+dna yalpsid
+)noitcaer
+lacov(
+laudivid AVT
+-idi
+ysarcnyso
+-vaheb
+- aera
+ysarcnysoidi
+laroi
+gnigduj( )ecnelav
+)24.1(
+23.01
+)84.1(
+57.01
+lanoitcnuF
+smarbA
+yb deticile
+noitacinum
+evitceles-eciov
+seciov railim
+-rud
+drawer
+s’rehtom
+eciov gni
+serutcurts
+laicos
+ecneilas
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 379
+)26.1(
+9.01
+)94.1(
+71.11
+62
+tesataD
+etairavitluM
+cimanyD
+lawraggA
+hparg
+lanoit
+atpuG
+44.01
+94.01
+93
+ni snoitaretla
+gnidulcni
+,lacitrocbus
+,lortnoc
+,cibmil
+.krowten
+)97.2(
+35.31
+)53.3(
+82.31
+_hgiH
+:DSA_ROS_hgiH
+latnemadnuf
+-revo yrosneS
+ot ytiliba
+segats
+ytivisnopser
+noitazilareneG
+-gyma
+lasuora
+tnaveler
+,)esnopser
+laitini
+cibmil-yrosnes
+,)emit
+tnavelerri
+22.41
+_woL
+ROS_hgiH
+:DSA_ROS-woL
+*DT
+-ipytnon
+,tcnitsid
+,snrettap
+ot ssenevis
+sesaercni
+-gyma-latnorferp noitaluger
+erusopxe
+)22.8(
+)71.11(
+05.93
+-avitca
+-tac
+ezteiT
+noitaziroge
+)14AB(
+ciballysid
+-nys rgrepsA
+snuon
+tneurgnocni
+emord
+3 80 A. M. Gonçalves, P. Monteiro
+dlo
+81≥
+52
+ralimis :DT +
+cisnirtnI
+elacsemit
+ebanataW
+nrettap niarb-elohw
+laruen cisnirtni
+selacsemit
+-rofrep/labrev/lluF
+ni selacsemit regnoL
+ecnam
+lateirap dna latnorf secitroc selacsemit retrohS ,rotomirosnes
+yrotidua dna ,lausiv saera
+18.351
+syad
+53.941
+latnempoleveD
+-avitca decuder
+snoitazilacov
+evitcepsorP
+SRINf
+tnempoleveD
+xoF-dyolL
+)76.52(
+)82.72(
+ksir
+laicos lausiv ot
+lanidutignol
+GFI ssorca ilumits
+noitavitca decudeR
+fo shtnom
+tsriF
+dna sdnuos lacov
+>efil
+noitavitca decnahne
+depoleved
+sdnuos lacov-non
+GTS-GTM nihtiw
+-itroc
+noitatpadA
+nilliM
+-aviuqe sesnopser
+DT dna DSA
+tnel
+yrotidua ni
+saera
+lausiv ton
+-tsop retaerg ,xetroc deniatsus tneisnart eht ni esnopser -mit lavretni-dexfi noitidnoc
+eht ni secnereffid esnopser deniatsus xetroc yrotidua
+htiw detalerroc ytireves motpmys
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 381
+)44.2(
+79.41
+)07.2(
+90.41
+gniterpretnI
+evisrevA
+:tnetni
+evitacinum
+,retcartsid
+-tcerid
+snoitcurtsni
+laidem
+)75.2(
+16.31
+)06.1(
+17.31
+tnarreba
+ranivlup
+eloR
+lacitrocomalahT
+yldlim
+-yrosnes
+gnidulcni(
+-norferp
+)snoiger
+-gyma-ranivlup
+3 82 A. M. Gonçalves, P. Monteiro
+)56.2(
+66.31
+)67.2(
+20.41
+-imehretnI
+ytivitcennoC
+ekniL
+cirehps
+,evitingoc
+,laicos
+-itrocomalaht
+evitacinummoc
+stnemriapmi
+-imeh-retni
+-noc desaercnI
+sumalaht
+ygolotamotpmys
+)99.5(
+88.72
+)97.6(
+91.62
+76
+-mysa
+-retal
+sirolF
+draw
+seirtem
+noitazila
+eht nihtiw
+tseretni
+noitazilaiceps
+elubol
+ecnamrofreP
+-tfel
+serusaeM
+,rotom
+,egaug
+gnola
+gnidnetxe
+laitapsousiv
+gnisirpmoc
+,elaropmet
+munalp
+-ramarpus
+lanig
+mulucrepo
+decnuonorp
+-udividni
+sla
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 383
+)89.2(
+39.21
+)89.1(
+59.21
+33
+82
+detaler ROS :DSA
+desaercni htiw
+-ilas
+-noC
+krowteN
+-cnuf etats-gnitser
+ytivitcennoc lanoit
+ecneilas neewteb dna sedon krowten -ilpmi snoiger niarb yramirp ni detac gnissecorp yrosnes noitnetta dna siht fo htgnerts :DSA
+tser ta ytivitcennoc
+tnetxe ot detaler
+ni ytivitca niarb
+yrotidua ot esnopser .ilumits elitcat dna
+)21.11(
+11.13
+)69.9(
+22.23
+-noc decuder :DSA
+,-eciov
+,-ecaF
+noitavitcA
+nnamffoH
+neewteb ytivitcen
+-lausivoidua
+laropmet tfel eht
+sesylana
+)AVT( aera eciov
+roirepus eht dna latnorf laidem dna suryg ytivitcennoc :DSA tfel eht neewteb cibmil eht dna AVT roiretna ,ebol eht dna etalugnic suryg latnorf laidem neewteb sa llew
+dna AVT thgir eht ,ebol latnorf eht ,etalugnic roiretna eht dna ebol cibmil desaerced etaduac gnisaercni htiw ytireves motpmys
+3 84 A. M. Gonçalves, P. Monteiro
+)85.9(
+96.33
+noitcnufsyd
+evitisnes-eciov
+ytitnedi-eciov
+-ingocer
+/suclus
+)GTS/STS(
+GTS/STS
+ot derapmoc
+,lacov
+,lacov-non
+deticile
+evitisnes
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 385
+)6.2(
+1.31
+)0.3(
+4.21
+98
+detaicossa-ega
+,skrowten
+seeR
+fo sVMGr
+degnahc
+semulov
+-aler
+,ega
+)sVMGr(
+pihsnoit
+.ygolotamotpmys
+)0.5(
+0.42
+9.32
+detaler-ega
+gnigamioruen
+cilbuP
+esaerced
+VMGr
+lortnoc-ksat
+lateirap-otnorf( )NPF
+,krowten
+degralnE
+ni krowten
+fo ytireves
+-moc-oicos
+citsitua
+eroc lanoitacinum
+motpmys
+—krowten
+sroivaheb
+3 86 A. M. Gonçalves, P. Monteiro
+)3.7(
+5.23
+)1.7(
+9.92
+-inagro
+lanoiger-buS
+etats
+gnitseR
+ralusnI
+adamaY
+noitaz
+elddim
+scitsiretcarahc
+noiger-bus
+lartnev
+-retsulc
+nevird-ataD
+owt deniatnoc
+yllanoitcnuf
+detaitne
+,rotomirosnes
+evitceffa/lanoitome
+snoitcnuf elgnis
+retsulc
+rotomirosnes
+roiretna-snoitcnuf
+cirtemulov
+,”aerA
+laropmeT“
+AVT
+ecnanoseR
+citengaM
+,gnigami
+,yhpargolahpecneotengam
+,etamatulG
+,ytivisnopser-revo
+,tnednepeD
+noitanegyxO
+doolB
+desilaretal
+GTS-GTM
+,latnorf
+,xednI
+,enimatulg
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 387
+,sloot
+ladomitlum
+21 elbaT
+6.01
+desaerceD
+:locotorp
+SRM-GEE
+suoenatnopS
+te ecreiP
+yrotaticxe
+][
+dna )xlG
+ulG(
+snoitartnecnoC
+lacimehcorueN
+)ABAG(
+yrotibihni
+noitcnuj
+yrotibihni srettimsnart
+5.11
+)4.2(
+4.11
+77
+evobA
+tsartnoc
+te streboR
+> SS(
+elitnecrep
+-tosina
+lanoitcarf
+005
+-isyhp
+srotcaf
+lacimehc
+%25 tciderp
+:ypor
+;noitarud
+003(
+-sopmoc
+gninosaer
+DT ycnetal
+)spmar
+smsin
+-goc
+eti
+dezimodnar-oduesp
+emit
+s’niarB
+evitin
+-retni
+sm-0002–006
+%21 tciderp
+ycneicffie
+Bd-54
+noitasnes
+snrettap deretla
+ABAG
+dlohserht
+gniraeh
+noitanimreted
+-rahc noitaludom htob yb
+deziretca
+dna ecnairav
+eht morf
+noitaived
+–erutcurts
+-noitaler
+dehsilbatse
+pihs
+puorg DT
+eht htiw
+defiitnedi
+ledom
+fo noitalupopbus sreiltuo—DSA
+fo noitalupopbuS yldetcepxenu
+05M gnol
+htiw noitcnujnoc
+rewol yltnacfiingis slevel
+3 88 A. M. Gonçalves, P. Monteiro
+> )naem(
+-tneve fo largetnI
+,elbisualp
+sdroW
+lacigoloisyhporueN
+ssecca
+yolB
+-nysed detaler
+elbaecnuonorp
+rekram
+ni noitazinorhc
+dnab zH 02–5 eht tsop s 1–2.0 gnirud noitalumits yrotidua devaelretni htiw drow-non/drow snekot
+:ytiliba
+htiw noitalerroC
+tnemssessa lacinilc -cnuf egaugnal fo DSA htob ni noit DT dna lareneg ot detaler toN ron ytiliba evitingoc motpmys msitua ytireves
+)05.1(
+17.8
+7
+dlihC
+:DSA redlO
+-dom-edutilpma
+evirD
+onafetS
+eD
+ot ytiliba desaerced
+diosunis
+a yb
+detalu
+egnar
+etallicso
+eht ot kcol-esahp
+gnisaercni
+ylraenil
+wol eht ni sulumits
+ycneuqerf ammag
+001–0
+)09.4(
+00.81
+)41.4(
+5.61
+tludA
+gnuoy neewteb DN DT + DSA -cejart latnempoleveD rof tnereffid :seirot rewop-ammag wol esaerced wohs DT ,rewop-ammag ton did DSA elihw :PTS ammag woL htiw detalerroc lacinilc desaercni evititeper rof serocs sroivaheb
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 389
+IPP
+;gnidaer
+piL
+gnitcartxE
+-gocer
+hceeps-lausiV
+kaiworoB
+noitin
+-lausiv gnirud
+stnemevom
+ecaf
+thgir eht ni
+)TM/5V(
+5 aera
+tfel dna
+hceeps-lausiv )ASVT(
+—TM/5V
+thgir :DSA
+htiw ksat
+rewol :DSA
+eht neewteb eht dna ASVT
+TM/5V
+neewteb dna
+TM/5V thgir GFI tfel eht
+-imis
+= DT dna DSA
+sesnopser ral
+rotom-hceeps
+dna snoiger ytivitcennoc
+3 90 A. M. Gonçalves, P. Monteiro
+4.31
+QI naem
+-reffid larutcurts
+-rom
+desab-ecafruS
+awaginaT
+erutcurts
+cirtemohp
+noitalerroc :DSA
+emulov neewteb lartnev tfel eht
+suclus lartnec citsiugnil dna )SCv( serocs lacitroc rekaew :DSA tfel eht ni noitavitca roirepus dna SCv suclus laropmet lacipyta :DSA dnab-ammag krowten )zH 04–52( tfel eht no deretnec SCv
+2.01
+44
+ecnerefer
+-leved lacipytA :DSA
+RM
+snoitaicossA
+noitatargetnI
+te namreB
+etihw fo tnempo
+:yhpargotcart
+noisuffid
+lacitroc dna rettam
+etaeniled
+ylevitatitnauq
+rettam-etihw
+-retal lacipytA :DSA
+ssessa
+erutcurtsorcim
+:tnem
+-saem
+sulucicsaf
+etaucra
+seru
+58 < SS
+fo rekram :001M
+stnemges
+07 > SS
+;ytireves DSA
+-nal :yaled FMM
+tnemriapmi egaug
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 391
+)65.0(
+)63.0(
+7.11
+xetroc yrotiduA
+ecnalab
+-esahp dezilacol
+0001
+saw ammaG dekcol
+gnitser ot derapmoc
+ladiosunis
+laropmeT roirepuS
+evitaler suryG ABAG lacitroc rof snoitartnecnoc -oda/nerdlihc htob stluda dna stnecsel
+0.72
+9.12
+_stnecseloda/nerdlihC
+desaerced :DSA enitaerC/1ABAG hguoht ,slevel )rC( ammaG lacipyt -seloda/nerdlihC
+fo kcal :DSA_stnec -arutam lacipyt /1ABAG fo noit snoitartnecnoc rC dnab-ammag dna ecnerehoc -seloda/nerdlihC deliaf :DSA_stnec -ipyt eht tibihxe ot ot rC/1ABAG lac -rehoc dnab-ammag noitaicossa ecne
+11–3
+:egnaR
+-mysa cirehpsimeH
+noitaminA
+detcartxE
+inatsejaB
+ihgedaS
+DSA ni yrtem
+nim
+)A-V(
+-reviD
+:sexednI
+yrtem
+ton seod nerdlihc
+-amina
+gnihctaw
+)D(
+ecneg
+-tap mron wollof
+detum
+éracnioP
+rebmun
+snret
+)AwV(
+-ruf
+stniop
+noitces
+reht
+3 92 A. M. Gonçalves, P. Monteiro
+)8.1(
+36
+25
+GTS thgir :DSA
+-005 :senoT
+yaled ycnetal 001M
+fo senot
+zH-0001
+–emit
+sm-003
+)yllaruanib(
+:GTS thgir dna
+-curts
+dethgiew-1T
+-tsop ot -erp retaerg
+IRM larut
+ni esaercni sulumits rof PT zH-61 ot
+-4
+DSA ni senot htob retfa CDT susrev sm 051 retaerg :GTS thgiR
+sm-05
+thgir dna
+ot -4 sulumits-tsop
+sm-001
+,)05M(
+htob rof CTI zH-61
+dna ,)001M(
+devresbo saw senot
+)002M(
+sm-002
+DSA susrev CDT
+niamod-emit
+sm 002 retfa
+ycneuqerf–emit latot(
+tfel :stceffe
+egA
+)PT( rewop
+002M thgir dna
+ecnerehoc
+htiw gnisaerced
+))CTI(
+tub CDT ni ega os ssel yltnacfiingis DSA
+noitanegyxO doolB
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 393
+(Stefano et al. 2019; Port et al. 2017). A multimodal imag- processing and attention (Green et al. 2018). Children
+ing study combined MEG, MRI, and GABA magnetic reso- with low sensory over-responsivity showed atypical neunance spectroscopy (MRS) to assess physiological mecha- ral response patterns, with increased prefrontal–amygdala
+nisms associated with auditory processing efficiency in regulation across sensory exposure (Green et al. 2019). A
+high-functioning children/adolescents with ASD. The study different study found intact temporal prediction responses
+found longer M50 latency combined with decreased GABA with altered neural entrainment and anticipatory processes in
+in the left hemisphere for ASD individuals, suggesting an children with ASD (Beker et al. 2021). These results might
+association between sensory response latency and synaptic explain atypical behavioral responses observed in ASD duractivity (Roberts et al. 2020). Similar results were shown in ing sensory processing, mediated by top–down regulatory
+a multimodal study that assessed cortical GABA concen- mechanisms.
+trations and gamma-band coherence in the auditory cortex Differences in response to sound familiarity have also
+and superior temporal gyrus. Decreased GABA1/Creatine been reported in children with ASD, with reduced activity
+levels were found in children/adolescents with ASD, with- in right-hemisphere planum polare for unfamiliar voices,
+out the gamma-band coherence association typically seen reduced activity in a broad extent of fusiform gyrus bilaterin neurotypical subjects (Port et al. 2017). A different study ally, and less activity in the right-hemisphere posterior hipcombining EEG and MRS showed reduced glutamine in pocampus (Abrams et al. 2019). In a different fMRI study,
+the temporal–parietal cortex associated with greater hyper- the authors compared brain responses to vocal changes with
+sensibility to sensory input detection (Pierce et al. 2021). different levels of stimulus saliency (deviancy or novelty)
+A post-mortem study assessed the cytoarchitecture of the and different emotional content (neutral, angry) (Charpenanterior superior temporal area (area of Brodmann), involved tier et al. 2020). Results show no differences between ASD
+in auditory processing and social cognition, by quantifying and neurotypical adults regarding vocal stimuli and novelty
+the number and soma volume of pyramidal neurons in the processing, independently of emotional content. Brain prosupragranular and infragranular layers (Kim et al. 2015). cessing appears typical in both groups, with activation in
+Results showed no differences between ASD adolescents and the superior temporal gyrus, and with larger activation for
+adults age-matched with a neurotypical group (Kim et al. emotional compared to neutral prosody in the right hemi2015). A different study looked at cortical neural inhibition sphere (Charpentier et al. 2020). These results suggest that
+for auditory, visual, and motor stimulation (Murray et al. the processing of emotional cues may be placed at later
+2020). Results showed no increase in the initial transient processing stages, such as insular activation, or at the hipresponse in ASD individuals, with widespread changes in pocampus level. Interestingly, a recent study show altered
+stimulus offset responses (Murray et al. 2020). Although voice processing in ASD which seems to be present already
+results show similar patterns of transient response in ASD at the midbrain level of the auditory pathway (Schelinski
+and TD groups for all cortical regions, larger fMRI ampli- et al. 2022).
+tudes were found at later response components, approxi- Deficits in auditory discrimination have also been found
+mately 6–8 s after stimulus presentation (stimulus duration both in MEG and brain imaging studies (Ganesan et al.
+of 20 s) (Murray et al. 2020). These studies suggest cortical 2016; Claesdotter-Knutsson et al. 2019; Abrams et al.
+excitatory–inhibitory imbalance in areas related to auditory 2019). Individuals diagnosed with ASD seem to have defiprocessing in subjects with ASD. cits in predicting the offset of standard tones, engaging less
+resources for duration tasks compared with pitch discrimiAuditory sensory sensitivities in ASD nation tasks (Lambrechts et al. 2018). Spectrally complex
+sounds can trigger two continuous neural MEG responses
+Sensory sensitivities can be assessed at three different stages in the auditory cortex: the auditory steady-state response
+of sensory processing: initial response to the stimuli, habitu- (ASSR) at the frequency of stimulation, and the sustained
+ation, and generalization of response to novel stimuli. Brain deflection of the magnetic field (sustained field).
+imaging studies in individuals with ASD have found audi- The ASSR is an oscillatory response phased-locked to the
+tory discrimination deficits (Matsuzaki et al. 2019a; Abrams onset of the stimulus, where the frequency of stimulation is
+et al. 2019), as well as increased neural responsiveness upon represented by the same frequency in the primary auditory
+repeated stimuli, with larger fMRI response in the auditory cortex (Stroganova et al. 2020). Both ASD and neurotypical
+cortex that seems specific to temporal patterns of stimula- children with 5–6 years old seem to show right dominant
+tion (Millin et al. 2018). Children with high sensory over- 40 Hz ASSR (Ono et al. 2020). No differences were found
+responsivity showed reduced ability to maintain habituation regarding neural synchrony at 20 Hz for both ASD and TD
+in the amygdala (Green et al. 2019), together with increased children between 5 and 12 years old (Stroganova et al. 2020;
+resting-state functional connectivity between salience net- Ono et al. 2020), suggesting a normal maturation of ASSR
+work nodes and brain regions implicated in primary sensory for low frequencies. Interestingly, the right-side 40 Hz ASSR
+3 94 A. M. Gonçalves, P. Monteiro
+increased with age in the neurotypical group, as opposed sequences (Brennan et al. 2016). Interestingly, ASD chilto ASD children (Ono et al. 2020). Reduced 40 Hz power dren do not seem to have differences in phonological comwas also found in adolescents with ASD at both right and petence but significantly differ in other measures, such as
+left primary auditory cortex, with no difference in gamma- attention, syntax, and pragmatics (Brennan et al. 2016;
+band responses (Seymour et al. 2021). Diminished auditory Wagley et al. 2020), suggesting impairments at language
+gamma-band responses were found in ASD children, indicat- structure knowledge. An event-related desynchrony of the
+ing that peak frequencies likely vary with developmental age auditory cortex in the 5–20 Hz range seems to index lan(Roberts et al. 2021). guage ability in both children with ASD and neurotypical
+The sustained field (SF) is a baseline shift in the electri- controls (Bloy et al. 2019). When speech and non-speech
+cal and magnetic signals upon exposure to a sound lasting were compared, ASD children with poorer language
+for several seconds. The SF adapts to the probability of a composite scores presented a general auditory processsound pattern, reflecting the integration of pitch information ing deficit, with atypical left hemisphere responses in the
+across frequencies within the tonotopic map of the primary high order time-window of 200–400 ms (Yau et al. 2016),
+auditory cortex (A1) (Stroganova et al. 2020). Children diag- and different neural and behavioral effects of syllable-tonosed with ASD seem to have atypical higher order process- syllable processing in speech segmentation (Wagley et al.
+ing in the left hemisphere of the auditory cortex, with corti- 2020).
+cal sources of SF located in the left and right Heschl’s gyri When considering visual-speech recognition tasks,
+(primary auditory cortex) (Stroganova et al. 2020). ASD individuals seem to have difficulties in extracting
+The severity of sensory processing deficits in ASD also speech information from face movements (Borowiak et al.
+seems to be correlated with reduced inter-hemispheric con- 2018). Decreased Blood Oxygenation Level Dependent
+nectivity of auditory cortices (Linke et al. 2018; Tanigawa (BOLD) responses were detected in the right visual area 5
+et al. 2018) and lower verbal IQ (Linke et al. 2018). Inter- and left temporal visual-speech area, as well as lower funcestingly, increased connectivity between the thalamus and tional connectivity between these two brain regions implithe auditory cortex was found in patients with reduced cog- cated in visual-speech perception (Borowiak et al. 2018).
+nitive and behavioral symptomatology (Linke et al. 2018; This multimodal fMRI study combined with eye-tracking
+Tanigawa et al. 2018), which suggests high thalamocorti- data showed that the ASD group had reduced responses
+cal connectivity as a potential compensatory mechanism in not only for emotional but also neutral facial movements
+ASD (Linke et al. 2018). Individuals diagnosed with ASD (Borowiak et al. 2018). High-functioning adults with ASD
+also seem to present abnormal modulation of connectiv- seem to have typical responses for voice-identity tasks,
+ity between pulvinar and cortex, with greater increases in and dysfunctional speech recognition in the right posterior
+pulvinar connectivity with the amygdala (Green et al. 2017). temporal sulcus (Schelinski et al. 2016).
+Regarding processing of social stimuli, reduced connectivity Predictive processing was tested in a naturistic environbetween the left temporal voice area and the superior and ment, by measuring surprisal values, or how much informedial frontal gyrus was found in ASD patients (Hoffmann mation of word contributes given some linguist context
+et al. 2016). Decreased connectivity between the left TVA (Brennan et al. 2019). Results showed bilateral temporal
+and the limbic lobe, anterior cingulate and the medial fron- effect for sentence-context linguistic predictions in an
+tal gyrus as well as between the right TVA and the frontal early time-window (from 26 to 254 ms), for both highlobe, anterior cingulate, limbic lobe and the caudate seems functioning ASD children and TD peers with 3–6 years
+to be associated with increased symptom severity (Hoffmann old (Brennan et al. 2019). A different study showed that
+et al. 2016). as surprisal values increase, the amplitude of the neural
+response also increases in the left primary auditory corLanguage and speech processing in ASD tex, posterior superior temporal gyrus (pSTG), and inferior
+frontal gyrus (IFG) in neurotypical children (Wagley et al.
+Language acquisition involves the integration of top–down 2020). However, ASD children with lower IQ levels did
+and bottom–up processes. Language deficits present in ASD not display such learning pattern (Wagley et al. 2020).
+diagnostic criteria may be related to one of these integra- A longitudinal study tested children in the first months
+tion processes or a combination of both. ASD individuals of life (around 4 months old) who later developed ASD, at
+can have sensory deficits in the bottom–up early sensory 3 years old (Lloyd-Fox et al. 2018). Using functional nearprocessing and/or prediction deficits related to higher order infrared spectroscopy (fNIRS), infants later diagnosed
+assessment. with ASD showed reduced activation to visual social stimPhonological processing seems to be disrupted in ASD uli across the inferior frontal (IFG) and posterior temporal
+children, displaying attenuated MEG response in the (pSTS-TPJ) regions of the cortex, reduced activation to
+right auditory cortex to both legal and illegal phonotactic vocal sounds, and enhanced activation to non-vocal sounds
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 395
+within left lateralized temporal regions (Lloyd-Fox et al. Diffusion MRI studies of the auditory network in patients
+2018). These results suggest that atypical ASD cortical with ASD
+responses may be detectable at early stages.
+A recent study in children with ASD reports decreased gray
+A right ASD brain? Lateralization and inter‐hemispheric matter volume at the fronto-parietal network, associated with
+connectivity the severity of communication score and restricted behaviors. In adults, an increase of gray matter was reported at the
+The inferior frontal and superior temporal areas in the left regions of auditory and visual networks, with the auditory
+hemisphere are crucial for human language processing network being correlated with the severity of the communi(Yoshimura et al. 2017). Some striking findings report ASD cation core, and visual networks with severity of repetitive
+group differences in left and right hemispheres (Edgar et al. and restricted behavior (Yamada et al. 2016). Uncoupled
+2013; Sadeghi Bajestani et al. 2017). Results show lower structure–function relationships in both auditory and lanright–left hemispheric synchronization in young children guage networks have also been reported in ASD (Berman
+with ASD (Brennan et al. 2016), stronger rightward later- et al. 2016), with changes in the relative weight of white
+alization within the inferior parietal lobule, and reduced matter contribution to structure–function relationships (Robleftward lateralization extending the auditory cortex (Floris erts et al. 2020).
+et al. 2016). Neurotypical peers show stronger activation in
+the left auditory cortex for semantic categorization tasks
+Final remarks
+(Tietze et al. 2019), and hemispheric advantage that seems
+to be absent in ASD children (Edgar et al. 2015). Adolescents diagnosed with ASD show weaker cortical activation Experimental design in ASD studies
+in the left ventral central sulcus at word comprehension tasks
+(Tanigawa et al. 2018), indicating atypical hemispheric func- Despite a large number of studies assessing autism spectrum
+tional asymmetries. disorder at the level of auditory processing, it is still not possible to conclude the cause of auditory symptomatology preResting‐sate studies of the auditory network in patients sent in ASD. Children and adults diagnosed with ASD have
+with ASD a neurodivergent cognitive profile, and the heterogeneity of
+both severity and type of symptoms, probably contributes for
+Resting-state connectivity is a correlated signal between this lack of causal explanation. Another heterogeneity facfunctionally related brain regions in the absence of any stim- tor comes from the inclusion criteria for ASD participants,
+ulus (spontaneous signal fluctuation). Results show dynamic such as the diagnostic assessment confirmation tools or the
+functional brain networks altered in children diagnosed with measurements of IQ levels. Some studies analyze their data
+ASD, including cognitive control, subcortical, auditory, considering verbal and non-verbal abilities for ASD chilvisual, bilateral limbic, and default-mode network (Stickel dren, while other studies refer only to the full performance
+et al. 2019). High-functional ASD adults also present altera- of IQ levels. To better illustrate this issue, especially for
+tions in the anterior sector of the left insula and the mid- language components assessment, we can look at the study
+dle ventral sub-region of the right insula in the ASD brain performed by Bloy et al. (2019) that found no differences in
+(Yamada et al. 2016). Atypical spread of activity seems to IQ mean values between ASD and TD peers, but highly sigbe present in ASD individuals, indicated by altered dynamic nificant differences in language ability. Future studies should
+lag patterns in salience, executive, visual, and default-mode include a wider range of standardized assessment tools to
+networks (Raatikainen et al. 2020). Regarding intrinsic neu- determine discrepancies in autistic traits, and larger sample
+ral timescales, both high-functional adults with ASD and size to avoid limitations in the assessment of within-group
+TD peers presented longer timescales in frontal and parietal and multiple comparisons.
+cortices and shorter timescales in sensorimotor, visual, and A consideration should also be made about the accuracy
+auditory areas (Watanabe et al. 2019). Individuals with ASD of diagnosis of children with ASD. In a longitudinal study,
+also seem to display a volumetric increase in the right insula Port and colleagues referred to the inclusion of a group of
+(Yamada et al. 2016). Given that the right insula is primar- children with approximately 8 years old considered to be
+ily specialized for sensory and auditory-related functions, initially on the spectrum. A later follow-up revealed that
+such volumetric expansion might be functionally correlated these children exhibited optimal outcomes at approxiwith previously reported ASD alterations in auditory stimuli mately 12 years old, no longer meeting diagnostic criteria
+processing and auditory sensitivity. for ASD (Port et al. 2016). Interestingly, these children
+showed results in-between ASD and TD peers. A similar
+in-between result was found in ASD siblings emotional
+3 96 A. M. Gonçalves, P. Monteiro
+perceptions (Waddington et al. 2018), indicating a possibil- Auditory cortex: a central role in ASD?
+ity of contextual interference in ASD traits, such as parenting. Sometimes, parents’ perception questionnaires are Deficits in bottom–up early sensory processing of auditory
+assessed without taking into consideration the social, eco- input
+nomic, and affective influence of parenting and/or children’s
+educators and peers. When designing auditory research stud- Low-level auditory stimuli (e.g., pitch discrimination) defiies, it would be important to also consider other relevant cits vary widely within ASD, with some interesting differdaily-life features, such as special talents, levels of anxiety ences when low- and high-functioning children (based on
+and aggression, and sensory challenges. IQ assessment) are compared (Table 13). ASD individuals
+One main limitation of brain imaging and EEG auditory seem better at detecting additional unexpected and expected
+studies in ASD is individual discomfort thresholds, such as sounds at several acoustic parameters, showing an increased
+sensibility to sound levels or immobility requirements dur- auditory perceptual capacity, but display deficits in detecing imaging sessions. By analyzing experimental designs, it tion and discriminatory tasks, especially in the presence of
+is possible to see the wide variety of methods and protocols noise. Difficulties in the processing of sensory stimuli have
+that are applied, even for similar techniques. For instance, been confirmed by electrophysiology and brain imaging data
+some participants are allowed to sleep during ABR record- at early stages of perceptual processing. ASD patients with
+ings (Fujihira et al. 2021), while some participants watch verbal disabilities seem to be particularly impaired in terms
+videos during the experiment (Jones et al. 2020; Chen et al. of cortical processing of acoustic inputs. Larger idiosyncrasy
+2019), creating different conditions to assess similar vari- seems to be present in high-level auditory areas, with deficits
+ables across studies. Another important consideration is being associated with severity of social and communication
+medication status as an eligibility criterion for ASD studies. symptoms. One possibility is to look at the core aspects of
+Some studies detail the presence or absence of medication, autism as a cascading effect of unusual auditory and lansuch as risperidone, anxiolytics, or antidepressants (Port guage trajectories (prosody, semantic context). Individuals
+et al. 2016), or simply exclude ASD-medicated participants, with ASD seem to have alterations in multisensory integrawhile other do not report any criteria regarding medication. tion, displaying poorer performance in multisensory tasks
+The underlying conceptualization of autism and associ- requiring the auditory modality. It is still not clear whether
+ated deficits and impairments through the lens of the DSM ASD sensory idiosyncrasy affects all types of audiovisual
+might push researchers and clinicians to prioritize the cor- integration and whether these deficits can be compensated
+rection of perceived deficits as the major goal of behavio- by later attentional processes. For non-multimodal studies,
+ral intervention (American Psychiatric Association (APA) further auditory investigation should guarantee that unisen2013; Schuck et al. 2022). Given the neurodiversity and indi- sory conditions can be assessed without visual influence
+vidual differences present in ASD subjects, future studies (blind conditions) and should control whether auditory proshould ensure a comprehensive neuropsychological evalu- cessing responses are affected by attention deficits.
+ation, for both ASD and control subjects. As an example, Difficulties in understanding others are a core feature
+studies often include the term “high or low functioning”, of autism spectrum disorders (Baron-Cohen 2001). At the
+which is not an official medical diagnosis; hence, it is not emotional level, individuals with ASD seem to have deficits
+clear at every study whether this descriptor is based on full- judging auditory valence and vocal emotion recognition,
+scale IQ and language, verbal and non-verbal, or adaptive but with normal pro-social functioning, suggesting a norbehavior and daily functioning measures. To acknowledge mal social awareness and motivation. Future auditory studcultural differences, future studies could also include social ies should also look into Theory of Mind manifestations,
+and ecological validity measures (Schuck et al. 2022), with emphasizing social motivation and reward associated with
+assessment of the socio-cultural context at individual, insti- communication. A detrimental effect on communication and
+tutional, and family levels, using self-report measures. For increased arousal on ASD children is observed in experia better understanding of the human neurocognitive spec- ments within a noise context. Interestingly, when the context
+trum, both ASD and control subjects should be assessed changes to silent, no differences in speech comprehension
+at other areas of interest, such as self-determination, self- are found, suggesting a relevant role of auditory sensory
+esteem, social inclusion, well-being, personal development, overload in ASD individuals.
+interpersonal relationships, measures of quality of life, and
+functional adaptive skills (Schuck et al. 2022). Changes in higher‐order integration processing of auditory
+information
+Results assessing phonological processing, language components, speech non-speech, and visual-speech recognition,
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 397
+Table 13 Integrity of cognitive function
+Main results
+Attention Deficits in divided, sustained, selective, and spatial attention
+ND when types of attention are compared
+HIGH-FUNCTIONING
+Attenuated P3a mean voltages
+ADULTS: ND P3a latencies
+ADULTS: Early ERP responses (P50 amplitude) positively correlated to increased sensory sensitivity
+MSI Distinctive in ASD
+LOW-FUNCTIONING HIGH-FUNCTIONING
+Impairments at sensitivity to asynchronies (video-audio) Low-level perceptual processes
+Correlated with language abilities Intact low-level audiovisual integration
+Greater multisensory reaction time facilitation for TD adults
+High-level perceptual processes
+Poorer multisensory temporal acuity
+Poorest performances in auditory modality compared to visual
+modality
+Acoustic parameters HIGH-FUNCTIONING
+Deficits in the intensity or loudness of stimuli
+Deficits in discrimination (e.g., higher auditory duration discrimination threshold of stimuli)
+Enhanced memory for vocal melodies
+Enhanced pitch discrimination –
+Discrimination ability varies widely within ASD
+Noise Detrimental effect of noise and increased arousal
+Worse speech comprehension in noise condition
+ND: without noise condition
+Temporal processing silent Reduced P2 amplitude
+gaps
+Sensory habituation LOW-FUNCTIONING HIGH-FUNCTIONING
+Reduced habituation P1 No reduction between the first and the last ERP
+Decrease in the amplitude MMN TD: negative slope; SD: positive slope
+Environmental change LOW-FUNCTIONING
+Greater P3a amplitude to novel sounds
+Youth: slower attenuation of the N1 response to infrequent tones and
+P3a response to novel sounds
+Hemisphere activation LOW-FUNCTIONING HIGH-FUNCTIONING
+Speech detection left hemisphere Bilateral attenuation
+Negative MMN response right hemisphere more activated
+Error prediction HIGH-FUNCTIONING
+ASD + TD: decreased MMN
+ND between ASD + TD
+N1: similar for ASD and TD
+MMN modulated by global context: smaller effect in ASD
+No differences P3b
+Reduced superior frontal cortex (FC) to unexpected events
+Increased dorsolateral prefrontal cortex (PFC) activation to expected events
+LANGUAGE
+Prosody LOW-FUNCTIONING HIGH-FUNCTIONING
+Reduced P1 amplitude diminished amplitude of P3a
+Larger P3a amplitude (P3a latencies shorter in adults) slower perceptual discrimination
+Earlier MMN
+Vowel + tone Pure-tone: diminished response amplitudes and delayed latency
+MMN; ND P3a
+Vowel: smaller P3a; ND MMN
+Speech vs. non-speech LOW-FUNCTIONING HIGH-FUNCTIONING
+Speech stimuli No P1 enhancement as TD N330 match/mismatch responses right hemisphere
+3 98 A. M. Gonçalves, P. Monteiro
+Table 13 (continued)
+Nonspeech stimuli Similar P1 enhancement TD: larger MMN responses (speech pitch contour) and stronger
+MMN (speech pitch height)
+Nonvocal sounds Smaller P100
+Smaller right fronto-temporal ASD: more positive MMR (speech pitch height)
+negative Tb peak non-vocal
+sounds
+Atypical response to non-vocal
+Semantic congruence LOW-FUNCTIONING
+N400 effect with shorter latency in TD
+Delayed speed of processing
+SON LOW-FUNCTIONING HIGH-FUNCTIONING
+N100 amplitude, SON negativity Auditory filtering disruption
+Strength of LPPs positively correlated with auditory filtering abilities
+TDs and ASD-Vs: significant MMRs to OON multisetting
+Note: descriptor of functioning (low versus high) based on IQ measurements
+suggest that processing at the auditory cortex is altered in of verbal cues, a reduced connectivity between the left
+ASD. This atypical sensory processing may interfere with temporal voice area and the superior and medial frontal
+perceptual mechanisms where individuals anticipate what gyrus has been reported. Interestingly, thalamocortical
+will happen, based on their perceived sensory information. overconnectivity has been reported in several studies
+Observed differences in auditory perception in ASD might albeit with different interpretations: it might reflect lack
+not be related with attention allocation to acoustic stimuli, of thalamocortical inhibition (which could cause difficulbut rather to difficulties in recognition and integration of ties in attentional sensory information), or it might be a
+acoustic information, such as the process of understanding compensatory mechanism (that could serve to mitigate
+speech from other people. Deficits at the level of commu- reduced synchronization).
+nicative function would reduce the ability of individuals
+with ASD to learn several language components, such as Auditory processing in ASD and neurodevelopmental
+phonology, syntax, and semantics. Children use prior infor- trajectories
+mation to incrementally narrow down the set of possible
+interpretations for a sentence, highlight how high-level rep- Clinical biomarkers can offer the opportunity to improve
+resentations can propagate to low-level processing stages. predictions, diagnosis, stratification by severity and subDeficits in habituation or adaption could potentially lead types, and response indices for pharmaceutical developto an inability to form predictions. Such changes in higher ment. Such biomarkers should ideally be robust, sensitive,
+order processing may impact the development of language specific to the disorder, and scale with severity (Port et al.
+and interfere with communication. 2015), but finding biomarkers for ASD requires a deep
+Integrity of the central nervous system seems to be understanding of its neurobiological underpinnings. A
+affected in ASD individuals, with auditory alterations correlation between neuroanatomical, genetic, biochemibeing detectable during early development (Table 14). cal, and immune findings with clinical ASD diagnosis is
+Several studies indicate atypical brain maturation, still unclear (Levin and Nelson 2015). Furthermore, the
+abnormal neural network synchronization, and func- heterogeneity of age-related phenotypes in ASD poses
+tional alterations in the primary auditory cortex, trailed a challenge in the pursuit of clinical biomarkers. In that
+by impaired cognitive function, such as attention, inhibi- sense, functional signatures derived from electrophysitory processing, and neural discrimination processes. ological and imaging studies might become promising
+Most individuals diagnosed with ASD have auditory biomarkers given that they offer a temporal layer that
+sensory issues, being mainly hypersensitive to sounds. could help revealing putative biological trajectories along
+Some reports also indicate that individuals with ASD the development process.
+may have deficits in lateralized cognitive functions as The brain is remarkably malleable, capable of restrucwell as functional and brain structural asymmetry, with turing itself in response to experience. Major sculpting of
+disproportionate overgrowth of audio and visual sensory brain circuits occurs during specific time windows known
+networks. In social tasks involving auditory processing as critical periods (Leblanc and Fagiolini 2011). Distinct
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 399
+suovren
+lartnec
+ytirgetnI
+gninoitcnuf-hgiH
+citengam-dekovE
+ta stnemriapmI
+sdlefi
+)sraey
+>(
+dna 05M
+~(
+gnuoy
+002
+fo tnednepednI
+lamronbA
+rotcartsid/esioN
+nommoc
+:noitidnoc
+,puorg
+devreserp
+saw GFI
+52–41(
+dnab ateb
+:esioN
+α
+sdnab
+snoitaludom
+ni noitcuder
+β
+γ
+redlO
+→ ecnalabmi
+→
+lateirap-laropmet
+enimatulg
+ni ABAG
+snoruen
+ladimaryp
+amos
+:noitpursid
+noitibihnI
+tesffo
+seitiraluger
+tcartxe
+ytilibanI
+noitnettA
+aladgyma
+detacilpmi
+sedon
+etats-gnitser
+dna gnissecorp
+4 00 A. M. Gonçalves, P. Monteiro
+lanoitomE
+fo aerA
+eralop
+erehpsimeh-thgir
+ni ytivitca
+nihtiw xet suryg
+latipicco
+erehpsimeh-tfeL
+mrofisuF
+fo xetroc
+ot laretaloretna
+,iryg
+revo 1A
+esahp
+fo ycnetsisnoc
+)γ(
+04 decudeR
+detalugersyd
+yllacol
+)scitamgarp
+xatnys
+,noitnetta(
+roirefnI
+regnortS
+lanigramarpus
+lateirap dna
+004-002(
+suclus
+lartnev tfel
+eht ni noitcnufsyD
+/5V(
+thgir DLOB
+↓
+ni seitlucffiiD
+)TM
+-lausiv
+tfel DLOB
+tnemevom
+laicaf
+dna lanoitomE
+)ASVT(
+aera hceeps
+)snrettap
+eye ralimis(
+noitacolla
+fo ssecorp
+:gninoitcnuf_hgiH
+fo nrettap
+:gninoitcnuf_woL
+detavitca
+:stnecseloda
+:nerdlihC
+eht fo noitazinagro
+:stludA
+ni spihsnoitaler
+noitcnuf–erutcurts
+delpuocnU
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 401
+critical periods underlie different modalities, ranging
+from visual processing to language and social development. Critical periods begin in primary sensory areas
+and occur sequentially in the brain, requiring a precise
+balance of excitatory/inhibitory (E/I) neurotransmission
+(Bourgeron 2009). These periods close after structural
+consolidation, diminishing future plasticity as the brain
+reaches adulthood. Although critical periods provide an
+exceptional time-window for learning and consolidation,
+they also represent a period of great vulnerability for the
+developing brain.
+Different neurodevelopmental trajectories and brain
+maturation processes may explain the heterogeneity of
+behavioral and cognitive traits observed in ASD. Checking the integrity of the peripheral auditory system as a
+longitudinal measure of auditory maturation seems to
+hold some predictive value. ABR studies (both click-ABR
+and speech-ABR) tend to show longer latencies in children with ASD, and several EEG studies show unstable
+neural tracking in subcortical auditory processing. However, not all children have the same clinical presentation,
+suggesting the potential existence of auditory processing-related subtypes of children with ASD. Considering
+the results from ABR studies, one interesting finding is
+ABR longitudinal profile across development that seems
+to indicate shorter latencies in newborns, longer latencies
+in ASD children compared to newborns, no differences in
+adolescents, and normal ABR in adults. Infants and toddlers later diagnosed with ASD present delayed auditory
+brainstem responses, mainly with later wave V latencies
+(Tecoulesco et al. 2020; Ramezani et al. 2019; Chen et al.
+2019), that does not seem to persist through development.
+These findings highlight a potential difference in terms
+of auditory brainstem maturation timing, or the existence
+of compensatory mechanisms such as increasing myelin
+density. Given that ABR testing is relatively non-invasive
+and low cost, it could be advantageous to study longitudinal auditory brainstem maturation in children at a higher
+risk for ASD.
+Interestingly, diffusion MRI and MEG studies suggest
+a deficiency in audiovisual temporal processing, with
+prolonged cortical response in older children with ASD,
+mainly mismatch negativity and middle latency delays
+(M50/M100) (Stevenson et al. 2017, 2018), together with
+atypical development of white matter and cortical function (Berman et al. 2016). Such results could reflect an
+abnormal maturation of the brainstem that could affect
+the temporal synchrony of neuronal firing, or/and white
+matter alterations that could lead to poor signal conduction. Given the range of ASD presentations along development, it could be useful to assess the longitudinal profile of ASD children in a multimodal analysis, comparing
+the neuropsychological profile, the auditory brainstem
+cirehpsimehretnI
+ytivitcennocrevo
+reep
+4 02 A. M. Gonçalves, P. Monteiro
+maturation, together with an assessment of myelin and MED-NEU/28073/2017; POCI-01-0145-FEDER-028073. This work
+cortical response profiles. has also been supported by FCT under Project UIDB/50026/2020 and
+UIDP/50026/2020; and by Norte Portugal Regional Operational ProThe usefulness of longitudinal EEG as a diagnostic
+gramme (NORTE 2020), under the European Regional Development
+tool for uncovering developmental trajectories in ASD Fund (ERDF): NORTE-01-0145-FEDER-000013; NORTE- 01-0145has been recently suggested, showing that delta and FEDER-000023. A.M.G. was supported by a doctoral fellowship (PD/
+gamma frequency power trajectories can differentiate BD/137759/2018) from FCT, as part of the Inter-University Doctoral
+Programme in Ageing and Chronic Disease (PhDOC).
+autism outcomes, in the first postnatal year (GabardDurnam et al. 2019). Furthermore, EEG spectral power Funding Open access funding provided by FCT|FCCN (b-on).
+has been suggested as a marker to differentiate between
+low- and high-risk ASD infants at 6 months of age (Tier- Data availability All data is provided with this paper.
+ney et al. 2012), as well as a marker of disease sever- Open Access This article is licensed under a Creative Commons Attriity in girls with Rett syndrome (Roche et al. 2019). The bution 4.0 International License, which permits use, sharing, adaptaobservation of increased power in the delta band could tion, distribution and reproduction in any medium or format, as long
+represent abnormal cortical inhibition due to dysfunc- as you give appropriate credit to the original author(s) and the source,
+provide a link to the Creative Commons licence, and indicate if changes
+tional GABAergic signaling (Roche et al. 2019). Given
+were made. The images or other third party material in this article are
+that auditory-related gamma and alpha powers also seem included in the article's Creative Commons licence, unless indicated
+to be altered in ASD subjects along development (Port otherwise in a credit line to the material. If material is not included in
+et al. 2016; Pierce et al. 2021; Stefano et al. 2019), it the article's Creative Commons licence and your intended use is not
+permitted by statutory regulation or exceeds the permitted use, you will
+would be interesting to assess these measures together
+need to obtain permission directly from the copyright holder. To view a
+with social, cognitive, and language abilities, as potential copy of this licence, visit http://c reati vecom mons.o rg/l icens es/b y/4.0 /.
+predictors of later outcomes in ASD.
+Not many studies have looked into E/I balance related
+to auditory processing in ASD. The imbalance hypothesis
+is highly promising, given the suggestion of cortical excit- References
+atory–inhibitory imbalance in areas related to auditory
+processing in subjects with ASD (Murray et al. 2020). It Abrams DA, Padmanabhan A, Chen T, Odriozola P, Baker AE, Kochis also highly promising, since it provides the basis for a alka J et al (2019) Impaired voice processing in reward and salience circuits predicts social communication in children with
+number of ASD biomarkers at various levels, from molautism. Elife 8:e39906. https://d oi.o rg/1 0.7 554/e Life.3 9906
+ecules to the neural networks that ultimately determine Aggarwal P and Gupta A (2019) Multivariate graph learning for detectbehavior (Levin and Nelson 2015). For instance, posi- ing aberrant connectivity of dynamic brain networks in autism.
+tron emission tomography (PET) is a molecular imaging Med Image Anal 56:11–25. https://d oi.o rg/1 0.1 016/j.m edia.
+2019.0 5.0 07
+technique that can be utilized in vivo for dynamic and
+Ainsworth K, Ostrolenk A, Irion C, Bertone A (2020) Reduced mulquantitative measurement of neurotransmitter release in tisensory facilitation exists at different periods of development
+the human brain. Given the clear evidence stemming from in autism. Cortex 134:195–206. https://d oi.o rg/1 0.1 016/j.c ortex.
+animal studies (Castro and Monteiro 2022) showing audi- 2020.0 9.0 31
+American Psychiatric Association (1994) Diagnostic and Statistical
+tory dysfunction and E/I imbalance in different animal
+Manual of Mental Disorders, 4th edition (DSM-IV). (American
+models of ASD, it would be interesting to see results from Psychiatric Publishing, Ed.) (4th ed.). Washington, DC
+PET studies looking at excitatory and inhibitory neuro- American Psychiatric Association (2013) Diagnostic and Statistical
+transmitter systems, cerebral glucose metabolism, blood Manual of Mental Disorders, 5th edition (DSM-5). (American
+Psychiatric Publishing, Ed.) (5th ed.). Washington, D.C
+flow perfusion, and inflammation in the CNS in ASD
+Arnett AB et al (2018) Auditory perception is associated with implicit
+patients, while performing specific auditory tasks for language learning and receptive language ability in autism specassessment of sensory function. In summary, a multivari- trum disorder. Brain Lang 187:1–8. https://d oi.o rg/1 0.1 016/j.
+ate combination of biomarkers may be the most promising bandl.2 018.0 9.0 07
+Aslan E, Guzel I, Caypinar B, Samanci B, Oysu C (2022) Evaluation of
+tool for a better understanding of the significant role of
+the auditory system in autistic children using evoked otoacoustic
+neurodevelopmental change in ASD. emissions and a contralateral suppression test. Ear Nose Throat
+J. https://d oi.o rg/1 0.1 177/0 14556 13198 38934
+Acknowledgements We thank all members of the Monteiro Lab and Baron-Cohen S (2001) Theory of mind in normal development and
+NERD domain for their support and discussions. We thank I. Soares autism. Prisme 34:74–183
+for suggestions that greatly improved the manuscript. Beckman ME, Pierrehumbert JB (1986) Intonational structure in Japanese and English. Phonol 3:255–309. https:// doi.o rg/ 10.1 017/
+Author contributions AMG conceptualized and wrote the paper. PM S09526 75700 00066 X
+conceptualized and revised the paper. This work has been funded Beker S, Foxe JJ, Molholm S (2021) Oscillatory entrainment mechaby FEBS (Federation of European Biochemical Societies) Excel- nisms and anticipatory predictive processes in Autism Spectrum
+lence Awards 2021, and Fundação para a Ciência e a Tecnologia
+(FCT) Grants 2022.05228.PTDC; 2021.01032.CEECIND; PTDC/
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 403
+Disorder. J Neurophysiol 126:1783–1798. https://d oi.o rg/1 0. electrophysiological investigation in children and adults. J Neu1152/j n.0 0329.2 021 rodev Disord 10:28. https://d oi.o rg/1 0.1 186/s 11689-0 18-9 246-9
+Bennetto L, Keith JM, Allen PD, Luebke AE (2016) Children with Charpentier J, Latinus M, Andersson F, Saby A, Cottier JP, Bonnetautism spectrum disorder have reduced otoacoustic emissions at Brilhault F et al (2020) Brain correlates of emotional prosodic
+the 1 kHz mid-frequency region. Autism Res 10:337–345. https:// change detection in autism spectrum disorder. NeuroImage Clin
+doi.o rg/1 0.1 002/a ur.1 663 28:102512. https://d oi.o rg/1 0.1 016/j.n icl.2 020.1 02512
+Berman JI, Edgar JC, Blaskey L, Kuschner ES, Levy SE, Ku M Chen J, Liang C, Wei Z, Cui Z, Kong X, Dong CJ et al (2019) Atypical
+et al (2016) Multimodal diffusion-MRI and MEG assessment longitudinal development of speech-evoked auditory brainstem
+of auditory and language system development in autism spec- response in preschool children with autism spectrum disorders.
+trum disorder. Front Neuroanat 10:30. https://doi.org/10.3389/ Autism Res 12:1022–1031. https://d oi.o rg/1 0.1 002/a ur.2 110
+fnana.2016.00030 Chen F, Zhang H, Ding H, Wang S, Peng G and Zhang Y et al (2021)
+Best CT (2019) The diversity of tone languages and the roles of pitch Neural coding of formant-exaggerated speech and nonspeech in
+variation in non-tone languages: considerations for tone percep- children with and without autism spectrum disorders. Autism Res
+tion research. Front Psychol 10:364. https://d oi.o rg/1 0.3 389/ 14:1357–1374. https://d oi.o rg/1 0.1 002/a ur.2 509
+fpsyg.2 019.0 0364 Chowdhury R, Sharda M, Foster N, Germain E, Tryfon A, DoyleBharath R, Moodithaya SS, Halahalli H, Undaru SB, Nallilu SK Thomas K et al (2017) Auditory pitch perception in autism spec(2021) Evaluation of sympathetic sudomotor responses to audi- trum disorder is associated with nonverbal abilities. Perception
+tory stimuli in children with autism spectrum disorders. Indian J 46:1298–1320. https://doi.org/10.1177/0301006617718715
+Psychiatry 62:494–500. https://d oi.o rg/1 0.4 103/p sychi atry.I ndia Claesdotter-Knutsson E, Åkerlund S, Cervin M, Råstam M, LindnJPsyc hiatr y vall M (2019) Abnormal auditory brainstem response in the
+Bidet-Caulet A et al (2017) Atypical sound discrimination in children pons region in youth with autism. Neurol Psychiatry Brain Res
+with ASD as indicated by cortical ERPs. J Neurodev Disord. 32:122–125. https://d oi.o rg/1 0.1 016/j.n pbr.2 019.0 3.0 09
+https://d oi.o rg/1 0.1 186/s 11689-0 17-9 194-9 Cohen D (1972) Magnetoencephalography: detection of the brain’s
+Bloy L, Shwayder K, Blaskey L, Roberts TPL, Embick D (2019) A electrical activity with a superconducting magnetometer. SciSpectrotemporal correlate of language impairment in autism ence (80–) 175:664–666. https:// doi.o rg/1 0.1 126/s cienc e. 175.
+spectrum disorder. J Autism Dev Disord 49:3181–3190. https:// 4022.6 64
+doi.o rg/1 0.1 007/s 10803-0 19-0 4040-x Cole DM, Smith SM, Beckmann CF (2010) Advances and pitfalls in
+Boets B, Verhoeven J, Wouters J and Steyaert J (2015) Fragile spec- the analysis and interpretation of resting-state FMRI data. Front
+tral and temporal auditory processing in adolescents with autism Syst Neurosci 4:1–15. https://d oi.o rg/1 0.3 389/f nsys.2 010.0 0008
+spectrum disorder and early language delay. J Autism Dev Disord Crasta JE, Salzinger E, Lin M, Gavin WJ, Davies PL and Lane A
+56(6):1845–1857. https://d oi.o rg/1 0.1 007/s 10803-0 14-2 341-1 (2020) Sensory processing and attention profiles among chilBorgolte A et al (2021) Neuropsychologia Enhanced attentional pro- dren with sensory processing disorders and Autism spectrum
+cessing during speech perception in adult high-functioning disorders. Front Integr Neurosci 14(May):1–10. https://d oi.o rg/
+autism spectrum disorder: an ERP-study. Neuropsychologia 10.3 389/f nint.2 020.0 0022
+161:108022. https://d oi.o rg/1 0.1 016/j.n europ sycho logia.2 021. Delacroix L, Malgrange B (2015) Cochlear afferent innervation devel108022 opment. Hear Res 330:157–169. https://d oi.o rg/1 0.1 016/j.h eares.
+Borowiak K, Schelinski S, von Kriegstein K (2018) Recognizing vis- 2015.0 7.0 15
+ual speech: reduced responses in visual-movement regions, but Delgado CF, Simpson EA, Zeng G, Delgado RE, Miron O (2021)
+not other speech regions in autism. NeuroImage Clin 20:1078– Newborn auditory brainstem responses in children with devel1091. https://d oi.o rg/1 0.1 016/j.n icl.2 018.0 9.0 19 opmental disabilities. J Autism Dev Disord. https://d oi.o rg/1 0.
+Bourgeron T (2009) A synaptic trek to autism. Curr Opin Neurobiol 1007/s 10803-0 21-0 5126-1
+19:231–234. https://d oi.o rg/1 0.1 016/j.c onb.2 009.0 6.0 03 Demopoulos C, Yu N, Tripp J, Mota N, Brandes-Aitken AN, Desai SS
+Brennan JR, Wagley N, Kovelman I, Bowyer SM, Richard AE and et al (2017) Magnetoencephalographic imaging of auditory and
+Lajiness-O’Neill R et al (2016) Magnetoencephalography shows somatosensory cortical responses in children with autism and
+atypical sensitivity to linguistic sound sequences in autism spec- sensory processing dysfunction. Front Hum Neurosci 11:259.
+trum disorder. NeuroReport 27:982–986. https://d oi.o rg/1 0.1 097/ https://d oi.o rg/1 0.3 389/f nhum.2 017.0 0259
+WNR.0 00000 00000 00643 Depriest J, Glushko A, Steinhauer K, Koelsch S (2017) Language
+Brennan JR, Lajiness-O’Neill R, Bowyer S, Kovelman I, Hale JT and music phrase boundary processing in Autism Spectrum
+(2019) Predictive sentence comprehension during story-listen- Disorder: an ERP study. Sci Rep. https://d oi.o rg/1 0.1 038/
+ing in autism spectrum disorder disorder. Lang Cogn Neurosci s41598-0 17-1 4538-y
+34:428–439. https://d oi.o rg/1 0.1 080/2 32737 98.2 018.1 56048 3 De Stefano LA, Schmitt LM, White SP, Mosconi MW, Sweeney JA and
+Brinkert J, Remington A (2020) Making sense of the perceptual capaci- Ethridge LE (2019) Developmental effects on auditory neural
+ties in autistic and non-autistic adults. Autism 24:55–59. https:// oscillatory synchronization abnormalities in autism spectrum
+doi.o rg/1 0.1 177/1 36236 13209 22640 disorder. Front Integr Neurosci 13:34. https://d oi.o rg/1 0.3 389/
+Castro AC, Monteiro P (2022) Auditory dysfunction in animal mod- fnint.2 019.0 0034
+els of autism spectrum disorder. Front Mol Neurosci 15:1– Distefano C, Senturk D, Jeste SS (2019) Developmental Cognitive
+11. https://d oi.o rg/1 0.3 389/f nmol.2 022.8 45155 Neuroscience ERP evidence of semantic processing in children
+Celesia GG (2015) Hearing disorders in brainstem lesions. In: Hand- with ASD. Dev Cogn Neurosci 36:100640. https://d oi.o rg/1 0.
+book of Clinical Neurology 509–536 1016/j.d cn.2 019.1 00640
+Chahboun S, Vulchanov V, Saldaña D, Eshuis H, Vulchanova M (2016) Dunn W (1999) Sensory profile. Psychological Corporation
+Can you play with fire and not hurt yourself? A comparative Dunn LM and Dunn LM (1965) Peabody picture vocabulary test
+study in figurative language comprehension between indi- Dwyer P, Wang X, Meo-monteil RD, Hsieh F, Saron CD and Rivera
+viduals with and without autism spectrum disorder. PLoS One SM et al (2020) Defining clusters of young autistic and typically
+11:e0168571. https://d oi.o rg/1 0.1 371/j ourna l.p one.0 16857 1 developing children based on loudness-dependent auditory elecCharpentier J, Kovarski K, Malvy J, Saby A, Latinus M (2018) Emo- trophysiological responses. Mol Autism 11:1–17. https://d oi.o rg/
+tional prosodic change detection in autism Spectrum disorder: an 10.1 186/s 13229-0 20-0 0352-3
+4 04 A. M. Gonçalves, P. Monteiro
+Dwyer P, Wang X, Meo RD, Fushing M, Clifford H and Rivera SM Ganesan S, Khan S, Garel KA, Hämäläinen MS, Kenet T (2016)
+(2021) Using clustering to examine inter-individual variability in Normal evoked response to rapid sequences of tactile
+topography of auditory event—related potentials in autism and pulses in autism spectrum disorders. Front Hum Neurosci
+typical development. Brain Topogr 34:681–697. https://d oi.o rg/ 10:433. https://d oi.o rg/1 0.3 389/f nhum.2 016.0 0433
+10.1 007/s 10548-0 21-0 0863-z Georgiou GP (2020) Identification of native vowels in normal
+Edgar JC et al (2013) Neuromagnetic oscillations predict evoked- and whispered speech by individuals with autism spectrum
+response latency delays and core language deficits in autism disorder. J Autism Dev Disord. https://d oi.o rg/1 0.1 007/
+spectrum disorders. J Autism Dev Disord 45:395–405. https:// s10803-0 20-0 4702-1
+doi.o rg/1 0.1 007/s 10803-0 13-1 904-x Germain E, Foster N, Sharda M, Chowdhury R, Tryfon A, DoyleEdgar JC, Fisk IV CL, Berman JI, Chudnovskaya D, Liu S, Pandey Thomas K et al (2018) Pitch direction ability predicts melodic
+J et al (2015) Auditory encoding abnormalities in children perception in autism. Child Neuropsychol 25:445–465. https://
+with autism spectrum disorder suggest delayed development of doi.o rg/1 0.1 080/0 92970 49.2 018.1 48895 4
+auditory cortex. Mol Autism 6:1–14. https://d oi.o rg/1 0.1 186/ Gonzalez-Gadea ML, Chennu S, Bekinschtein TA, Rattazzi A, Beraudi
+s13229-0 15-0 065-5 A, Tripicchio P et al (2015) Predictive coding in autism spectrum
+Eggermont JJ and Schmidt PH (1990) The auditory brainstem response. disorder and attention deficit hyperactivity disorder. J NeuroIn: Colon EJ, Viss SL (eds) Evoked potential Man. 41–77 physiol 114(5):2625–2636. https://d oi.o rg/1 0.1 152/j n.0 0543.
+ElMoazen D, Sobhy O, Abdou R, AbdelMotaleb H (2020) Binaural 2015
+interaction component of the auditory brainstem response in chil- Golan O, Gordon I, Fichman K, Keinan G (2018) Specific patterns of
+dren with autism spectrum disorder. Int J Pediatr Otorhinolaryn- emotion recognition from faces in children with ASD: results of
+gol 131:109850. https://d oi.o rg/1 0.1 016/j.i jporl.2 019.1 09850 a cross-modal matching paradigm. J Autism Dev Disord 48:844–
+Emmons KA et al (2022) Auditory attention deployment in young 852. https://d oi.o rg/1 0.1 007/s 10803-0 17-3 389-5
+adults with autism spectrum disorder. J Autism Dev Disord. Goris J, Braem S, Nijhof AD, Rigoni D, Deschrijver E, Cruys S et al
+https://d oi.o rg/1 0.1 007/s 10803-0 21-0 5076-8 (2018) Sensory prediction errors are less modulated by global
+Felix R, Gourévitch B, Portfors C (2018) Subcortical pathways: context in autism spectrum disorder. Biol Psychiatry Cogn Neutowards a better understanding of auditory disorders. Hear Res rosci Neuroimaging 3:667–674. https://d oi.o rg/1 0.1 016/j.b psc.
+362:48–60. https://d oi.o rg/1 0.1 016/j.h eares.2 018.0 1.0 08 2018.0 2.0 03
+Floris DL, Lai MC, Auer T, Lombardo MV, Ecker C, Chakrabarti B Green SA, Hernandez L, Bookheimer SY and Dapretto M (2016) Saliet al (2016) Atypically rightward cerebral asymmetry in male ence network connectivity in autism is related to brain and behavadults with autism stratifies individuals with and without lan- ioral markers of sensory over-responsivity. J Am Acad Child
+guage delay. Hum Brain Mapp 37:230–253. https://d oi.o rg/1 0. Adolescent Psychiatry 55(7):618–626. https://d oi.o rg/1 0.1 016/j.
+1002/h bm.2 3023 jaac.2 016.0 4.0 13
+Font-Alaminos M, Cornella M, Costa-Faidella J, Hervás A, Leung Green SA, Hernandez L, Bookheimer SY, Dapretto M (2017) Reduced
+S, Rueda I and Escera C (2020) Increased subcortical neural modulation of thalamocortical connectivity during exposure to
+responses to repeating auditory stimulation in children with sensory stimuli in ASD. Autism Res 10:801–809. https://d oi.o rg/
+autism spectrum disorder. Biol Psychol. https://d oi.o rg/1 0.1 016/j. 10.1 002/a ur.1 726.R educe d
+biopsy cho.2 019.1 07807 Green SA, Hernandez LM, Bowman HC, Bookheimer SY, Dapretto M
+Foss-Feig JH, Schauder KB, Key AP, Wallace MT, Stone WL (2017) (2018) Sensory over-responsivity and social cognition in ASD:
+Audition-specific temporal processing deficits associated with Effects of aversive sensory stimuli and attentional modulation
+language function in children with autism spectrum disorder. on neural responses to social cues. Dev Cogn Neurosci 29:127–
+Autism Res 10:1845–1856. https://d oi.o rg/1 0.1 002/a ur.1 820 139. https://d oi.o rg/1 0.1 016/j.d cn.2 017.0 2.0 05
+Foss-feig JH, Stavropoulos KKM, Mcpartland JC, Wallace MT, Green SA, Hernandez L, Lawrence KE, Liu J, Tsang T, Yeargin J et al
+Stone WL and Key AP (2018) Electrophysiological response (2019) Distinct patterns of neural habituation and generalization
+during auditory gap detection: biomarker for sensory and in children and adolescents with autism with low and high sencommunication alterations in autism spectrum disorder? Dev sory overresponsivity. Am J Psychiatry 176:1010–1020. https://
+Neuropsychol 43:109–122. https://d oi.o rg/1 0.1 080/8 75656 41. doi.o rg/1 0.1 176/a ppi.a jp.2 019.1 81213 33
+2017.1 36586 9 Green HL, Shu LC, Levinson L, Shen G, Avery T, Randazzo M et al
+Foster NEV, Ouimet T, Tryfon A, Doyle-thomas K, Anagnostou E (2020) Evaluation of mismatch negativity as a marker for lanand Hyde KL (2016) Effects of age and attention on auditory guage impairment in autism spectrum disorder. J Commun Disglobal–local processing in children with autism spectrum dis- ord. https://d oi.o rg/1 0.1 016/j.j comdi s.2 020.1 05997
+order. J Autism Dev Disord 46:1415–1428. https:// doi.o rg/ 10. Grisoni L, Moseley R, Motlagh S, Kandia D, Sener N, Pulvermül1007/s 10803-0 15-2 684-2 ler F et al (2019) Prediction and mismatch negativity responses
+Fujihira H, Itoi C, Furukawa S, Kato N, Kashino M (2021) Auditory reflect impairments in action semantic processing in adults with
+brainstem responses in adults with autism spectrum disorder. autism spectrum disorders. Front Hum Neurosci 13:395. https://
+Clin Neurophysiol Pract 6:179–184. https://d oi.o rg/1 0.1 016/j. doi.org/10.3389/fnhum.2019.00395
+cnp.2 021.0 4.0 04 Haigh SM, Heeger DJ, Heller LM, Gupta A, Dinstein I, Minshew NJ
+Gabard-Durnam LJ et al (2019) Longitudinal EEG power in the first and Behrmann M (2016) No difference in cross-modal attention or
+postnatal year differentiates autism outcomes. Nat Commun. sensory discrimination thresholds in autism and matched controls.
+https://d oi.o rg/1 0.1 038/s 41467-0 19-1 2202-9 Vision Res 121:85–94. https:// doi. org/ 10. 1016/j. visres. 2016. 02. 001
+Galilee A, Stefanidou C, Mccleery JP (2017) Atypical speech ver- Hillock AR, Powers AR, Wallace MT (2011) Binding of sights and sounds:
+sus non-speech detection and discrimination in 4- to 6- yr old age-related changes in multisensory temporal processing. Neuropsychildren with autism spectrum disorder: an ERP study. PLoS chologia 49:461–467. https:// doi. org/ 10. 1016/j. neuro psych ologia.
+ONE. https://d oi.o rg/1 0.1 371/j ourna l.p one.0 18135 4 2010. 11. 041
+Gandhi TK, Tsourides K, Singhal N, Cardinaux A, Jamal W, Pantazis Hoffmann E, Brück C, Kreifelts B, Ethofer T, Wildgruber D
+D et al (2021) Autonomic and electrophysiological evidence for (2016) Reduced functional connectivity to the frontal correduced auditory habituation in autism. J Autism Dev Disord tex during processing of social cues in autism spectrum
+51:2218–2228. https://d oi.o rg/1 0.1 007/s 10803-0 20-0 4636-8
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 405
+disorder. J Neural Transm 123:937–947. https://d oi.o rg/1 0.1 007/ varied temporal complexity. Autism Res 13:2058–2072. https://
+s00702-0 16-1 544-3 doi.o rg/1 0.1 002/a ur.2 362
+Huang D, Yu L, Wang X, Fan Y, Wang S and Zhang Y (2018) Distinct Krizman J, Kraus N (2019) Analyzing the FFR: a tutorial for decoding
+patterns of discrimination and orienting for temporal processing the richness of auditory function. Hear Res 382:107779. https://
+of speech and nonspeech in Chinese children with autism: an doi.o rg/1 0.1 016/j.h eares.2 019.1 07779
+event-related potential study. Eur J Neurosci 47:662–668. https:// Kurita T, Kikuchi M, Yoshimura Y, Hiraishi H, Hasegawa C, Takadoi.o rg/1 0.1 111/e jn.1 3657 hashi T et al (2016) Atypical Bilateral Brain Synchronization in
+Hudac CM, Deschamps TD, Arnett AB, Cairney BE, Ma R, Jane S and the Early Stage of Human Voice Auditory Processing in Young
+Bernier RA (2018) Early enhanced processing and delayed habit- Children with Autism. PloS One. https://d oi.o rg/1 0.1 371/j ourn
+uation to deviance sounds in autism spectrum disorder. Brain al.p one.0 15307 7
+Cogn 123:110–119. https://d oi.o rg/1 0.1 016/j.b andc.2 018.0 3.0 04 Lambrechts A, Falter-Wagner CM, van Wassenhove V (2018) DiminIsaksson S, Salomäki S, Tuominen J, Arstila V, Falter-wagner CM, and ished neural resources allocation to time processing in Autism
+Noreika V (2018) Is there a generalized timing impairment in Spectrum Disorders. NeuroImage Clin 17:124–136. https://d oi.
+Autism Spectrum Disorders across time scales and paradigms? org/1 0.1 016/j.n icl.2 017.0 9.0 23
+99:111–121. https://d oi.o rg/1 0.1 016/j.j psych ires.2 018.0 1.0 17 Landini L, Positano V, Santarelli M (2018) Advanced image processing
+Jamal W, Cardinaux A, Haskins AJ, Kjelgaard M, Sinha P (2020) in magnetic resonance imaging. CRS Press
+Reduced sensory habituation in autism and its correlation Leblanc JJ, Fagiolini M (2011) Autism: a critical period disorder? Neuwith behavioral measures. J Autism Dev Disord 51:3153– ral Plast. https://d oi.o rg/1 0.1 155/2 011/9 21680
+3164. https://d oi.o rg/1 0.1 007/s 10803-0 20-0 4780-1 Levin AR, Nelson CA (2015) Inhibition-based biomarkers for autism
+Järvinen A et al (2015) Social functioning and autonomic nervous spectrum disorder. Neurotherapeutics 12:546–552. https://d oi.
+system sensitivity across vocal and musical emotion in williams org/1 0.1 007/s 13311-0 15-0 350-1
+syndrome and autism spectrum disorder. Dev Psychobiol 58:17– Lindström R, Lepistö-Paisley T, Makkonen T, Reinvall O, Nieminen26. https://d oi.o rg/1 0.1 002/d ev.2 1335 von Wendt T, Alén R and Kujala T (2018) Atypical perceptual
+Jewett DL, Williston JS (1971) Auditory-evoked far fields averaged and neural processing of emotional prosodic changes in children
+from the scalp of humans. Brain 94:681–696. https://d oi.o rg/1 0. with autism spectrum disorders. Clin Neurophysiol 129:2411–
+1093/b rain/9 4.4.6 81 2420. https://d oi.o rg/1 0.1 016/j.c linph.2 018.0 8.0 18
+Jiang J, Liu F, Wan X, Jiang C (2015) Perception of melodic contour Linke AC, JaoKeehn RJ, Pueschel EB, Fishman I, Müller RA (2018)
+and intonation in autism spectrum disorder: evidence from man- Children with ASD show links between aberrant sound processdarin speakers. J Autism Dev Disord 45:2067–2075. https://d oi. ing, social symptoms, and atypical auditory interhemispheric
+org/1 0.1 007/s 10803-0 15-2 370-4 and thalamocortical functional connectivity. Dev Cogn Neurosci
+Jones MK, Kraus N, Bonacina S, Nicol T, Otto-Meyer S and Roberts 29:117–126. https://d oi.o rg/1 0.1 016/j.d cn.2 017.0 1.0 07
+MY (2020) Auditory processing differences in toddlers with Little LM, Dean E, Tomchek S, Dunn W (2018) Sensory processautism spectrum disorder. J Speech Lang Hear Res 63:1608– ing patterns in autism, attention deficit hyperactivity disorder,
+1617. https://d oi.o rg/1 0.1 044/2 020_J SLHR-1 9-0 0061 and typical development sensory processing patterns in autism,
+Kadlaskar G, Bergmann S, Keehn RM, Seidl A, Keehn B (2021) Elec- attention deficit hyperactivity disorder, and typical developtrophysiological measures of tactile and auditory processing in ment. Phys Occup Ther Pediatr 38:243–254. https://d oi.o rg/
+children with autism spectrum disorder. Front Hum Neurosci. 10.1 080/0 19426 38.2 017.1 39080 9
+https://d oi.o rg/1 0.3 389/f nhum.2 021.7 29270 Liu Z, Ding L, Bin H (2006) Integration of EEG/MEG with MRI
+Kargas N, Lo B (2015) The relationship between auditory processing and fMRI in functional neuroimaging. IEEE Eng Med Biol
+and restricted, repetitive behaviors in adults with autism spec- Mag 25:46–53. https://d oi.o rg/1 0.1 109/m emb.2 006.1 65778 7
+trum disorders. J Autism Dev Disord 45:658–668. https://d oi.o rg/ Lloyd-Fox S, Blasi A, Pasco G, Gliga T, Jones E, Murphy D et al
+10.1 007/s 10803-0 14-2 219-2 (2018) Cortical responses before six months of life associate
+Keehn B, Kadlaskar G, Bergmann S, McnallyKeehn R, Francis A with later autism. Eur J Neurosci 47:736–749. https://d oi.o rg/
+(2021) Attentional disengagement and the locus coeruleus – nor- 10.1 111/e jn.1 3757
+epinephrine system in children with autism spectrum disorder. Lodhia V, Hautus MJ, Johnson BW and Brock J (2018) Atypical brain
+Front Integr Neurosci. https://d oi.o rg/1 0.3 389/f nint.2 021.7 16447 responses to auditory spatial cues in adults with autism spectrum
+Keith JM, Jamieson JP, Bennetto L (2019) The influence of noise on disorder. Eur J Neurosci 47(6):682–689. https://d oi.o rg/1 0.1 111/
+autonomic arousal and cognitive performance in adolescents ejn.1 3694
+with autism spectrum disorder. J Autism Dev Disord 49:113– Lord C et al (2012) Autism diagnostic observation schedule, 2nd
+126. https://d oi.o rg/1 0.1 007/s 10803-0 18-3 685-8 edition (ADOS-2)
+Key APF, Dove GO, Maguire MJ (2005) Linking brainwaves to the Luck S, Kappenman E (2012) The Oxford handbook of event-related
+brain: an ERP primer. Dev Neuropsychol 27:183–215. https:// potential components. Oxford University Press, p 664
+doi.o rg/1 0.1 207/s 15326 942dn 2702_1 Mamashli F, Khan S, Bharadwaj H, Michmizos K, Ganesan S, Garel
+Key AP, Yoder PJ, Stone WL (2016) Consonant differentiation medi- K A et al (2017) Auditory processing in noise is associated
+ates the discrepancy between non-verbal and verbal abilities in with complex patterns of disrupted functional connectivity
+children with ASD. J Intellect Disabil Res 60:478–490. https:// in autism spectrum disorder fahimeh. Autism Res 10:631–
+doi.o rg/1 0.1 111/j ir.1 2286 647. https://d oi.o rg/1 0.1 002/a ur.1 714.A udito ry
+Kim E et al (2015) Preliminary findings suggest the number and vol- Mansour Y, Kulesza R (2020) Three dimensional reconstructions of
+ume of supragranular and infragranular pyramidal neurons are the superior olivary complex from children with autism specsimilar in the anterior superior temporal area of control subjects trum disorder. Hear Res 393:107974. https://d oi.o rg/1 0.1 016/j.
+and subjects with autism. Neurosci Lett 589:98–103. https://d oi. heares.2 020.1 07974
+org/1 0.1 016/j.n eulet.2 015.0 1.0 21 Matsuzaki J, Kagitani-Shimono K, Sugata H, Hanaie R, Nagatani
+Knight EJ, Oakes L, Hyman SL, Freedman EG, Foxe JJ (2020) Indi- F, Yamamoto T et al (2017) Delayed mismatch field latencies
+viduals with autism have no detectable deficit in neural mark- in autism spectrum disorder with abnormal auditory sensitivers of prediction error when presented with auditory rhythms of ity: a magnetoencephalographic study. Front Hum Neurosci
+11:446. https://d oi.o rg/1 0.3 389/f nhum.2 017.0 0446
+4 06 A. M. Gonçalves, P. Monteiro
+Matsuzaki J, Kuschner ES, Blaskey L, Bloy L, Kim M, Ku M et al Otto-Meyer S, Krizman J, White-Schwoch T, Kraus N (2018) Chil(2019a) Abnormal auditory mismatch fields are associated with dren with autism spectrum disorder have unstable neural
+communication impairment in both verbal and minimally ver- responses to sound. Exp Brain Res 236:733–743. https://d oi.
+bal/nonverbal children who have autism spectrum disorder. org/1 0.1 007/s 00221-0 17-5 164-4
+Autism Res 12:1225–1235. https://d oi.o rg/1 0.1 002/a ur.2 136 Page MJ et al (2021) The PRISMA 2020 statement: an updated
+Matsuzaki J, Ku M, Berman JI, Blaskey L, Bloy L, Chen Y-H et al guideline for reporting systematic reviews. BMJ. https://d oi.
+(2019b) Abnormal auditory mismatch fields in adults with org/1 0.1 136/b mj.n 71
+autism spectrum disorder. Neurosci Lett 698:140–145. https:// Park WJ, Schauder KB, Zhang R, Bennetto L and Tadin D (2017)
+doi.o rg/1 0.1 016/j.n eulet.2 018.1 2.0 43 High internal noise and poor external noise filtering characterize
+Matsuzaki J, Dipiero M, Saby J, Roberts TPL (2020) Delayed audi- perception in autism spectrum disorder. Sci Reports 7(1):17584.
+tory evoked responses in autism spectrum disorder across the https://d oi.o rg/1 0.1 038/s 41598-0 17-1 7676-5
+life span. Dev Neurosci 41:223–233. https://d oi.o rg/1 0.1 159/ Pastor-Cerezuela G, Fernández-Andrés MI, Sanz-Cervera P, and
+000504 960 Marín-Suelves D (2020) The impact of sensory processing on
+Matsuzaki J et al (2022) Abnormal cortical responses elicited by audio- executive and cognitive functions in children with autism specvisual movies in patients with autism spectrum disorder with atypi- trum disorder in the school context. Res Dev Disabil 96(Novemcal sensory behavior: a magnetoencephalographic study. Brain ber 2019):103540. https://d oi.o rg/1 0.1 016/j.r idd.2 019.1 03540
+Dev 44:81–94. https:// doi. org/ 10. 1016/j. brain dev. 2021. 08. 007 Patel SP, Kim JH, Larson CR, Losh M (2019) Mechanisms of voice
+Mayer JL, Hannent I, Heaton PF (2014) Mapping the developmen- control related to prosody in autism spectrum disorder and
+tal trajectory and correlates of enhanced pitch perception on first-degree relatives. Autism Res 12:1192–1210. https://d oi.
+speech processing in adults with ASD. J Autism Dev Disord org/1 0.1 002/a ur.2 156
+46:1562–1573. https://d oi.o rg/1 0.1 007/s 10803-0 14-2 207-6 Peça J et al (2011) Shank3 mutant mice display autistic-like behavMeasso G et al (1993) Raven’s colored progressive matrices: a iours and striatal dysfunction. Nature 472:437–442. https://d oi.
+normative study of a random sample of healthy adults. Acta org/1 0.1 038/n ature 09965
+Neurol Scand 88:70–74. https://d oi.o rg/1 0.1 111/j.1 600-0 404. Pegado F, Hendriks M, Amelynck S, Daniels N, Steyaert J, Boets B
+1993.t b0419 0.x and Op de Beeck H (2020) Adults with high functioning autism
+Miller JO (1982) Divided attention: evidence for coactivation withre- display idiosyncratic behavioral patterns, neural representations
+dundant signals. Cogn Psychol 14:247–279. https://d oi.o rg/1 0. and connectivity of the ‘Voice Area’ while judging the appro1016/0 010-0 285(82)9 0010-x priateness of emotional vocal reactions. Cortex, 125:90–108.
+Mayer JL, Hannent I and Heaton PF (2016) Mapping the Develop- https://d oi.o rg/1 0.1 016/j.c ortex.2 019.1 1.0 08
+mental trajectory and correlates of enhanced pitch perception Peterson D, Reddy V, Hamel R (2022) Neuroanatomy, auditory pathon speech processing in adults with ASD. J Autism Dev Disord way. StatPearls
+46(5):1562–1573. https://d oi.o rg/1 0.1 007/s 10803-0 14-2 207-6 Piatti A, Paelt S, Van Der Warreyn P, Roeyers H (2021) Research
+Millin R, Kolodny T, Flevaris AV, Kale AM, Schallmo MP, Gerdts in autism spectrum disorders atypical attention to voice in
+J et al (2018) Reduced auditory cortical adaptation in autism toddlers and pre-schoolers with autism spectrum disorder is
+spectrum disorder. Elife 7:e36493. https://d oi.o rg/1 0.7 554/ related to unimpaired cognitive abilities. An ERP study. Res
+eLife.3 6493.0 01 Autism Spectr Disord. https://d oi.o rg/1 0.1 016/j.r asd.2 021.
+Murray SO, Kolodny T, Schallmo MP, Gerdts J, Bernier RA (2020) 101805
+Late fMRI response components are altered in autism spectrum Pierce S, Kadlaskar G, Edmondson DA, Keehn RM, Dydak U
+disorder. Front Hum Neurosci 14:241. https://d oi.o rg/ 10.3 389/ and Keehn B (2021) Associations between sensory processfnhum.2 020.0 0241 ing and electrophysiological and neurochemical measures in
+Musiek, Frank E, Lee WW (1995) The auditory brain stem response children with ASD: an EEG-MRS study. J Neurodev Disord
+in patients with brain stem or cochlear pathology. Ear Hear 13:5. https://d oi.o rg/1 0.1 186/s 11689-0 20-0 9351-0
+16:631–636. https:// doi. org/ 10. 1097/ 00003 446- 19951 Poole D, Miles E, Gowen E and Poliakoff E (2021) Shifting atten2000-0 0009 tion between modalities: revisiting the modality-shift effect in
+Newman RS, Kirby LA, Holzen KV, Redcay E (2021) Read my autism. Atten Percept Psychophys 83:2498–2509. https://d oi.o rg/
+lips! Perception of speech in noise by preschool children with 10.3 758/s 13414-0 21-0 2302-4
+autism and the impact of watching the speaker’s face. J Dev Port RG et al (2015) Prospective MEG biomarkers in ASD: preDisord. https://d oi.o rg/1 0.1 186/s 11689-0 20-0 9348-9 clinical evidence and clinical promise of electrophysiological
+Noel JP, De Niear MA, Stevenson R, Alais D, Wallace MT (2017) signatures. Yale J Biol Med 88:25–36
+Atypical rapid audio-visual temporal recalibration in autism Port RG, Edgar JC, Ku M, Bloy L, Murray R, Blaskey L et al (2016)
+spectrum disorders. Autism Res 10:121–129. https://d oi.o rg/ Maturation of auditory neural processes in autism spec10.1 002/a ur.1 633 trum disorder—a longitudinal MEG study. Clinical 11:566–
+Noel JP, De Niear MA, Lazzara NS and Wallace MT (2018) Uncou- 577. https://d oi.o rg/1 0.1 016/j.n icl.2 016.0 3.0 21
+pling between multisensory temporal function and non-verbal Port RG et al (2017) Exploring the relationship between cortical
+turn-taking in autism spectrum disorder. IEEE Trans Cogn Dev GABA concentrations, auditory gamma-band responses and
+Syst 10(4):973–982. https://d oi.o rg/1 0.1 109/T CDS.2 017.2 7781 development in ASD: evidence for an altered maturational
+41 trajectory in ASD. Autism Res 10:593–607. https://d oi.o rg/
+Ono Y, Kudoh K, Ikeda T, Takahashi T, Yoshimura Y, Minabe Y 10.1 002/a ur.1 686
+and Kikuchi M (2020) Auditory steady-state response at 20 Raatikainen V, Korhonen V, Borchardt V, Huotari N, Helakari H,
+Hz and 40 Hz in young typically developing children and chil- Kananen J et al (2020) Dynamic lag analysis reveals atypical
+dren with autism spectrum disorder. Psychiatry Clin Neurosci brain information flow in autism spectrum disorder. Autism
+74:354–361. https://d oi.o rg/1 0.1 111/p cn.1 2998 Res. https://d oi.o rg/1 0.1 002/a ur.2 218
+Ostrolenk A, Bao VA, Mottron L, Collignon O and Bertone A (2019) Ramezani M, Lotfi Y, Moossavi A, Bakhshi E (2019) Auditory brainReduced multisensory facilitation in adolescents and adults on stem response to speech in children with high functional autism
+the Autism Spectrum. Sci Reports 9(1):11965. https://d oi.o rg/ spectrum disorder. Neurol Sci 40:121–125. https://d oi.o rg/1 0.
+10.1 038/s 41598-0 19-4 8413-9 1007/s 10072-0 18-3 594-9
+Autism Spectrum Disorder and auditory sensory alterations: a systematic review on the integrity... 407
+Ramezani M, Lotfi Y, Moossavi A, Bakhshi E (2021) Effects of audi- behavioral intervention framework. J Autism Dev Disord
+tory processing training on speech perception and brainstem 52:4625–4645. https://d oi.o rg/1 0.1 007/s 10803-0 21-0 5316-x
+plastisity in adolescents with autism spectrum disorders. Iran Schwartz S, Wang L, Shinn-Cunningham BG and Tager-Flusberg H
+J Child Neurol 15:69–77. https://d oi.o rg/1 0.2 2037/i jcn.v 15i2. (2020) Neural evidence for speech processing deficits during a
+22037 cocktail party scenario in minimally and low verbal adolescents
+Remington A, Fairnie J (2017) A sound advantage: increased audi- and young adults with autism. Autism Res 13(11):1828–1842.
+tory capacity in autism. Cognition 16:459–465. https://d oi.o rg/ https://d oi.o rg/1 0.1 002/a ur.2 356
+10.1 016/j.c ognit ion.2 017.0 4.0 02 Seymour RA, Rippon G, Gooding-Williams G, Sowman PF, Kessler
+Roberts TPL, Matsuzaki J, Blaskey L, Bloy L, Edgar JC, Kim M K (2021) Reduced auditory steady state responses in autism
+et al (2019) Delayed M50/M100 evoked response component spectrum disorder. Mol Autism 11:56. https://d oi.o rg/1 0.1 186/
+latency in minimally verbal/nonverbal children who have s13229-0 20-0 0357-y
+autism spectrum disorder. Mol Autism 10:1–10. https://d oi. Siemann JK, Veenstra-vanderweele J, Wallace MT (2020) Approaches
+org/1 0.1 186/s 13229-0 19-0 283-3 to understanding multisensory dysfunction in autism spectrum
+Roberts TPL, Bloy L, Ku M, Blaskey L, Jackel CR, Edgar JC and disorder. Autism Res 13:1430–1449. https://d oi.o rg/1 0.1 002/a ur.
+Berman JI (2020) A multimodal study of the contributions 2375
+of conduction velocity to the auditory evoked neuromagnetic Sinclair D, Oranje B, Razak KA, Siegel SJ, Schmid S (2017) Sensory
+response: anomalies in autism spectrum disorder. Autism Res processing in autism spectrum disorders and Fragile X syn13:1730–1745. https://d oi.o rg/1 0.1 002/a ur.2 369 drome—from the clinic to animal models. Neurosci Biobehav
+Roberts TPL et al (2021) Magnetoencephalography studies of the Rev 76:235–253. https://d oi.o rg/1 0.1 016/j.n eubio rev.2 016.0 5.
+envelope following response during amplitude-modulated 029
+sweeps: diminished phase synchrony in autism spectrum dis- Smith E, Zhang S, Bennetto L (2017) Temporal synchrony and audioorder. Front Hum Neurosci. https://d oi.o rg/1 0.3 389/f nhum. visual integration of speech and object stimuli in autism. Res
+2021.7 87229 Autism Spectr Disord 39:11–19. https://d oi.o rg/1 0.1 016/j.r asd.
+Robertson CE, Baron-Cohen S (2017) Sensory perception in autism. 2017.0 4.0 01
+Nat Rev Neurosci 18:671–684. https://d oi.o rg/1 0.1 038/n rn.2 017. Soskey LN, Allen PD, Bennetto L (2017) Auditory spatial attention to
+112 speech and complex non-speech sounds in children with autism
+Roche KJ et al (2019) Electroencephalographic spectral power as a spectrum disorder. Autism Res 10:1405–1416. https://d oi.o rg/
+marker of cortical function and disease severity in girls with Rett 10.1 002/a ur.1 790
+syndrome. J Neurodev Disord 11:1–14. https://d oi.o rg/1 0.1 186/ Sota S, Hatada S, Honjyo K, Takatsuka T (2018) Musical disability in
+s11689-0 19-9 275-z children with autism spectrum disorder Author links open overRosen NE, Lord C, Volkmar FR (2021) The diagnosis of autism: lay panel. Psychiatry Res 267:354–359. https://d oi.o rg/1 0.1 016/j.
+from kanner to DSM - III to DSM - 5 and beyond. J Autism psychr es.2 018.0 5.0 78
+Dev Disord 51:4253–4270. https://d oi.o rg/1 0.1 007/ Stevenson RA et al (2017) Multisensory speech perception in autism
+s10803-0 21-0 4904-1 spectrum disorder: from phoneme to whole-word perception.
+Rosenhall U, Nordin V, Sandstrom M, Ahlsen G, Gillberg C (1999) Autism Res 10:1280–1290. https://d oi.o rg/1 0.1 002/a ur.1 776
+Autism and hearing loss. J Autism Dev Disord 29(5):349– Stevenson RA, Segers M, Ncube BL, Black KR, Bebko JM, Ferber S
+357. https://d oi.o rg/1 0.1 023/a:1 02302 27097 10 and Barense MD (2018) The cascading influence of multisenRuiz-Martínez FJ, Rodríguez-Martínez EI, Wilson CE, Yau S, sory processing on speech perception in autism. Autism 22:609–
+Saldaña D and Gómez CM et al (2019) Impaired P1 habitua- 624. https://d oi.o rg/1 0.1 177/1 36236 13177 04413
+tion and mismatch negativity in children with autism spectrum Stewart CR, Sanchez SS, Grenesko EL, Brown CM, Chen CP, Keehn
+disorder. J Autism Dev Disord 50:603–616. https://d oi. org/1 0. B et al (2016) Sensory symptoms and processing of nonverbal
+1007/s 10803-0 19-0 4299-0 auditory and visual stimuli in children with autism spectrum disSaby JN, Marshall PJ (2012) The utility of EEG band power analysis order. J Autism Dev Disord 46:1590–1601. https://d oi.o rg/1 0.
+in the study of infancy and early childhood. Dev Neuropsychol 1007/s 10803-0 15-2 367-z
+37:253–273. https://d oi.o rg/1 0.1 080/8 75656 41.2 011.6 14663 Stickel S et al (2019) Audio-visual and olfactory-visual integration in
+Sadeghi Bajestani G, Sheikhani A, Hashemi Golpayegani MR, healthy participants and subjects with autism spectrum disorder.
+Ashrafzadeh F, Hebrani P (2017) Poincaré Section based Bio- Hum Brain Mapp 40:4470–4486. https://d oi.o rg/1 0.1 002/h bm.
+markers of Hemispheric Asymmetry, applied to Autism Spec- 24715
+trum Disorder. Scientia Iranica, 24(6), 3257-3267. https://d oi. Stroganova TA, Komarov KS, Sysoeva OV, Goiaeva DE, Obukhova
+org/1 0.2 4200/s ci.2 017.4 356 TS, Ovsiannikova TM et al (2020) Left hemispheric deficit in
+Schelinski S, von Kriegstein K (2019) The relation between the sustained neuromagnetic response to periodic click trains in
+vocal pitch and vocal emotion recognition abilities in peo- children with ASD. Mol Autism 11:100. https://d oi.o rg/1 0.1 186/
+ple with autism spectrum disorder and typical development. s13229-0 20-0 0408-4
+J Autism Dev Disord 41:68–82. https://d oi.o rg/1 0.1 007/ Sur S, Sinha VK (2009) Event-related potential: an overview. Ind Psys10803-0 18-3 681-z chiatry J 18:70–73. https://d oi.o rg/1 0.4 103/0 972-6 748.5 7865
+Schelinski S, Roswandowitz C, Kriegstein K (2016) Voice identity Tanigawa J, Kagitani-Shimono K, Matsuzaki J, Ogawa R, Hanaie R,
+processing in autism spectrum disorder. Autism Res 10:155– Yamamoto T et al (2018) Atypical auditory language processing
+168. https://d oi.o rg/1 0.1 002/a ur.1 639 in adolescents with autism spectrum disorder. Clin Neurophysiol
+Schelinski S, Tabas A, Kriegstein KV (2022) Altered processing 129:2029–2037. https://doi.org/10.1016/j.clinph.2018.05.014
+of communication signals in the subcortical auditory sensory Tateuchi T, Itoh K, Nakada T (2015) Further characterization of “subpathway in autism. Hum Brain Mapp. https://d oi.o rg/1 0.1 002/ ject’s own name (SON) negativity”, an ERP component reflecthbm.2 5766 ing early preattentive detection of SON. BMC Res Notes. https://
+Schopler E, Reichler R, Jay R and Barbara R (2010) The childhood doi.o rg/1 0.1 186/s 13104-0 15-1 150-8
+autism rating scale (CARS) Tecoulesco L, Skoe E, Naigles LR (2020) Brain and Language PhoSchuck RK et al (2022) Neurodiversity and autism intervention: netic discrimination mediates the relationship between auditory
+reconciling perspectives through a naturalistic developmental
+4 08 A. M. Gonçalves, P. Monteiro
+brainstem response stability and syntactic performance. Brain sound tolerance in autism: definitions, phenomenology, and
+Lang 208:104810. https://d oi.o rg/1 0.1 016/j.b andl.2 020.1 04810 potential mechanisms. Neurosci Biobehav Rev 121:1–17. https://
+Thomas RP, Wang L, Guthrie W, Cola M, McCleery JP, Pandey J et al doi.o rg/1 0.1 016/j.n eubio rev.2 020.1 1.0 30
+(2019) What’s in a name? A preliminary event-related potential Wilson US, Sadler K, Hancock K, Guinan J Jr, Lichtenhan J (2017)
+study of response to name in preschool children with and without Efferent inhibition strength is a physiological correlate of hyperaautism spectrum disorder. PLoS One 14:1–16. https://d oi.o rg/1 0. cusis in children with autism spectrum disorder. J Neurophysiol
+1371/j ourna l.p one.0 21605 1 118:1164–1172. https://d oi.o rg/1 0.1 152/j n.0 0142.2 017
+Tierney AL, Gabard-Durnam L, Vogel-Farley V, Tager-Flusberg H, World Health Organization (1993) The International Classification
+Nelson CA (2012) Developmental trajectories of resting eeg of Diseases, 10th edition (ICD-10)
+power: an endophenotype of autism spectrum disorder. PLoS World Health Organization (2018) The International Classification
+One. https://d oi.o rg/1 0.1 371/j ourna l.p one.0 03912 7 of Diseases, 11th edition (ICD-11)
+Tietze FA et al (2019) Auditory deficits in audio visual speech percep- Wang X, Wang S, Fan Y, Huang D, Zhang Y (2017) Speech-specific
+tion in adult asperger’s syndrome: fMRI study. Front Psychol categorical perception deficit in autism: an Event-Related Poten10:2286. https://d oi.o rg/1 0.3 389/f psyg.2 019.0 2286 tial study of lexical tone processing in Mandarin- speaking chilTuri M, Karaminis T, Pellicano E, Burr D (2016) No rapid audio- dren. Sci Rep 7:43254. https://d oi.o rg/1 0.1 038/s rep43 254
+visual recalibration in adults on the autism spectrum. Sci Rep Yamada T, Itahashi T, Nakamura M, Watanabe H, Kuroda M, Ohta H,
+6:21756. https://d oi.o rg/1 0.1 038/s rep21 756 et al (2016) Altered functional organization within the insular
+van Laarhoven T, Stekelenburg JJ, Eussen MLJM, Vroomen J (2020) cortex in adult males with high- functioning autism spectrum
+Atypical visual-auditory predictive coding in autism spectrum disorder: evidence from connectivity-based parcellation. Mol
+disorder: electrophysiological evidence from stimulus omis- Autism. https://d oi.o rg/1 0.1 186/s 13229-0 16-0 106-8
+sions. Autism 24:1849–1859. https://d oi.o rg/1 0.1 177/1 3623 Yau SH, Brock J, McArthur G (2016) The relationship between spoken
+613209 26061 language and speech and nonspeech processing in children with
+Venker CE, Edwards J, Saffran JR, Weismer SE (2019) Thinking autism: a magnetic event-related field study. Dev Sci 19:834–
+ahead: incremental language processing is associated with recep- 852. https://d oi.o rg/1 0.1 111/d esc.1 2328
+tive language abilities in preschoolers with autism spectrum dis- Yoshimura Y, Kikuchi M, Hayashi N, Hiraishi H, Hasegawa C, Takaorder. J Autism Dev Disord 49:1011–1023. https://d oi.o rg/1 0. hashi T et al (2017) Altered human voice processing in the fron1007/s 10803-0 18-3 778-4 tal cortex and a developmental language delay in 3- to 5-year-old
+Waddington F et al (2018) Visual and auditory emotion recognition children with autism spectrum disorder. Sci Rep 7:17116. https://
+problems as familial cross-disorder phenomenon in ASD and doi.o rg/1 0.1 038/s 41598-0 17-1 7058-x
+ADHD. Eur Neuropsychopharmacol 28:994–1005. https://doi. Yoshimura Y, Ikeda T, Hasegawa C, An K, Tanaka S, Yaoi K et al
+org/10.1016/j.euroneuro.2018.06.009 (2021) Shorter P1m response in children with autism specWagley N, Lajiness-O’Neill R, Hay J, Ugolini M, Bowyer SM, Kovel- trum disorder without intellectual disabilities. Int J Mol Sci
+man I and Brennan JR (2020) Predictive processing during a 22:2611. https://d oi.o rg/1 0.3 390/i jms22 05261 1
+naturalistic statistical learning task in ASD. eNeuro. https://d oi. Zhang J, Meng Y, Tong X, Yuan Z and Wu C (2018) Exploring the
+org/1 0.1 523/E NEURO.0 069-1 9.2 020 neural correlates of lexical stress perception in english among
+Walker DR et al (2004) Specifying PDD-NOS: a comparison of PDD- chinese-english bilingual children with autism spectrum disorder:
+NOS, Asperger Syndrome, and Autism. J Am Acad Child Ado- an ERP study. Neurosci Lett 666:158–164. https://d oi.o rg/1 0.
+lesc Psychiatry 43:172–180. https://d oi.o rg/1 0.1 097/0 00045 83- 1016/j.n eulet.2 017.1 2.0 31
+200402 000-0 0012 Zhang J, Meng Y, Wu C, Xiang Y, Yuan Z (2019) Non-speech and
+Wang X, Wang S, Fan Y, Huang D and Zhang Y (2017) Speech-specific speech pitch perception among Cantonese-speaking children with
+categorical perception deficit in autism: an event-related potential autism spectrum disorder: an ERP study. Neurosci Lett 703:205–
+study of lexical tone processing in Mandarin-speaking children. 212. https://d oi.o rg/1 0.1 016/j.n eulet.2 019.0 3.0 21
+Sci Reports 7(1):43254. https://d oi.o rg/1 0.1 038/s rep43 254 Zhao B, Müller U (2015) The elusive mechanotransduction machinery
+Watanabe T and Rees G (2016) Anatomical imbalance between corti- of hair cells. Curr Opin Neurobiol 34:172–179. https://d oi.o rg/
+cal networks in autism. Sci Reports 6:31114. https://d oi.o rg/1 0. 10.1 016/j.c onb.2 015.0 8.0 06
+1038/s rep31 114 Zhao S, Uono S, Yoshimura S, Toichi M (2019) A functional but atypiWatanabe T, Rees G, Masuda N (2019) Atypical intrinsic neural time- cal self: influence of self-relevant processing on the gaze cueing
+scale in autism. Elife 8:1–50. https://d oi.o rg/1 0.7 554/e Life.4 2256 effect in autism spectrum disorder. Autism Res 11:1522–1531.
+Wechsler D and Kodama H (1949) Wechsler intelligence scale for chil- https://d oi.o rg/1 0.1 002/a ur.2 019
+dren. New York Psychol Corp
+Weiss MW, Sharda M, Lense M, Hyde KL, Trehub SE (2021) Publisher's Note Springer Nature remains neutral with regard to
+Enhanced memory for vocal melodies in autism spectrum disor- jurisdictional claims in published maps and institutional affiliations.
+der and Williams syndrome. Autism Res 14:1127–1133. https://
+doi.o rg/1 0.1 002/a ur.2 462
+Williams ZJ, He JL, Cascio CJ, Woynaroski TG (2021) Neuroscience
+and biobehavioral reviews review article a review of decreased

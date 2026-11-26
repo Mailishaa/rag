@@ -1,0 +1,551 @@
+children
+Article
+Behavioural Differences in Sensorimotor Profiles:
+A Comparison of Preschool-Aged Children with Sensory
+Processing Disorder and Autism Spectrum Disorders
+GiuliaPurpura1,* ,FrancescoCerroni2,MarcoCarotenuto2 ,RenataNacinovich1,3 andLucaTagliabue3
+1 SchoolofMedicineandSurgery,UniversityofMilanoBicocca,20900Monza,Italy;
+renata.nacinovich@unimib.it
+2 ClinicofChildandAdolescentNeuropsychiatry,UniversitàdegliStudidellaCampania“LuigiVanvitelli”,
+81100Caserta,Italy;francesco.cerroni@unicampania.it(F.C.);marco.carotenuto@unicampania.it(M.C.)
+3 ChildandAdolescentHealthDepartment,SanGerardoHospital,ASSTofMonza,20900Monza,Italy;
+luca.tagliabue@unimib.it
+* Correspondence:giulia.purpura@unimib.it;Tel.:+39-039-233-9279
+Abstract:SensoryProcessingDisorders(SPDs)definedysfunctionsinmodulating,organising,and
+usinginformationfromseveralsensorychannelsforregulatingmotor,behavioural,emotionaland
+attentionresponses.AlthoughSPDcanbeidentifiedalsoasanisolatedconditioninyoungchildren,
+itspresenceinAutismSpectrumDisorder(ASD)populationisreallyfrequent.Thestudypurposeis
+toexploretheSPDclinicalexpressionandtheputativecorrelationwithseveralbehaviouralaspects
+bothinchildrenwithASDandinthosewithisolatedSPD.Therefore,43preschool-agedchildren
+(cid:1)(cid:2)(cid:3)(cid:1)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:1)
+(25ASDvs.18SPD)wererecruited,andtheirparentscompletedthreequestionnaires(Developmental
+(cid:1)(cid:2)(cid:3)(cid:4)(cid:5)(cid:6)(cid:7)
+Profile-3,SensoryProcessingMeasure–Preschool,RepetitiveBehaviourScale-Revised)toevaluate
+Citation:Purpura,G.;Cerroni,F.;
+behavioural alterations and developmental levels. The main result is that both ASD and SPD
+Carotenuto,M.;Nacinovich,R.;
+groupshadsignificantlysensory-relatedbehaviouralsymptoms,althoughASDchildrenseemtobe
+Tagliabue,L.BehaviouralDifferences
+moreimpairedinallareas.Severalsignificantcorrelationswerefoundbetweensensoryprocessing
+inSensorimotorProfiles:A
+difficultiesandrepetitivebehaviours,butintheSPDgroupaspecificrelationshipbetweenBody
+ComparisonofPreschool-Aged
+ChildrenwithSensoryProcessing AwarenessandRitualistic/SamenessBehaviourwasfound. Conversely,intheASDgroup,more
+DisorderandAutismSpectrum diffuseinterlinksbetweensensoryprocessingdifficultiesandmotorbehavioursweresignificant.In
+Disorders.Children2022,9,408. conclusion,thepresentstudyconfirmsthekeyroleofsensory–motorskillsinearlydiagnosisand
+https://doi.org/10.3390/ interventionamongchildrenatriskforneurodevelopmentaldisorders.
+children9030408
+Keywords:sensoryprocessingdisorder;autismspectrumdisorder;neurodevelopmentaldisorders;
+AcademicEditor:Francisco
+Alcantud-Marín repetitivemovements;sensoryprocessingmeasures;pre-schoolers
+Received:24January2022
+Accepted:12March2022
+Published:14March2022
+1. Introduction
+Publisher’sNote:MDPIstaysneutral SensoryProcessingDisorders(SPD)areagroupofdysfunctionsinmodulating,organwithregardtojurisdictionalclaimsin isingandusinginformationfromseveralsensorychannelstoregulatemotor,behavioural,
+publishedmapsandinstitutionalaffil- emotional and attentional responses for environment adaptation [1,2]. Children with
+iations.
+SPD can show several and early behavioural problems, such as irritability, abdominal
+colic,sleep–wakecyclesdisorders,anddifficultiesinsocialcommunicationdevelopment.
+Moreover,childrenwithSPDtendtocryeasilyandtomanifestexaggeratedemotivereactions[3]. AccordingtotheDiagnosticClassificationofMentalHealthandDevelopmental
+Copyright: © 2022 by the authors.
+DisordersofInfancyandEarlyChildhood(DC:0-5)[4],SPDscanbediagnosedwhentheinLicensee MDPI, Basel, Switzerland.
+fant/youngchildshowsabnormalitiesinregulatinginputinoneormoresensorydomains
+This article is an open access article
+(e.g.,tactile,visual,auditory,vestibular,olfactory,taste,proprioceptiveandinteroceptive),
+distributed under the terms and
+intheabsenceofothermajorphysical,neurologicalorpsychiatricconditions.
+conditionsoftheCreativeCommons
+Attribution(CCBY)license(https:// SPDsymptomscanbeheterogeneousandcharacterisedbysensorystimulusovercreativecommons.org/licenses/by/ responsivity(i.e.,persistentpatternofexaggeration,intenseorprolongedresponse),under4.0/). responsivity(i.e.,reducedandslowresponsiveness),oratypicalresponses(i.e.,extended
+Children2022,9,408.https://doi.org/10.3390/children9030408 https://www.mdpi.com/journal/children
+Children2022,9,408 2of11
+explorationofstimulibecauseitisnotproperlyrecognised)[4]. Consequently,SPDcan
+impactself-regulation,influencingbehaviour,daily-lifeactivities,learningandneuropsychomotordevelopment[1,5,6]. Recently,Mulligan[7]suggestedthatadaptivebehaviour
+canbefrequentlyalteredbysensoryprocessingimpairmentduringchildhoodandthatthe
+severityofSPDseemstobenegativelycorrelatedwithadaptiveskills.
+AlthoughSPDscanbepresentalsoasisolatedclinicalconditionsfromearlyinfancyto
+preschoolage,theirassociationwithspecificneurodevelopmentaldisordersisfrequent.
+Particularly, thesensoryprocessingdysfunctionassociatedwithspecificsocialcommunicativedeficitssupportstheAutismSpectrumDisorder(ASD)diagnosis[8]. Asamatter
+offact,accordingtoDSM-5andDC:0-5TM,ASDischaracterisedbyimpairedsocialcommunication,restrictedinterestsandrepetitivebehaviours,includingtheatypicalsensory
+issues[4,8].
+Moreover,amongchildrenwithASD,sensoryprocessingproblemsseemtobeclosely
+associatedwithmotorimpairmentandrepetitivemovementsstartingfromthefirstyearsof
+life[9,10],whileamongchildrenwithahighriskofASD,theearlyreducedvariabilityand
+flexibilityofsensorimotorsystemsandtheatypicaltransitionbetweenbehaviouralstates
+frombirthmayjustifythelaterdifficultiestoobtainimportantcuesfromtheenvironment’s
+sensory inputs, and this dysfunction may precede and contribute to an atypical brain
+development trajectory in toddlerhood [11]. In 2012, Pellicano and Burr [12] proposed
+thehypothesisthattheatypicalitiesinthesensoryprocessingofASDsubjectscouldbe
+aneffectofhypo-priors,orreducedexperientialbias. Accordingtothisidea,thelackof
+modulatedexperiencesbypriorknowledgefromtheenvironmentmayflowinareduced
+generalisation,whichinturncouldconstrainmotorplanstothosepreviouslyacquired. In
+thislight,intheabsenceofthemoderatingeffectofpriors,repetitivebehavioursmaybe
+interpretedaswaytoreducetheenvironmentaluncertainty.
+Inthisperspective,themaingoalofthepresentstudyisexploringthepresenceof
+SPD and the putative correlation with behavioural aspects both among children with
+ASD and in non-ASD children with SPD. Our hypothesis is finding differences for the
+severityofsensoryprocessingdifficultiesbetweenthetwogroupswithdifferenteffectson
+developmentaltrajectories.
+2. MaterialsandMethods
+2.1. SamplingandDataCollection
+ThepresentobservationalstudywasperformedintheChildNeuropsychiatryUnit
+ofSanGerardoHospitalofMonza(Italy)attheUniversityofMilanoBicocca(Italy),and
+in the Clinic of Child and Adolescent Neuropsychiatry at the University of Campania
+“Luigi Vanvitelli” in Naples (Italy). Ethical approval was not needed, considering that
+SPD evaluation is routinely performed in the clinical practice for all the clinical units
+participating.Moreover,thedatawerecollectedanonymouslyandsignedinformedconsent
+fromparentswasobtained. Theprotocolstudywascarriedoutinaccordancewiththe
+DeclarationofHelsinki.
+Therefore,43children(18withisolatedSPDand25withASD)wererecruitedand
+theirparentsfilledoutthreevalidatedtoolsquestionnaires(seeSection2.2)toassessthe
+psychomotor profiles. The inclusion criteria for the study were as follows: (i) children
+with SPD or ASD were assessed by a multidisciplinary team, according to DSM-5 and
+DC:0-5 criteria; (ii) the age of the children had to be between 2 and 5 years; (iii) the
+absenceofmajorsensoryimpairmentsinthechild. Theexclusioncriteriawereasfollows:
+(i)childrenwithgenetic,neurological,orpsychiatricconditions;(ii)childrenwithepilepsy
+orseizurescontrolledbypharmacotherapy;(iii)childrenwithparentswhodonotspeak
+theItalianlanguage.
+Specifically,25subjectswithASD(males: 19;females: 6)and18subjectswithisolated
+SPD (males: 16; females: 2) were recruited. The main characteristics of the sample are
+showninTable1.
+Children2022,9,408 3of11
+Table1. Principalcharacteristicsofthesampleandresultsofdescriptivestatisticalanalysis(nonparametricMann–WhitneyTest).
+SPD(n=18) ASD(n=25) p-Value
+Gender(M;F) 16;2 19;6 0.290
+Ageinmonths(mean,DS) 53.66(12.7) 52.7(9.97) 0.824
+Agerange(months) 31–70 39–71
+GestationalAgeinweeks(means,DS) 38.05(2.15) 37.68(2.42) 0.401
+GestationalAgerange(weeks) 30–40 30–40
+2.2. Measures
+2.2.1. DevelopmentalProfile3(DP-3)
+DP-3[13]assessesdevelopmentalfunctioninfivedevelopmentaldomainsforchildren
+agedfrombirthto12yearsold. Thesefivedomainsincludecognitivefunctioning,communication,social–emotionaldevelopment,adaptivebehaviourandmotordevelopment,
+assessedusingastandardised180-itemchecklistintwoforms: (1)QuestionnaireForm,
+independentlycompletedbyparents,and(2)InterviewForm,completedbyparentswith
+the help of clinicians. Additionally, the combination of the scores obtained from these
+fivedevelopmentaldomainsalsowasusedtocalculateageneraldevelopmentstandard
+score(GDS),whichrepresentstheoveralldevelopmentlevelofachild. Forthisstudy,the
+QuestionnaireFormintheItalianVersion,withItaliannormativedata,wasused[14].
+2.2.2. SensoryProcessingMeasure-Preschool(SPM-P)
+TheSPM-Pisaratingscalewithtwoforms—theHomeFormandtheSchoolForm—
+eachwith75itemsfortheparent/caregiverandteacher/daycareprovider,respectively,
+tocomplete. Theitemsontheformsaredesignedforchildrenfrom2to5yearsoldand
+coverawiderangeofbehavioursandcharacteristicsrelatedtosensoryprocessingand
+functional performance [15]. In our study, only the Home Form was administered in
+thepublishedItalianversionandusingItaliannormativedata[16]. TheSPM-Pprovides
+eight scaled scores: Vision, Hearing, Touch, Body Awareness (non-technical term for
+proprioception), Balance and Motion (non-technical term for vestibular), Total Sensory
+SystemScore,PlanningandIdeasandSocialParticipation. Alowerscoreindicatesbetter
+sensory processing function. A score between 60 and 69 (some differences) indicates a
+borderlinerangeofproblemsinsensoryprocessing,whileascoreof70orabove(definite
+difference)indicatesasignificantsensoryprocessingandintegrationproblemthatmay
+noticeablyaffectthechild’sdailyfunctioning(equatestoascore+2.0SDabovethenorm).
+2.2.3. RepetitiveBehaviourScale-Revised(RBS-R)
+TheRBS-RisaquestionnaireproposedbyBodfishandcollaborators[17]thatprovides
+adetailedassessmentofrepetitivemovementsandinterestsinchildren. Inourstudythe
+ItalianVersionoftheRBS-Rwasused[18]. TheRBS-Risanempiricallyderivedclinical
+ratingscalefulfilledbyparents,whichprovidesaquantitative,continuousmeasureofthe
+fullspectrumofrepetitivebehaviours. Itemsareratedonafour-pointLikertscale(ranging
+from0=behaviourdoesnotoccurto3=behaviouroccursoftenandisasevereproblem).
+ThescoreableitemsontheRBS-Raregroupedintofivesubscales:(1)StereotypedBehaviour;
+(2)Self-InjuriousBehaviour;(3)CompulsiveBehaviour;(4)RitualisticBehaviour/Sameness
+Behaviour;and(5)RestrictedInterestsBehaviours. Tworawscorescanbecalculatedfor
+eachsubscale;onebasedonthesummeditemscoreswithineachsubscalenamed“Score”,
+andonebasedonthenumberofitemsendorsed(i.e.,numberofitemswithnon-zeroscore)
+named“Endorsement”. The“TotalScore”(thesumofallsubscalescores)andthe“Total
+Number-Endorsed”werealsocalculated.
+2.3. StatisticalAnalysis
+Preliminarystandardstatisticaltests(thenon-parametricMann–WhitneyUtestfor
+twoindependentpopulations)wereemployedtocheckthecomparabilityofthetwogroups
+Children2022,9,408 4of11
+forgender,ageandgestationalageatbirth. AcomparisonoftheSPDgrouptotheASD
+groupforclinicalcontinuousfactors(SPM-P,RBS-RandDP-3)wasperformedbyusingan
+independentT-test. Descriptiveanalyseswerereportedwhereappropriate.
+Atwo-tailbivariateparametriccorrelationtest(PearsonTest)betweenageandgestationalagewithDP-3(GDSandsubscales),SPM-P(Totalandsubscales)andRBS-R(Total
+andsubscales)wascarriedout. Two-tailedpartialcorrelationanalyses,controllingforage
+andforGDSofDP-3,wereperformedtoverifytherelationshipbetweensensoryprocessing
+(SPM-P)andrepetitivemovements(RBS-R),bothinthewholesampleandseparatelyin
+thetwogroups.
+Finally,two-tailedpartialcorrelationanalyses,controllingforageandgroups(SPD
+and ASD), were performed to evaluate the possible links between functioning profile
+(DP-3),andsensorialandbehaviouraldomains(SPM-PandRBS-R)inthewholesample.
+Ap-valuebelow0.05wasinterpretedassignificant. Allanalyseswereachievedusing
+SPSS20.0software.
+3. Results
+3.1. DifferencesbetweentheTwoGroups
+Preliminarystandardstatisticaltestsshowedtheabsenceofsignificantdifferences
+betweenthetwogroups,confirmingthehomogeneityofthesampleintermsofgender,
+ageandperinatalcondition. TheindependentT-testbetweengroupsshowedasignificant
+differenceintheSPM-P-TotalScore(p<0.001),intheRBS-R-TotalScore(p<0.001),inthe
+RBS-R-TotalNumber-Endorsed,andintheDP-3-GDS(p=0.003),showingabiggerdeficit
+inallinvestigateddomainsintheASDgroup(seeTable2).
+Table2.SPM-Pscores,RBS-RscoresandDP-3scoresinthetwogroups.
+SPD ASD
+Mean(DS) Mean(DS)
+SPM-PTotalScore 61.2(9.7) 73.4(7.4)
+SPM-PVision 59.2(8.9) 72.2(7)
+SPM-PHearing 58.7(9.7) 74.4(7.6)
+SPM-PTouch 56.5(9.3) 69.6(8.7)
+SPM-PBodyAwareness 61.6(13.03) 67.04(12.7)
+SPM-PBalanceandMotion 60.3(15.8) 69.5(11.3)
+SPM-PPlanningandIdeas 62.7(10.1) 75.2(5.7)
+SPM-PSocialParticipation 59.7(8.8) 74.7(11.2)
+RBS-RStereotypedBehaviourScore 1.1(1.8) 10.2(8.4)
+RBS-RStereotypedBehaviourEndorsement 0.83(1.1) 5.2(3.2)
+RBS-RSelf-InjuriousBehaviourScore 0.3(0.75) 1.9(1.8)
+RBS-RSelf-InjuriousBehaviourEndorsement 0.22(0.54) 1.6(1.5)
+RBS-RCompulsiveBehaviourScore 0.7(0.9) 4(3.1)
+RBS-RCompulsiveBehaviourEndorsement 0.7(0.9) 2.5(1.6)
+RBS-RRitualistic/SamenessBehaviourScore 2.5(2.7) 10.6(5.6)
+RBS-RRitualistic/SamenessBehaviourEndorsement 2.3(2.1) 6.9(3.2)
+RBS-RRestrictedInterestsScore 0.7(0.8) 3.7(2.2)
+RBS-RRestrictedInterestsEndorsement 0.7(0.8) 2.3(0.9)
+RBS-RTotalScore 5.3(5.1) 30.32(16.3)
+RBS-RTotalNumberEndorsed 4.7(4.1) 18.5(8.5)
+DP-3GeneralDevelopmentalStandardScore 60.8(22.02) 52.7(9.9)
+DP-3MotorDevelopment 82.3(21.72) 32.3(13.9)
+DP-3AdaptiveBehaviour 68.5(17.03) 49.9(15.6)
+DP-3Social-EmotionalDevelopment 69.7(20.9) 35.4(17.5)
+DP-3CognitiveFunctioning 65.9(22.2) 37(18)
+DP-3Communication 61.1(20.9) 36.8(17.6)
+Asregardssensoryprocessingabilities,itisevidentthatthemeanscoresoftheSPD
+grouparenearorintotheborderlinerange(t-pointscoresfrom60to69)fortheItalian
+normativedata,whilefortheASDgroup,thescoresareforthemostpartintherangeof
+disorder(t-pointscoresfrom70). Forbothgroups,themostimpairedsensorialdomain
+Children 2022, 9, x FOR PEER REVIEW 5 of 12
+RBS-R Total Score 5.3 (5.1) 30.32 (16.3)
+RBS-R Total Number Endorsed 4.7 (4.1) 18.5 (8.5)
+DP-3 General Developmental Standard Score 60.8 (22.02) 52.7 (9.9)
+DP-3 Motor Development 82.3 (21.72) 32.3 (13.9)
+DP-3 Adaptive Behaviour 68.5 (17.03) 49.9 (15.6)
+DP-3 Social-Emotional Development 69.7 (20.9) 35.4 (17.5)
+DP-3 Cognitive Functioning 65.9 (22.2) 37 (18)
+DP-3 Communication 61.1 (20.9) 36.8 (17.6)
+As regards sensory processing abilities, it is evident that the mean scores of the SPD
+group are near or into the borderline range (t-point scores from 60 to 69) for the Italian
+Children2022,9,408 5of11
+normative data, while for the ASD group, the scores are for the most part in the range of
+disorder (t-point scores from 70). For both groups, the most impaired sensorial domain
+seems to regard the Planning and Ideas subscale (SPD mean score: 62.7; ASD mean score:
+seemstoregardthePlanningandIdeassubscale(SPDmeanscore: 62.7;ASDmeanscore:
+75.2) (see Figure 1).
+75.2)(seeFigure1).
+FiFgiugruer 1e. 1(A.()A S)PSMPM-P- sPtasntadnadradr sdcoscroerse isni tnhteh tewtow gorgoruopusp; s(B;()B P)ePrceercnetnagtaegse osfo cfhcihldilrderne tnhtaht ahtahvaev secsocroerse s
+ini nthteh neonromrmal,a bl,obrodredrelirnlien, eo,ro irmimpapiareirde drarnagneg eamamonogn gthteh eSPSMPM-P- Psusbusbcsaclaelse sini nthteh etwtwo ogrgoruopusp.s .
+3.32..2 C.oCrorerlraetlaiotniosn isni nthteh WeWhohleo lSeaSmamplpe le
+NNo osigsinginfiicfiacnatn ctocrorrerlealtaiotinosn wswereer efofuonudn dbebtewtweeene nagaeg eanadn dsesnesnosroyr yprporcoecsessisnign gscsocroerse s
+(SPM-P),repetitivemovements(RBS-R)anddevelopmentalprofile(DP-3), considering
+(SPM-P), repetitive movements (RBS-R) and developmental profile (DP-3), considering
+TotalScoresandSubscalesScores. Similarly,nosignificantcorrelationswiththegestational
+Total Scores and Subscales Scores. Similarly, no significant correlations with the gestaageatbirthwerefound.
+tional age at birth were found.
+Consideringthewholesample,thetwo-tailedpartialcorrelationanalysisweightedfor
+Considering the whole sample, the two-tailed partial correlation analysis weighted
+ageofchildrenandGDSatDP-3,showedasignificantcorrelationbetweentheTotalSensory
+for age of children and GDS at DP-3, showed a significant correlation between the Total
+SystemScoreofSPM-PandStereotypedBehaviourScore(rho=0.400,p=0.010),StereoSensory System Score of SPM-P and Stereotyped Behaviour Score (rho = 0.400, p = 0.010),
+typedBehaviourEndorsement(rho=0.434,p=0.005),Ritualistic/SamenessBehaviour
+Stereotyped Behaviour Endorsement (rho = 0.434, p = 0.005), Ritualistic/Sameness BehavScore(rho=0.347,p=0.026),Ritualistic/SamenessBehaviourEndorsement(rho=0.384,
+iour Score (rho = 0.347, p = 0.026), Ritualistic/Sameness Behaviour Endorsement (rho =
+p=0.016),RestrictedInterestsScore(rho=0.354,p=0.023),RestrictedInterestsEndorse0.384, p = 0.016), Restricted Interests Score (rho = 0.354, p = 0.023), Restricted Interests Enment(rho=0.345,p=0.027),RBS-RTotalScore(rho=0.413,p=0.007)andRBS-RTotal
+dorsement (rho = 0.345, p = 0.027), RBS-R Total Score (rho = 0.413, p = 0.007) and RBS-R
+NumberEndorsed(rho=0.421,p=0.006). Moreover,wefoundasignificantcorrelation
+Total Number Endorsed (rho = 0.421, p = 0.006). Moreover, we found a significant correbetweenSPM-P-VisionandStereotypedBehaviourScore(rho=0.404,p=0.009),Stereolation between SPM-P-Vision and Stereotyped Behaviour Score (rho = 0.404, p = 0.009),
+typedBehaviourEndorsement(rho=0.407,p=0.008),andRBS-RTotalScore(rho=0.349,
+p=0.025). AsregardsSPM-P-Hearing,significantcorrelationswithStereotypedBehaviour
+Score(rho=0.377,p=0.015),StereotypedBehaviourEndorsement(rho=0.374,p=0.016),
+Ritualistic/SamenessBehaviourScore(rho=0.360,p=0.021),RestrictedInterestsScore
+(rho = 0.454, p = 0.003), Restricted Interests Endorsement (rho = 0.335, p = 0.032), RBSR Total Score (rho = 0.432, p = 0.005) and RBS-R Total Number Endorsed (rho = 0.342,
+p=0.029)werefound. SignificantcorrelationswerealsofoundbetweenSPM-P-Touchand
+RBS-RStereotypedBehaviourScore(rho=0.437,p=0.004),RBS-RStereotypedBehaviour
+Endorsement(rho=0.473,p=0.002),RBS-RSelf-InjuriousBehaviourScore(rho=0.422,
+p=0.006),RBS-RSelf-InjuriousBehaviourEndorsement(rho=0.379,p=0.015),Ritualistic/SamenessBehaviourScore(rho=0.384,p=0.013),Ritualistic/SamenessBehaviour
+Endorsement (rho = 0.403, p = 0.009), Restricted Interests Score (rho = 0.358, p = 0.022),
+RBS-RTotalScore(rho=0.476,p=0.002)andRBS-RTotalNumberEndorsed(rho=0.465,
+p=0.002).Moreover,thereweresignificantcorrelationsbetweenSPM-P-PlanningandIdeas
+andStereotypedBehaviourEndorsement(rho=0.325, p=0.038), Ritualistic/Sameness
+Children2022,9,408 6of11
+BehaviourScore(rho=0.321,p=0.040),RestrictedInterestsScore(rho=0.352,p<0.001),
+RestrictedInterestsEndorsement(rho=0.415,p=0.007),RBS-RTotalScore(rho=0.384,
+p=0.013)andRBS-RTotalNumberEndorsed(rho=0.327,p=0.037).
+Finally,inthewholesample,wefoundsignificantcorrelationsbetweendevelopmental
+profile(DP-3TotalandSubscales)andsensory-relatedbehaviouralsymptoms(SPM-P)and
+repetitivemovements(RBS-R),asreportedinTable3.
+Table3.TherewasasignificantcorrelationbetweenDP-3scoresandSPM-PandRBS-Rscoresinthe
+wholesample.
+DP-3Scores SignificantCorrelation,ControllingforAgeandGroups
+SPM-P SocialParticipation(rho=−0.567;p<0.001);Vision(rho=−0.339;p=0.030).
+DP-3GeneralDevelopmental
+StandardScore RBSR
+StereotypedBehaviourScore(rho=−0.329;p=0.036);StereotypedBehaviourEndorsement
+(rho=−0.383;p=0.013);RestrictedInterestsEndorsement(rho=−0.310;p=0.048).
+TotalScore(rho=−0.383;p=0.013);SocialParticipation(rho=−0.535;p<0.001);Hearing
+(rho=−0.340;p=0.029);Touch(rho=−0.402;p=0.009);BalanceandMotion(rho=−0.402;p=0.047).
+DP-3MotorDevelopment
+StereotypedBehaviourScore(rho=−0.309;p=0.050);StereotypedBehaviourEndorsement
+(rho=−0.325;p=0.038).
+SPM-P SocialParticipation(rho=−0.403;p=0.009).
+DP-3AdaptiveBehaviour StereotypedBehaviourScore(rho=−0.333;p=0.033);StereotypedBehaviourEndorsement
+(rho=−0.319;p=0.042).
+Children 2022, 9, x FOR PEER REVIEW 7 of 12
+TotalScore(rho=−0.338;p=0.031);SocialParticipation(rho=−0.604;p<0.001);Vision(rho=−0.430;
+p=0.005);Hearing(rho=−0.318;p=0.042);PlanningandIdeas(rho=−0.308;p=0.050).
+DP-3Social-Emotional StereotypedBehaviourScore(rho=−0.395;p=0.011);StereotypedBehaviourEndorsement
+Development (rho=−0.475;p=0.002);RestrictedInterestsScore(rho=−0.349;p=0.025);RestrictedInterests
+RBS-R Stereotyped Behaviour Score (rho = −0.339; p = 0.030); StereEndorsement(rho=−0.422;p=0.006);RBS-RTotalScore(rho=−0.334;p=0.033);RBS-RTotal
+Endorsed(rho=−0.356o;tpy=p0e.0d2 2B).ehaviour Endorsement (rho = −0.353; p = 0.023);
+SocialParticipation(rhoC=o−m0p.4u26l;spiv=e0 .0B0e5)h;aVvisiioonu(rr hEon=d−o0r.3s5e5m;pe=n0t. 02(3rh);oH ea=r in−g0(.r3h5o9=; −p0 .3=4 3;
+p=0.028). 0.021); RBS-R Total Endorsed (rho = −0.306; p = 0.052).
+DP-3CognitiveFunctioning StereotypedBehaviourSScoocriea(lr hPoa=rt−ic0i.3p3a9t;ipo=n0 .(0r3h0o); S=te r−e0o.t4y5p9ed; Bpe h=a v0i.o0u0r3E)n; dVorisseimonen (trho =
+RBS-R (rhoS=P−M0.3-P53 ;p=0.023);CompulsiveBehaviourEndorsement(rho=−0.359;p=0.021);RBS-RTotal
+−0.467; p = 0.002); Hearing (rho = −0.328; p = 0.036).
+DP-3 Communication
+Endorsed(rho=−0.306;p=0.052).
+Stereotyped Behaviour Score (rho = −0.313; p = 0.047); StereSPM-P
+SociaRlBPaSr-tRici pation(rho=−0.459;p=0.003);Vision(rho=−0.467;p=0.002);Hearing(rho=−0.328;
+p=0.036). otyped Behaviour Endorsement (rho = −0.306; p = 0.052).
+DP-3Communication
+StereotypedBehaviourScore(rho=−0.313;p=0.047);StereotypedBehaviourEndorsement
+3.3. Correla(trihoon= W−0it.3h0i6n; pth=e 0T.0w52o) .Groups
+Considering only the SPD group (see Figure 2), some significant correlations were
+3.3. CorrelationwithintheTwoGroups
+found between SPM-P- Body Awareness and Ritualistic/Sameness Behaviour Score (rho =
+ConsideringonlytheSPDgroup(seeFigure2), somesignificantcorrelationswere
+0.558, p = 0.025), Ritualistic/Sameness Behaviour Endorsement (rho = 0.490, p = 0.054) and
+found between SPM-P- Body Awareness and Ritualistic/Sameness Behaviour Score
+RBS-R Total Score (rho = 0.504, p = 0.046).
+(rho=0.558,p=0.025),Ritualistic/SamenessBehaviourEndorsement(rho=0.490,p=0.054)
+andRBS-RTotalScore(rho=0.504,p=0.046).
+FiguFrieg u2.r eG2ra.pGhriacp rheipcrreespernetsaetniotnatsi oonf sthoef sthigensiifgicnainfitc caonrtrceolartrieolantsi oinn sthine tShPeDS PgrDougpro. up.
+Regarding the ASD group (see Figure 3), significant correlations confirmed the relationship between Total Sensory System Score of SPM-P and Stereotyped Behaviour Score
+(rho = 0.467, p = 0.025), Stereotyped Behaviour Endorsement (rho = 0.512, p = 0.013) and
+Restricted Interests Endorsement (rho = 0.462, p = 0.026); between SPM-P-Vision and Stereotyped Behaviour Score (rho = 0.436, p = 0.038) and Endorsement (rho = 0.424, p = 0.044);
+between SPM-P-Hearing and Restricted Interests Score (rho = 0.479, p = 0.021); between
+SPM-P-Touch and Stereotyped Behaviour Score (rho = 0.475, p = 0.022), Endorsement (rho
+= 0.521, p = 0.011) and RBS-R Total Score (rho = 0.405, p = 0.056); and between SPM-PPlanning and Ideas and Restricted Interests Score (rho = 0.694, p =< 0.001) and Restricted
+Interests Endorsement (rho = 0.543, p = 0.007).
+Children2022,9,408 7of11
+RegardingtheASDgroup(seeFigure3),significantcorrelationsconfirmedtherelationshipbetweenTotalSensorySystemScoreofSPM-PandStereotypedBehaviourScore
+(rho=0.467,p=0.025),StereotypedBehaviourEndorsement(rho=0.512,p=0.013)and
+RestrictedInterestsEndorsement(rho=0.462,p=0.026);betweenSPM-P-VisionandStereotypedBehaviourScore(rho=0.436,p=0.038)andEndorsement(rho=0.424,p=0.044);
+betweenSPM-P-HearingandRestrictedInterestsScore(rho=0.479,p=0.021);between
+SPM-P-Touch and Stereotyped Behaviour Score (rho = 0.475, p = 0.022), Endorsement
+(rho=0.521,p=0.011)andRBS-RTotalScore(rho=0.405,p=0.056);andbetweenSPM-PChildren 2022, 9, x FOR PEER REVIEW 8 of 12
+PlanningandIdeasandRestrictedInterestsScore(rho=0.694,p<0.001)andRestricted
+InterestsEndorsement(rho=0.543,p=0.007).
+Figure3.GraphicrepresentationsofthesignificantcorrelationsintheASDgroup.
+Figure 3. Graphic representations of the significant correlations in the ASD group.
+4. Discussion
+This study compared the behavioural reactions to the sensory stimulation of children
+with ASD and with isolated SPD, utilising and integrating scores of three different types
+of parent-report questionnaires (DP-3, SPM-P, RBS-R). The main result of the present report can be summarised as follows: both ASD and SPD groups tend to present significantly sensory-related behavioural symptoms, although psychomotor similarities and differences were observed between the two groups regarding the influences of these in dailylife activities.
+Specifically, as expected, the ASD group showed a severe alteration in sensory-related behaviours (SPM-P), in the repetitive movements pattern (RBS-R), and in the functioning profile (DP-3). Moreover, in both groups the most impaired sensorial domain was
+Children2022,9,408 8of11
+Thisstudycomparedthebehaviouralreactionstothesensorystimulationofchildren
+withASDandwithisolatedSPD,utilisingandintegratingscoresofthreedifferenttypesof
+parent-reportquestionnaires(DP-3,SPM-P,RBS-R).Themainresultofthepresentreport
+canbesummarisedasfollows: bothASDandSPDgroupstendtopresentsignificantly
+sensory-relatedbehaviouralsymptoms,althoughpsychomotorsimilaritiesanddifferences
+were observed between the two groups regarding the influences of these in daily-life
+activities.
+Specifically,asexpected,theASDgroupshowedaseverealterationinsensory-related
+behaviours(SPM-P),intherepetitivemovementspattern(RBS-R),andinthefunctioning
+profile (DP-3). Moreover, in both groups the most impaired sensorial domain was the
+PlanningandIdeasSubscale,referringtotheintegrativefunctionsfortranslatingsensory
+inputsintoplanning,programmingandperformingfinalisedmotoractions. Inthewhole
+sample, this subscale of SPM-P seems to be linked to the Social–Emotional Subscale of
+theDP-3scale,butalsowithseveralrepetitivebehavioursatRBS-R,especiallywiththe
+RestrictedInterests. Again,theMotorDevelopmentSubscaleofDP-3appearstoberelated
+todifferentsensoryandbehaviouralsymptoms,whichincludeHearing,Touch,Balance
+and Motion and Social Participation in the SPM-P questionnaire, but also Stereotyped
+BehaviourintheRBS-Rquestionnaire,suggestingthatpoorerperformancewasrelatedtoa
+greateratypiainsensoryprocessingandtoahigherfrequencyandintensityofrepetitive
+and stereotyped behaviours. Similarly, the correlation between abnormal scores in the
+TouchSubscaleandthefrequencyandintensityofSelf-InjuriousBehaviourssuggestssome
+possibleexplanationfortheproblembehavioursofthesechildrenduringdaily-lifeactivities.
+Takenasawhole,thesedatahighlighttheassociationbetweenlevelsofparticipationand
+sensorimotorprocessingskillsinchildhoodthatcannegativelyimpactondevelopmental
+trajectoriesfromthefirstyearsoflife. Regardingthis,Hertzogetal.[19]suggestedthat
+typicallydevelopingchildrenparticipatemorethanchildrenwithSPDinphysicallyactive
+experiencesfrominfancy,whichencouragesthedevelopmentofsensoryprocessingand
+provides a foundation for an ongoing process of acquiring increasing abilities to meet
+environmentaldemands.
+Anotherimportantresultofthisstudyisthedifferentrelationshipbetweentheprocessingofsensoryinputsandtheseveraltypesofbehaviouralmotorproblems,independently
+fromageanddevelopmentallevels.Asamatteroffact,inyoungchildrenwithSPD,thereis
+aspecificrelationshipbetweentheproprioceptiveprocessingandtheRitualistic/Sameness
+Behaviours, while in young children with ASD, vision, touch and hearing processing
+appearcorrelatedtoStereotypedBehaviourandRestrictedInterests.
+Conversely,wecouldhypothesisethatamongSPDchildren,thedifficultiesconcerning
+theirbodilyspatialawarenessandposturalcontrol,mayinfluencebehaviour,leadingthem
+topreferstableandroutinesituations. Instead,inASDchildrentheseverecomplexsensory
+processing impairment appears to impact the motor variability necessary to integrate
+the perception with the action and for anticipating and controlling the movement in a
+well-coordinatedway. Inthislight,processingdifferencesinvision,hearingandtouchof
+childrenwithASDhasbeenlargelydescribedinliteratureandseveralauthorstendtoagree
+thatsensorydifficultiesareatthebasisofpoormotorvariabilityinpaediatricage[9,20–22].
+Ontheotherhand,Hadders-Algra[23]suggestedtheassociationbetweenthereductioninlong-distancecorticalconnectivitywithalimitedrepertoireofmotorbehaviourin
+ASDchildren. Moreover,thisreportmaybeconsideredasinlinewiththefindingsofother
+studiesthathighlightedtheassociationbetweenstereotypedbehavioursandthedegree
+of motor impairment in school-aged children with ASD [24–26]. As a matter of fact, it
+waswidelyreportedthatASDisamultidimensionalconditioninwhichimpairmentsin
+multisensoryandsensory–motorintegrationreflectseveraldifferencesinbrainconnectivity
+andindevelopmentalage[11,27,28].
+Inthisscenario,ASDwouldemergenotasahigher-ordersocial–cognitivedeficit,but
+because of an impairment of the primordial ability to process low level sensory, motor
+Children2022,9,408 9of11
+andperceptualinformationgainedthroughexperiencewithotherpeoplesincetheearliest
+periods of life [29]. This idea may also be sustained by several studies that reported
+the presence of early sensorimotor signs in infants/young children with, or at risk of,
+ASD[30–32],andalsothepresenceofarelationshipbetweenearlymotordelayandlater
+communicationdelayininfantsatriskforASD[33,34]. Unlikethecomparisongroup,the
+ASDchildrenappearedmorelikelytohaveabnormalitiesacrossmultiplesensorydomains,
+whereasmostofthecomparisongroupchildrenhadweakerabnormalsensoryfeatures.
+Already,Leekametal.[35]hasindicatedthatsensoryabnormalitiesaremoreprevalentin
+childrenwithautismthaninchildrenwithotherdevelopmentaldisabilities,independently
+fromthecognitionlevel,and,assuggestedbyMulliganandcollaborators[7],adaptive
+behaviouracrossfunctionaldomainsmaybeimpactedbytheseverityofsensoryprocessing
+deficitsofthechildren.
+Ourresultshighlightedthepresenceofalteredsensorypatternsinthetwogroups,
+showinghowtheabnormalitiesinthesensoryafferentsandthelackinintegratingthem
+may have cascading effects on all aspects of the neurodevelopment, including detail
+perception,motorplanningandsocialinteraction. Moreover,thecorrelationsbetweenthe
+testsscoresconfirmthestartinghypothesisabouttheinfluenceofsensoryfunctioningon
+thebehaviouraldomain,whichrequiresthesubjecttomakeagreateradaptiveeffortandis
+notalwaysachievableindependently,adoptingdysfunctionalcommunicationbehaviour
+ortryingtokeephomeostasisthroughself-stimulatingsensorimotorpatterns[36].
+Basedonthesefindings, itisnecessarytoreflectontheimportanceofthesupport
+networksforfacilitatingthesubjectandhis/herfamily,toadaptandtointegratethemselfin
+thesocialcontext.Accordingtothisidea,theearlyassessmentofsensorimotorcompetences
+in children at risk of neurodevelopmental disorders could be the key to programming
+andimplementingindividualisedintervention. Furthermore,rehabilitativeintervention
+forthesechildrenmaybenecessarilyearly,multidisciplinary,family-centredandbased
+onamultisensoryintegrationapproach,inwhichprofessionalsspecificallyfocussedon
+Neurodevelopmental Disorders Therapy can promote the integrated and harmonious
+developmentofthechild’sfunctioninseveralareas[28,37–39].
+5. Limitations
+Therewerecertainlimitationstoourstudy. Theseincludedtheexclusiveuseofparent
+questionnairesandthesmallsamplesize. Itwouldhavebeendesirabletoperformaneurodevelopmentalassessmentintegratingtheuseofmoreobjectivetools,administeredby
+professionals,tobetterinvestigatethedifferencesbetweenthetwogroupsandtheimpact
+ofsensoryprocessingdisordersonsocialparticipation. Moreover,thesmallsamplesize
+limitedustostudyingfactorspredictiveofunfavourableneurodevelopmentaloutcomes.
+Nevertheless,theinterestingresultsobtainedcouldbeastartingpointforbetterinvestigatingtherelationshipbetweenearlysensory–motorabnormalitiesinchildrenwithand
+withoutneurodevelopmentaldisordersandthepossibleimplicationforearlyintervention,
+sowebelievethatthelimitationsofthisstudyareoutweighedbyitsoriginality.
+6. Conclusions
+Theresultsofthisstudyreportedtheanalysisofsensory–motorabnormalitiesand
+thecorrelationwithdevelopmentalfunctioning,andthefrequencyandintensityofrepetitivebehavioursinchildrenwithSPDandinotherswithASD.Thisstudypinpointsthe
+likelihoodofavarietyofsensorialandmotorfeaturesbeingpresentwitheachofthese
+diagnoses,whilesuggestingthatseveraldifferencesinpossibledevelopmentaltrajectories
+areevidentfromthefirstyearsoflife. Althoughthisstudydidnotexamineanyorganicor
+geneticfactors,alreadyMay-Bensonandcollaborators[2]havesuggestedthatformany
+individuals,thepotentialinterplayofgeneticfactorswithpre-,peri-andpost-natalevents
+maycreatetheconditionsnecessarytoproduceSPDand/orASD,andevenAyres[40,41]
+hasalreadyhypothesisedthatgeneticfactorsmaymakethebrainmorevulnerablethan
+usualrelatedtotheprocessingofsensorystimulifromtheenvironment.
+Children2022,9,408 10of11
+In conclusion, the early assessment of sensory–motor abilities must be considered
+as crucial in follow-up programs for children at risk of neurodevelopmental disorders.
+For these reasons, early interventions programs must also take into consideration this
+developmentaldomain,usingacommunicative–relationalapproachthatinvolvesthebody
+anditsmovement. Accordingtothisidea,sensory–motorskillsmustbeimprovedinorder
+topermittheknowledgeandexplorationoftheenvironmentandtheinteractionwithit.
+Finally,supportingthechildintheacquisition,learningandgeneralisationoftheskills
+necessarytoorienthimselfandtobeanactiveoperativesubjectinhisownlifecontext
+couldbeakeystoneinchangingthedevelopmentaltrajectoriesofthispopulation.
+Author Contributions: Conceptualisation, G.P., F.C. and L.T.; methodology, G.P., F.C. and L.T.;
+formalanalysis,G.P.;datacuration,F.C.andL.T.;writing—originaldraftpreparation,G.P.andM.C.;
+writing—reviewandediting,G.P.,M.C.andR.N.;supervision,M.C.andR.N.Allauthorshaveread
+andagreedtothepublishedversionofthemanuscript.
+Funding:Thisresearchreceivednoexternalfunding.
+InstitutionalReviewBoardStatement:Thestudydidnotrequireethicalapproval.Thestudywas
+conductedinaccordancewiththeDeclarationofHelsinki.
+Informed Consent Statement: Written informed consent has been obtained from the parents
+ofpatient(s).
+ConflictsofInterest:Theauthorsdeclarenoconflictofinterest.
+References
+1. Miller,L.J.;Anzalone,M.E.;Lane,S.J.;Cermak,S.A.;Osten,E.T.Conceptevolutioninsensoryintegration:Aproposednosology
+fordiagnosis.Am.J.Occup.Ther.2007,61,135–142.[CrossRef][PubMed]
+2. May-Benson, T.A.; Koomar, J.A.; Teasdale, A.Incidenceofpre-, peri-, andpost-natalbirthanddevelopmentalproblemsof
+childrenwithsensoryprocessingdisorderandchildrenwithautismspectrumdisorder. Front. Integr. Neurosci. 2009,3,1–12.
+[CrossRef][PubMed]
+3. Degangi,G.A.;Dipietro,J.A.;Greenspan,S.I.;Porges,S.W.Psychophysiologicalcharacteristicsoftheregulatorydisorderedinfant.
+InfantBehav.Dev.1991,14,37–50.[CrossRef]
+4. Zeanah,C.H.;Carter,A.S.;Cohen,J.;Egger,H.;Gleason,M.M.;Keren,M.;Lieberman,A.;Mulrooney,K.;Oser,C.DC:0–5TM:
+Diagnosticclassificationofmentalhealthanddevelopmentaldisordersofinfancyandearlychildhood(Version2.0).InfantMent.
+HealthJ.2016,37,471–475.[CrossRef]
+5. Ryckman, J.; Hilton, C.; Rogers, C.; Pineda, R.Sensoryprocessingdisorderinpreterminfantsduringearlychildhoodand
+relationshipstoearlyneurobehavior.EarlyHum.Dev.2017,113,18–22.[CrossRef][PubMed]
+6. Butera,C.;Ring,P.;Sideris,J.;Jayashankar,A.;Kilroy,E.;Harrison,L.;Cermak,S.;Aziz-Zadeh,L.ImpactofSensoryProcessing
+onSchoolPerformanceOutcomesinHighFunctioningIndividualswithAutismSpectrumDisorder.MindBrainEduc.2012,13,
+243–2540.[CrossRef][PubMed]
+7. Mulligan,S.;Douglas,S.;Armstrong,C.CharacteristicsofIdiopathicSensoryProcessingDisorderinYoungChildren. Front.
+Integr.Neurosci.2021,15,1–10.[CrossRef]
+8. Edition,F.Diagnosticandstatisticalmanualofmentaldisorders.Am.Psychiatr.Assoc.2013,21,591–643.[CrossRef]
+9. Schulz,S.E.;Stevenson,R.A.Sensoryhypersensitivitypredictsrepetitivebehavioursinautisticandtypically-developingchildren.
+Autism2019,23,1028–1041.[CrossRef]
+10. Chen,Y.H.;Rodgers,J.;McConachie,H.Restrictedandrepetitivebehaviours,sensoryprocessingandcognitivestyleinchildren
+withautismspectrumdisorders.J.AutismDev.Disord.2009,39,635–642.[CrossRef]
+11. Denisova,K.;Zhao,G.Inflexibleneurobiologicalsignaturesprecedeatypicaldevelopmentininfantsathighriskforautism.Sci.
+Rep.2017,7,11285.[CrossRef][PubMed]
+12. Pellicano,E.;Burr,D.Whentheworldbecomes‘tooreal’:ABayesianexplanationofautisticperception.TrendsCogn.Sci.2012,
+16,504–510.[CrossRef][PubMed]
+13. Alpern,G.D.DevelopmentalProfile3,3rded.;WesternPsychologicalServices:LosAngeles,CA,USA,2009.
+14. Lanfranchi,S.;Vianello,R.DP-3—DevelopmentalProfile-3,3rded.;HogrefeEditoreSrl:Firenze,Italy,2015.
+15. Kuhaneck,H.M.;Ecker,C.E.;Parham,L.D.;Henry,D.A.;Glennon,T.J.SensoryProcessingMeasure-Preschool(SPM-P):Manual;
+WesternPsychologicalServices:LosAngeles,CA,USA,2010.
+16. delSignore,S.;Bressan,I.;Rizzo,M.A.;Ruffini,M.;Tenaglia,A.SPM-P—SensoryProcessingMeasure—Preschool;ItalianEdition;
+HogrefeEditoreSrl:Firenze,Italy,2020.
+17. Bodfish,J.W.;Symons,F.J.;Parker,D.E.;Lewis,M.H.Varietiesofrepetitivebehaviorinautism:Comparisonstomentalretardation.
+J.AutismDev.Disord.2000,30,237–243.[CrossRef][PubMed]
+Children2022,9,408 11of11
+18. Fulceri,F.;Narzisi,A.;Apicella,F.;Balboni,G.;Baldini,S.;Brocchini,J.;Domenici,I.;Cerullo,S.;Igliozzi,R.;Cosenza,A.;etal.
+ApplicationoftheRepetitiveBehaviorScale-Revised—Italianversion—Inpreschoolerswithautismspectrumdisorder.Res.Dev.
+Disabil.2016,48,43–52.[CrossRef][PubMed]
+19. Hertzog,D.;Cermak,S.;Bar-Shalita,T.Sensorymodulation,physicalactivityandparticipationindailyoccupationsinyoung
+children.Can.J.Occup.Ther.2019,86,106–113.[CrossRef][PubMed]
+20. Apicella,F.;Costanzo,V.;Purpura,G.Areearlyvisualbehaviorimpairmentsinvolvedintheonsetofautismspectrumdisorders?
+Insightsforearlydiagnosisandintervention.Eur.J.Pediatr.2020,179,225–234.[CrossRef]
+21. Kozou,H.;Azouz,H.G.;Abdou,R.M.;Shaltout,A.Evaluationandremediationofcentralauditoryprocessingdisordersin
+childrenwithautismspectrumdisorders.Int.J.Pediatr.Otorhinolaryngol.2018,104,36–42.[CrossRef]
+22. Miguel,H.O.;Sampaio,A.;Martínez-Regueiro,R.;Gómez-Guerrero,L.;López-Dóriga,C.G.;Gómez,S.;Carracedo,Á.;FernándezPrieto,M.TouchProcessingandSocialBehaviorinASD.J.AutismDev.Disord.2017,47,2425–2433.[CrossRef]
+23. Hadders-Algra,M.Reducedvariabilityinmotorbehaviour:Anindicatorofimpairedcerebralconnectivity?EarlyHum.Dev.
+2008,84,787–789.[CrossRef]
+24. Purpura,G.;Fulceri,F.;Puglisi,V.;Masoni,P.;Contaldo,A.Motorcoordinationimpairmentinchildrenwithautismspectrum
+disorder:ApilotstudyusingMovementAssessmentBatteryforChildren-2Checklist.MinervaPediatr.2020,72,22–29.[CrossRef]
+25. Ravizza, S.M.; Solomon, M.; Ivry, R.B.; Carter, C.S. Restricted and repetitive behaviors in autism spectrum disorders: The
+relationshipofattentionandmotordeficits.Dev.Psychopathol.2013,25,773–784.[CrossRef][PubMed]
+26. Radonovich,K.;Fournier,K.A.;Hass,C.J.Relationshipbetweenposturalcontrolandrestricted,repetitivebehaviorsinautism
+spectrumdisorders.Front.Integr.Neurosci.2013,7,1–7.[CrossRef][PubMed]
+27. Oldehinkel,M.;Mennes,M.;Marquand,A.;Charman,T.;Tillmann,J.;Ecker,C.;Dell’Acqua,F.;Brandeis,D.;Banaschewski,
+T.;Baumeister,S.;etal.AlteredConnectivitybetweenCerebellum,Visual,andSensory-MotorNetworksinAutismSpectrum
+Disorder:ResultsfromtheEU-AIMSLongitudinalEuropeanAutismProject.Biol.PsychiatryCogn.Neurosci.Neuroimaging2019,
+4,260–270.[CrossRef][PubMed]
+28. Camarata,S.;Miller,L.J.;Wallace,M.T.EvaluatingSensoryIntegration/SensoryProcessingTreatment:IssuesandAnalysis.Front.
+Integr.Neurosci.2020,14,1–13.[CrossRef]
+29. Muratori,F.;Calderoni,S.;Bizzari,V.GeorgeFrankl:Anundervaluedvoiceinthehistoryofautism.Eur.ChildAdolesc.Psychiatry
+2020,30,1273–1280.[CrossRef]
+30. Purpura,G.;Costanzo,V.;Chericoni,N.;Puopolo,M.;Scattoni,M.L.;Muratori,F.;Apicella,F.Bilateralpatternsofrepetitive
+movementsin6-to12-month-oldinfantswithautismspectrumdisorders.Front.Psychol.2017,8,1168.[CrossRef]
+31. Ozonoff,S.;Young,G.S.;Rogers,S.J.GrossMotorDevelopment,MovementAbnormalitiesandEarlyIdentificationofAutism.
+J.AutismDev.Disord.2008,38,644–656.[CrossRef]
+32. Caruso,A.;Gila,L.;Fulceri,F.;Salvitti,T.;Micai,M.;Baccinelli,W.;Bulgheroni,M.;Scattoni,M.L.Earlymotordevelopment
+predictsclinicaloutcomesofsiblingsathigh-riskforautism:Insightfromaninnovativemotion-trackingtechnology.BrainSci.
+2020,10,379.[CrossRef]
+33. Bhat,A.N.;Galloway,J.C.;Landa,R.J.Relationshipbetweenearlymotordelayandlatercommunicationdelayininfantsatrisk
+forautism.InfantBehav.Dev.2012,35,838–846.[CrossRef]
+34. Iverson,J.M.Earlymotorandcommunicativedevelopmentininfantswithanoldersiblingwithautismspectrumdisorder.
+J.SpeechLang.Hear.Res.2018,61,2673–2684.[CrossRef]
+35. Leekam,S.R.;Nieto,C.;Libby,S.J.;Wing,L.;Gould,J.Describingthesensoryabnormalitiesofchildrenandadultswithautism.
+J.AutismDev.Disord.2007,37,894–910.[CrossRef][PubMed]
+36. Greenspan,S.I.;Wieder,S.Theinterdisciplinarycouncilondevelopmentalandlearningdisordersdiagnosticmanualforinfants
+andyoungchildren—Anoverview.J.Can.Acad.ChildAdolesc.Psychiatry2008,17,76–89.[PubMed]
+37. Cioni,G.;Inguaggiato,E.;Sgandurra,G.Earlyinterventioninneurodevelopmentaldisorders:Underlyingneuralmechanisms.
+Dev.Med.ChildNeurol.2016,58,61–66.[CrossRef][PubMed]
+38. Purpura,G.;Cioni,G.;Tinelli,F.Multisensory-basedrehabilitationapproach:Translationalinsightsfromanimalmodelstoearly
+intervention.Front.Neurosci.2017,11,430.[CrossRef]
+39. Caliendo,M.;DiSessa,A.;D’Alterio,E.;Frolli,A.;Verde,D.;Iacono,D.;Romano,P.;Vetri,L.;Carotenuto,M.Efficacyofneuropsychomotorapproachinchildrenaffectedbyautismspectrumdisorders:AmulticenterstudyinItalianpediatricpopulation.
+BrainSci.2021,11,1210.[CrossRef]
+40. Ayres,A.J.Typesofsensoryintegrativedysfunctionamongdisabledlearners. Am. J.Occup. Ther. Off. Publ. Am. Occup. Ther.
+Assoc.1972,26,13–18.
+41. Ayres,J.A.Characteristicsoftypesofsensoryintegrativedysfunction.Am.J.Occup.Ther.Off.Publ.Am.Occup.Ther.Assoc.1971,
+25,329–334.

@@ -1,0 +1,372 @@
+Research on Child and Adolescent Psychopathology (2023) 51:223–232
+https://doi.org/10.1007/s10802-022-00962-w
+Sensory Processing Difficulties in Children and Adolescents with
+Obsessive-Compulsive and Anxiety Disorders
+Matti Cervin1
+Accepted: 4 August 2022 / Published online: 23 September 2022
+© The Author(s) 2022
+Abstract
+Altered sensory processing has been linked to symptoms of obsessive-compulsive disorder (OCD) and anxiety disorders
+(ADs) in youth, but few studies have examined sensory processing in clinical samples and no study has analyzed selfreport data from youth meeting diagnostic criteria for OCD or ADs. This study included 86 youth with OCD, 82 youth
+with ADs, and 46 youth without psychiatric disorders. Participants completed the adolescent version of the Sensory Profile
+and scales measuring three symptom dimensions of OCD, four symptom dimensions of anxiety, and symptoms of major
+depression. Results showed that different forms of sensory processing difficulties (sensitivity, avoidance, low registration)
+were adequately captured by one broad sensory processing factor. Youth with OCD and ADs reported statistically significantly more sensory difficulties than youth without psychiatric disorders, but the two clinical groups did not differ from
+each other. Altered sensory processing in the clinical groups was not explained by the presence of neurodevelopmental
+disorders. Sensory difficulties were moderately to strongly related to all self-reported symptom dimensions, and uniquely
+related to the OCD dimension of symmetry/ordering and the anxiety dimensions of panic and social anxiety. Most youth
+in the clinical groups were classified as having difficulties with sensory processing. The present study shows that sensory
+processing difficulties are common in youth with OCD and ADs, not explained by co-occurring neurodevelopmental disorders, and linked to a host of internalizing symptoms. More research is needed to identify whether sensory processing
+difficulties precede, follow, or mutually reinforce the development of OCD and ADs in youth.
+Keywords OCD · anxiety disorders · sensory processing · sensory sensitivity · children · adolescents
+Introduction factors involved in the development, exacerbation, and
+maintenance of the disorders.
+Obsessive-compulsive disorder (OCD) and anxiety disor- There is a large research literature on how cognitive and
+ders (ADs) are prevalent in childhood and adolescence with emotional functioning may be involved in OCD and ADs,
+prevalence rates for OCD ranging from 1 to 4% (Geller, and cognitive and emotional components are well repre2006) and ADs affecting as many as 30% of youth (Meri- sented in modern research initiatives such as the Research
+kangas et al., 2010). Age of onset for OCD and AD is most Domain Criteria (RDoC) framework. RDoC aims to characcommon before adulthood (Solmi et al., 2021), making terize healthy and disordered mental functioning along six
+research with children and adolescents important. OCD and domains: positive valence, negative valence, cognitive sysADs are heterogeneous with respect to symptom expres- tems, social processes, arousal/regulatory systems, and sension, impairment, and course (Beesdo et al., 2009; Cervin et sorimotor systems (Harrison et al., 2019; Insel et al., 2010).
+al., 2021), further complicating research aimed to identify Largely missing from prior work, and from the RDoC model
+of psychopathology, is the role of the sensory system.
+Sensory perception is a prerequisite for human functioning and sensory input can be perceived through auditory,
+tactile, visual, olfactory, vestibular, gustatory, or proprioMatti Cervin
+ceptive processing. Although the same senses are typically
+matti.cervin@med.lu.se
+triggered by the same type of stimuli across individuals,
+1 Department of Clinical Sciences Lund, Lund University, individual processing of sensory stimuli differ greatly. Some
+Sofiavägen 2D, SE-22241 Lund, Sweden
+224 Research on Child and Adolescent Psychopathology (2023) 51:223–232
+people react strongly while others barely react at all. This the Sensory Over-Responsivity Inventory (Conelea et al.,
+phenomena is explained by individual differences in sen- 2014). A large majority (93%) of children were reported to
+sory sensitivity, which has been described as the degree to be bothered by at least one sensory difficulty (e.g., tactile,
+which we react to changes in stimuli intensity (Schauder & sound) and parent-reported sensory difficulties were assoBennetto, 2016). Several factors may contribute to individ- ciated with OCD symptoms, depression, and functional
+ual differences in sensory sensitivity, for example, general impairment. In a study with 80 children and adolescents
+perceptual reactivity, gating (the ability to filter out stimuli), with OCD (mean age = 8.9 years) (Lewin et al., 2015), the
+and habituation (how quickly the sensory reaction decreases authors analyzed parent-reported sensory processing using
+when exposed to repeated stimuli). In a recent twin study, the Short Sensory Profile. The authors found that sensory
+47% of the variation in sensory sensitivity was explained hypersensitivity was associated with OCD symptoms and
+by inherited genetic variants (Assary et al., 2021), suggest- impairment, but that the association with impairment was
+ing that sensory sensitivity is a moderately heritable trait. moderated by OCD severity. Further, the OCD symptom
+This is in line with child studies showing that the associa- dimensions of contamination/cleaning and symmetry/ordertion between sensory processing and psychiatric symptoms ing were significantly associated with sensory difficulties.
+may be accounted for by common underlying genetic effects These two studies indicate that youth seeking care for
+(Van Hulle et al., 2012). Further, research in non-human ani- OCD and/or ADs may present with clear sensory processmals suggests that a range of traits can be traced back to ing difficulties, but the literature is small and has limitavariation in core sensitivity to the environment, making sen- tions. First, no study has compared different groups of
+sory sensitivity a potential important meta-trait governing clinical children (e.g., different disorders), which results in
+other traits also in humans (Aron et al., 2012). lack of clarity about whether sensory processing difficulSensory processing has high face validity in relation to ties are more pronounced in some internalizing disorders.
+mental disorders since many mental health symptoms are Second, no study has examined how sensory processing is
+characterized by exaggerated reactions to external and inter- related to symptoms across the major internalizing sympnal stimuli and difficulties in downregulating these reac- tom dimensions in youth (e.g., depression, different types
+tions. The literature on sensory processing difficulties in of OCD, social anxiety, panic). This is important as intermental and neurodevelopmental disorders in youth is small, nalizing symptoms in youth are dimensional rather than
+but most studies have found that sensory difficulties are binary (Kotov et al., 2017). Third, no clinical study has
+linked to these disorders (Kotsiris et al., 2020). The major- used a youth-reported sensory processing scale, which is a
+ity of studies have been conducted in relation to autism concern since sensory processing is a highly internal phespectrum disorder (ASD), showing that altered sensory nomena and though may be of limited access to others (e.g.,
+processing is associated with poorer adaptative functioning parents). Fourth, despite the potential link between sensory
+and attention difficulties in youth with ASD (Dellapiazza et processing and OCD, there is very little work on associaal., 2018; Kotsiris et al., 2020). The emphasis on ASD is tions between sensory processing and the major symptom
+not surprising given that sensory processing is included in dimensions of OCD (i.e., disturbing thoughts/checking,
+the diagnostic description of ASD in the DSM-5 (American contamination/cleaning, and symmetry/ordering).
+Psychiatric Association, 2013). The aim of this study is to address the above limitaThe few studies that have examined sensory processing tions. Self-reported sensory processing data from youth
+and internalizing symptoms in children and adolescents with a principal OCD or AD diagnosis was analyzed and
+strongly support a link between the two. In a seminal study, compared to data from youth without psychiatric disorders.
+Ben-Sasson et al., (2009) showed that in representative Group differences were examined and dimensional associasample of children (aged 7–11 years), parent-rated sensory tions between sensory processing and internalizing sympover-responsivity was associated with a range of child men- tom dimensions estimated. It was expected that the clinical
+tal health problems, with the strongest associations emerg- groups would report more difficulties with sensory processing in relation to internalizing symptoms. In a recent study, ing than youth without psychiatric disorders. It was also
+Burgard et al., (2022) found that self-reported sensory sen- expected that sensory processing difficulties would be most
+sitivity in youth aged 9–18 years was significantly and mod- clearly associated with OCD, particularly contamination/
+erately correlated with depression and anxiety. cleaning and symmetry/ordering symptoms.
+Only two studies have examined sensory processing in
+clinical samples of youth with diagnosed internalizing disorders. In a study with 88 children and adolescents (aged
+4–17 years) who seeked care for anxiety or OCD, parents
+reported on sensory processing in their children using
+Research on Child and Adolescent Psychopathology (2023) 51:223–232 225
+Table 1 Sociodemographic information, clinical characteristics, and scores on study measures. Group differences were examined using one-way
+ANOVAs (with follow-up Tukey-corrected tests), chi-square tests, and Fisher’s exact tests
+OCD Anxiety Disorders Non-clinical Group differences
+n = 85 n = 82 n = 46
+Sociodemographic information
+Age, M (SD) 13.77 (2.53) 14.82 (2.48) 14.21 (3.05) OCD < Anxiety = Non-clinical
+Female, n (%) 52 (61%) 68 (83%) 30 (65%) Anxiety > OCD = Non-clinical
+Living with both parents, n (%) 54 (64%) 45 (55%) 26 (57%) No significant differences
+Family economy, good or better, n (%) 64 (80%) 42 (70%) 30 (81%) No significant differences
+Mother with university education, n (%) 66 (79%) 38 (46%) 34 (89%) Anxiety < OCD = Non-clinical
+Father with university education, n (%) 43 (51%) 38 (56%) 28 (78%) Non-clinical > Anxiety = OCD
+Diagnostic information
+Major depression, n (%) 10 (12%) 26 (32%) 0 (0%) Anxiety > OCD > Non-clinical
+Anxiety disorder, n (%) 47 (55.3%) 82 (100%) 0 (0%) Anxiety > OCD > Non-clinical
+OCD, n (%) 85 (100%) 0 (0%) 0 (0%) OCD > Anxiety = Non-clinical
+Generalized anxiety disorder, n (%) 29 (34.1%) 43 (52.4%) 0 (0%) Anxiety > OCD > Non-clinical
+Neurodevelopmental disorder, n (%) 20 (24%) 11 (14%) 0 (0%) Non-clinical < OCD = Anxiety
+Attention-deficit/hyperactivity disorder, 17 (20.0%) 10 (12.8%) 0 (0%) Non-clinical < OCD = Anxiety
+n (%)
+Autism spectrum disorder 5 (5.9%) 2 (2.4%) 0 (0%) No significant differences
+Sensory Profile
+Low registration, M (SD) 34.14 (8.18) 34.36 (8.82) 30.39 (8.27) Non-clinical < OCD = Anxiety
+Sensation seeking, M (SD) 40.54 (7.11) 39.17 (7.91) 41.26 (8.19) No significant differences
+Sensory sensitivity, M (SD) 35.83 (11.69) 38.50 (10.03) 29.21 (8.68) Non-clinical < OCD = Anxiety
+Sensation avoiding, M (SD) 39.63 (11.10) 39.85 (9.25) 33.14 (9.17) Non-clinical < OCD = Anxiety
+Symptom measures
+Depression, CDI-S (0–20) 5.61 (4.41) 7.87 (4.60) 2.23 (2.52) Anxiety > OCD > Non-clinical
+Social anxiety, SCARED-R (0–14) 5.68 (3.83) 8.16 (4.33) 4.20 (3.45) Anxiety > OCD = Non-clinical
+Panic anxiety, SCARED-R (0–26) 7.73 (5.99) 11.04 (5.77) 3.42 (3.17) Anxiety > OCD > Non-clinical
+Generalized anxiety, SCARED-R (0–18) 8.31 (4.37) 10.46 (4.12) 4.83 (4.22) Anxiety > OCD > Non-clinical
+Separation anxiety, SCARED-R (0–16) 5.37 (3.49) 5.70 (3.48) 2.52 (2.75) Non-clinical < OCD = Anxiety
+Obsessing, OCI-CV (0–8) 4.44 (2.12) 3.61 (1.97) 1.55 (1.33) OCD > Anxiety > Non-clinical
+Washing, OCI-CV (0–6) 3.09 (2.14) 1.33 (1.74) 0.77 (0.99) OCD > Anxiety = Non-clinical
+Ordering, OCI-CV (0–6) 3.02 (2.11) 2.06 (1.71) 1.56 (1.78) OCD > Anxiety = Non-clinical
+Methods Measures
+Participants Sensory Profile. To measure sensory processing in everyday life, the Adolescent/Adult version of the Sensory Profile
+Participants were 213 youth (aged 7–18 years) of which a (Dunn & Brown, 2002) was used. It is a 60-item measure
+majority (70%) were girls. Sociodemographic and clinical where respondents are asked to report how often they expecharacteristics of the three samples (OCD, ADs, non-clin- rience different sensory situations/experiences. Items are
+ical) are in Table 1. All clinical participants were seen at rated on a 5-point Likert scale ranging from “Almost Never”
+a child and adolescent mental health unit in the south of to “Almost Always”. The measure is based on Dunn’s
+Sweden between 2015 and 2019. The non-clinical com- model where individual sensory processing depends on the
+parison group was recruited from local schools during the interaction between (i) neurological sensory thresholds (i.e.,
+same period. The principal disorders in the AD group were the amount of stimuli needed for the nervous system to reggeneralized anxiety disorder (39%), social anxiety disor- ister these stimuli) and (ii) individual behavioral responses
+der (33%), panic disorder (11%), specific phobia (11%), when thresholds are reached (Dunn, 1997). High and low
+and separation anxiety disorder (6%). In the OCD group, reactivity paired with behavioral responses in accordance
+55.3% had a comorbid anxiety disorder and the most com- with or to counteract the activation (passive/active) yields
+mon comorbid disorder was generalized anxiety disorder four quadrants, which are also the basis for the proposed
+(34.1%). factor structure of the measure: low registration, sensation
+seeking, sensory sensitivity, and sensation avoiding. The
+226 Research on Child and Adolescent Psychopathology (2023) 51:223–232
+items of the measure include different situations and differ- the international severity guidelines (Cervin, OCD Severent senses. Prior evaluations of the measure have supported ity Benchmark Consortium, et al., 2022), the scores on
+adequate internal consistency and convergent and discrimi- CY-BOCS indicated that 37% of the OCD sample had mild
+nant validity (Dunn & Brown, 2002). However, the internal OCD, 58% moderately severe OCD, and 5% severe OCD.
+consistency coefficients have been in the lower range and Mini-International Neuropsychiatric Interview for
+very few confirmatory factor analyses have been conducted Children and Adolescents (MINI-KID). The diagnostic
+to test whether the model/data fit of the proposed 4-factor status of all participants, including those in the comparison
+model is adequate. Therefore, in this study, the psychomet- group, was assessed using the structured diagnostic interric properties of the measure were evaluated as part of the view, the MINI-KID (Sheehan et al., 2010). In this interview
+statistical analyses and results are presented in the results the most common youth psychiatric disorders are assessed.
+section. It is stated that the measure is most appropriate from DSM-5 criteria were used for OCD and ADs. Diagnostic
+11 years of age (Dunn & Brown, 2002). In the present study, reliability is not available given that the interviews were
+29 participants (13.7%) were under 11 years of age, but only conducted within a clinical practice. However, group com14 participants (6.6%) were under 10 years of age. To secure parisons on study measures showed clear differences in the
+adequate reporting, it was confirmed that all younger chil- expected direction, that is, the OCD group scored higher on
+dren had understood the item content. Further, there were OCD measures and the AD group higher on anxiety meaonly negligible differences in missing data (under 11 years sures (see Table 1).
+of age = 1.5%; 11–17 years of age: 2.3%) and internal consistency (alpha for the full measure was 0.91 in those under
+11 years of age and 0.90 in the 11–17-year-olds), indicating Procedure
+that the measure worked similarly across age groups.
+Symptom measures. The Obsessive Compulsive Inven- Treatment-seeking youth meeting criteria for OCD and/or an
+tory – Child Version (OCI-CV) was used as a self-report AD were invited to participate in the study. Inclusion criteria
+measure of OCD symptom dimensions (Foa et al., 2010). were (i) being 7–17 years of age and (ii) having either OCD
+The three scales that best represent the three major symptom or AD as a principal mental disorder. Exclusion criteria were
+dimensions of OCD were used: the OCI-CV scale of wash- (i) selective mutism or an anxiety disorder induced by subing as an indicator of contamination/cleaning, the OCI-CV stances, medication, or a medical condition, (ii) established
+scale of obsessing as an indicator of disturbing thoughts/ or suspected intellectual disability in the moderate to severe
+checking, and the OCI-CV scale of ordering as an indicator range, (iii) another mental disorder and/or social problems
+of symmetry/ordering (Cervin, Garcia-Delgar, et al., 2022). that were in more immediate need of treatment than OCD
+The Screen for Child Anxiety Related Disorders (SCARED) or an AD, and (iv) not being fluent in Swedish. All cliniwas used to assess self-reported symptom dimensions of cal and non-clinical participants and their guardians proanxiety (social anxiety, panic, generalized anxiety, and sepa- vided written informed consent/assent and then proceeded
+ration anxiety) (Birmaher et al., 1997). The 10-item version to complete a diagnostic interview (conducted by a clinical
+of the Children’s Depression Inventory (CDI-S) was used psychologist) and study questionnaires (either at home or in
+to assess self-reported depressive symptoms (Allgaier et al., the clinic). All clinical psychologists were trained in using
+2012). Psychometric properties of the scales were evaluated the MINI-KID and received supervision. During the clinical
+as part of the statistical analyses and results are presented in interview, priorly confirmed diagnoses of attention-deficit/
+the results section. hyperactivity disorder (ADHD) and autism spectrum disorChildren’s Yale-Brown Obsessive Compulsive Scale der (ASD) were recorded and used to indicate the presence
+(CY-BOCS). The severity of OCD was assessed using of a neurodevelopmental disorder (see Table 1 for frequenthe interview-rated CY-BOCS. This is a 10-item scale that cies). During the interview, parents provided information
+assesses the frequency, interference, distress, resistance, and about maternal and paternal education level, family living
+control for obsessions and compulsions, respectively (Sca- arrangements, and the economic situation of the child that
+hill et al., 1997). It yields a score of 0–40 with higher scores was participating in the study (see Table 1). The study was
+indicating more severe OCD symptoms. A cut-off score approved by the regional ethics committee at Lund Univerequal to or above 14 on the CY-BOCS has been shown to sity, Sweden (Dnr2015/663-3/12 and Dnr2016/92 − 12/5).
+best indicate clinical severity of pediatric OCD and scores
+equal to or above 22 indicate moderately severe OCD (Cer- Statistical Analysis
+vin, OCD Severity Benchmark Consortium, et al., 2022).
+The internal consistency of the items of the CY-BOCS was It was first examined whether the proposed four-factor
+adequate using the present sample (a = 0.75). According to structure of the Sensory Profile (sensitivity, avoidance,
+Research on Child and Adolescent Psychopathology (2023) 51:223–232 227
+low registration, sensation seeking; 15 items each) showed Results
+adequate model/data fit using this sample. The full sample
+was used to maximize statistical power and variation in Structure of Sensory Processing
+responses. Confirmatory factor analysis (CFA) based on
+diagonally weighted least squares estimation because of Scores on study measures for the samples (OCD, ADs,
+the ordinal nature of the items was used. Model/data fit was non-clinical) are in Table 1. The model/data fit of the proevaluated by inspecting four fit indexes: CFI and TLI (val- posed factor structure of the Sensory Profile was poor
+ues > 0.90 are indicative of adequate fit) and RMSEA and (RMSEA = 0.05, CFI = 0.86, TLI = 0.86, SRMR = 0.09). The
+SRMR (values < 0.06 and 0.08, respectively, are indica- estimated parameters were inspected, and it was clear that
+tive of good fit) (Schermelleh-Engel et al., 2003). Internal all items of the Sensation seeking factor loaded very weakly
+consistency was evaluated using Chronbach’s alpha and (or not at all) onto this factor. Further, four items on the Low
+McDonald’s omega with values above 0.70 being consid- registration factor (items 23, 36, 39 & 41) had very weak
+ered adequate. standardized loadings (< 0.30). A factor model that excluded
+Group differences in sensory processing were examined the Sensation seeking factor and the four items with weak
+within a structural equation modeling (SEM) environment, loadings onto the Low registration factor exhibited good
+where the sensory variables were regressed onto group fac- model/data fit (RMSEA = 0.05, CFI = 0.93, TLI = 0.93,
+tors (e.g., OCD vs. ADs) while accounting for differences SRMR = 0.08) and adequate internal consistency for all
+in age and sex. Associations between sensory variables and three factors (low registration, alpha = 0.85, omega = 0.83;
+symptom dimensions were also estimated within a SEM sensory sensitivity, alpha = 0.86, omega = 0.85; sensation
+environment by (i) letting the variables correlate freely avoiding, alpha = 0.89, omega = 0.87). The factors correlated
+and (ii) regressing the sensory variables onto the symptom very strongly (standardized covariance coefficients: 0.74–
+dimensions. When examining associations between sensory 0.93), indicating that they could be considered indicators of
+processing and symptom dimensions all participants were a broader sensory difficulty factor. This broad second-order
+pooled to increase variation and get better representation factor was included in the model by using the three firstof observations across the dimensionality of both sensory order factors as its indicators and a majority of subsequent
+processing and symptom dimensions. This approach is analyses were conducted in relation to this broad factor.
+recommended when examining links between core mental
+processes and symptoms of mental disorders in the RDoC
+initiative (Cuthbert, 2014). Group Differences in Sensory Processing
+Participants were also classified according to the degree of
+difficulties they reported within each sensory quadrant. For All group comparisons were conducted while accounting
+this classification, the adolescent norms from the Sensory for differences in age and sex. The OCD and AD groups
+Profile manual were used and the classification procedure did not differ statistically significantly on the broad senincluded in the manual was followed, where participants > 1 sory processing factor (β = 0.02 [-0.14, 0.18], p = .83). The
+SD above the mean were classified as experiencing sensory OCD group reported significantly more difficulties on the
+difficulties within that sensory quadrant. broad sensory processing factor compared to the non-clinMissing data were present for living arrangements (OCD ical group and the estimated difference corresponded to a
+group: 0%, AD group: 13%, comparison group: 7%), family moderate effect size (β = 0.35 [0.21, 0.50], p < .001). When
+economy (OCD group: 6%, AD group: 27%, comparison neurodevelopmental status (having ADHD or ASD) was
+group: 20%), maternal education level (OCD group: 1%, included as an independent variable, having OCD was still
+AD group: 17%, comparison group: 17%), and paternal associated with more difficulties with sensory processing
+education level (OCD group: 6%, AD group: 27%, com- (β = 0.31 [0.15, 0.47], p < .001). The AD group also scored
+parison group: 22%). Missing data were also present on significantly higher than the non-clinical group on the broad
+the item-level for all study measures but missingness was sensory processing factor, with the estimated difference corvery low (Sensory Profile: 2.2%, OCI-CV: 0.5%, SCARED: responding to a moderate effect size (β = 0.34 [0.18, 0.50],
+1.3%, CDI-S: 0.9%) and was handled by pairwise deletion p < .001). When neurodevelopmental status was included
+in the statistical models. Missing demographic data were as an independent variable, having an AD was still associnot handled since none of the variables with missingness ated with more difficulties with sensory processing (β = 0.31
+were included in statistical analyses. [0.14, 0.47], p < .001).
+Group differences on the three psychometrically valid
+first-order sensory factors (low registration, sensory sensitivity, and sensation avoidance) were also examined. The
+228 Research on Child and Adolescent Psychopathology (2023) 51:223–232
+F ig. 1 Standardized covariance
+coefficients between sensory processing difficulties and internalized symptom dimensions
+OCD and AD groups did not differ significantly on any fac- Associations Between Sensory Processing
+tor (all ps > 0.41). The OCD group reported significantly and Symptom Dimensions
+more difficulties on all factors than the non-clinical group,
+low registration (β = 0.29 [0.11, 0.46], p < .01), sensory sen- The model/data fit of the model that included all sympsitivity (β = 0.37 [0.22, 0.52], p < .001), sensation avoidance tom dimensions was adequate (RMSEA = 0.03, CFI = 0.92,
+(β = 0.34 [0.18, 0.50], p < .001). The AD group also reported TLI = 0.91, SRMR = 0.10) and all factors had adequate
+significantly more difficulties on all factors than the non- internal consistency (all as > 0.85). The broad sensory
+clinical group, low registration (β = 0.24 [0.06, 0.41], factor was significantly associated with all the measured
+p < .01), sensory sensitivity (β = 0.32 [0.15, 0.48], p < .001), symptom dimensions. The standardized covariance (corsensation avoidance (β = 0.39 [0.24, 0.55], p < .001). relation) coefficients between sensory processing and each
+In the above analyses, a clear effect of both age and sex of the symptom dimensions are presented in Fig. 1. To
+on sensory processing emerged. To estimate these effects identify statistically unique associations, the sensory factor
+within the clinical sample, a post hoc model with only clini- was regressed onto all the symptom dimensions, age, and
+cal participants was conducted in which the sensory factor sex. Three symptom dimensions were statistically signifiwas regressed onto age and sex. Results showed that girls cantly associated with the sensory factor: symmetry/orderreported more sensory processing difficulties than boys ing (β = 0.36, p < .001), panic (β = 0.40, p < .001), and social
+(β = 0.20 [0.04, 0.35], p = .01) and that being older was posi- anxiety (β = 0.27, p < .001).
+tively associated with more sensory difficulties (β = 0.21
+[0.05, 0.37], p = .01). Both effects were in the small to moderate range.
+Research on Child and Adolescent Psychopathology (2023) 51:223–232 229
+Fig. 2 Standardized mean scores on the internalized symptom dimensions across participants with no, one, two, and three sensory difficulties
+Frequency of Sensory Difficulties severity increases for all symptom dimensions with each
+additional sensory difficulty.
+Participants were classified using the adolescent norms
+provided in the Sensory Profile manual. Classification was
+only performed for the three sensory factors/quadrants that Discussion
+showed adequate psychometric properties; thus, each participant could be classified as having 0–3 sensory difficul- The present study was carried out to examine the role of
+ties. In the OCD group, 52% had zero sensory difficulties, sensory processing in pediatric OCD and ADs. The expec20% had one difficulty, 11% had two difficulties, and 18% tation was that sensory processing difficulties would be
+had three difficulties. The proportions in the AD group were most elevated in those with OCD and most clearly associ40% – 22% – 21% – 17% and in the non-clinical group 67% ated with OCD symptoms. This was not supported by data.
+– 20% – 11% – 2%. An ordinal regression model, account- Instead, sensory processing difficulties emerged as a ubiqing for age and sex, showed that the OCD group had more uitous characteristic of both pediatric OCD and ADs, and
+difficulties than the non-clinical group (OR = 2.78 [1.27, several results supported this conclusion.
+6.05], p = .01). The association was somewhat attenuated First, youth with OCD and ADs reported substantially
+and borderline significant when neurodevelopmental sta- more difficulties with sensory processing than youth withtus was accounted for (OR = 2.23 [1.02, 5.03], p = .05). The out psychiatric disorders and these differences were in the
+AD group also had significantly more sensory difficulties moderate range, with no significant difference between the
+than the non-clinical group (OR = 2.94 [1.36, 6.36], p < .01). two clinical groups. Second, when extending the analysis to
+The association was somewhat attenuated but still signifi- dimensional severity across a range of internalizing sympcant when neurodevelopmental status was accounted for tom dimensions, sensory processing difficulties were related
+(OR = 2.27 [1.03, 5.00], p = .04). No difference emerged to all dimensions, which covered a broad range of diverse
+when comparing the OCD and AD groups (p = .97). In Fig. 2 symptom expressions. Third, by using the norm scores proare standardized mean scores on the internalizing symptom vided by the Sensory Profile manual, it was clear that youth
+dimensions (M = 0, SD = 1) across participants with 0, 1, 2, with OCD and ADs reported significantly more sensory difand 3 sensory difficulties. The figure shows that symptom ficulties than non-clinical youth, and there was a clear pattern showing that severity of symptoms across all symptom
+230 Research on Child and Adolescent Psychopathology (2023) 51:223–232
+dimensions increased with each additional difficulty. Thus, (Buckner et al., 2003), which refers to the capacity to conall analyses supported that sensory processing difficulties trol attention, cognition, emotion and behavior to support
+are closely linked to OCD and ADs in youth. short- and long-term goals (Karoly, 1993).
+Based on previous literature and the clear sensory involve- Clinically, the results of the present study suggest that
+ment in OCD symptoms revolving around contamination/ youth with clear sensory processing difficulties are of
+cleaning and symmetry/ordering (Cervin et al., 2021), it was increased risk of a multitude of internalizing symptoms, jusexpected that sensory processing difficulties would be most tifying broad diagnostic assessments. Further, sensory proclearly associated with OCD. No strong support was found cessing difficulties should not be considered a sole indicator
+for this hypothesis since the OCD group did not differ sig- of ASD or other neurodevelopmental disorders, rather, such
+nificantly from the AD group on any sensory variable and difficulties appear to be a transdiagnostic factor in relation
+sensory processing was associated with all assessed symp- to mental disorders in youth.
+tom dimensions. When unique associations between sen- Among clinical participants, sensory processing difficulsory processing and symptom dimensions were estimated, ties were more common in girls and in older participants.
+symmetry/ordering, panic, and social anxiety were the only Little work has examined sociodemographic and developsymptom dimensions that were uniquely associated with mental differences in sensory processing difficulties in youth,
+sensory processing difficulties. Of note, only one of these but a previous study that included youth with OCD found
+three dimensions pertained to OCD symptoms (symmetry/ that sensory over responsivity was more common among
+ordering). Further, the presence of neurodevelopmental dis- younger children (Lewin et al., 2015). In this previous study,
+orders (ADHD, ASD) did not explain the elevated sensory parents completed the sensory measure, which may explain
+processing difficulties in youth with OCD or ADs, suggest- the conflicting findings. In adults, women generally have
+ing that sensory processing difficulties are broadly related higher levels of sensory sensitivity than men (Dixon et al.,
+to internalizing mental health symptoms in youth and not 2016). It is worth noting that the age and gender differences
+explained by co-occurring ASD, where sensory processing in the present study largely mirror major epidemiologiis included in the diagnostic criteria. cal patterns in the development of internalizing symptoms
+Two prior studies on sensory processing in clinical sam- during childhood and adolescence. First, girls report more
+ples of youth with OCD/ADs have been published (Conelea difficulties with internalizing symptoms than boys and this
+et al., 2014; Lewin et al., 2015), with both studies indicat- difference emerges primarily during adolescence (Alloy et
+ing sensory difficulties in these disorders. The present study al., 2016). Second, there is a general increase in symptom
+supports these findings but adds several important results. severity and comorbidity during adolescence (Merikangas
+First, in contrast with the two previous studies, a non-clin- et al., 2010), which mirrors the present finding that older
+ical comparison group was included, and for the first time participants had more sensory difficulties. The identified age
+it was shown that youth with OCD or ADs have elevated and gender differences in the present study alongside clear
+sensory difficulties compared to non-clinical youth. Second, associations between sensory processing and internalizing
+this is the first comparison of clinical groups of youth with symptoms suggest that measures of sensory processing can
+internalizing disorders, finding no evidence for substantial strengthen longitudinal investigations of the development of
+differences in sensory processing between pediatric OCD internalizing symptoms in youth.
+and pediatric ADs. Third, in the present study, neurodevel- Strengths of the study are two well-defined clinical samopmental status was accounted for, showing that sensory ples of youth alongside a well-defined non-clinical sample,
+difficulties in youth with OCD or ADs cannot be explained the use of a self-report measure of sensory processing, and
+by the presence of for example ASD. Fourth, this study is continuous/dimensional scores across several internalizing
+the first examination of self-reported sensory difficulties symptom dimensions, but several limitations merit mentionin youth with OCD or ADs, with this being an incremen- ing. First, the cross-sectional nature of the study precludes
+tal addition to the two prior studies that were based on casual conclusions. Longitudinal studies that simultaneparent-report. ously measure sensory processing and symptoms of OCD,
+Similarly to Conelea et al., (2014), sensory difficulties anxiety, and depression are needed to better understand the
+in this study were related to many different types of inter- causal and reciprocal relations that may underlie these assonalizing symptoms. Combined with negligible differences ciations. Second, a well-established self-report scale of senbetween the clinical groups and that no specific sensory sory processing was used, but it would have strengthened
+domain stood out as especially difficult, the present results the study to combine this scale with behavioral and parentsupport that sensory processing difficulties in pediatric OCD reported measures to increase the precision and depth of
+and ADs are broad and non-specific. It is possible that such the sensory processing data. Third, the samples were reladifficulties reflect underlying difficulties with self-regulation tively small, and no formal power analysis was conducted.
+Research on Child and Adolescent Psychopathology (2023) 51:223–232 231
+Birmaher, B., Khetarpal, S., Brent, D., Cully, M., Balach, L., Kaufman,
+However, the precision of estimates was high and the lower
+J., & Neer, S. M. (1997). The Screen for Child Anxiety Related
+part of the confidence interval for each association was far Emotional Disorders (SCARED): scale construction and psyabove zero, indicating that false positives are unlikely. chometric characteristics. Journal Of The American Academy
+Of Child And Adolescent Psychiatry, 36(4), 545–553. https://doi.
+Sensory processing difficulties are frequent in youth with
+org/10.1097/00004583-199704000-00018
+OCD and ADs and associated with a broad range of interBuckner, J. C., Mezzacappa, E., & Beardslee, W. R. (2003). Characnalizing symptoms. The current findings strongly imply that teristics of resilient youths living in poverty: The role of selfsensory processing may play an important role in pediat- regulatory processes. Development and Psychopathology, 15(1),
+139–162
+ric internalizing disorders, but the cross-sectional design
+Burgard, S. S., Liber, J. M., Geurts, S. M., & Koning, I. M. (2022).
+precludes conclusions about whether sensory processing
+Youth Sensitivity in a Pandemic: The Relationship Between Sendifficulties precede, follow, or mutually reinforce the devel- sory Processing Sensitivity, Internalizing Problems, COVID-19
+opment of OCD and ADs in youth. and Parenting.Journal of Child and Family Studies,1–10
+Cervin, M., Garcia-Delgar, B., Calvo, R., Ortiz, A. E., & Lazaro, L.
+(2022). Symptom Dimension Breakpoints for the ObsessiveFunding This research was funded by the Lindhaga Foundation, ReCompulsive Inventory-Child Version (OCI-CV).Child Psychiatry
+gion Skåne, the L.J. Boëthius Foundation, and the Jerring Foundation.
+& Human Development,1–8
+Cervin, M., Miguel, E. C., Güler, A. S., Ferrão, Y. A., Erdoğdu, A.
+Open access funding provided by Lund University.
+B., Lazaro, L., Gökçe, S., Geller, D. A., Yulaf, Y., Başgül, Ş.
+S., Özcan, Ö., Karabekiroğlu, K., Fontenelle, L. F., Yazgan, Y.,
+Open Access This article is licensed under a Creative Commons Storch, E. A., Leckman, J. F., Conceição, M., & Mataix-Cols, D.
+Attribution 4.0 International License, which permits use, sharing, (2021). Towards a definitive symptom structure of obsessive –
+adaptation, distribution and reproduction in any medium or format, compulsive disorder: a factor and network analysis of 87 distinct
+as long as you give appropriate credit to the original author(s) and the symptoms in 1366 individuals. Psychological medicine, 1–13
+source, provide a link to the Creative Commons licence, and indicate Cervin, M., Severity Benchmark, O. C. D. Consortium, & Mataixif changes were made. The images or other third party material in this Cols, D. (2022). Empirical severity benchmarks for obsessivearticle are included in the article’s Creative Commons licence, unless compulsive disorder across the lifespan. World Psychiatry, 21(2),
+indicated otherwise in a credit line to the material. If material is not 315–316
+included in the article’s Creative Commons licence and your intended Conelea, C. A., Carter, A. C., & Freeman, J. B. (2014). Sensory overuse is not permitted by statutory regulation or exceeds the permitted responsivity in a sample of children seeking treatment for anxiuse, you will need to obtain permission directly from the copyright ety. Journal of developmental and behavioral pediatrics: JDBP,
+holder. To view a copy of this licence, visit http://creativecommons. 35(8), 510
+org/licenses/by/4.0/. Cuthbert, B. N. (2014). The RDoC framework: facilitating transition
+from ICD/DSM to dimensional approaches that integrate neuroscience and psychopathology. World Psychiatry, 13(1), 28–35
+References Dellapiazza, F., Vernhet, C., Blanc, N., Miot, S., Schmidt, R., & Baghdadli, A. (2018). Links between sensory processing, adaptive
+behaviours, and attention in children with autism spectrum disorAllgaier, A. K., Fruhe, B., Pietsch, K., Saravo, B., Baethmann, M., & der: A systematic review. Psychiatry Research, 270, 78–88
+Schulte-Korne, G. (2012). Is the Children’s Depression Inventory Dixon, E. A., Benham, G., Sturgeon, J. A., Mackey, S., Johnson, K. A.,
+Short version a valid screening tool in pediatric care? A compari- & Younger, J. (2016). Development of the Sensory Hypersensison to its full-length version. Journal Of Psychosomatic Research, tivity Scale (SHS): a self-report tool for assessing sensitivity to
+73(5), 369–374. https://doi.org/10.1016/j.jpsychores.2012.08.016 sensory stimuli. Journal of behavioral medicine, 39(3), 537–550
+Alloy, L. B., Hamilton, J. L., Hamlat, E. J., & Abramson, L. Y. (2016). Dunn, W. (1997). The impact of sensory processing abilities on the
+Pubertal development, emotion regulatory styles, and the emer- daily lives of young children and their families: A conceptual
+gence of sex differences in internalizing disorders and symptoms model. Infants and young children, 9, 23–35
+in adolescence. Clinical Psychological Science, 4(5), 867–881 Dunn, W., & Brown, C. E. (2002). Adolescent-adult sensory profile:
+American Psychiatric Association (2013). Diagnostic and Statistical user’s manual. Psychological corporation
+Manual of Mental Disorders (5th ed.) Foa, E. B., Coles, M., Huppert, J. D., Pasupuleti, R. V., Franklin, M. E.,
+Aron, E. N., Aron, A., & Jagiellowicz, J. (2012). Sensory processing & March, J. (2010). Development and validation of a child versensitivity: A review in the light of the evolution of biological sion of the obsessive compulsive inventory. Behavior Therapy,
+responsivity. Personality and Social Psychology Review, 16(3), 41(1), 121–132. https://doi.org/10.1016/j.beth.2009.02.001
+262–282 Geller, D. A. (2006). Obsessive-compulsive and spectrum disorders in
+Assary, E., Zavos, H., Krapohl, E., Keers, R., & Pluess, M. (2021). children and adolescents. Psychiatric Clinics of North America,
+Genetic architecture of Environmental Sensitivity reflects multi- 29(2), 353–370. https://doi.org/10.1016/j.psc.2006.02.012
+ple heritable components: A twin study with adolescents. Molecu- Harrison, L. A., Kats, A., Williams, M. E., & Aziz-Zadeh, L. (2019).
+lar Psychiatry, 26(9), 4896–4904 The Importance of Sensory Processing in Mental Health: A ProBeesdo, K., Knappe, S., & Pine, D. S. (2009). Anxiety and anxiety posed Addition to the Research Domain Criteria (RDoC) and
+disorders in children and adolescents: developmental issues and Suggestions for RDoC 2.0. Frontiers in psychology, 10, 103
+implications for DSM-V. Psychiatric Clinics Of North America, Insel, T., Cuthbert, B., Garvey, M., Heinssen, R., Pine, D. S., Quinn,
+32(3), 483–524. https://doi.org/10.1016/j.psc.2009.06.002 K., Sanislow, C., & Wang, P. (2010). Research domain criteria
+Ben-Sasson, A., Carter, A. S., & Briggs-Gowan, M. J. (2009). Sensory (RDoC): toward a new classification framework for research on
+over-responsivity in elementary school: prevalence and social- mental disorders. American journal of psychiatry, 167(7), 748–
+emotional correlates. Journal of Abnormal Child Psychology, 751. https://doi.org/10.1176/appi.ajp.2010.09091379
+37(5), 705–716
+232 Research on Child and Adolescent Psychopathology (2023) 51:223–232
+Karoly, P. (1993). Mechanisms of self-regulation: a view. Annu Rev Schauder, K. B., & Bennetto, L. (2016). Toward an interdisciplinary
+Psychol, 44, 23–52 understanding of sensory dysfunction in autism spectrum disorKotov, R., Krueger, R. F., Watson, D., Achenbach, T. M., Althoff, R. der: an integration of the neural and symptom literatures. FronR., Bagby, R. M., Brown, T. A., Carpenter, W. T., Caspi, A., & tiers in neuroscience, 10, 268
+Clark, L. A. (2017). The Hierarchical Taxonomy of Psychopa- Schermelleh-Engel, K., Moosbrugger, H., & Müller, H. (2003). Evaluthology (HiTOP): A dimensional alternative to traditional nosolo- ating the fit of structural equation models: Tests of significance
+gies. Journal of abnormal psychology, 126(4), 454 and descriptive goodness-of-fit measures. Methods of PsychoKotsiris, K., Westrick, J., & Little, L. (2020). Sensory processing pat- logical Research Online, 8(2), 23–74
+terns and internalizing behaviors in the pediatric and young adult Sheehan, D. V., Sheehan, K. H., Shytle, R. D., Janavs, J., Bannon,
+general population: A scoping review. The Open Journal of Occu- Y., Rogers, J. E., Milo, K. M., Stock, S. L., & Wilkinson, B.
+pational Therapy, 8(1), 1–13 (2010). Reliability and validity of the Mini International NeuroLewin, A. B., Wu, M. S., Murphy, T. K., & Storch, E. A. (2015). Sen- psychiatric Interview for Children and Adolescents (MINI-KID).
+sory over-responsivity in pediatric obsessive compulsive disor- The Journal of Clinical Psychiatry, 71(3), 313–326. https://doi.
+der. Journal of Psychopathology and Behavioral Assessment, org/10.4088/JCP.09m05305whi
+37(1), 134–143 Solmi, M., Radua, J., Olivola, M., Croce, E., Soardo, L., de Pablo, G.
+Merikangas, K. R., He, J.-p., Burstein, M., Swanson, S. A., Avenevoli, S., Shin, J. I., Kirkbride, J. B., Jones, P., & Kim, J. H. (2021). Age
+S., Cui, L.,Benjet, C., Georgiades, K., & Swendsen, J. (2010). at onset of mental disorders worldwide: large-scale meta-analysis
+Lifetime Prevalence of Mental Disorders in U.S. Adolescents: of 192 epidemiological studies.Molecular Psychiatry,1–15
+Results from the National Comorbidity Survey Replication–Ado- Van Hulle, C. A., Schmidt, N. L., & Goldsmith, H. H. (2012). Is senlescent Supplement (NCS-A). Journal of the American Academy sory over-responsivity distinguishable from childhood behavior
+of Child & Adolescent Psychiatry,49(10), 980–989. https://doi. problems? A phenotypic and genetic analysis. Journal of child
+org/10.1016/j.jaac.2010.05.017 psychology and psychiatry, 53(1), 64–72
+Scahill, L., Riddle, M. A., McSwiggin-Hardin, M., Ort, S. I., King,
+R. A., Goodman, W. K., Cicchetti, D., & Leckman, J. F. (1997). Publisher’s Note Springer Nature remains neutral with regard to jurisChildren’s Yale-Brown Obsessive Compulsive Scale: reli- dictional claims in published maps and institutional affiliations.
+ability and validity. Journal of the American Academy of
+Child and Adolescent Psychiatry, 36(6), 844–852. https://doi.
+org/10.1097/00004583-199706000-00023

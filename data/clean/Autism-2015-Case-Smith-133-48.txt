@@ -1,0 +1,1589 @@
+517762
+research-article2014 AUT0010.1177/1362361313517762AutismCase-Smith et al.
+Review
+Autism
+A systematic review of sensory processing 2015, Vol. 19(2) 133 –148
+© The Author(s) 2014
+Reprints and permissions:
+interventions for children with autism
+sagepub.co.uk/journalsPermissions.nav
+DOI: 10.1177/1362361313517762
+spectrum disorders aut.sagepub.com
+Jane Case-Smith, Lindy L Weaver and Mary A Fristad
+Abstract
+Children with autism spectrum disorders often exhibit co-occurring sensory processing problems and receive
+interventions that target self-regulation. In current practice, sensory interventions apply different theoretic constructs,
+focus on different goals, use a variety of sensory modalities, and involve markedly disparate procedures. Previous reviews
+examined the effects of sensory interventions without acknowledging these inconsistencies. This systematic review
+examined the research evidence (2000–2012) of two forms of sensory interventions, sensory integration therapy and
+sensory-based intervention, for children with autism spectrum disorders and concurrent sensory processing problems.
+A total of 19 studies were reviewed: 5 examined the effects of sensory integration therapy and 14 sensory-based
+intervention. The studies defined sensory integration therapies as clinic-based interventions that use sensory-rich, childdirected activities to improve a child’s adaptive responses to sensory experiences. Two randomized controlled trials
+found positive effects for sensory integration therapy on child performance using Goal Attainment Scaling (effect sizes
+ranging from .72 to 1.62); other studies (Levels III–IV) found positive effects on reducing behaviors linked to sensory
+problems. Sensory-based interventions are characterized as classroom-based interventions that use single-sensory
+strategies, for example, weighted vests or therapy balls, to influence a child’s state of arousal. Few positive effects
+were found in sensory-based intervention studies. Studies of sensory-based interventions suggest that they may not be
+effective; however, they did not follow recommended protocols or target sensory processing problems. Although small
+randomized controlled trials resulted in positive effects for sensory integration therapies, additional rigorous trials using
+manualized protocols for sensory integration therapy are needed to evaluate effects for children with autism spectrum
+disorders and sensory processing problems.
+Keywords
+sensory integration therapy, sensory processing, systematic review
+Current estimates indicate that more than 80% of children increase their arousal) that may manifest as restricted,
+with autism spectrum disorders (ASD) exhibit co-occur- repetitive patterns of behavior (Ornitz, 1974; Schaaf et al.,
+ring sensory processing problems (Ben-Sasson et al., 2011).
+2009), and hyper- or hyporeactivity to sensory input is Historically, Kanner (1943) documented that children
+now a diagnostic criterion for ASD in the Diagnostic and with ASD had sensory fascinations with light and spinning
+Statistical Manual of Mental Disorders—Fifth Edition objects and oversensitivity to sounds and moving objects
+(DSM-5; American Psychiatric Association, 2013). (p. 245). More recently, researchers have documented that
+Children who exhibit sensory hyperreactivity may respond children with ASD seek or avoid ordinary auditory, tactile,
+negatively to common sensory stimuli, including sounds, or vestibular input (Baranek et al., 2006; Ben-Sasson et al.,
+touch, or movement. Their responses include distress,
+avoidance, and hypervigilance (Mazurek et al., 2012;
+The Ohio State University, USA
+Reynolds and Lane, 2008). Children who are hyporeactive appear unaware or nonresponsive to sensory stimuli Corresponding author:
+Jane Case-Smith, Division of Occupational Therapy, The Ohio State
+that are salient to others (Miller et al., 2007a). A subgroup
+University, 406 Atwell Hall, 435 West 10th Avenue, Columbus, OH
+of children who are hyporeactive exhibit sensory-seeking
+43210, USA.
+behaviors (i.e. they appear to seek intense stimulation to Email: jane.case-smith@osumc.edu
+134 Autism 19(2)
+2009; Rogers and Ozonoff, 2005), suggesting impairment Sensory processing problems have also been linked to
+in sensory modulation across systems (Dahlgren and anxiety in children with ASD. Green and Ben-Sasson
+Gillberg, 1989). Specific sensory modulation problems (2010) proposed a model to explain how hyperreactivity in
+reported by people with ASD (e.g. Grandin, 1992; children with ASD can be characterized as hyper-attention
+Williams, 1995) include hyperreactivity to touch or to sensory stimuli and overreaction to those stimuli.
+sounds, hyporeactivity to auditory input, and unusual sen- Hyperreactivity can lead to overarousal, difficulty regulatsory interests. The most common type of sensory modula- ing negative emotion, and avoidance or negative responses
+tion problem in ASD appears to be hyporeactivity, to everyday sensory stimuli. Over time, poor regulation of
+particularly in social contexts (Baranek et al., 2006). A arousal may result in anxiety (Bellini, 2006) and may be
+meta-analysis of sensory modulation symptoms in ASD particularly stressful for the nonverbal child who lacks
+found that effect sizes for the differences between children communication skills to express his or her anxiety (Green
+with and without ASD were greatest for hyporeactivity (d and Ben-Sasson, 2010). In a large sample of children with
+= 2.02) but also notable for hyperreactivity (d = 1.28) and ASD and gastrointestinal problems, sensory hyperreactivsensory-seeking (d = .83) (Ben-Sasson et al., 2009). ity correlated with anxiety levels, and hyperreactivity and
+Although sensory processing problems appear to be greater anxiety uniquely contributed to gastrointestinal symptoms
+in childhood (Ben-Sasson et al., 2009), they are self- (Mazurek et al., 2012).
+reported to be lifelong (Grandin, 1995). Although studies have demonstrated that sensory proSensory processing problems in ASD are believed to be cessing problems can influence the behavior of children
+an underlying factor related to behavioral and/or func- with ASD, the relationships among sensory-driven behavtional performance problems. Ornitz (1974) hypothesized iors, arousal, self-regulation, attention, activity levels, and
+that sensory modulation problems are related to the stereo- stereotypic behaviors are not well understood. When sentypic or repetitive behaviors displayed by children with sory processing problems are believed to influence a
+ASD, and that the stereotypic behaviors reflect the child’s child’s behavior, interventions that use sensory modalities
+attempt to lower arousal (self-calm) or increase arousal to support self-regulation, promote optimal arousal,
+(sensory-seeking). Researchers have attributed repetitive improve behavioral organization, and lower overreactivity
+movements, such as rocking, twirling, or spinning behav- are often recommended.
+iors, to sensory processing problems (Ornitz et al., 1978;
+Rogers et al., 2003; Schaaf et al., 2011). Joosten and Bundy
+Interventions for sensory processing
+(2010) found that a sample of children with ASD and stedisorders
+reotypical behaviors had significantly greater sensory processing problems (d = 2.0) than do typical children. Rigid Despite wide recognition of sensory processing problems
+behaviors (e.g. refusing to transition to a new activity, pre- and their effects on life participation for individuals with
+ferring a rigid routine) or preference for sameness may ASD, sensory interventions have been inconsistently
+also be motivated by hyper- or hyporeactivity (Lane et al., defined and refer to widely varied practices. As found in
+2010). the literature and in practice, sensory interventions use a
+Sensory processing problems in ASD may also influ- variety of sensory modalities (e.g. vestibular, somatosenence a child’s functional performance in daily activities, sory, and auditory), target behaviors that may or may not
+such as eating, sleeping, and daily routines, including bath be associated with sensory processing disorder, involve a
+time and bedtime behaviors (Schaaf et al., 2011). Children continuum of passive to active child participation, and are
+with selective eating often have olfactory and/or gustatory applied in different contexts. These interventions arise
+oversensitivities that can cause aversion to certain foods from different conceptualizations about sensory integra(Leekam et al., 2007; Paterson and Peck, 2011). tion and sensory processing as neurological and physioHyperreactivity or aversion to tastes or smells can lead to logical functions that influence behavior. Furthermore,
+anxiety or rigidity about eating and these states can evolve they use a variety of methods (e.g. sensory integration
+into disruptive and stress-producing behaviors at mealtime therapy (SIT) (Ayres, 1972), massage (Field et al., 1997),
+(Cermak et al., 2010). Sensory processing problems can and auditory integration training (Bettison, 1996)). This
+also disrupt children’s sleeping patterns; Reynolds et al. variation in sensory interventions combined with incon(2012) found that children with ASD and sensory modula- sistent use of terminology has resulted in considerable
+tion problems have poor sleeping patterns, specifically confusion for parents, practitioners, and researchers. With
+have difficulty falling asleep, and that these problems disparate and sometimes conflicting rationale for using
+appear to relate to sensory modulation. Between 50% and sensory interventions for ASD, researchers have hypothe80% of children with ASD have sleeping difficulties sized that they can inhibit stereotypical behaviors (e.g.
+(Richdale and Schreck, 2009) that seem to relate, at least Davis et al., 2011), reduce self-injurious behaviors (e.g.
+in part, to sensory processing problems (Klintwall et al., Devlin et al., 2009; Smith, et al. 2005), improve attention
+2011; Reynolds and Malow, 2011). to task (e.g. Watling and Dietz, 2007), increase sitting time
+Case-Smith et al. 135
+(e.g. Hodgetts et al., 2010; Schilling and Schwartz, 2004), child and targets specific objectives. The 10 essential eleelicit adaptive responses (Schaaf et al., 2013), and improve ments are as follows: (a) ensuring safety, (b) presenting a
+sensory motor performance (Fazlioglu and Baran, 2008). range of sensory opportunities (specifically tactile, proAlthough researchers have applied sensory interventions prioceptive, and vestibular), (c) using activity and arrangto improve behaviors hypothesized to reflect self-regula- ing the environment to help the child maintain
+tion, most studies did not use neurophysiological measures self-regulation and alertness, (d) challenging postural,
+and many did not include sensory processing measures ocular, oral, or bilateral motor control, (e) is challenging
+(e.g. Bonggat and Hall, 2010; Kane et al., 2004). Despite praxis and organization of behavior, (f) collaborating with
+inconsistency in the research literature, sensory interven- the child on activity choices, (g) tailoring activities to pretions are among the services most requested by parents of sent the “just-right challenge,” (h) ensuring that activities
+children with ASD (Green et al., 2006). Over 60% of chil- are successful, (i) supporting the child’s intrinsic motivadren with ASD receive sensory interventions, often in tion to play, and (j) establishing a therapeutic alliance with
+combination with other therapies, making it one of the the child (Parham et al., 2007, 2011).
+most common types of service for ASD (Green et al., In addition to working directly with the child, the thera2006). With incomplete and contradictory findings from pist reframes the child’s behaviors to the parent or clinician
+research, the field lacks consensus as to what sensory using a sensory processing perspective (Bundy, 2002;
+interventions families should seek and practitioners can Parham and Mailloux, 2010). Explaining the possible links
+recommend. between sensory processing and challenging behaviors,
+To increase understanding of the different types of sen- then recommending strategies that target the child’s hypersory interventions and to assess the evidence, we distin- or hyporeactivity, can help caregivers and other treatment
+guish SIT, a clinic-based, child-centered intervention providers develop different approaches to accommodate the
+originally developed by Ayres, that provides play-based child’s needs. By modifying the child’s environments or
+activities with enhanced sensation to elicit and reinforce routines to support self-regulation, the child can more fully
+the child adaptive responses, and sensory-based interven- participate in everyday activities. Recommended modification (SBI), structured, adult-directed sensory strategies tions to the child’s daily routines or environments often prothat are integrated into the child’s daily routine to improve mote a balance of active and quiet activities and opportunities
+behavioral regulation. for the child to participate in preferred sensory experiences
+(e.g. swinging in the backyard or neighborhood playground,
+climbing on a gym set, supervised trampoline jumping, and
+SIT
+quiet rhythmic rocking in a low lit bedroom).
+SIT is a clinic-based intervention that uses play activities
+and sensory-enhanced interactions to elicit the child’s
+SBIs
+adaptive responses. The therapist creates activities that
+engage the child’s participation and challenge the child’s SBIs are adult-directed sensory modalities that are applied
+sensory processing and motor planning skills (Ayres, to the child to improve behaviors associated with modula1972; Koomar and Bundy, 2002; Parham and Mailloux, tion disorders. SBIs require less engagement of the child
+2010). Using gross motor activities that activate the ves- and are intended to fit into the child’s daily routine. For the
+tibular and somatosensory systems (Mailloux and Roley, purposes of this review, similar to Lang et al. (2012) and
+2010), the goal of SIT is to increase the child’s ability to May Benson and Koomar (2010), only SBIs that activate
+integrate sensory information, thereby demonstrating somatosensory and vestibular systems and are believed to
+more organized and adaptive behaviors, including promote behavioral regulation were included, for example,
+increased joint attention, social skill, motor planning, and brushing, massage, swinging, bouncing on a therapy ball,
+perceptual skill (Baranek, 2002). The therapist designs a or wearing a vest. As in SIT, these interventions are based
+“just-right” skill challenge (i.e. an activity that requires the on the hypothesis that the efficiency with which the child’s
+child’s highest developmental skills) from the child’s rep- nervous system interprets and uses sensory information
+ertoire of emerging skills and supports the child’s adaptive can be enhanced through systematic application of sensaresponse to the challenge (Vygotsky, 1978; Watling et al., tion to promote change in arousal state (Parham and
+2011). Traditional SIT is provided in a clinic with specially Mailloux, 2010). SBIs, like SIT, are based on neuroscience
+designed equipment (e.g. swings, therapy balls, inner models (e.g. Kandel et al., 2000; Lane, 2002) and clinical
+tubes, trampolines, and climbing walls) that can provide observations (Mailloux and Roley, 2010) supporting that
+vestibular and proprioceptive challenges embedded in certain types of sensory input, for example, deep touch and
+playful, goal-directed activities. rocking, are calming and organizing, and that rhythmic
+A widely used fidelity measure defines the active ingre- application of touch (e.g. brushing) or vestibular sensation
+dients or essential elements of clinic-based SIT (Parham (e.g. linear swinging) has an organizing effect that proet al., 2007, 2011). Each element is individualized to the motes self-regulation (Ayres, 1979; Parham and Mailloux,
+136 Autism 19(2)
+2010). A key feature of these techniques is that they are evidence (Levels III and IV) that these interventions
+designed to influence the child’s state of arousal, most improved social interaction, increased purposeful play,
+often to lower a high arousal state such as agitation, hyper- and reduced hyperreactivity in young children. Each
+activity, or self-stimulating behaviors. review concluded that the evidence for SIT and SBI was
+Most SBIs, such as weighted blankets, pressure vests, uncertain, noting that sensory intervention studies demonbrushing, and sitting on a ball, are used in the child’s natu- strated methodological constraints, including convenience
+ral environment (rather than a clinic), are integrated into samples, observer bias, and inadequate controls (Baranek,
+the child’s daily routine (i.e. used as needed according to 2002; Case-Smith and Arbesman, 2008). These researchthe child’s arousal), and are applied by family members, ers recommended that future SIT/SBI research focus on
+teachers, or aides (i.e. an occupational or physical therapist functional outcomes (in addition to sensory processing
+does not administer) (e.g. Wilbarger and Wilbarger, 2002). measures), link physiological and functional measures,
+SBIs have evolved from therapists observing how children and include long-term outcomes. In a recent review that
+respond to the sensation (Ayres, 1972; Koomar and Bundy, combined SIT and SBI, Lang et al. (2012) appraised 25
+2002); therefore, the sensory techniques have not been studies of SIT (n = 5) and SBI (n = 20 (10 examined use of
+systematically developed through research into a manual- a weighted vest)). Like the other reviews, the majority of
+ized intervention. Most research studies on SBIs have findings were “suggestive” given that 19 studies used sinexamined the effects of a single-sensory strategy on behav- gle-subject design (Level IV evidence).
+iors that reflect the child’s arousal or self-regulation. The current systematic review updates these reviews,
+For purposes of this systematic review, we define SBIs focuses on interventions that activate the somatosensory and
+as those that (a) are based on specific assessment of the vestibular systems, and differentiates between SIT, based on
+child’s performance, development, and sensory needs; (b) the original work of Ayres and manualized by Parham et al.
+include stated goals of self-regulation and related behavio- (2011), and SBI, that applies specific types of sensory input
+ral outcomes; and (c) require the child’s active participa- hypothesized to effect self-regulation. This review also diftion. Examples of sensory interventions that meet these fers from Lang et al. (2012) by including only studies in
+criteria include sitting on a therapy ball, swinging, and which the participants had evidence of sensory processing
+wearing a pressure or weighted vest when used to promote problems (eliminating research that applied SBIs to behavcalming, enhance self-regulation, or improve behavior. iors that were not linked to sensory processing measures).
+Evidence-based practice guidelines and fidelity measures
+have not been developed for these interventions. These
+Purpose of this study
+interventions have been recommended or applied by educators, psychologists, occupational therapists, and para- Given the evidence for co-occurring sensory processing
+professionals, often without a specific protocol. problems in children with ASD and the need to identify the
+evidence base for sensory interventions, this systematic
+review examined the following research question: What is
+Systematic reviews of SIT and SBI
+the effectiveness of SIT and SBIs for children with ASD
+Previous systematic SIT reviews using samples of children and co-occurring sensory processing problems on selfwith learning disabilities, attention deficit hyperactivity regulation and behavior?
+disorder (ADHD), and developmental coordination disorder have reported moderate effect sizes for motor and acaMethods
+demic outcomes when SIT was compared to no treatment
+(Polatajko et al., 1992; Vargas and Camilli, 1999). These
+Literature search
+reviews concluded that SITs were as effective as alternative treatments (e.g. no different than perceptual motor Several strategies were used to identify studies for this
+activities) (Vargas and Camilli, 1999). review. A computerized search of references published
+For SIT with children with ASD, three relevant system- between 2000 and 2012 was conducted using the followatic reviews examined sensory motor (Baranek, 2002), ing electronic databases: WorldCat (Social Sciences
+occupational therapy interventions (Case-Smith and Abstracts, Academic OneFile, and Academic Search
+Arbesman, 2008), and SBIs (Lang et al., 2012). The two Complete); MEDLINE, ERIC, CINAHL, and the
+former reviews defined SIT and SBI broadly, including Psychology & Behavioral Sciences Collection. Reference
+auditory integration therapy (electronically filtered music lists from identified articles, systematic reviews, and practhrough high-resolution head phones) and motor activity/ tice guidelines for SBIs (Watling et al., 2011) were hand
+exercise (Baranek, 2002; Case-Smith and Arbesman, searched to ensure that a comprehensive list of relevant
+2008), that are excluded in the current review. Using these articles was considered for inclusion.
+more inclusive definitions of SIT and SBI, Case-Smith and Various combinations of the following key words and
+Arbesman (2008) and Baranek (2002) found low-level search terms were used to identify pertinent articles:
+Case-Smith et al. 137
+Titles/Abstracts iden(cid:16)fied and
+assessed for inclusion (N = 1540)
+Excluded (n = 1450)
+ ̈ Did not meet inclusion criteria #1-3:
+- Peer-reviewed
+- Ages 3-21
+- Studied SIT or SBI
+Abstracts eligible for
+review (n = 90)
+Excluded (n = 71) Full-Text Review (n = 19)
+ ̈ Did not meet inclusion criterion #4, 5 5 SIT studies
+- Diagnosed with ASD 14 SBI studies
+- Targeted self-regula(cid:16)on
+Figure 1. Flow diagram outlining results of published literature search and included studies.
+SIT: sensory integration therapy; SBI: sensory-based intervention; ASD: autism spectrum disorder.
+sensory integration, sensory processing, sensory-based, and (e) findings. We used criteria developed for both
+sensory, psychiatry, psychology, self-regulation, mental rehabilitation and psychology research as these studies
+health, occupational therapy, developmental disorder, and are published in the medical, education, and psychology
+autism. Inclusion criteria were as follows: (a) peer- literature. Overall rigor of the methodology was rated
+reviewed studies published in English, (b) participants according to PEDro scale (De Morton, 2009), comwere youth aged 3–21 years, (c) an SIT or SBI was stud- monly used in occupational therapy (the field most
+ied, (d) participants were diagnosed with ASD, and (e) the likely to provide sensory interventions) or physical
+intervention systematically (i.e. was based on stated goals) therapy to judge the rigor of clinical trials (see Center
+targeted self-regulation and arousal state. for Evidence-Based Medicine Levels of Evidence
+A total of 1540 references were identified through the (http://www.cebm.net) and Physiotherapy Evidence
+original search process (see Figure 1). Based upon title and Database (http://www.pedro.org.au)). The PEDro scale
+abstract screening, 1450 articles were excluded as they did has 10 criteria that are scored 1 for “yes” or 0 for “no”
+not meet inclusion criteria #1–3. The remaining 90 and summed as x/10. We also used the psychology
+abstracts were reviewed. Of those, 71 were excluded guidelines for evidence-based treatments (Chambless
+because they did not meet inclusion criterion #4 or 5. The and Hollon, 1998; Nathan and Gorman, 2007) to rate
+remaining 19 studies were selected for full text review by rigor of each study (Types 1–6). The authors rated the
+J.C.-S. and L.L.W. studies independently, compared and discussed scores,
+and agreed on consensus scores. Table 1 presents the
+criteria used to analyze the studies.
+Analysis
+Study characteristics are summarized in Table 2.
+J.C.-S. and L.L.W. analyzed the studies that met inclu- Findings were synthesized in terms of type of intervention
+sion criteria and extracted the following data: (a) and effects on targeted outcomes. An average effect size
+research objectives, (b) research design, (c) participant was not calculated, as 15 of 19 studies used single-subject
+characteristics, (d) intervention, (e) outcome measures, or case report designs.
+138 Autism 19(2)
+Table 1. Common systems to describe levels of evidence and criteria used to analyze studies in psychology and occupational
+therapy.
+Randomized controlled trial Types of studies (Chambless PEDro scale (Physiotherapy Levels of evidence (Center
+(RCT) criteria (Chambless and Hollon, 1998; Nathan Evidence Database), scores for Evidence-Based Medicine)
+and Hollon, 1998; Nathan and and Gorman, 2007) range from 0 to 10
+Gorman, 2007)
+Should include: • Type 1: most rigorous, • Random allocation used • Level I: systematic review
+• Comparison groups with randomized, prospective • Allocation concealed (of RCTs) or RCT
+random assignment clinical trial that meets all • Groups comparable at conducted
+• Blinded assessments criteria baseline • Level II: systematic review
+• Clear inclusion and • Type 2: clinical trial, at • Blinding of participants of cohort studies; lowexclusion criteria least one aspect of the • Blinding of all study quality RCT; individual
+• Standardized assessment Type 1 study is missing therapists cohort study; outcomes
+• Adequate sample size for • Type 3: clinical trial that is • Blinding of all assessors research
+statistical power methodologically limited, who measured at least • Level III: systematic
+• Intervention manual for example, a pilot study one key outcome review of case-control
+• Fidelity measure or open trial • Outcome measures studies; individual case• Clearly described statistical • Type 4: review of obtained from more than control study
+methods published data, for 85% of the initial sample • Level IV: case series;
+• Follow-up measures example, meta-analyses • Intent-to-treat analyses poor quality case-control
+• Type 5: reviews that do used studies
+not include secondary • Between-group statistical • Level V: expert opinion
+data analyses comparisons reported without explicit critical
+• Type 6: case studies, • Pre/post-measures and appraisal
+essays, and opinion papers measures of variability
+reported (or effect sizes
+reported)
+Center for Evidence-Based Medicine (http://www.cebm.net) (Chambless and Hollon, 1998; Nathan and Gorman, 2007); Physiotherapy Evidence
+Database PEDro scale (http://www.pedro.org.au).
+Results therapist who interviewed the parents, were moderate to
+high (Pfeiffer et al. (η = .36) and Schaaf et al. (d = 1.17)),
+A total of 19 studies published since 2000 met inclusion
+reflecting child improvement on targeted goals as meascriteria. Five examined the effects of SIT and 14 examined
+ured by teachers and parents. Schaaf and her colleagues
+the effects of a SBI on children with ASD and sensory proalso demonstrated moderate effects on sensory perceptual
+cessing problems (see Table 2).
+behaviors (d = .6).
+In the nonrandomized SIT trial, seven children with
+low-functioning ASD who exhibited self-injurious and
+SIT effects
+self-stimulating behaviors received alternating SIT and
+Two of the five SIT studies were randomized controlled behavioral intervention conditions (Smith et al., 2005).
+trials (RCTs); one RCT compared SIT to usual care, one The children showed fewer problem behaviors 1 h after
+compared SIT to a fine motor activity protocol, and one SIT than 1 h after behavioral interventions (p = .02) and
+was a case report. All five studies used participants with problem behaviors declined from weeks 1 to 4 (p = .04),
+ASD and sensory processing disorders and applied a man- suggesting that in children with sensory processing probualized SIT approach based on the original work of Ayres lems, SIT may reduce self-injurious and self-stimulating
+(1972, 1979). Four studies (Pfeiffer et al., 2011; Schaaf behaviors more than behavioral interventions. In the case
+et al., 2012; Schaaf et al., 2013; Watling and Dietz, 2007) report by Schaaf et al. (2012), a 5-year-old with ASD and
+documented high fidelity using the published fidelity ADHD improved in ritualistic behaviors, resistance to
+measure described earlier (Parham et al., 2007). RCT change, specific fears, and individualized goals as measresults suggest that SIT is associated with positive effects ured by the GAS. Using an ABAB single-subject design
+as measured by the child’s performance on Goal with four preschool children, Watling and Dietz (2007)
+Attainment Scaling (GAS) (Pfeiffer et al., 2011; Schaaf examined the immediate effects of SIT compared to a
+et al., 2013), decreased autistic mannerisms (Pfeiffer baseline condition on engagement and behavior during a
+et al., 2011), and improved (i.e. less caregiver assistance tabletop activity but found no effect for SIT. These authors
+required) self-care and social function (Schaaf et al., noted that a ceiling effect limited their ability to detect
+2013). Treatment effects on GAS, as rated by a blinded change in performance.
+Case-Smith et al. 139
+.stnecseloda
+nerdlihc rof )sIBS( snoitnevretni
+desab-yrosnes
+dna )TIS( ypareht noitargetni
+yrosnes fo ycaciffe eht
+gninimaxe
+ecnedive
+yrammuS
+serusaem emoctuo dna noitnevretnI
+ngiseD
+.stceffe etaredom
+;SAG no devorpmi spuorg htoB
+modnar( TCR tolip :3 epyT
+yfitnedi
+,ytilibisaef
+enimreted
+te reffiefP
+dednilb
+,tnemngissa modnar
+sedulcni
+erom detartsnomed puorg IS
+te mahraP yb denifed sa IS :puorg latnemirepxE
+orDEP ;)dnilb elgnis ,tnemngissa
+,serusaem
+emoctuo
+etairporppa
+noisulcni raelc ,tnemssessa
+detar sa tnemevorpmi tnacifingis
+keew-6 revo ,hcae nim 54 ,snoisses 81 ;)1102(
+I leveL MBEC ;01/6 = erocs
+IS fo ssenevitceffe
+sserdda
+dezidradnats
+,airetirc
+noisulcxe
+ezis tceffe ,10. < p( stnerap yb
+.doirep
+23( 73 = N ;DSA htiw nerdlihC
+htiw nerdlihc
+ni snoitnevretni
+,launam
+noitnevretni ,tnemssessa
+,10. < p( srehcaet dna )521.0 =
+,lanoitcurtsnoc gnisserdda MF :puorg lortnoC
+21–6 sega ;)elamef 5 ,elam
+debircsed
+ylraelc dna ,erusaem
+ytiledif
+IS ,SRS nO .)063.0 = ezis tceffe
+did seitivitcA .stfarc MF dna ,gnitirw dna gniward
+rotom enif ;)02 = n( puorg
+.sdohtem
+citsitua rewef detartsnomed puorg
+,ralubitsev ,evitpecoirporp ydob-lluf edivorp
+puorg )MF(
+ot dehsilbatse
+ton II-TSNQ
+MPS
+,50. < p( puorg MF naht smsirennam
+tcatnoc rof dehctaM .tupni yrosnes elitcat
+ro
+)71 =
+n(
+erew sloot
+;emit revo segnahc
+erusaem
+tnacifingis oN .)131.0 = ezis tceffe
+noitarud
+htiw esu
+rof dengised yllacificeps
+rehto neewteb secnereffid
+,2-SBAV ,SAG ,II-TSNQ ,MPS :serusaem emoctuO
+pu-wollof
+on dna ,DSA htiw
+.II-TSNQ eht ro SRS fo selacsbus
+SRS
+serusaem
+no dnuof secnereffid tnacifingis oN MPS ro 2-SBAV
+noitpircsed
+dedivorp yduts
+esac
+sihT
+elitcat evif no devorpmi dlihc ehT
+/IS dezilaunam a deviecer dlihC :noitnevretnI
+;troper esac ;6 epyT
+etagitsevni
+te faahcS
+/IS gniwollof
+dlihc eno ni
+segnahc
+sixarp evif dna sksat noitanimircsid
+sTO owT .tnemtaert ypareht lanoitapucco
+,noitnevretni dezilaunam
+a gnisu ypareht
+lanoitapucco
+)2102(
+edam
+dlihc ehT .skeew
+01 rof
+TO
+devorpmi eH .TPIS eht fo stset
+rof keew rep semit 3 noitnevretni eht dedivorp
+erocs orDEP ;erusaem ytiledif
+hcaorppa
+evitargetni
+rotom
+yrosnes ni stnemevorpmi
+dna smsilautiR ni IBDDP eht no
+eht gnisu ycarucca %5.59 saw ytilediF .skeew
+01
+V leveL MBEC ;01/3
+eno
+.sroivaheb
+evitpada dna ecnamrofrep
+cificepS dna ,egnahC ot ecnatsiseR
+)1102 ,.la te mahraP( erusaem ytiledif IS/TO
+n ,DHDA dna DSA htiw dlihC
+ytluciffid
+gnissecorp
+ton era
+yduts esac a morf
+sgnidniF
+saw erocs T sih ,SAG eht nO .sraeF
+gnisu selacs tnemniatta laog :serusaem emoctuO
+shtnom 56 = ega ;1
+elbazilareneg
+detcepxe-naht-retteb gnitacidni ,86
+SBAV ;IBDDP ;TPIS ;slaog dezilaudividni
+stnemeveihca
+rof stceffe
+evitisop etaredom
+devorpmi puorg TO/IS ehT
+puorg noitnevretni eht ni nerdlihC :noitnevretnI
+modnar( TCR ;3 epyT
+IS fo stceffe
+eht etaulave
+ssorca TO/IS
+deviecer taht
+puorg
+no CU naht erom yltnacifingis
+ypareht lanoitapucco/IS dezilaunam a deviecer
+;)dednilb ton ,tnemngissa
+no noitnevretni
+)3102(
+.serusaem ruof
+owt
+;)300. = p( gnilacS tnemniattA laoG
+eht dedivorp TO desnecil eerhT .tnemtaert
+ytiledif ,noitnevretni dezilaunam
+lausu ot
+nosirapmoc
+ni
+a hguohtla(
+gnidnilb fo kcal
+edulcni
+eraC fleS rof ecnatsissa revigerac
+ehT .airetirc ytiledif tem dna noitnevretni
+;01/6 = erocs orDEP ;erusaem
+erac
+eht deretsinimda
+tsipareht
+,800. = p ;IDEP( noitcnuF laicoS dna
+01 rof keew semit 3 dedivorp saw noitnevretni
+I leveL MBEC
+llams ,))SAG(
+serusaem troper-tnerap
+reffid ton did spuorg ehT .)930. = p
+lanoitidart deviecer puorg erac lausu ehT .skeew
+,selam 62( ;DSA htiw nerdlihC
+fo noitpircsed
+detimil dna ,ezis
+elpmas
+derusaem sa sroivaheb evitpada ni
+gnittes ytinummoc ni secivres
+38–65 sega ;23 = N ;)selamef
+6
+atad pu-wolloF
+.puorg erac
+lausu
+eht no secnereffiD .SBAV eht yb
+erac lausu )71 = n( puorg
+detroper
+ecnacifingis dehcaorppa IBDDP
+SBAV ,IBDDP ,IDEP ,slaog dezilaudividni
+)51 = n( puorg
+sedulcni ngiseD .stceffe
+IBS dna BSS fo egatnecreP
+yteirav a gnidulcni ,TIS ni egagne :noitnevretnI
+,puorg-owt :3 epyT
+TIS fo stceffe
+eht erapmoc
+te htimS
+debircsed ylraelc
+,noitidnoc
+,tnemtaerttsop ,tnemtaerterp
+.tupni ralubitsev dna ,evitpecoirporp ,elitcat
+lairt lortnoc dezimodnarnon
+a dna
+)5002(
+llams
+erew tnemtaert retfa nim 06 dna
+.)keew rep semit 5 ,nim 03 ;ylno 4 dna 2 skeeW(
+erocs orDEP ;)dednilb ton(
+suoirujni-fles
+gnitalumits-fles
+on ,etis
+lacinilc elgnis ,ezis
+puorg TIS eht neewteb derapmoc
+rof ,tnemtaert ot roirp nim 51 rof nekat oediV
+DDP II leveL MBEC ;01/5
+htuoy
+ni )IBS
+BSS(
+rof scirtemohcysp
+fo kcal dna
+,gnidnilb
+gnitalumits-fleS .puorg lortnoc dna
+retfa h 1 nim 51 rof dna ,tnemtaert retfa nim
+dnuoforp ro ereves ro/dna
+DDP dnuoforp/ereves
+slaudividnI
+roF–desiveR yrotnevnI
+sroivaheb suoirujni-fles dna
+tnemtaert
+-fles htiw ytilibasid lautcelletni
+RM
+seitilibasiD
+latnempoleveD
+stnapicitrap lla rof elbats deniamer
+ot detaler seitivitca potelbat :noitidnoc lortnoC
+suoirujni-fles dna noitalumits
+,TIS tsop h 1 ;tnemtaerttsop ro -erp
+,gniroloc ,gnitros( margorp lanoitacude s’tneilc
+3 ,elam 4( 7 = N ;sroivaheb
+;)%11( desaerced BSS ni ycneuqerf
+skeew 4 revo snoisses laudividnI .)gnitirw
+91–8 sega ;)elamef
+,noitnevretni lortnoc eht retfa h 1
+.)keew rep semit 5 ;nim 03 ;ylno 3 dna 1 skeew(
+)%2( desaercni BSS
+rof ,tnemtaert ot roirp nim 51 rof nekat oediV retfa h 1 nim 51 rof dna ,tnemtaert retfa nim
+tnemtaert roF–desiveR yrotnevnI IS eht :serusaem emoctuO ;seitilibasiD latnempoleveD htiW slaudividnI ,noitnevretni ot roirp gnol nim 51 :sepat oediv h 1 nim 51 dna ,noitnevretni retfa gnol nim
+-fles ro noitalumits-fles gnitar ,noitnevretni
+tsop
+slavretni s-51 ta sroivaheb suoirujni
+140 Autism 19(2)
+.2 elbaT
+emoctuo dna noitnevretnI
+owt sedulcni
+ngiseD .stceffe oN
+ro tnemegagne ksat
+fo serusaeM
+,noitazirailimaf—sesahp
+eerht :noitnevretnI
+enimaxe oT
+dna gniltaW
+/noisulcni
+raelc ,sesahp enilesab
+derefretni
+taht sroivaheb
+derisednu
+eerht saw esahp hcaE
+.tnemtaert dna ,enilesab
+;ngised tcejbus
+’seryA
+ni noitapicitrap
+)7002( zteiD
+noitnevretni dradnats
+,airetirc noisulcxe
+.evorpmi
+ton did tnemegagne
+saw noisses hcaE
+.keew rep snoisses nim-04
+leveL MBEC ;01/3
+erofeb
+yletaidemmi TIS
+.erusaem
+ytiledif a dna ,locotorp
+gniliec a detroper
+srohtua ehT
+atad( ytivitca potelbat
+nim-01 a yb dewollof
+4 = N ;DSA
+eht stceffa
+sksat potelbat
+,ezis elpmas
+llams edulcni snoitatimiL
+.serusaem eht
+ssorca tceffe
+desab erew snoisses
+TIS .)doirep noitcelloc
+4–3 sega ;)selam(
+ro ni
+tnemegagne s’dlihc
+,tnemegagne
+gnitar ni snoitacilpmoc
+IS ,dlihc hcae fo stluser
+eliforp yrosnes eht
+fo ecnerrucco
+on dna ,sesahp
+2A fo noitarud trohs
+gniogno dna ,sroivaheb
+fo snoitavresbo ,yroeht
+potelbat
+gnirud sroivaheb
+yb dedrocer
+snoitavresbo ni gnidnilb
+gninosaer lacinilc
+seitivitca
+lennosrep
+yduts dna srevigerac
+htiw gnirefretni sroivaheb
+ro yalp ni tnemegagne
+dna tnemegagne
+ksat
+hguorht derusaem
+erew seitivitca lufesoprup noitavresbo tcerid
+IBS
+.tceffe evitisop oN
+rof stluser fo ycnetsisnoc
+oN
+no tas nerdlihc
+,skeew 4 rof :noitnevretnI
+fo tceffe
+eht enimaxe oT
+.la te lletagaB
+fo ycnetsisnoc
+fo kcal ,ezis elpmas llams
+.tnemegagne dna roivaheb
+taes-ni
+sriahc llab ypareht
+detalfni ,dezis yllaudividni
+erew sllab hcihw
+ni ytivitca dna txetnoc
+segnahc on ,stneduts
+eerht roF
+htiw dnuorg no talf teef(
+emit elcric ssalc gnirud
+dna roivaheb
+noitaulave ,noitarud
+yduts trohs ,desu
+tneduts eno ;deton
+enilesab morf
+)elgna
+°09 a ta seenk dna
+spih
+tsrif ot
+netragrednik
+ni nerdlihC
+erusaem ytiledif
+on dna ,dednilb ton
+elihw
+,roivaheb taes-ni
+retaerg dah
+fo tuo emit fo noitarud
+latot :serusaem emoctuO
+ereves
+ot etaredom
+htiw edarg
+taes-fo-tuo( ssel
+dah rehtona
+ksat ro rehcaet ot
+gnidnetta ton ro/dna
+taes
+on ;)selam(
+6 = N ;DSA
+eno rof dedrocer
+ton roivaheb
+tseggus
+sesylana laudividnI
+.)tneduts
+eb yam riahc llab
+ypareht a taht
+ohw
+nerdlihc rof etairporppa
+erom
+evitpecoirporp–ralubitsev
+kees
+fo snrettap rehto
+rof naht tupni
+snoitatimiL .stceffe oN
+dethgiew-non ,stsev
+dethgieW
+;)B( thgiew on ,tsev
+;)A( tsev on :noitnevretnI
+fo tcapmi
+eht etaulave oT
+.la te
+xoC
+,dednilb ton
+noitaulave ,ezis elpmas
+ralimis
+a evah lla tsev
+on dna ,stsev
+)CB( tsev dethgiew
+orDEP ;tcejbus
+tnuoma
+no stsev dethgiew
+taes-nI .launam
+noitnevretni on dna
+taes-ni etairporppa
+no tceffe
+VI leveL MBEC
+ni degagne emit fo
+yb decneulfni
+ylhgih si roivaheb
+fo noitarud devresbo
+2(
+3 = N ;DSA
+roivaheb taes-ni
+seitivitca moorssalc
+9–5 sega
+;)elamef 1 ,elam
+erew dlihc eno
+rof sgnidniF .stceffe oN
+degnahcnu deniamer
+ypytoeretS
+,enilesab gniwollof desu
+saw gnihsurb :noitnevretnI
+;tcejbus-elgnis
+eht ezylana oT
+.la te sivaD
+na fo esu edulcni
+snoitatimiL .detroper
+nehw
+snoitidnoc tnemssessa
+ssorca
+pu-wollof htnom-6
+dna ,gnihsurb fo skeew
+5
+leveL MBEC
+;01/2 = erocs
+locotorp gnihsurb a
+eht hcihw ni ngised ABA
+desu erew seuqinhcet
+gnihsurb
+gnirud roivaheb cipytoerets
+1 = N
+;DSA htiw dlihC
+yob
+a fo roivaheb
+ecno deilppa ylno saw
+,dnamed ,noitnetta—snoitidnoc
+tnemssessa
+evif
+4
+DSA htiw
+gnidnilb
+enola dna ,yalp ,elbignat
+erew noitnevretni
+laroivaheb fo stceffE
+rewef detibihxe
+dlihC
+htiw serusserp peed
+,gnigniws—IBS :noitnevretnI
+evitarapmoc
+eht etagitsevni oT
+.la te nilveD
+lanoitcnuF
+.stceffe IBS naht retaerg
+laroivaheb eht gnirud
+,ebut wehc ,gnilwarc
+,gnipmuj ,gnikcor ,gabnaeb
+;01/3 = erocs
+laroivaheb
+dna TIS fo stceffe
+fo gniroliat dna sisylana
+IBS eht gnirud naht
+laroivaheb ;noisserpmoc
+tnioj dna ,gnihsurb
+-fles
+fo setar
+no snoitnevretni
+.ylno hcaorppa
+laroivaheb eht rof
+dna ,stseuqer ,sisylana
+lanoitcnuf—noitnevretni
+roivaheb suoirujni
+mret-trohs
+tnemecrofnier
+gnidnilb on
+,)syad 61( noitnevretni
+suoirujni-fles fo ecnerruccO
+slavretni s-01
+ni derusaem sa sroivaheb
+erom saw
+noitnevretni laroivaheB
+retaerg
+erew sroivaheb
+gnignellahC
+ypareht ,gnipmuj
+eht erapmoc oT
+gnicuder ni evitceffe
+eht gnirud naht
+IBS eht gnirud
+,snoisserpmoc tnioj
+,teknalb ni gnipparw
+,sllab
+laroivaheb a dna
+.IBS naht sroivaheb
+gnirapmoc(
+dna ,ebut wehc ,gabnaeb
+htiw erusserp
+peed
+gnignellahc fo setar
+01( noitnevretni
+fo doirep trohs
+fo syad 01 ot enilesab
+yad-5
+etarepo—noitnevretni
+laroivaheb ;gnihsurb
+,)stnapicitrap
+ruof( elpmas llams ,)syad
+slevel lositroC
+.)noitnevretni
+sisylana laroivaheb lanoitcnuf
+no desab noitidnoc
+11–6 sega ;)elam(
+etarepsed
+dna ,gnidnilb fo kcal
+;noitidnoc
+IBS eht ni
+rehgih ylthgils
+gnignellahc fo ycneuqerF
+laroivaheb( noitnevretni
+fo noitacilppa
+ton erew stluser eseht
+,revewoh
+lositroc yb derusaem
+sa slevel sserts ;roivaheb
+,sisylana lanoitcnuf
+desu noitnevretni
+tnacifingis
+)ton did IBS
+Case-Smith et al. 141
+serusaem emoctuo dna
+noitnevretnI
+ot tluciffid era stluseR
+.stceffe gnortS
+noitcaretni tnacifingis
+yllacitsitatS
+”.teiD yrosneS ehT“ no desab
+modnar(
+TCR
+margorp
+a tset dna poleved
+ulgoilzaF
+modnar sedulcni ngiseD
+.ezilareneg
+rof sroivaheb yrosnes
+no stceffe
+tnioj dna gnihsurb fo eludehcs
+a sedulcnI
+orDEP ;)dednilb ton
+,tnemngissa
+dna tnemssessa
+ni esu rof
+)8002(
+naraB
+.rewop lacitsitats etauqeda
+)10. < p ,83.911 = F(
+emit × puorg
+dezilaudividni fo tes a yb dewollof
+noisserpmoc
+II leveL MBEC
+;01/6
+citsitua fo tnemtaert
+noitpircsed detimil edulcni
+otni detargetni saw taht seitivitca
+42( 03 = N ;DSA
+fo kcal ,noitnevretni
+yrosnes eht fo
+seigetarts laroivaheB .enituor
+yliad s’dlihc
+11–7 sega ;)elamef
+6 ,elam
+-non a fo esu ,erusaem
+ytiledif a
+erew )noitcnitxe dna ,tnemecrofnier
+,gnitpmorp(
+;)51 = n( puorg
+dna ,gnidnilb on ,erusaem
+sroivaheb rotom detegrat hcaet
+ot desu
+osla
+)51 = n(
+pu-wollof on
+rof mroF noitaulavE yrosneS ehT
+yb deifitnedi
+msituA
+mroF noitaulavE yrosneS eht :serusaem
+detaerc tsilkcehc a( msituA htiW
+roF
+enimreted ot desu saw )srehcraeser
+yb
+smelborp gnissecorp
+etaredoM
+desaerced dewohs stnapicitrap
+llA
+fo stceffe eht enimaxe
+ylaD-letreF
+debircsed ylraelc ;noitidnoc
+no emit dna snoitcartsid
+fo rebmun
+;01/3 = erocs orDEP
+)1002(
+edulcni snoitatimiL .sdohtem
+ruoF .tsev eht gniraew
+elihw ksat
+-fles dna ksat ot noitnetta
+eno ni tsev fo esu ,ezis
+elpmas llams
+dewohs stnapicitrap
+evif fo tuo
+;)elamef 2 ,elam 3( 5 = N ;DSA
+no emit :serusaem
+fo sroivaheb yrotalumits
+dednilb ton noitaulave
+dna ,gnittes
+rof ,dna noitalumits-fles
+desaerced
+3–2
+,snoitcartsid fo
+rebmun
+,ksat
+htiw nerdlihc loohcserp
+desaerced deniamer
+,nerdlihc owt
+sroivaheb yrotalumits-fles
+.devomer saw noitnevretni
+tcerid hguorht derusaem
+gnirud desaercni noitalumits-fleS
+noitavresbo
+tnapicitrap eno rof
+nehw taht stseggus ydutS
+.stceffe oN
+cirotom ,stnapicitrap
+lla gnomA
+htiw tsev sselthgiew a gniraew
+)a( :noitnevretnI
+stceffe eht etagitsevni
+sttegdoH
+gniwollof eht ,stsev
+dethgiew gnisu
+traeh ro sroivaheb
+stsev )b( ,sthgiew fo ecalp ni
+sllab maoforytS
+;01/5 = erocs orDEP
+lanoitcnuf a :detelpmoc
+eb tsum
+etar traeH .esaerced
+ton did etar
+thgiew ydob s’dlihc fo %01−%5
+ta dehgiew
+htiw nerdlihc ni sroivaheb
+dna roivaheb tegrat
+fo sisylana
+enO .tnapicitrap eno
+rof desaercni
+erew snoisses depatoediv :serusaem
+= N ;DSA ereves
+eht tset ot dna
+iroirp a denifed semoctuo
+derised
+desaerced detartsnomed
+rotinom etar traeh dna ypytoerets
+rof dedoc
+01–4 sega ;)elamef
+1
+,elam
+5(
+etar
+traeh no stsev dethgiew
+ngiseD .yllacitametsys
+derotinom dna
+labrev
+etar traeh gnirusaem
+rof desu
+saw
+nerdlihc/sretar fo gnidnilb
+snoitatimiL .noitidnoc
+tnemtaert ot
+fo sisylana lanoitcnuf
+on edulcni
+ezis elpmas llams
+dna sroivaheb
+eb yam stsev dethgieW
+.stceffe woL
+eerht rof taes-ni emit
+no tceffe oN
+-hcuot
+rehtehw enimaxe
+noitnevretni fo tnenopmoc
+elbatius a
+evitceffe erew stseV
+.stnapicitrap
+hguorht
+tupni yrosnes erusserp
+ton dluohs tub ,nerdlihc
+emos rof
+rof roivaheb ksat-ffo
+gnisaerced ni
+sesaerced tsev dethgiew
+gnivorpmi ot hcaorppa
+elos eht eb
+evitceffeni dna stnapicitrap
+eerht
+saw noitavresbo tcerid :serusaem
+sesaercni
+dna roivaheb ksat-ffo
+sedulcni ngiseD .roivaheb
+evitpada
+serocs T-IGC .stnapicitrap
+evif rof
+emit dna roivaheb ksat-ffo erusaem
+desu
+2 ,elam 8( 01 = N
+etaulave ot ;emit
+gnittis
+.gnidnilb retar dna noitidnoc
+oediv htiw llew dnopserroc
+ton did
+etar ot desu saw T-IGC meti-01
+ehT .taes-ni
+01–3
+;)elamef
+lanoitacude dna srehcaet
+elpmas llams edulcni
+snoitavresbo
+ytilibal lanoitome dna ,ytivislupmi
+,ssensseltser
+dethgiew weiv stnatsissa
+tegrat tceles ylno detagitsevni
+,ezis
+elbane ot loot
+a sa
+esahp ,elpmas suonegomoh
+,sroivaheb
+noitcnuf ot DSA
+on dna ,denimretederp
+htgnel
+ylevitcudorp
+trohs a edulcni snoitatimiL
+dna ypytoerets fo
+ecnerruccO
+-non a ,tsev dethgiew a gniraew
+fo stceffe eht etaulave
+enaK
+,)snoisses eerht( enilemit
+a sa yrav ton did ksat
+ot noitnetta
+tsev on ro
+,tsev dethgiew
+;01/2 = erocs orDEP
+)4002(
+dna ,)stnapicitrap ruof(
+tsev a gniraew
+fo noitcnuf
+ksat ot
+noitnetta dna ypytoerets
+dednilb fo kcal
+dna ypytoerets fo ecnerrucco :erusaem
+2( 4 = N ;DSA
+slavretni nim-1 net gnirud ksat
+11–8 sega
+2 ,elam
+142 Autism 19(2)
+esaerced
+ton did stsev dethgieW
+tsev dethgiew a gniraew :noitnevretnI
+esu eht rehtehw
+enimaxe
+te weeL
+yduts eht ni
+desu stsev ,ezis elpmas
+gnitepmoc melborp
+na detatilicaf
+peed fo tnuoma
+edivorp ton yam
+srelddot
+ni noitnetta tnioj esaercni
+ni noitnetta
+ni esaercni
+no tceffe lamitpo
+rof dedeen erusserp
+IMP ni segnahC .DSA htiw
+33–72
+;)elam( 4 = N ;msitua htiw nerdlihC
+IMP eht
+:serusaem
+dna ytiledif fo kcal
+dna ,metsys suovren
+ruof
+tuo eerht rof tnacifingis ton
+shtnom
+.elarom
+gnitnerap
+derusaem
+serusaem pu-wollof
+srehtom
+tceriD
+etepmoc
+taht
+on dna dlihc
+eno rof stceffe dexiM
+citametsys on erew erehT
+:derapmoc
+erew snoitidnoc eerht :noitnevretnI
+a fo esu
+wohcieR
+dah dlihc enO
+.dlihc eno rof stceffe
+,tnemegagne ni secnereffid
+,thgiew
+htiw tsev a ,tsev dethgiew a gniraew
+no tsev
+.sroivaheb cipytoerets
+ro melborp wef
+melborp
+ro ,roivaheb cipytoerets
+tsev on
+ro msitua htiw
+gnuoy
+fo kcal ,elpmas llams
+tnapicitrap eno rof roivaheb
+gniraew
+nehw roivaheb :serusaem emoctuO
+2 = N
+yaled
+kcal dna ,roivaheb
+ni ecnairav laitnetop
+rehto
+eht nI .snoitidnoc neewteb
+)a( :snoitidnoc lortnoc eht ro
+tsev
+5 ega
+tnemssessa dednilb
+desaercni
+roivaheb melborp ,dlihc
+)d( ,roivaheb
+cipytoerets )c( ,tnemegagnenon
+)b(
+roivaheb cipytoerets dna
+ees
+ot elbanu )e( dna ,roivaheb melborp
+ehT
+.nrow saw tsev eht nehw
+gnisaercni
+rof evitceffe ton erew
+noitapicitrap
+eht rof tnemegagne seitivitca elbat gnirud
+lortnoc sedulcni
+ngiseD .stceffe hgiH
+stnapicitrap
+lla taht etacidni stluseR
+na
+gnisu ngised lawardhtiw :noitnevretnI
+stceffe
+eht etagitsevni
+gnillihcS
+ni tnemevorpmi
+dekram deyalpsid
+gnitaes
+rof llab ypareht dettif yllaudividni
+;01/3
+sa sllab
+ypareht
+ztrawhcS
+tnemngissa ,ezis elpmas
+taes-ni dna tnemegagne
+taes-ni dna
+dna ,dednilb ton
+noitaulave ,noitidnoc
+sllab
+ypareht eht fo esu gnirud
+emit-laer
+yratnemom :serusaem emoctuO
+4 = N
+gnittis erusaem ot desu saw gnilpmas
+4–3
+sroivaheb tnemegagne
+tnapicitrap
+eno roF .stceffe dexiM
+cimedaca
+ot gnidnopser tcerroC
+esicrexe
+no gnicnuob ro gnigniws :noitnevretnI
+eiR
+naV
+rehgih detaler
+llab eht no gnicnuob
+ot detaler ton saw sksat
+ytivitca
+detegrat a erofeb nim 5 rof
+llab
+a si ereht
+nilfeH
+rof ;gnidnopser tcerroc
+eht ot roirp noitalumits
+neewteb
+pihsnoitaler
+detaicossa
+saw gniws ,stnapicitrap
+gnidnopser tcerroc :erusaem emoctuO
+rof ;gnidnopser
+tcerroc rehgih htiw
+sksat cimedaca
+7–6
+dna seitivitca
+.stceffe on dah
+IBS eht ,tnapicitrap eno
+gnidnopser
+tcerroc
+,elpmas llams
+dna ,gnidnilb fo
+kcal ,emarf emit trohs
+stnapicitrap ssorca
+serusaem etarepsed
+tnemniattA laoG
+:SAG ;)1102( enicideM
+desaB-ecnedivE
+rof retneC eht morf
+senilediug
+desab rogir fo level :leveL MBEC
+;lairt
+dellortnoc
+dezimodnar
+:TCR
+;sredrosid
+murtceps
+:DSA
+;noitargetni
+:IS
+sixarP dna IS
+:TPIS ;tsipareht lanoitapucco
+:TO
+;erusaeM gnissecorP yrosneS
+:MPS
+;selacS
+laroivaheB evitpadA dnaleniV :SBAV
+;tseT
+gnineercS
+lacigolorueN
+kciuQ
+:II-TSNQ
+;elacS
+ssenevisnopseR
+laicoS
+:SRS
+;gnilacS
+;roivaheb yrotalumits-fles
+:BSS ;yrotnevnI
+ytilibasiD
+fo noitaulavE cirtaideP :IDEP
+;erac
+:CU ;redrosid ytivitcarepyh ticifed
+:DHDA
+;yrotnevnI
+redrosiD
+evisavreP
+:IBDDP
+;stseT
+egduj ot dengised
+)9991( elacs orDEP
+desab
+gnitar a :erocs orDEP ;esabataD
+yparehtoisyhP eht :orDEP ;xednI
+elaroM
+:IMP
+;rehcaeT–xednI
+labolG s’rennoC
+:T-IGC
+;noitadrater
+latnem
+:RM
+.senilediug
+)7002(
+namroG
+dna nahtaN no desab ngised
+yduts
+gnidoc
+:epyT
+;gnikam
+noisiced
+lacinilc
+mrofni
+ot slairt
+fo ssenlufesu
+ytilauq
+Case-Smith et al. 143
+SBI effects (Van Rie and Heflin, 2009) or a sensory diet of primarily
+brushing, swinging, and jumping (Devlin et al., 2009,
+A total of 14 studies that applied SBI met our criteria (we
+2011; Fazlioglu and Baran, 2008). Two studies by Devlin
+excluded eight studies that were included by Lang et al.
+et al. found no effects from the multisensory stimulation
+(2012) because the participants did not have evidence of
+on self-injurious behaviors; one study (Van Rie and Heflin,
+sensory processing problems (no baseline measures of
+2009) demonstrated positive effects on behaviors related
+sensory processing)). Thirteen studies used single-subject
+to self-regulation. Van Rie and Heflin (2009) examined
+design; seven studies examined the effects of a weighted
+students’ correct responses to academic tasks immediately
+vest (Cox et al., 2009; Fertel-Daly et al., 2001; Hodgetts
+following swinging or bouncing and found that three of
+et al., 2010, 2011; Kane et al., 2004; Leew et al., 2010;
+four made more correct responds during the sensory stimuReichow et al., 2010), two examined sitting on therapy
+lation condition. Fazlioglu and Baran found a strong effect
+balls (Bagatell et al., 2010; Schilling and Schwartz, 2004),
+(d = 2.1) in reducing sensory problems; however, limitaone evaluated brushing (Davis et al., 2011), and three
+tions of this RCT include no report of blinded evaluation
+examined multiple-sensory strategies (Devlin et al., 2009,
+or use of a fidelity measure and limited description of the
+2011; Van Rie and Heflin, 2009). For all but one study
+SBIs. In addition, they used behavioral techniques, includ(Davis et al., 2011), the interventions took place in schools
+ing modeling, prompting, cueing, and fading that likely
+and educational centers. One study from Turkey (Fazlioglu
+confounded the intervention effects. These studies lacked
+and Baran, 2008) examined a multisensory intervention in
+standardized or blinded evaluation, fidelity measures, and
+a randomized trial of 30 children with ASD (15 intervena manualized or standardized intervention protocol for
+tions and 15 controls). An educator applied a “sensory
+SBI, limiting replication and generalization.
+diet” protocol, exposing the children to different sensations and practicing specific movements.
+Discussion
+Outcomes provide very limited evidence of positive
+effects. Seven studies, each using multiple baseline single- As previously noted, SIT and SBI are among the most
+subject design, examined the effects of a weighted vest on widely used interventions for children with ASD. Although
+children with ASD and sensory processing problems. Six families seek these interventions (Green et al., 2006), they
+of the seven studies included a non-weighted vest condi- can be misunderstood by practitioners (Botts et al., 2008)
+tion and four studies included a control (no vest) condi- and have been defined differently by researchers (e.g.
+tion. In each, behaviors were measured across multiple Lang et al., 2012). Because SBIs designed to support a
+phases of wearing the weighted vest. Only one study (n = child’s self-regulation are ideally implemented when the
+5) demonstrated a positive effect on children’s attention child’s arousal is too high or low, effects may not result
+and mixed effects on distractibility (Fertel-Daly et al., when the strategies are applied using a protocol applied
+2001). Of the six studies that demonstrated no effects once-a-day that does not consider the child’s arousal state.
+when wearing a weighted vest, five measured stereotypic SIT originated in the 1960s and 1970s (Ayres, 1972, 1979)
+behaviors (Cox et al., 2009; Hodgetts et al., 2010, 2011; and is most often provided by occupational therapists. The
+Kane et al., 2004; Reichow et al., 2010) and three meas- clinic-based approach focuses on the therapist–child relaured attention or engagement (Kane et al., 2004; Leew tionship and uses play-based activities that provide a “justet al., 2010; Reichow et al., 2010). right” sensory motor challenge (scaffolding the child’s
+Two multiple baseline single-subject studies of therapy emerging skills) to elicit adaptive responses in the child.
+balls showed mixed effects (Bagatell et al., 2010; Schilling The therapist–child relationship and the systematic design
+and Schwartz, 2004). In both studies, young children (3–7 of activities that challenge the child while enhancing selfyears) with ASD sat on therapy balls during classroom regulation, for example, promoting optimal arousal, and
+activities to support their self-regulation. Schilling and increasing appropriate behaviors, may be the primary
+Schwartz (2004) found that all of the children (n = 4) dem- change-producing elements.
+onstrated more in-seat and engaged behaviors when sitting Using the criterion that SIT studies adhere to the pubon the therapy ball. Bagatell et al. (2010) found that sitting lished rationale, purpose, and description of sensory inteon a ball resulted in increased in-seat behavior for one gration intervention (Ayres, 1979; Bundy et al., 2002;
+child, no effects for four children, and decreased in-seat Parham et al., 2007), five studies were identified. The
+behavior for one child. Engagement was highly variable RCTs that examined the effects of a manualized SIT found
+and was not affected by sitting on a ball. In an ABA single- meaningful positive effects (effect sizes ranging from .72
+subject design study, Davis et al. found no effects on ste- to 1.17) on GAS (the child’s individualized goals) (Pfeiffer
+reotypical behavior from administration of a brushing et al., 2011; Schaaf et al., 2013).
+protocol. Because SIT activities focus on a child’s foundational
+Four studies used a combination of different types of abilities to attend and learn (e.g. sensory integration, selfvestibular stimulation, for example, swinging or bouncing regulation, and self-efficacy), rather than teach and
+144 Autism 19(2)
+practice specifically targeted behaviors, the immediate Limitations
+treatment effects may be more diffuse than those of behavBy establishing a strict definition of sensory interventions,
+ioral interventions; it is unknown whether SIT has more
+only 19 studies met our inclusion criteria. Of these, only
+sustained and generalized effects. Recognizing that the
+three were RCTs (Type 3; Nathan and Gorman, 2007); the
+RCTs had small samples, SIT shows moderate effects on
+majority of studies were multiple baseline single-subject
+parent- or teacher-reported measures. It is premature to
+design. The studies did not use blinded evaluation, used
+draw conclusions as to whether SIT for children with ASD,
+small samples, examined short-term interventions, and did
+which is designed to support a child’s intrinsic motivation
+not examine retention of intervention gains.
+and sense of internal control, is ultimately effective. The
+emphasis on play and child-centered activities may proImplications for research and practice
+mote the child’s ability to generalize learning in play and
+preferred activities. In practice, SIT is often combined with Children with ASD have sensory processing problems;
+behavioral, motor, and self-care approaches, and as such, a effective interventions to ameliorate the discomfort and
+comprehensive approach may produce desired outcomes. distress associated with these problems are needed.
+SBIs are single-sensory strategies or a combination of Families report that managing the extreme sensory needs
+sensory strategies applied to the child, most often in the of children with ASD can be highly stressful, given the
+school environment. Among the seven single-subject stud- unpredictable nature of children’s responses to new
+ies that applied a weighted vest, only one demonstrated experiences and stimulating environments (Bagby et al.,
+positive effects. Although these studies provide low-level 2012). When selecting interventions to support the
+evidence, findings suggest that wearing a weighted vest child’s self-regulation, the therapist’s roles and levels of
+does not result in improved behavior (e.g. decreased ste- engagement and the intervention context should be conreotypic behaviors, improved joint attention, or reduced sidered. A key difference between SIT and SBI is the
+distractibility). The evidence for children sitting on balls role of the child (child-centered vs adult-directed).
+or for multisensory stimulation is limited and inconclusive Child-centered interventions that allow the child to initi(e.g. Bagatell et al., 2010; Davis et al., 2011; Schilling and ate and select activities are designed to enhance intrinsic
+Schwartz, 2004). Although one SBI study using multisen- motivation, interest in the environment, and playful
+sory input found strong effects, its methodological limita- intent. In the long term, child-directed interventions are
+tions reduce confidence in the findings (Fazlioglu and thought to build the child’s self-esteem and intrinsic
+Baran, 2008). Lack of blinded evaluation, limited descrip- motivation to learn (Parham and Mailloux, 2010). Many
+tion of the intervention and control conditions, use of a ASD interventions, including SBI, are adult-directed,
+non-standardized measure (checklist), and confounding adhering to the rationale that children with ASD respond
+the “sensory diet” with behavioral techniques reduce the to highly structured activities (Smith and Eikeseth,
+certainty of findings (that were rated as “suggestive” by 2011). Adult-directed interventions can result in immeLang et al. (2012)). In sum, the evidence for SBI is insuf- diate behavioral change (Odom et al. 2012), but may not
+ficient to recommend their use. generalize to child-initiated behaviors across settings
+As described in qualitative studies, parents may intui- (e.g. Kasari et al., 2006). A thoughtful approach that
+tively adapt their family’s routine and the home environ- alternates between and uses both approaches over time
+ment for children with sensory processing problems may result in optimal outcomes (Kasari et al., 2006;
+(Bagby et al., 2012; Schaaf et al., 2011). In addition, occu- Landa, 2007).
+pational therapists and other practitioners consult with While SIT is provided in a clinic environment, SBIs are
+families to help them adapt their routines and environ- most often embedded in the school environment and
+ments to accommodate a child’s sensory processing diffi- child’s daily routine. Our findings suggest that sensory
+culties. For example, families adopt highly structured interventions applied in the school context may not have
+routines, avoid highly stimulating environments, prepare benefit. Reasons for limited effectiveness may be a misthe child for transitions and potentially aversive sensory match between the goals and intent of SBI and the child’s
+experiences, develop strategies that support the child’s academic learning, lack of training of the adult who applied
+self-regulation, and show flexibility when the child is una- and monitored the sensory strategies, misunderstanding of
+ble to cope. Persons with ASD and sensory processing how and for whom the sensory strategies would be benefiproblems (e.g. Grandin, 1995; Williams, 1995) have cial, and lack of potency. SIT allows the child and therapist
+described how they adapted their environments and rou- to focus on specific goals during one-on-one, sensorytines to meet their sensory needs. This systematic review enhanced, play-based sessions that are individualized to
+suggests that the use of single-sensory strategies (i.e. SBIs) the child, suggesting more opportunities to affect behavior
+when implemented in school environments may not be and attain positive outcomes. Context, that is, clinic versus
+effective, particularly when they are not individualized to school, may influence efficacy and be a salient variable to
+the child’s sensory processing problem. consider when planning sensory interventions.
+Case-Smith et al. 145
+Although clinicians and researchers have linked sen- Conclusion
+sory processing disorders to difficulties in maintaining
+Sensory processing problems are prevalent in children
+optimal arousal and regulating behavior (e.g. Miller et al.,
+with ASD; however, further research is needed to identify
+2007a), this relationship has not been well researched. To
+how sensory processing, that is, hypo- and hyperreactivity,
+understand how arousal and autonomic nervous system
+affects arousal, relates to self-regulation, and influences
+function relate to behaviors indicating hyper and hyporebehavior. This systematic review of sensory interventions
+activity, researchers have used a variety of physiological
+found that SIT for children with ASD and sensory processmeasures (e.g. cortisol, galvanic skin response, and heart
+ing problems demonstrates positive effects on the child’s
+rate variability) (e.g. Gabriels et al., 2013). Children with
+individualized goals; however, additional studies are
+ASD demonstrate greater between- and within-subject
+needed to confirm these results. Randomized trials using
+variability in daily cortisol responses than children withblinded evaluation and larger samples are needed. SBIs
+out ASD, suggesting higher levels of dysregulated behavhave almost no evidence of positive effects. Most SBI
+ior (Corbett et al., 2009). Low morning and elevated
+studies lacked rigor and protocols varied widely. As speevening cortisol imply a pattern of chronic stress and
+cific protocols to improve sensory processing are develcumulative stress throughout the day that is possibly
+oped and tested, they should target the child’s functional
+related to chronic overarousal. Consistent patterns of
+performance and participation in eating, sleeping, daily
+arousal and hypo- or hyperreactivity have not been identiactivities in home and school, and community activities.
+fied, and universally researchers have found high variance
+in sensory processing and arousal patterns among chilFunding
+dren with ASD (Ben-Sasson et al., 2009; Corbett et al.,
+2009; Gabriels et al., 2013). This research received no specific grant from any funding agency
+Recent SIT studies (e.g. Schaaf et al., 2013) have in the public, commercial, or not-for-profit sectors.
+included heart rate variability measures to examine how
+intervention can influence basic arousal patterns. In a References
+sample of children with sensory processing problems, American Psychiatric Association (2013) Diagnostic and Statistical
+Miller et al. (2007a) found changes in galvanic skin Manual of Mental Disorders (DSM-5). Washington, DC: APA.
+response during SIT; however, variability was too high to Ayres AJ (1972) Sensory Integration and Learning Disorders.
+determine meaningful differences. By using physiologi- Los Angeles, CA: Western Psychological Services.
+cal measures in studies of SIT and SBI, future studies can Ayres AJ (1979) Sensory Integration and the Child. Los Angeles,
+CA: Western Psychological Services.
+determine whether behavioral changes relate to physioBagatell N, Mirigliani G, Patterson C, et al. (2010) Effectiveness
+logical changes, potentially linking sensory processing
+of therapy ball chairs on classroom participation in children
+and arousal to behavioral regulation. Physiological measwith autism spectrum disorders. The American Journal of
+ures may allow discovery of how, or if, sensory intervenOccupational Therapy 64: 895–903.
+tions influence arousal and moderate autonomic nervous
+Bagby MS, Dickie V and Baranek BT (2012) How sensory
+system functions and how physiological changes influ- experiences of children with and without autism affect famence behavior. ily occupations. The American Journal of Occupational
+SIT goals with children who have ASD (e.g. to pro- Therapy 66: 78–86.
+mote self-regulation, self-efficacy, and optimal arousal) Baranek GT (2002) Efficacy of sensory and motor intervencomplement the goals of other interventions or educa- tions for children with autism. Journal of Autism and
+tional programs. It is most often used in combination Developmental Disorders 32: 397–422.
+Baranek GT, David FJ, Poe MD, et al. (2006) Sensory
+with behavioral or psychological interventions as part
+Experiences Questionnaire: discriminating sensory feaof comprehensive programming. Future studies that
+tures in young children with autism, developmental delays,
+examine the effects SIT when combined with other
+and typical development. Journal of Child Psychology and
+interventions can estimate the added benefit, if any, and
+Psychiatry 47: 591–601.
+may reflect how SIT is most commonly applied in Bellini S (2006) The development of social anxiety in adolespractice. cents with autism spectrum disorders. Focus on Autism and
+Evidence for SBI for children with ASD is lacking. Other Developmental Disabilities 21: 138–145.
+Studies have not followed clinical protocols defining Ben-Sasson A, Hen L, Fluss R, et al. (2009) A meta-analysis of
+how sensory strategies are carefully matched to the sensory modulation symptoms in individuals with autism
+child’s sensory processing problems (e.g. sitting on a ball spectrum disorders. Journal of Autism and Developmental
+Disorders 39: 1–11.
+or jumping on a trampoline may benefit a child with
+Bettison S (1996) The long-term effects of auditory training on
+hyporeactivity to vestibular input), selected by the child
+children with autism. Journal of Autism and Developmental
+(or based on the child’s preferences), and carefully moniDisorders 26: 361–374.
+tored to gauge the child’s responses (see Bundy et al.,
+Bonggat PW and Hall LJ (2010) Evaluation of the effects of
+2002; Watling et al., 2011).
+sensory integration-based intervention by a preschool
+146 Autism 19(2)
+special education teacher. Education and Training in Autism touch therapy. Journal of Autism and Developmental
+and Developmental Disabilities, 45: 294–302. Disorders 27: 333–338.
+Botts BH, Hershfeldt PA and Christensen-Sandfort RJ (2008) Gabriels RL, Agnew JA, Pan Z, et al. (2013) Elevated repetitive
+Snoezelen®: Empirical review of product representation. behaviors are associated with lower diurnal salivary cortisol
+Focus on Autism and Other Developmental Disabilities 23: levels in autism spectrum disorder. Biological Psychology
+138–147. 93: 262–268.
+Bundy AC (2002) Using sensory integration theory in schools: Grandin T (1992) Calming effects of deep touch pressure in
+sensory integration and consultation. In: Bundy AC, Lane patients with autistic disorder, college students and animals.
+SJ and Murray EA (eds) Sensory Integration: Theory Journal of Child and Adolescent Psychopharmacology, 2,
+and Practice. 2nd ed. Philadelphia, PA: F.A. Davis, pp. 63–72.
+310–332. Grandin T (1995) Thinking in Pictures. New York: Doubleday.
+Bundy AC, Lane SJ and Murray EA (2002) Sensory Integration: Green SA and Ben-Sasson A (2010) Anxiety disorders and senTheory and Practice. 2nd ed. Philadelphia, PA: F.A. Davis. sory over-responsivity in children with autism spectrum
+Case-Smith J and Arbesman M (2008) Evidence-based review of disorders: is there a causal relationship? Journal of Autism
+interventions for autism used in and or relevance to occu- and Developmental Disorders 40: 1495–1504.
+pational therapy. The American Journal of Occupational Green VA, Pituch KA, Itchon J, et al. (2006) Internet survey of
+Therapy 62: 416–429. treatments used by parents of children with autism. Research
+Centre for Evidence-Based Medicine (2011). Available at: http:// in Developmental Disabilities 27: 70–84.
+www.cebm.net. Hodgetts S, Magill-Evans J and Misiaszek JE (2010) Effects
+Cermak SA, Curtin C and Bandini LG (2010) Food selectivity and of weighted vests on classroom behavior for children with
+sensory sensitivity in children with autism spectrum disorders. autism and cognitive impairments. Research in Autism
+Journal of the American Dietetic Association 110: 238–246. Spectrum Disorders 5: 495–505.
+Chambless DL and Hollon SD (1998) Defining empirically Hodgetts S, Magill-Evans J and Misiaszek JE (2011) Weighted
+supported therapies. Journal of Consulting and Clinical vests, stereotyped behaviors and arousal in children with
+Psychology 66: 7–18. autism. Journal of Autism and Developmental Disorders
+Corbett BA, Schupp CW, Levine S, et al. (2009) Comparing cor- 41: 805–814.
+tisol, stress, and sensory sensitivity in children with autism. Joosten AV and Bundy AC (2010) Sensory processing and stereAutism Research 2: 39–49. otypical and repetitive behavior in children with autism and
+Cox AL, Gast DL, Luscre D, et al. (2009) The effects of weighted intellectual disability. Australian Occupational Therapy
+vest on appropriate in-seat behaviors of elementary-age Journal 57: 366–372.
+students with autism and severe to profound intellectual Kandel ER, Schwartz JH and Jessell TM (2000) Principles of
+disabilities. Focus on Autism and Other Developmental Neural Science. 4th ed. New York: McGraw-Hill.
+Disabilities 24: 17–26. Kane A, Luiselli JK, Dearborn S, et al. (2004) Wearing a weighted
+Dahlgren SO and Gillberg C (1989) Symptoms in the first two vest as intervention for children with autism/pervasive
+years of life: a preliminary population study of infantile developmental disorder: behavioral assessment of stereoautism. European Archives of Psychiatry and Neurological type and attention to task. The Scientific Review of Mental
+Sciences 238: 169–174. Health Practice: Objective Investigations of Controversial
+Davis TN, Durand S and Chan JM (2011) The effects of a brush- and Unorthodox Claims in Clinical Psychology, Psychiatry
+ing procedure on stereotypical behavior. Research in Autism and Social Work 3: 19–24.
+Spectrum Disorders 5: 1053–1058. Kanner L (1943) Autistic disturbances of affective contact.
+De Morton NA (2009) The PEDro scale is a valid measure of Nervous Child 2: 217–250.
+the methodological quality of clinical trials: a demographic Kasari C, Freeman S and Paparella T (2006) Joint attention and
+study. The Australian Journal of Physiotherapy 55: 129–133. symbolic play in young children with autism: a randomized
+Devlin S, Healy O, Leader G, et al. (2011) Comparison of behav- controlled intervention study. Journal of Child Psychology
+ioral intervention and sensory-integration therapy in the and Psychiatry 47: 611–620.
+treatment of challenging behavior. Journal of Autism and Klintwall L, Holm A, Eriksson M, et al. (2011) Sensory abnorDevelopmental Disorders 41: 1303–1320. malities in autism: a brief report. Research in Developmental
+Devlin S, Leaders G and Healy O (2009) Comparison of behav- Disabilities 32: 795–800.
+ioral intervention and sensory-integration therapy in the Koomar J and Bundy A (2002) Creating intervention from thetreatment of self-injurious behavior. Research in Autism ory. In: Bundy AC, Lane SJ and Murray EA (eds) Sensory
+Spectrum Disorders 3: 223–231. Integration Theory and Practice. 2nd ed. Philadelphia, PA:
+Fazlioglu Y and Baran G (2008) A sensory integration therapy F.A. Davis, pp. 261–308.
+program on sensory problems for children with autism. Landa R (2007) Early communication development and interPerceptual and Motor Skills 106: 115–422. vention for children with autism. Mental Retardation
+Fertel-Daly D, Bedell G and Hinojosa J (2001) Effects of a and Developmental Disabilities Research Reviews 13:
+weighted vest on attention to task and self-stimulatory behav- 16–25.
+iors in preschoolers with pervasive developmental disorders. Lane AE, Young RL, Baker AE, et al. (2010) Sensory proThe American Journal of Occupational Therapy 55: 620–640. cessing subtypes in autism: association with adaptive
+Field T, Lasko D, Mundy P, et al. (1997) Brief report – Autistic behavior. Journal of Autism and Developmental Disorders
+children’s attentiveness and responsivity improve after 40: 112–122.
+Case-Smith et al. 147
+Lane SJ (2002) Sensory modulation. In Bundy AC, Lane SJ Paterson H and Peck K (2011) Sensory processing ability and
+and Murray EA (eds) Sensory Integration: Therapy and eating behavior in children with autism. Journal of Human
+Practice. 2nd ed. Philadelphia, PA: F.A. Davis, pp. 35–70. Nutrition and Dietetics 24: 277–310.
+Lang RB, O’Reilly M, Healy O, et al. (2012) Sensory integration PEDro scale: Physiotherapy Evidence Database retrieved on 20
+therapy for autism spectrum disorders: a systematic review. December 2013. Available at: www.pedro.org.au/english/
+Research in Autism Spectrum Disorders 6(3): 1004–1018. downloads/pedro-scale/
+Leekam SR, Neito C, Libby SJ, et al. (2007) Describing Pfeiffer B, Koenig K, Kinnealey M, et al. (2011) Effectiveness
+the sensory abnormalities of children and adults with of sensory integration interventions in children with autism
+autism. Journal of Autism and Developmental Disorder spectrum disorders: a pilot study. The American Journal of
+37: 894–910. Occupational Therapy 65: 76–85.
+Leew SV, Stein NG and Gibbard WB (2010) Weighted vests’ Polatajko HJ, Kaplan BJ and Wilson BN (1992) Sensory inteeffect on social attention for toddlers with autism spectrum gration treatment for children with learning disabilities: Its
+disorders. Canadian Journal of Occupational Therapy 77: status 20 years later. OTJR: Occupation, Participation, and
+113–124. Health 12: 323–341.
+Mailloux Z and Roley SS (2010) Sensory integration. In: Miller- Reichow B, Barton EE, Sewell JN, et al. (2010) Effects of
+Kuhaneck M and Watling R (eds) Autism: A Comprehensive weighted vests on the engagement of children with develOccupational Therapy Approach. 3rd ed. Bethesda, MD: opmental delays and autism. Focus on Autism and Other
+AOTA Press, pp. 469–509. Developmental Disabilities 25: 3–11.
+May Benson TA and Koomar JA (2010) Systematic review Reynolds AM and Malow B (2011) Sleep and autism spectrum
+of the research evidence examining the effectiveness of disorders. Pediatric Clinics of North America 58: 685–698.
+interventions using a sensory integrative approach for Reynolds S and Lane SJ (2008) Diagnostic validity of sensory
+children. The American Journal of Occupational Therapy over-responsivity: a review of the literature. Journal of
+64: 403–414. Autism and Developmental Disorders 38: 516–529.
+Mazurek MO, Vasa RA, Kalb LG, et al. (2012) Anxiety, sensory Reynolds S, Lane S and Thacker L (2012) Sensory processing,
+over-responsivity, and gastrointestinal problems in children physiological stress, and sleep behaviors in children with
+with autism spectrum disorders. Journal of Abnormal Child and without autism spectrum disorders. OTJR: Occupation,
+Psychology 41: 165–176. Participation and Health 32: 246–257.
+Miller LJ, Anzalone ME, Lane SJ, et al. (2007a) Concept evolu- Richday AL and Schreck KA (2009) Sleep problems in autism
+tion in sensory integration: a proposed nosology for diag- spectrum disorders: Prevalence, nature, and possible
+nosis. The American Journal of Occupational Therapy 61: biopsychosocial aetiologies. Sleep Medicine Reviews, 13,
+135–140. 403–411.
+Miller LJ, Coll JR and Schoen SA (2007b) A randomized con- Rogers SJ and Ozonoff S (2005) What do we know about sentrolled pilot study of the effectiveness of occupational sory dysfunction in autism? A critical review of the empirical
+therapy for children with sensory modulation disorder. evidence. Journal of Child Psychology and Psychiatry 46:
+The American Journal of Occupational Therapy 61: 1255–1268.
+228–238. Rogers SJ, Hepburn S and Wehner E (2003) Parent reports of
+Nathan PE and Gorman JM (eds) (2007) A Guide to Treatments sensory symptoms in toddlers with autism and those with
+that Work. New York: Oxford University Press. other developmental disorders. Journal of Autism and
+Odom S, Hume K, Boyd B, et al. (2012) Moving beyond the Developmental Disorders 33: 631–642.
+intensive behavior treatment versus eclectic dichotomy: Schaaf RC, Benevides R, Mailloux, Z, et al. (2013) An interEvidence-based and individualized programs for learners vention for sensory difficulties in children with autism: A
+with ASD. Behavior Modification, 36: 270–297. randomized trial. Journal of Autism and Developmental
+Ornitz EM (1974) The modulation of sensory input and motor Disorders. Epub ahead of print 10 November 2013. DOI
+output in autistic children. Journal of Autism and Childhood 10.1007/s10803-013-1983-8.
+Schizophrenia 4: 197–215. Schaaf RC, Hunt J and Benevides T (2012). Occupational therOrnitz EM, Guthrie D and Farley AH (1978) The early symp- apy to improve participation of a child with autism: A case
+toms of childhood autism. In: Sherban NG (ed.) Cognitive report. American Journal of Occupational Therapy: 66,
+Defects in the Development of Mental Illness. New York: 547–555.
+Brunner/Mazel, pp. 207–299. Schaaf RC, Toth-Cohen S, Johnson SL, et al. (2011) The everyParham LD and Mailloux Z (2010) Sensory integration. In: day routines of families of children with autism: examining
+Case-Smith J and O’Brien JC (eds) Occupational Therapy the impact of sensory processing difficulties on the family.
+for Children. 6th ed. St. Louis, MO: Mosby/Elsevier, pp. Autism 15: 373–389.
+325–372. Schilling DL and Schwartz IS (2004) Alternative seating for
+Parham LD, Cohn ES, Spetzer S, et al. (2007) Fidelity in sensory young children with autism spectrum disorder: effects on
+integration intervention research. The American Journal of classroom behavior. Journal of Autism and Developmental
+Occupational Therapy 61: 216–227. Disorders 34: 423–432.
+Parham LD, Smith Roley S, Koomar J, et al. (2011) Development Smith SA, Press B, Koenig KP, et al. (2005) Effects of sensory
+of a fidelity measure for research on effective of Ayres integration intervention on self-stimulating and self-injuSensory Integration® Intervention. The American Journal of rious behaviors. The American Journal of Occupational
+Occupational Therapy 65: 133–142. Therapy 59: 418–425.
+148 Autism 19(2)
+Smith T and Eikeseth S (2011) O. Ivar Lovaas: pioneer of applied Watling R, Koenig KP, Davies PL, et al. (2011) Occupational
+behavior analysis and intervention for children with autism. Therapy Practice Guidelines for Children and Adolescents
+Journal of Autism and Developmental Disorders 41: 375–378. with Challenges in Sensory Processing and Sensory
+Van Rie GL and Heflin LJ (2009) The effect of sensory activities Integration. Bethesda, MD: AOTA Press.
+on correct responding for children with autism spectrum dis- Wilbarger J and Wilbarger P (2002) Clinical application of the senorders. Research in Autism Spectrum Disorders 3: 783–796. sory diet. In: Bundy A, Lane SJ and Murray EA (eds) Sensory
+Vargas S and Camilli G (1999) A meta-analysis of research on Integration: Theory and Practice. 2nd ed. Philadelphia, PA:
+sensory integration treatment. The American Journal of F.A. Davis, pp. 339–341.
+Occupational Therapy 53: 189–198. Williams D (1995) Somebody Somewhere. New York:
+Vygotsky LS (1978) Mind in Society: The Development of Higher Doubleday.
+Mental Processes. Cambridge, MA: Harvard University Press
